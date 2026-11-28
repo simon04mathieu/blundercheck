@@ -1,8 +1,68 @@
 {
- "releve": "2026-11-28T00:18:28Z",
+ "releve": "2026-11-28T22:39:25Z",
  "compte": "blundercheckapp",
  "abonnes": 1,
  "publications": [
+  {
+   "id": "17917868700475747",
+   "media_type": "VIDEO",
+   "permalink": "https://www.threads.com/@blundercheckapp/post/DgS2g14gBN9",
+   "text": "Three checks, all wrong. Did you find the real move? 👇 1.Be1!! pins the queen (S",
+   "timestamp": "2026-11-28T18:02:27+0000",
+   "insights": {
+    "views": 0,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18452863849132341",
+   "media_type": "VIDEO",
+   "permalink": "https://www.threads.com/@blundercheckapp/post/DgSh2W6gnBX",
+   "text": "Free rook on g3. Take it, or not? 👇 1.Qc6+! mates in two. 1.Qxg3?? f1=Q loses (c",
+   "timestamp": "2026-11-28T15:01:52+0000",
+   "insights": {
+    "views": 4,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18091946924276680",
+   "media_type": "VIDEO",
+   "permalink": "https://www.threads.com/@blundercheckapp/post/DgSNVPCTZyj",
+   "text": "He grabbed your knight. Can you punish it? 👇 1.Ra6+! wins the rook (Stockfish, c",
+   "timestamp": "2026-11-28T12:02:37+0000",
+   "insights": {
+    "views": 1,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18204877957380534",
+   "media_type": "VIDEO",
+   "permalink": "https://www.threads.com/@blundercheckapp/post/DgR4pqFOrKA",
+   "text": "His pawn is about to queen. Take it, or not? 👇 1.Rh4# wins. 1.Rxa2?? is stalemat",
+   "timestamp": "2026-11-28T09:01:53+0000",
+   "insights": {
+    "views": 1,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
   {
    "id": "18454823713130631",
    "media_type": "VIDEO",
@@ -40,7 +100,7 @@
    "text": "One knight each. Draw, or checkmate? 👇 1.Nc7#! His own knight blocks the king (c",
    "timestamp": "2026-11-27T12:02:37+0000",
    "insights": {
-    "views": 8,
+    "views": 11,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -384,66 +444,6 @@
    "permalink": "https://www.threads.com/@blundercheckapp/post/DgAxX-FhGAQ",
    "text": "Take his rook? 👇 Only 1.Be3+! wins: his king runs, the rook falls, and the bisho",
    "timestamp": "2026-11-21T17:31:13+0000",
-   "insights": {
-    "views": 2,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
-  },
-  {
-   "id": "17998120632103248",
-   "media_type": "VIDEO",
-   "permalink": "https://www.threads.com/@blundercheckapp/post/DgAxTZFhQqH",
-   "text": "Queen, or knight? 👇 Only 1.d8=N+! wins: it checks the king and hits the queen. 1",
-   "timestamp": "2026-11-21T17:30:36+0000",
-   "insights": {
-    "views": 3,
-    "likes": 1,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
-  },
-  {
-   "id": "18008792966794327",
-   "media_type": "VIDEO",
-   "permalink": "https://www.threads.com/@blundercheckapp/post/Df_8SniqsUe",
-   "text": "Push, or take? 👇 Only 1.h6! wins: the pawn runs home and his king is too far. 1.",
-   "timestamp": "2026-11-21T09:47:21+0000",
-   "insights": {
-    "views": 1,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
-  },
-  {
-   "id": "18094849358696249",
-   "media_type": "VIDEO",
-   "permalink": "https://www.threads.com/@blundercheckapp/post/Df-fUl3BDr4",
-   "text": "Take with which pawn? 👇 Only 1.exd4! wins: 1.exd4 cxd4 2.cxd4 and the pawn runs ",
-   "timestamp": "2026-11-20T20:15:01+0000",
-   "insights": {
-    "views": 1,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
-  },
-  {
-   "id": "17997306393106746",
-   "media_type": "VIDEO",
-   "permalink": "https://www.threads.com/@blundercheckapp/post/Df-fP7-st4e",
-   "text": "Which of the two takes? 👇 Only 1.cxb6! wins: your a-pawn guards b6, so his king ",
-   "timestamp": "2026-11-20T20:14:23+0000",
    "insights": {
     "views": 2,
     "likes": 0,
