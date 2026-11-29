@@ -1,0 +1,139 @@
+{
+ "nom": "quelle_prend_dame_b4_1_fr",
+ "tempo": 1.0,
+ "duree_s": 15.6,
+ "hook": {
+  "texte": "Dame ou fou :|qui prend ?",
+  "fin": 2.14
+ },
+ "question": {
+  "texte": "Dame ou fou :|qui prend ?",
+  "t": 12.4
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "Dame ou fou  qui prend ?"
+  },
+  {
+   "t": 2.14,
+   "texte": "La dame ?"
+  },
+  {
+   "t": 3.3,
+   "texte": "Son cavalier reprend."
+  },
+  {
+   "t": 4.68,
+   "texte": "Nulle !"
+  },
+  {
+   "t": 5.8,
+   "texte": "Le fou, échec !"
+  },
+  {
+   "t": 7.78,
+   "texte": "Le cavalier prend ta dame reprend."
+  },
+  {
+   "t": 10.78,
+   "texte": "Tu as une dame de plus !"
+  },
+  {
+   "t": 12.68,
+   "texte": "Alors avant de te servir demande-toi"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.7,
+   "coup": "Qb4",
+   "badge": null
+  },
+  {
+   "t": 3.3,
+   "coup": "Qxb4+",
+   "badge": "gaffe"
+  },
+  {
+   "t": 4.02,
+   "coup": "Nxb4",
+   "badge": null
+  },
+  {
+   "t": 6.46,
+   "coup": "Bxb4+",
+   "badge": "brillant"
+  },
+  {
+   "t": 8.72,
+   "coup": "Nxb4",
+   "badge": null
+  },
+  {
+   "t": 9.66,
+   "coup": "Qxb4+",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.0,
+   "type": "fleches"
+  },
+  {
+   "t": 0.7,
+   "type": "coup"
+  },
+  {
+   "t": 0.7,
+   "type": "zoom"
+  },
+  {
+   "t": 0.82,
+   "type": "sticker"
+  },
+  {
+   "t": 3.3,
+   "type": "coup"
+  },
+  {
+   "t": 4.02,
+   "type": "coup"
+  },
+  {
+   "t": 4.68,
+   "type": "sticker"
+  },
+  {
+   "t": 5.75,
+   "type": "position"
+  },
+  {
+   "t": 6.46,
+   "type": "coup"
+  },
+  {
+   "t": 8.72,
+   "type": "coup"
+  },
+  {
+   "t": 9.66,
+   "type": "coup"
+  },
+  {
+   "t": 11.04,
+   "type": "sticker"
+  },
+  {
+   "t": 14.65,
+   "type": "position"
+  }
+ ],
+ "musique": "investigations.mp3"
+}
