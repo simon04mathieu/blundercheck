@@ -1560,3 +1560,6 @@
     voix réutilisée (0 crédit)
     Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
     OK /home/runner/work/blundercheck/blundercheck/sorties/abc_deux_pions_c6_1.mp4 {"voix_brute_s": 23.8, "tempo": 1.0, "video_s": 23.9, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "kitty_down_the_stairs.mp3", "mots_transcrits": 44, "minutage": "13 phrases, 10 coups, 0 pauses"}
+### commandes/perso_badge_fourchette_c4_1.json
+    voix générée : 187 caractères
+    OK /home/runner/work/blundercheck/blundercheck/sorties/badge_fourchette_c4_1.mp4 {"voix_brute_s": 16.6, "tempo": 1.0, "video_s": 16.6, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "got_him_from_behind.mp3", "mots_transcrits": 38, "minutage": "7 phrases, 6 coups, 0 pauses"}
