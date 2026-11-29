@@ -34,10 +34,15 @@ def test_voix(cmd):
     """Plusieurs écritures lues par la voix habituelle, un mp3 par version (sorties/echantillons/test_<nom>_<n>.mp3)."""
     d = os.path.join(SORTIES, "echantillons"); os.makedirs(d, exist_ok=True)
     vd = voix_defaut(); vid = cmd.get("voix") or vd.get("voice_id")
-    for i, t in enumerate(cmd["versions"], 1):
+    # 29/11 (Simon : « voix trop robotique » selon Studio) : "essais" = liste de {nom, voix, stabilite, texte, langue} -> un mp3 par essai
+    for e in cmd.get("essais", []):
+        f = os.path.join(d, f"test_{cmd['nom']}_{e['nom']}.mp3")
+        eleven.tts(e["texte"], e.get("voix") or vid, f, e.get("stabilite", vd.get("stabilite", 0.5)), langue=e.get("langue", "en"))
+        print("essai", e["nom"], e.get("voix"), e.get("stabilite"), flush=True)
+    for i, t in enumerate(cmd.get("versions", []), 1):
         f = os.path.join(d, f"test_{cmd['nom']}_{i}.mp3")
         eleven.tts(t, vid, f, vd.get("stabilite", 0.5)); print("version", i, ":", t, flush=True)
-    return d, {"versions": len(cmd["versions"])}
+    return d, {"versions": len(cmd.get("versions", [])), "essais": len(cmd.get("essais", []))}
 
 def voix_defaut():
     f = os.path.join(HERE, "voix.json")
