@@ -28,7 +28,7 @@
    "texte": "Draw!"
   },
   {
-   "t": 7.1,
+   "t": 7.12,
    "texte": "Bishop, check!"
   },
   {
@@ -51,12 +51,12 @@
    "badge": null
   },
   {
-   "t": 4.02,
+   "t": 2.68,
    "coup": "Qxb4+",
    "badge": "gaffe"
   },
   {
-   "t": 4.4,
+   "t": 4.16,
    "coup": "Nxb4",
    "badge": null
   },
@@ -66,7 +66,7 @@
    "badge": "brillant"
   },
   {
-   "t": 9.46,
+   "t": 9.44,
    "coup": "Nxb4",
    "badge": null
   },
@@ -99,11 +99,11 @@
    "type": "sticker"
   },
   {
-   "t": 4.02,
+   "t": 2.68,
    "type": "coup"
   },
   {
-   "t": 4.4,
+   "t": 4.16,
    "type": "coup"
   },
   {
@@ -111,7 +111,7 @@
    "type": "sticker"
   },
   {
-   "t": 7.05,
+   "t": 7.07,
    "type": "position"
   },
   {
@@ -119,7 +119,7 @@
    "type": "coup"
   },
   {
-   "t": 9.46,
+   "t": 9.44,
    "type": "coup"
   },
   {
