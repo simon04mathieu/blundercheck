@@ -20,7 +20,7 @@
    "texte": "Check?"
   },
   {
-   "t": 4.14,
+   "t": 4.06,
    "texte": "He slips to b1."
   },
   {
@@ -48,7 +48,7 @@
    "texte": "His pawn must move."
   },
   {
-   "t": 15.18,
+   "t": 15.2,
    "texte": "Knight to b3 checkmate!"
   },
   {
@@ -63,12 +63,12 @@
    "badge": null
   },
   {
-   "t": 4.14,
+   "t": 2.92,
    "coup": "Nc1+",
    "badge": "gaffe"
   },
   {
-   "t": 4.52,
+   "t": 4.3,
    "coup": "Kb1",
    "badge": null
   },
@@ -121,11 +121,11 @@
    "type": "sticker"
   },
   {
-   "t": 4.14,
+   "t": 2.92,
    "type": "coup"
   },
   {
-   "t": 4.52,
+   "t": 4.3,
    "type": "coup"
   },
   {

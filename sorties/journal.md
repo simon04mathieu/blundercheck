@@ -1569,3 +1569,6 @@
 ### commandes/perso_quelle_prend_dame_b4_1_fr.json
     voix réutilisée (0 crédit)
     OK /home/runner/work/blundercheck/blundercheck/sorties/quelle_prend_dame_b4_1_fr.mp4 {"voix_brute_s": 17.5, "tempo": 1.0, "video_s": 16.2, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "investigations.mp3", "mots_transcrits": 35, "minutage": "8 phrases, 6 coups, 0 pauses"}
+### commandes/perso_un_cavalier_pion_a3_1.json
+    voix réutilisée (0 crédit)
+    OK /home/runner/work/blundercheck/blundercheck/sorties/un_cavalier_pion_a3_1.mp4 {"voix_brute_s": 20.3, "tempo": 1.0, "video_s": 20.4, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "losing_your_marbles.mp3", "mots_transcrits": 41, "minutage": "11 phrases, 8 coups, 0 pauses"}
