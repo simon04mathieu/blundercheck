@@ -2278,3 +2278,6 @@
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "181"}
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "181"}
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "181"}
+{"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "181"}
+### 2026-11-29 12:01 publications/youtube/badge_fourchette_c4_1.json
+{"id": "zAhxP0a_SSc", "url": "https://www.youtube.com/shorts/zAhxP0a_SSc", "statut": "public", "publier_le": null}
