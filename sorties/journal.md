@@ -1543,3 +1543,6 @@
 ### commandes/perso_badge_fourchette_c4_1.json
     voix générée : 168 caractères
     OK /home/runner/work/blundercheck/blundercheck/sorties/badge_fourchette_c4_1.mp4 {"voix_brute_s": 14.9, "tempo": 1.0, "video_s": 14.9, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "got_him_from_behind.mp3", "mots_transcrits": 34, "minutage": "6 phrases, 6 coups, 0 pauses"}
+### commandes/perso_quelle_prend_dame_b4_1.json
+    voix générée : 171 caractères
+    OK /home/runner/work/blundercheck/blundercheck/sorties/quelle_prend_dame_b4_1.mp4 {"voix_brute_s": 15.4, "tempo": 1.0, "video_s": 15.4, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "zoobeedoo.mp3", "mots_transcrits": 31, "minutage": "8 phrases, 6 coups, 0 pauses"}

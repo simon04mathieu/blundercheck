@@ -1,0 +1,139 @@
+{
+ "nom": "quelle_prend_dame_b4_1",
+ "tempo": 1.0,
+ "duree_s": 15.46,
+ "hook": {
+  "texte": "Queen or bishop:|which takes?",
+  "fin": 2.68
+ },
+ "question": {
+  "texte": "Queen or bishop:|which takes?",
+  "t": 12.26
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "Queen or bishop which takes?"
+  },
+  {
+   "t": 2.68,
+   "texte": "Queen?"
+  },
+  {
+   "t": 4.02,
+   "texte": "His knight takes back."
+  },
+  {
+   "t": 5.82,
+   "texte": "Draw!"
+  },
+  {
+   "t": 7.1,
+   "texte": "Bishop, check!"
+  },
+  {
+   "t": 9.06,
+   "texte": "The knight takes your queen takes back."
+  },
+  {
+   "t": 11.88,
+   "texte": "Now you're a queen up!"
+  },
+  {
+   "t": 13.58,
+   "texte": "So before you grab it ask"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.7,
+   "coup": "Qb4",
+   "badge": null
+  },
+  {
+   "t": 4.02,
+   "coup": "Qxb4+",
+   "badge": "gaffe"
+  },
+  {
+   "t": 4.4,
+   "coup": "Nxb4",
+   "badge": null
+  },
+  {
+   "t": 7.96,
+   "coup": "Bxb4+",
+   "badge": "brillant"
+  },
+  {
+   "t": 9.46,
+   "coup": "Nxb4",
+   "badge": null
+  },
+  {
+   "t": 10.52,
+   "coup": "Qxb4+",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.0,
+   "type": "fleches"
+  },
+  {
+   "t": 0.7,
+   "type": "coup"
+  },
+  {
+   "t": 0.7,
+   "type": "zoom"
+  },
+  {
+   "t": 1.28,
+   "type": "sticker"
+  },
+  {
+   "t": 4.02,
+   "type": "coup"
+  },
+  {
+   "t": 4.4,
+   "type": "coup"
+  },
+  {
+   "t": 5.82,
+   "type": "sticker"
+  },
+  {
+   "t": 7.05,
+   "type": "position"
+  },
+  {
+   "t": 7.96,
+   "type": "coup"
+  },
+  {
+   "t": 9.46,
+   "type": "coup"
+  },
+  {
+   "t": 10.52,
+   "type": "coup"
+  },
+  {
+   "t": 12.3,
+   "type": "sticker"
+  },
+  {
+   "t": 14.91,
+   "type": "position"
+  }
+ ],
+ "musique": "zoobeedoo.mp3"
+}
