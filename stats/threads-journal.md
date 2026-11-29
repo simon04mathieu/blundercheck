@@ -293,3 +293,5 @@ jeton Threads renouvelé (valable 59 jours)
 {"reseau": "threads", "id": "17917868700475747"}
 ### 2026-11-29 09:02 publications/threads/quelle_prend_dame_b4_1.json
 {"reseau": "threads", "id": "17951130153359319"}
+### 2026-11-29 12:02 publications/threads/badge_fourchette_c4_1.json
+{"reseau": "threads", "id": "18139375777641651"}

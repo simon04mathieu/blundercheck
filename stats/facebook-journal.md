@@ -280,3 +280,5 @@
 {"reseau": "facebook", "id": "1582332097266058", "ok": true}
 ### 2026-11-29 09:01 publications/facebook/quelle_prend_dame_b4_1.json
 {"reseau": "facebook", "id": "4520834221489246", "ok": true}
+### 2026-11-29 12:02 publications/facebook/badge_fourchette_c4_1.json
+{"reseau": "facebook", "id": "1180316541045660", "ok": true}
