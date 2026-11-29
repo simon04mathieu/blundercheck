@@ -1,14 +1,14 @@
 {
  "nom": "abc_deux_pions_c6_1",
  "tempo": 1.0,
- "duree_s": 24.11,
+ "duree_s": 24.08,
  "hook": {
   "texte": "Two new queens.|A, B, or C?",
-  "fin": 4.16
+  "fin": 4.14
  },
  "question": {
   "texte": "Two new queens.|A, B, or C?",
-  "t": 20.91
+  "t": 20.88
  },
  "phrases": [
   {
@@ -20,7 +20,7 @@
    "texte": "A, B, or C?"
   },
   {
-   "t": 4.16,
+   "t": 4.14,
    "texte": "A, rook check?"
   },
   {
@@ -48,7 +48,7 @@
    "texte": "He makes a queen."
   },
   {
-   "t": 17.04,
+   "t": 17.02,
    "texte": "Bishop check!"
   },
   {
@@ -56,11 +56,11 @@
    "texte": "One square left."
   },
   {
-   "t": 20.34,
+   "t": 20.32,
    "texte": "Rook to a8 checkmate!"
   },
   {
-   "t": 22.97,
+   "t": 22.98,
    "texte": "Which did you pick?"
   }
  ],
@@ -106,12 +106,12 @@
    "badge": null
   },
   {
-   "t": 18.8,
+   "t": 18.82,
    "coup": "Ka6",
    "badge": null
   },
   {
-   "t": 20.77,
+   "t": 20.76,
    "coup": "Ra8#",
    "badge": "mat"
   }
@@ -123,16 +123,16 @@
    "type": "position"
   },
   {
-   "t": 0.48,
-   "type": "fleches"
-  },
-  {
    "t": 0.7,
    "type": "coup"
   },
   {
    "t": 0.7,
    "type": "zoom"
+  },
+  {
+   "t": 1.78,
+   "type": "fleches"
   },
   {
    "t": 1.78,
@@ -155,12 +155,12 @@
    "type": "coup"
   },
   {
-   "t": 7.51,
-   "type": "position"
+   "t": 6.0,
+   "type": "sticker"
   },
   {
-   "t": 7.56,
-   "type": "sticker"
+   "t": 7.51,
+   "type": "position"
   },
   {
    "t": 8.1,
@@ -191,19 +191,19 @@
    "type": "coup"
   },
   {
-   "t": 18.8,
+   "t": 18.82,
    "type": "coup"
   },
   {
-   "t": 20.77,
+   "t": 20.76,
    "type": "coup"
   },
   {
-   "t": 20.77,
+   "t": 20.76,
    "type": "zoom"
   },
   {
-   "t": 21.57,
+   "t": 21.6,
    "type": "sticker"
   }
  ],

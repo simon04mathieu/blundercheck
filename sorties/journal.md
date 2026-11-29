@@ -1555,3 +1555,8 @@
 ### commandes/perso_un_cavalier_pion_a3_1_fr.json
     voix générée : 211 caractères
     OK /home/runner/work/blundercheck/blundercheck/sorties/un_cavalier_pion_a3_1_fr.mp4 {"voix_brute_s": 22.8, "tempo": 1.0, "video_s": 22.8, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "kitty_down_the_stairs.mp3", "mots_transcrits": 42, "minutage": "11 phrases, 8 coups, 0 pauses"}
+## 2026-11-29 00:29 UTC · run 46206546249
+### commandes/perso_abc_deux_pions_c6_1.json
+    voix réutilisée (0 crédit)
+    Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+    OK /home/runner/work/blundercheck/blundercheck/sorties/abc_deux_pions_c6_1.mp4 {"voix_brute_s": 23.8, "tempo": 1.0, "video_s": 23.9, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "kitty_down_the_stairs.mp3", "mots_transcrits": 44, "minutage": "13 phrases, 10 coups, 0 pauses"}
