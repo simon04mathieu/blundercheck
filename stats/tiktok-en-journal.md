@@ -2005,3 +2005,12 @@ Reference&#32;&#35;15&#46;d4f8da17&#46;1795791095&#46;12e17fb6
 {"compte": "BlunderCheck • Chess", "utilisateur": "blundercheck.ches", "abonnes": 71, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
 {"compte": "BlunderCheck • Chess", "utilisateur": "blundercheck.ches", "abonnes": 71, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
 {"compte": "BlunderCheck • Chess", "utilisateur": "blundercheck.ches", "abonnes": 71, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
+{"compte": "BlunderCheck • Chess", "utilisateur": "blundercheck.ches", "abonnes": 71, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
+### 2026-11-29 00:36 publications/tiktok-en/abc_deux_pions_c6_1.json
+{"publish_id": "v_inbox_file~v2.7713385069548947478", "mode": "brouillon", "vie_privee": null, "legende": "Two pawns about to queen. A, B or C? Comment your first pick 👇 1.Kc6!! mates in two more (composed position). One new puzzle every day.\n\nWrite your move in the comments, then follow for tomorrow's.\n\n#chess #chesstactics #chesspuzzle #chesstok #chessgame"}
+### 2026-11-29 00:36 publications/tiktok-en/badge_fourchette_c4_1.json
+{"publish_id": "v_inbox_file~v2.7713385069548980246", "mode": "brouillon", "vie_privee": null, "legende": "He moved his rook. Can you punish it? 👇 1.Ne5+! forks king and rook (Stockfish, composed position). One new puzzle every day.\n\nGot it in 3 seconds? Follow and prove it tomorrow.\n\n#chess #chesstactics #chesspuzzle #chesstok #chessgame"}
+### 2026-11-29 00:36 publications/tiktok-en/quelle_prend_dame_b4_1.json
+{"publish_id": "v_inbox_file~v2.7713385201288169494", "mode": "brouillon", "vie_privee": null, "legende": "Their queen hangs twice. Which piece takes it? 👇 1.Bxb4+! wins. 1.Qxb4+?? is only a draw (composed position). One new puzzle every day.\n\nToo easy? Follow and try tomorrow's.\n\n#chess #chesstactics #chesspuzzle #chesstok #chessgame"}
+### 2026-11-29 00:36 publications/tiktok-en/un_cavalier_pion_a3_1.json
+{"publish_id": "v_inbox_file~v2.7713385691505248278", "mode": "brouillon", "vie_privee": null, "legende": "One knight vs a pawn. Draw, or checkmate? 👇 1.Kc2! mates in three. 1.Nc1+?? only draws (composed position). One new puzzle every day. Analyze your own game: blundercheck.app/try\n\nToo easy? Follow and try tomorrow's.\n\n#chess #chesstactics #chesspuzzle #chesstok #chessgame"}
