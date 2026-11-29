@@ -1,5 +1,36 @@
 [
  {
+  "nom": "abc_deux_pions_c6_1",
+  "langue": "en",
+  "concept": "abc_deux_pions_c6",
+  "sujet": "Two pawns about to queen. A, B or C? ♟️",
+  "reseaux": {
+   "youtube": "programmé 2026-11-29",
+   "tiktok-en": "programmé 2026-11-29",
+   "facebook": "programmé 2026-11-29",
+   "threads": "programmé 2026-11-29"
+  },
+  "statut": "programmé",
+  "test": null,
+  "variante": null,
+  "position_depart": "3R4/k2K4/8/8/8/B4p2/3p4/8 b",
+  "position_finale": "R7/8/k1K5/2B5/8/8/3p4/5q2 b",
+  "positions": [
+   "3R4/1k1K4/8/2B5/8/8/3p1p2/8 w",
+   "3R4/8/k1K5/2B5/8/8/3p4/5q2 w",
+   "3R4/k2K4/8/2B5/8/8/3p1p2/8 b",
+   "3R4/k2K4/8/8/8/B4p2/3p4/8 b",
+   "3R4/k2K4/8/8/8/B7/3p1p2/8 w",
+   "3R4/k7/2K5/2B5/8/8/3p4/5q2 b",
+   "3R4/k7/2K5/8/8/B7/3p1p2/8 b",
+   "3R4/k7/2K5/8/8/B7/3p4/5q2 w",
+   "R7/8/k1K5/2B5/8/8/3p4/5q2 b",
+   "R7/k2K4/8/8/8/B7/3p1p2/8 b",
+   "k7/3K4/8/8/8/B7/3p1p2/8 w"
+  ],
+  "ligne_uci": "d7c6 f2f1q a3c5 a7a6 d8a8"
+ },
+ {
   "nom": "analyse_celebre_1",
   "langue": "fr",
   "concept": "analyse_celebre",
@@ -217,17 +248,44 @@
   "ligne_uci": "g1f3 g8f6 c2c4 g7g6 b1c3 f8g7 d2d4 e8g8 c1f4 d7d5 d1b3 d5c4 b3c4 c7c6 e2e4 b8d7 a1d1 d7b6 c4c5 c8g4 f4g5 b6a4 c5a3 a4c3 b2c3 f6e4 g5e7 d8b6 f1c4 e4c3 e7c5 f8e8 e1f1 g4e6 c5b6 e6c4 f1g1 c3e2 g1f1 e2d4 f1g1 d4e2 g1f1 e2c3 f1g1 a7b6 a3b4 a8a4 b4b6 c3d1 h2h3 a4a2 g1h2 d1f2 h1e1 e8e1 b6d8 g7f8 f3e1 c4d5 e1f3 f2e4 d8b8 b7b5 h3h4 h7h5 f3e5 g8g7 h2g1 f8c5 g1f1 e4g3 f1e1 c5b4 e1d1 d5b3 d1c1 g3e2 c1b1 e2c3 b1c1 a2c2"
  },
  {
+  "nom": "badge_fourchette_c4_1",
+  "langue": "en",
+  "concept": "badge_fourchette_c4",
+  "sujet": "He moved his rook. Can you punish it? ♟️",
+  "reseaux": {
+   "youtube": "programmé 2026-11-29",
+   "tiktok-en": "programmé 2026-11-29",
+   "facebook": "programmé 2026-11-29",
+   "threads": "programmé 2026-11-29"
+  },
+  "statut": "programmé",
+  "test": null,
+  "variante": null,
+  "position_depart": "8/5N2/1rk5/6P1/8/6pK/2r1P3/5R2 b",
+  "position_finale": "8/5N2/1rk5/6P1/8/6pK/2r1P3/5R2 b",
+  "positions": [
+   "8/5N2/1rk5/6P1/2r5/6pK/4P3/5R2 w",
+   "8/5N2/1rk5/6P1/8/6pK/2r1P3/5R2 b",
+   "8/8/1r6/2k1N1P1/2r5/6pK/4P3/5R2 w",
+   "8/8/1r6/2k3P1/2N5/6pK/4P3/5R2 b",
+   "8/8/1r6/6P1/2k5/6K1/4P3/5R2 b",
+   "8/8/1r6/6P1/2k5/6pK/4P3/5R2 w",
+   "8/8/1rk5/4N1P1/2r5/6pK/4P3/5R2 b"
+  ],
+  "ligne_uci": ""
+ },
+ {
   "nom": "badge_tour_h6_1",
   "langue": "en",
   "concept": "badge_tour_h6",
   "sujet": "He grabbed your knight. Can you punish it? ♟️",
   "reseaux": {
-   "youtube": "programmé 2026-11-28",
-   "tiktok-en": "programmé 2026-11-28",
-   "facebook": "programmé 2026-11-28",
-   "threads": "programmé 2026-11-28"
+   "youtube": "publié 2026-11-28",
+   "tiktok-en": "publié 2026-11-28",
+   "facebook": "publié 2026-11-28",
+   "threads": "publié 2026-11-28"
   },
-  "statut": "programmé",
+  "statut": "publié",
   "test": null,
   "variante": null,
   "position_depart": "8/8/1kr4N/1P6/R6p/4p3/8/5K2 b",
@@ -2267,12 +2325,12 @@
   "concept": "ne_pas_pater_tour_a4",
   "sujet": "His pawn is about to queen. Take it? ♟️",
   "reseaux": {
-   "youtube": "programmé 2026-11-28",
-   "tiktok-en": "programmé 2026-11-28",
-   "facebook": "programmé 2026-11-28",
-   "threads": "programmé 2026-11-28"
+   "youtube": "publié 2026-11-28",
+   "tiktok-en": "publié 2026-11-28",
+   "facebook": "publié 2026-11-28",
+   "threads": "publié 2026-11-28"
   },
-  "statut": "programmé",
+  "statut": "publié",
   "test": null,
   "variante": null,
   "position_depart": "8/8/8/8/R7/p7/8/5K1k b",
@@ -2291,10 +2349,10 @@
   "concept": "ne_pas_pater_tour_a4",
   "sujet": "Son pion va faire dame. Tu le prends ? 👇 1.Th4 mat gagne. 1.Txa2 ?? pat (position composée). Un défi d'échecs ",
   "reseaux": {
-   "tiktok": "programmé 2026-11-28",
-   "instagram": "programmé 2026-11-28"
+   "tiktok": "publié 2026-11-28",
+   "instagram": "publié 2026-11-28"
   },
-  "statut": "programmé",
+  "statut": "publié",
   "test": null,
   "variante": null,
   "position_depart": "8/8/8/8/R7/p7/8/5K1k b",
@@ -4785,6 +4843,58 @@
   "ligne_uci": ""
  },
  {
+  "nom": "quelle_prend_dame_b4_1",
+  "langue": "en",
+  "concept": "quelle_prend_dame_b4",
+  "sujet": "Their queen hangs twice. Which one takes? ♟️",
+  "reseaux": {
+   "youtube": "programmé 2026-11-29",
+   "tiktok-en": "programmé 2026-11-29",
+   "facebook": "programmé 2026-11-29",
+   "threads": "programmé 2026-11-29"
+  },
+  "statut": "programmé",
+  "test": null,
+  "variante": null,
+  "position_depart": "8/8/1qnk4/5K2/Q7/8/3B4/8 b",
+  "position_finale": "8/8/1qnk4/5K2/Q7/8/3B4/8 b",
+  "positions": [
+   "8/8/1qnk4/5K2/Q7/8/3B4/8 b",
+   "8/8/2nk4/5K2/1Q6/8/3B4/8 b",
+   "8/8/2nk4/5K2/QB6/8/8/8 b",
+   "8/8/2nk4/5K2/Qq6/8/3B4/8 w",
+   "8/8/3k4/5K2/1Q6/8/8/8 b",
+   "8/8/3k4/5K2/1n6/8/3B4/8 w",
+   "8/8/3k4/5K2/Qn6/8/8/8 w"
+  ],
+  "ligne_uci": ""
+ },
+ {
+  "nom": "quelle_prend_dame_b4_1_fr",
+  "langue": "fr",
+  "concept": "quelle_prend_dame_b4",
+  "sujet": "Sa dame est attaquée deux fois. Tu prends avec quoi ? 👇 1.Fxb4+ ! gagne. 1.Dxb4+ ?? seulement nulle (position ",
+  "reseaux": {
+   "tiktok": "programmé 2026-11-29",
+   "instagram": "programmé 2026-11-29"
+  },
+  "statut": "programmé",
+  "test": null,
+  "variante": null,
+  "position_depart": "8/8/1qnk4/5K2/Q7/8/3B4/8 b",
+  "position_finale": "8/8/1qnk4/5K2/Q7/8/3B4/8 b",
+  "positions": [
+   "8/8/1qnk4/5K2/Q7/8/3B4/8 b",
+   "8/8/2nk4/5K2/1Q6/8/3B4/8 b",
+   "8/8/2nk4/5K2/QB6/8/8/8 b",
+   "8/8/2nk4/5K2/Qq6/8/3B4/8 w",
+   "8/8/3k4/5K2/1Q6/8/8/8 b",
+   "8/8/3k4/5K2/1n6/8/3B4/8 w",
+   "8/8/3k4/5K2/Qn6/8/8/8 w"
+  ],
+  "ligne_uci": ""
+ },
+ {
   "nom": "quiz_fou_cavalier_b7_1",
   "langue": "en",
   "concept": "quiz_fou_cavalier_b7",
@@ -6244,12 +6354,12 @@
   "concept": "tour_libre_g3",
   "sujet": "Free rook on g3. Take it, or not? ♟️",
   "reseaux": {
-   "youtube": "programmé 2026-11-28",
-   "tiktok-en": "programmé 2026-11-28",
-   "facebook": "programmé 2026-11-28",
-   "threads": "programmé 2026-11-28"
+   "youtube": "publié 2026-11-28",
+   "tiktok-en": "publié 2026-11-28",
+   "facebook": "publié 2026-11-28",
+   "threads": "publié 2026-11-28"
   },
-  "statut": "programmé",
+  "statut": "publié",
   "test": null,
   "variante": null,
   "position_depart": "8/1K1kbpr1/8/8/8/8/5pQ1/8 b",
@@ -6271,10 +6381,10 @@
   "concept": "tour_libre_g3",
   "sujet": "Tour offerte en g3. Tu prends ? 👇 1.Dc6+ ! mate en deux. 1.Dxg3 ?? f1=D perd (position composée). Un défi d'éc",
   "reseaux": {
-   "tiktok": "programmé 2026-11-28",
-   "instagram": "programmé 2026-11-28"
+   "tiktok": "publié 2026-11-28",
+   "instagram": "publié 2026-11-28"
   },
-  "statut": "programmé",
+  "statut": "publié",
   "test": null,
   "variante": null,
   "position_depart": "8/1K1kbpr1/8/8/8/8/5pQ1/8 b",
@@ -6344,12 +6454,12 @@
   "concept": "trois_echecs_e1",
   "sujet": "Three checks, all wrong. Find the real move. ♟️",
   "reseaux": {
-   "youtube": "programmé 2026-11-28",
-   "tiktok-en": "programmé 2026-11-28",
-   "facebook": "programmé 2026-11-28",
-   "threads": "programmé 2026-11-28"
+   "youtube": "publié 2026-11-28",
+   "tiktok-en": "publié 2026-11-28",
+   "facebook": "publié 2026-11-28",
+   "threads": "publié 2026-11-28"
   },
-  "statut": "programmé",
+  "statut": "publié",
   "test": null,
   "variante": null,
   "position_depart": "8/8/3K2P1/8/4p1k1/8/3B1q2/6R1 b",
@@ -6468,6 +6578,62 @@
    "k7/8/1Kn1N3/8/8/8/8/8 b",
    "kn6/2N5/1K6/8/8/8/8/8 b",
    "kn6/8/1K2N3/8/8/8/8/8 w"
+  ],
+  "ligne_uci": ""
+ },
+ {
+  "nom": "un_cavalier_pion_a3_1",
+  "langue": "en",
+  "concept": "un_cavalier_pion_a3",
+  "sujet": "One knight vs a pawn. Draw, or checkmate? ♟️",
+  "reseaux": {
+   "youtube": "programmé 2026-11-29",
+   "tiktok-en": "programmé 2026-11-29",
+   "facebook": "programmé 2026-11-29",
+   "threads": "programmé 2026-11-29"
+  },
+  "statut": "programmé",
+  "test": null,
+  "variante": null,
+  "position_depart": "8/8/8/8/8/p1KN4/8/k7 b",
+  "position_finale": "8/8/8/8/8/p1KN4/8/k7 b",
+  "positions": [
+   "8/8/8/8/8/1N6/p1K5/k7 b",
+   "8/8/8/8/8/8/p1K5/k1N5 w",
+   "8/8/8/8/8/p1K5/8/1kN5 w",
+   "8/8/8/8/8/p1K5/k7/2N5 b",
+   "8/8/8/8/8/p1KN4/8/k7 b",
+   "8/8/8/8/8/p1KN4/k7/8 w",
+   "8/8/8/8/8/p2N4/2K5/k7 w",
+   "8/8/8/8/8/p2N4/k1K5/8 b",
+   "8/8/8/8/8/p7/2K5/k1N5 b"
+  ],
+  "ligne_uci": ""
+ },
+ {
+  "nom": "un_cavalier_pion_a3_1_fr",
+  "langue": "fr",
+  "concept": "un_cavalier_pion_a3",
+  "sujet": "Un cavalier contre un pion. Nulle, ou mat ? 👇 1.Rc2 ! mate en trois. 1.Cc1+ ?? seulement nulle (position compo",
+  "reseaux": {
+   "tiktok": "programmé 2026-11-29",
+   "instagram": "programmé 2026-11-29"
+  },
+  "statut": "programmé",
+  "test": null,
+  "variante": null,
+  "position_depart": "8/8/8/8/8/p1KN4/8/k7 b",
+  "position_finale": "8/8/8/8/8/p1KN4/8/k7 b",
+  "positions": [
+   "8/8/8/8/8/1N6/p1K5/k7 b",
+   "8/8/8/8/8/8/p1K5/k1N5 w",
+   "8/8/8/8/8/p1K5/8/1kN5 w",
+   "8/8/8/8/8/p1K5/k7/2N5 b",
+   "8/8/8/8/8/p1KN4/8/k7 b",
+   "8/8/8/8/8/p1KN4/k7/8 w",
+   "8/8/8/8/8/p2N4/2K5/k7 w",
+   "8/8/8/8/8/p2N4/k1K5/8 b",
+   "8/8/8/8/8/p7/2K5/k1N5 b"
   ],
   "ligne_uci": ""
  },

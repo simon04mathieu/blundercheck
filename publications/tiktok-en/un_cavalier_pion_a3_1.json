@@ -1,0 +1,31 @@
+{
+ "legende": "One knight vs a pawn. Draw, or checkmate? 👇 1.Kc2! mates in three. 1.Nc1+?? only draws (composed position). One new puzzle every day. Analyze your own game: blundercheck.app/try #chess #chesstactics #chesspuzzle",
+ "envoyer_apres": "2026-11-29T00:00:00+01:00",
+ "heure_conseillee": "2026-11-29T16:00:00+01:00",
+ "repere": "16 h · un_cavalier_pion_a3_1 · 20.4 s",
+ "ia": true,
+ "marque": true,
+ "fichier": "sorties/un_cavalier_pion_a3_1.mp4",
+ "concept": "un_cavalier_pion_a3",
+ "format": "TACTIQUE",
+ "langue": "en",
+ "duree": 20.4,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "finale",
+  "langue": "en",
+  "duree_s": 20,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "legende",
+  "fin": "boucle",
+  "motif": "un_cavalier_pion_a3",
+  "niveau": "1600",
+  "hook": "plan_large_0.7s+coup_noir+zoom+fleche+tag+tactique_avant_3s",
+  "interet": "mater",
+  "pieces": 4,
+  "look": "papier",
+  "fx": "fleches+zoom+tag+impact"
+ }
+}

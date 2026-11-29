@@ -1,0 +1,34 @@
+{
+ "titre": "Their queen hangs twice. Which one takes? ♟️ #chess #shorts",
+ "description": "Their queen hangs twice. Which piece takes it? 👇 1.Bxb4+! wins. 1.Qxb4+?? is only a draw (composed position). One new puzzle every day.\n\n#chess #shorts",
+ "tags": [
+  "chess",
+  "checkmate",
+  "chess tactics",
+  "chess puzzle"
+ ],
+ "envoyer_apres": "2026-11-29T10:00:00+01:00",
+ "fichier": "sorties/quelle_prend_dame_b4_1.mp4",
+ "concept": "quelle_prend_dame_b4",
+ "format": "TACTIQUE",
+ "langue": "en",
+ "duree": 15.4,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "tactique",
+  "langue": "en",
+  "duree_s": 15,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "legende",
+  "fin": "boucle",
+  "motif": "quelle_prend_dame_b4",
+  "niveau": "900",
+  "hook": "plan_large_0.7s+coup_noir+zoom+fleche+tag+tactique_avant_3s",
+  "interet": "gagner_materiel",
+  "pieces": 5,
+  "look": "emeraude",
+  "fx": "fleches+zoom+tag+impact"
+ }
+}

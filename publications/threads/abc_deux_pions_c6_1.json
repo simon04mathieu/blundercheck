@@ -1,0 +1,27 @@
+{
+ "legende": "Two pawns about to queen. A, B or C? Comment your first pick 👇 1.Kc6!! mates in two more (composed position). One new puzzle every day.\n\n#chess #chesstactics #chesspuzzle",
+ "envoyer_apres": "2026-11-29T19:00:00+01:00",
+ "fichier": "sorties/abc_deux_pions_c6_1.mp4",
+ "concept": "abc_deux_pions_c6",
+ "format": "TACTIQUE",
+ "langue": "en",
+ "duree": 23.9,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "tactique",
+  "langue": "en",
+  "duree_s": 24,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "legende",
+  "fin": "question",
+  "motif": "abc_deux_pions_c6",
+  "niveau": "1900",
+  "hook": "plan_large_0.7s+coup_noir+zoom+fleche+tag+tactique_avant_3s",
+  "interet": "mater",
+  "pieces": 6,
+  "look": "corail",
+  "fx": "fleches+zoom+tag+impact"
+ }
+}

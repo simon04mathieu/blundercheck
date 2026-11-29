@@ -1,0 +1,32 @@
+{
+ "legende": "Sa dame est attaquée deux fois. Tu prends avec quoi ? 👇 1.Fxb4+ ! gagne. 1.Dxb4+ ?? seulement nulle (position composée). Un défi d'échecs par jour. #echecs #chess #echecsfr",
+ "envoyer_apres": "2026-11-29T00:00:00+01:00",
+ "heure_conseillee": "2026-11-29T13:00:00+01:00",
+ "repere": "13 h · quelle_prend_dame_b4_1_fr · 16.2 s",
+ "ia": true,
+ "marque": true,
+ "fichier": "sorties/quelle_prend_dame_b4_1_fr.mp4",
+ "concept": "quelle_prend_dame_b4",
+ "format": "TACTIQUE",
+ "langue": "fr",
+ "duree": 16.2,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "tactique",
+  "langue": "fr",
+  "duree_s": 16,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "quelle_prend_dame_b4",
+  "niveau": "900",
+  "hook": "plan_large_0.7s+coup_noir+zoom+fleche+tag+tactique_avant_3s",
+  "interet": "gagner_materiel",
+  "pieces": 5,
+  "look": "bois",
+  "fx": "fleches+zoom+tag+impact"
+ },
+ "paire": "quelle_prend_dame_b4_1"
+}
