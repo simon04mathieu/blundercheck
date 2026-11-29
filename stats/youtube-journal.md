@@ -2319,3 +2319,6 @@
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "185"}
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "185"}
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "185"}
+{"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "185"}
+### 2026-11-29 18:01 publications/youtube/abc_deux_pions_c6_1.json
+{"id": "h4JWD7cVM20", "url": "https://www.youtube.com/shorts/h4JWD7cVM20", "statut": "public", "publier_le": null}
