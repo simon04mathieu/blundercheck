@@ -2260,3 +2260,4 @@
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "180"}
 ### 2026-11-29 09:01 publications/youtube/quelle_prend_dame_b4_1.json
 {"id": "DAP2WrSfHfM", "url": "https://www.youtube.com/shorts/DAP2WrSfHfM", "statut": "public", "publier_le": null}
+{"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "180"}
