@@ -2302,3 +2302,4 @@
 ### 2026-11-29 15:01 publications/youtube/un_cavalier_pion_a3_1.json
 {"id": "2oZKgvZraDk", "url": "https://www.youtube.com/shorts/2oZKgvZraDk", "statut": "public", "publier_le": null}
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "184"}
+{"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "184"}
