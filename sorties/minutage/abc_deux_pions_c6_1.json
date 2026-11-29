@@ -1,0 +1,211 @@
+{
+ "nom": "abc_deux_pions_c6_1",
+ "tempo": 1.0,
+ "duree_s": 24.11,
+ "hook": {
+  "texte": "Two new queens.|A, B, or C?",
+  "fin": 4.16
+ },
+ "question": {
+  "texte": "Two new queens.|A, B, or C?",
+  "t": 20.91
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "Two new queens."
+  },
+  {
+   "t": 1.78,
+   "texte": "A, B, or C?"
+  },
+  {
+   "t": 4.16,
+   "texte": "A, rook check?"
+  },
+  {
+   "t": 5.7,
+   "texte": "He just takes it."
+  },
+  {
+   "t": 7.56,
+   "texte": "B, bishop check?"
+  },
+  {
+   "t": 9.34,
+   "texte": "He steps up."
+  },
+  {
+   "t": 10.82,
+   "texte": "You're lost."
+  },
+  {
+   "t": 12.58,
+   "texte": "C: the quiet king move!"
+  },
+  {
+   "t": 15.32,
+   "texte": "He makes a queen."
+  },
+  {
+   "t": 17.04,
+   "texte": "Bishop check!"
+  },
+  {
+   "t": 18.66,
+   "texte": "One square left."
+  },
+  {
+   "t": 20.34,
+   "texte": "Rook to a8 checkmate!"
+  },
+  {
+   "t": 22.97,
+   "texte": "Which did you pick?"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.7,
+   "coup": "f2",
+   "badge": null
+  },
+  {
+   "t": 4.56,
+   "coup": "Ra8+",
+   "badge": "gaffe"
+  },
+  {
+   "t": 6.0,
+   "coup": "Kxa8",
+   "badge": null
+  },
+  {
+   "t": 8.1,
+   "coup": "Bc5+",
+   "badge": "gaffe"
+  },
+  {
+   "t": 9.42,
+   "coup": "Kb7",
+   "badge": null
+  },
+  {
+   "t": 13.68,
+   "coup": "Kc6",
+   "badge": "brillant"
+  },
+  {
+   "t": 15.62,
+   "coup": "f1=Q",
+   "badge": null
+  },
+  {
+   "t": 17.46,
+   "coup": "Bc5+",
+   "badge": null
+  },
+  {
+   "t": 18.8,
+   "coup": "Ka6",
+   "badge": null
+  },
+  {
+   "t": 20.77,
+   "coup": "Ra8#",
+   "badge": "mat"
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.48,
+   "type": "fleches"
+  },
+  {
+   "t": 0.7,
+   "type": "coup"
+  },
+  {
+   "t": 0.7,
+   "type": "zoom"
+  },
+  {
+   "t": 1.78,
+   "type": "sticker"
+  },
+  {
+   "t": 1.78,
+   "type": "sticker"
+  },
+  {
+   "t": 1.78,
+   "type": "sticker"
+  },
+  {
+   "t": 4.56,
+   "type": "coup"
+  },
+  {
+   "t": 6.0,
+   "type": "coup"
+  },
+  {
+   "t": 7.51,
+   "type": "position"
+  },
+  {
+   "t": 7.56,
+   "type": "sticker"
+  },
+  {
+   "t": 8.1,
+   "type": "coup"
+  },
+  {
+   "t": 9.42,
+   "type": "coup"
+  },
+  {
+   "t": 10.82,
+   "type": "sticker"
+  },
+  {
+   "t": 12.53,
+   "type": "position"
+  },
+  {
+   "t": 13.68,
+   "type": "coup"
+  },
+  {
+   "t": 15.62,
+   "type": "coup"
+  },
+  {
+   "t": 17.46,
+   "type": "coup"
+  },
+  {
+   "t": 18.8,
+   "type": "coup"
+  },
+  {
+   "t": 20.77,
+   "type": "coup"
+  },
+  {
+   "t": 20.77,
+   "type": "zoom"
+  },
+  {
+   "t": 21.57,
+   "type": "sticker"
+  }
+ ],
+ "musique": "kitty_down_the_stairs.mp3"
+}
