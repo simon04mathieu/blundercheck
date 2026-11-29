@@ -297,3 +297,5 @@ jeton Threads renouvelé (valable 59 jours)
 {"reseau": "threads", "id": "18139375777641651"}
 ### 2026-11-29 15:01 publications/threads/un_cavalier_pion_a3_1.json
 {"reseau": "threads", "id": "18029867024945598"}
+### 2026-11-29 18:02 publications/threads/abc_deux_pions_c6_1.json
+{"reseau": "threads", "id": "18134596364490652"}

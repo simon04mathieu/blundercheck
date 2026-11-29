@@ -284,3 +284,5 @@
 {"reseau": "facebook", "id": "1180316541045660", "ok": true}
 ### 2026-11-29 15:01 publications/facebook/un_cavalier_pion_a3_1.json
 {"reseau": "facebook", "id": "1694063012093692", "ok": true}
+### 2026-11-29 18:02 publications/facebook/abc_deux_pions_c6_1.json
+{"reseau": "facebook", "id": "1537461231529230", "ok": true}
