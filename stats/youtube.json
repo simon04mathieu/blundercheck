@@ -1,9 +1,9 @@
 {
- "date": "2026-11-29T22:01:17.386267+00:00",
+ "date": "2026-11-29T22:11:11.666206+00:00",
  "chaine": {
   "id": "UCOeNkeulS5bvT5MQ9ZjhqmA",
   "nom": "BlunderCheck",
-  "abonnes": "185",
+  "abonnes": "186",
   "uploads": "UUOeNkeulS5bvT5MQ9ZjhqmA"
  },
  "videos": {
@@ -12,7 +12,7 @@
    "publiee": "2026-11-29T18:01:34Z",
    "statut": "public",
    "duree": "PT24S",
-   "vues": 8,
+   "vues": 4,
    "jaime": 0,
    "commentaires": 1
   },
@@ -21,7 +21,7 @@
    "publiee": "2026-11-29T15:01:34Z",
    "statut": "public",
    "duree": "PT21S",
-   "vues": 1705,
+   "vues": 1714,
    "jaime": 24,
    "commentaires": 0
   },
@@ -39,7 +39,7 @@
    "publiee": "2026-11-29T09:01:34Z",
    "statut": "public",
    "duree": "PT16S",
-   "vues": 4995,
+   "vues": 5080,
    "jaime": 20,
    "commentaires": 2
   },
@@ -48,7 +48,7 @@
    "publiee": "2026-11-28T18:01:33Z",
    "statut": "public",
    "duree": "PT27S",
-   "vues": 6267,
+   "vues": 6380,
    "jaime": 20,
    "commentaires": 1
   },
@@ -57,7 +57,7 @@
    "publiee": "2026-11-28T15:01:34Z",
    "statut": "public",
    "duree": "PT15S",
-   "vues": 15585,
+   "vues": 15716,
    "jaime": 63,
    "commentaires": 11
   },
@@ -66,7 +66,7 @@
    "publiee": "2026-11-28T12:01:32Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 11375,
+   "vues": 11421,
    "jaime": 25,
    "commentaires": 2
   },
@@ -75,7 +75,7 @@
    "publiee": "2026-11-28T09:01:28Z",
    "statut": "public",
    "duree": "PT13S",
-   "vues": 11975,
+   "vues": 12127,
    "jaime": 23,
    "commentaires": 4
   },
@@ -111,7 +111,7 @@
    "publiee": "2026-11-27T09:01:34Z",
    "statut": "public",
    "duree": "PT12S",
-   "vues": 30109,
+   "vues": 30100,
    "jaime": 42,
    "commentaires": 2
   },
@@ -138,7 +138,7 @@
    "publiee": "2026-11-26T12:01:25Z",
    "statut": "public",
    "duree": "PT15S",
-   "vues": 17741,
+   "vues": 17736,
    "jaime": 43,
    "commentaires": 2
   },
@@ -399,7 +399,7 @@
    "publiee": "2026-11-19T10:06:37Z",
    "statut": "public",
    "duree": "PT17S",
-   "vues": 31258,
+   "vues": 31257,
    "jaime": 69,
    "commentaires": 0
   },
