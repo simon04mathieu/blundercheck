@@ -20,7 +20,7 @@
    "texte": "La dame ?"
   },
   {
-   "t": 3.3,
+   "t": 3.26,
    "texte": "Son cavalier reprend."
   },
   {
@@ -40,7 +40,7 @@
    "texte": "Tu as une dame de plus !"
   },
   {
-   "t": 12.68,
+   "t": 12.66,
    "texte": "Alors avant de te servir demande-toi"
   }
  ],
@@ -51,12 +51,12 @@
    "badge": null
   },
   {
-   "t": 3.3,
+   "t": 2.38,
    "coup": "Qxb4+",
    "badge": "gaffe"
   },
   {
-   "t": 4.02,
+   "t": 3.56,
    "coup": "Nxb4",
    "badge": null
   },
@@ -99,11 +99,11 @@
    "type": "sticker"
   },
   {
-   "t": 3.3,
+   "t": 2.38,
    "type": "coup"
   },
   {
-   "t": 4.02,
+   "t": 3.56,
    "type": "coup"
   },
   {
@@ -131,7 +131,7 @@
    "type": "sticker"
   },
   {
-   "t": 14.65,
+   "t": 14.67,
    "type": "position"
   }
  ],
