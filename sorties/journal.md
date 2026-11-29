@@ -1572,3 +1572,6 @@
 ### commandes/perso_un_cavalier_pion_a3_1.json
     voix réutilisée (0 crédit)
     OK /home/runner/work/blundercheck/blundercheck/sorties/un_cavalier_pion_a3_1.mp4 {"voix_brute_s": 20.3, "tempo": 1.0, "video_s": 20.4, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "losing_your_marbles.mp3", "mots_transcrits": 41, "minutage": "11 phrases, 8 coups, 0 pauses"}
+### commandes/perso_un_cavalier_pion_a3_1_fr.json
+    voix réutilisée (0 crédit)
+    OK /home/runner/work/blundercheck/blundercheck/sorties/un_cavalier_pion_a3_1_fr.mp4 {"voix_brute_s": 22.8, "tempo": 1.0, "video_s": 22.8, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "kitty_down_the_stairs.mp3", "mots_transcrits": 42, "minutage": "11 phrases, 8 coups, 0 pauses"}

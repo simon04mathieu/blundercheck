@@ -36,7 +36,7 @@
    "texte": "Roi en c2."
   },
   {
-   "t": 11.76,
+   "t": 11.74,
    "texte": "Il n'a qu'une case."
   },
   {
@@ -48,11 +48,11 @@
    "texte": "Son pion doit avancer."
   },
   {
-   "t": 16.88,
+   "t": 16.9,
    "texte": "Cavalier en b3  mat !"
   },
   {
-   "t": 19.6,
+   "t": 19.56,
    "texte": "Alors avec un seul cavalier demande-toi"
   }
  ],
@@ -63,12 +63,12 @@
    "badge": null
   },
   {
-   "t": 4.74,
+   "t": 3.0,
    "coup": "Nc1+",
    "badge": "gaffe"
   },
   {
-   "t": 5.26,
+   "t": 5.04,
    "coup": "Kb1",
    "badge": null
   },
@@ -83,7 +83,7 @@
    "badge": null
   },
   {
-   "t": 13.96,
+   "t": 13.94,
    "coup": "Nc1",
    "badge": null
   },
@@ -117,15 +117,15 @@
    "type": "zoom"
   },
   {
-   "t": 1.62,
+   "t": 1.61,
    "type": "sticker"
   },
   {
-   "t": 4.74,
+   "t": 3.0,
    "type": "coup"
   },
   {
-   "t": 5.26,
+   "t": 5.04,
    "type": "coup"
   },
   {
@@ -141,7 +141,7 @@
    "type": "coup"
   },
   {
-   "t": 11.76,
+   "t": 11.74,
    "type": "sticker"
   },
   {
@@ -149,7 +149,7 @@
    "type": "coup"
   },
   {
-   "t": 13.96,
+   "t": 13.94,
    "type": "coup"
   },
   {
@@ -169,7 +169,7 @@
    "type": "sticker"
   },
   {
-   "t": 22.11,
+   "t": 21.91,
    "type": "position"
   }
  ],
