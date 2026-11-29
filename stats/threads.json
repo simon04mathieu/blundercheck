@@ -1,8 +1,68 @@
 {
- "releve": "2026-11-28T22:39:25Z",
+ "releve": "2026-11-29T22:55:32Z",
  "compte": "blundercheckapp",
  "abonnes": 1,
  "publications": [
+  {
+   "id": "18134596364490652",
+   "media_type": "VIDEO",
+   "permalink": "https://www.threads.com/@blundercheckapp/post/DgVbUL-hkRm",
+   "text": "Two pawns about to queen. A, B or C? Comment your first pick 👇 1.Kc6!! mates in ",
+   "timestamp": "2026-11-29T18:02:32+0000",
+   "insights": {
+    "views": 3,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18029867024945598",
+   "media_type": "VIDEO",
+   "permalink": "https://www.threads.com/@blundercheckapp/post/DgVGo13BuTY",
+   "text": "One knight vs a pawn. Draw, or checkmate? 👇 1.Kc2! mates in three. 1.Nc1+?? only",
+   "timestamp": "2026-11-29T15:01:52+0000",
+   "insights": {
+    "views": 2,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18139375777641651",
+   "media_type": "VIDEO",
+   "permalink": "https://www.threads.com/@blundercheckapp/post/DgUyIFlBEpQ",
+   "text": "He moved his rook. Can you punish it? 👇 1.Ne5+! forks king and rook (Stockfish, ",
+   "timestamp": "2026-11-29T12:02:37+0000",
+   "insights": {
+    "views": 0,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "17951130153359319",
+   "media_type": "VIDEO",
+   "permalink": "https://www.threads.com/@blundercheckapp/post/DgUddCVzH5E",
+   "text": "Their queen hangs twice. Which piece takes it? 👇 1.Bxb4+! wins. 1.Qxb4+?? is onl",
+   "timestamp": "2026-11-29T09:02:00+0000",
+   "insights": {
+    "views": 2,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
   {
    "id": "17917868700475747",
    "media_type": "VIDEO",
@@ -85,7 +145,7 @@
    "text": "Six checks. Which one ends it? 👇 1.Qb2# is the only mate. 1.Qa1+? and 1.Qc4+? on",
    "timestamp": "2026-11-27T15:01:49+0000",
    "insights": {
-    "views": 2,
+    "views": 3,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
@@ -115,7 +175,7 @@
    "text": "A knight hangs twice. Which one takes? 👇 1.Qxe3# is mate. 1.Bxe3? is stalemate (",
    "timestamp": "2026-11-27T09:02:08+0000",
    "insights": {
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
@@ -386,66 +446,6 @@
    "timestamp": "2026-11-22T15:01:58+0000",
    "insights": {
     "views": 0,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
-  },
-  {
-   "id": "18097859531175790",
-   "media_type": "VIDEO",
-   "permalink": "https://www.threads.com/@blundercheckapp/post/DgCwkJcuwk5",
-   "text": "Take it, or not? 👇 1.Qg7# is checkmate. 1.Qxe6? Qxe6 loses the queen for a rook ",
-   "timestamp": "2026-11-22T12:02:38+0000",
-   "insights": {
-    "views": 3,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
-  },
-  {
-   "id": "17920278873260937",
-   "media_type": "VIDEO",
-   "permalink": "https://www.threads.com/@blundercheckapp/post/DgCb4BNP4k-",
-   "text": "Which takes? 👇 Only 1.cxd6! wins: the e-pawn runs home. 1.exd6 a5 is just a draw",
-   "timestamp": "2026-11-22T09:01:51+0000",
-   "insights": {
-    "views": 1,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
-  },
-  {
-   "id": "17913714192603444",
-   "media_type": "VIDEO",
-   "permalink": "https://www.threads.com/@blundercheckapp/post/DgA2IXVlMNu",
-   "text": "Which move saves the game? 👇 1.Rb8+! Kxb8 and White has no legal move: stalemate",
-   "timestamp": "2026-11-21T18:12:47+0000",
-   "insights": {
-    "views": 3,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
-  },
-  {
-   "id": "18010508433030427",
-   "media_type": "VIDEO",
-   "permalink": "https://www.threads.com/@blundercheckapp/post/DgAxX-FhGAQ",
-   "text": "Take his rook? 👇 Only 1.Be3+! wins: his king runs, the rook falls, and the bisho",
-   "timestamp": "2026-11-21T17:31:13+0000",
-   "insights": {
-    "views": 2,
     "likes": 0,
     "replies": 0,
     "reposts": 0,

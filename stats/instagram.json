@@ -1,8 +1,40 @@
 {
- "releve": "2026-11-28T22:37:56Z",
+ "releve": "2026-11-29T22:54:19Z",
  "compte": "blundercheckapp",
  "abonnes": 7,
  "publications": [
+  {
+   "id": "17922516822465145",
+   "caption": "Un cavalier contre un pion. Nulle, ou mat ? 👇 1.Rc2 ! mate en trois. 1.Cc1+ ?? s",
+   "comments_count": 0,
+   "like_count": 4,
+   "media_product_type": "REELS",
+   "permalink": "https://www.instagram.com/reel/DgVbOGTMtOa/",
+   "timestamp": "2026-11-29T18:01:45+0000",
+   "insights": {
+    "views": 184,
+    "reach": 133,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 4
+   }
+  },
+  {
+   "id": "17957171268296689",
+   "caption": "Sa dame est attaquée deux fois. Tu prends avec quoi ? 👇 1.Fxb4+ ! gagne. 1.Dxb4+",
+   "comments_count": 0,
+   "like_count": 1,
+   "media_product_type": "REELS",
+   "permalink": "https://www.instagram.com/reel/DgUyB_iiL8b/",
+   "timestamp": "2026-11-29T12:01:48+0000",
+   "insights": {
+    "views": 214,
+    "reach": 129,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 1
+   }
+  },
   {
    "id": "18069210065795642",
    "caption": "Tour offerte en g3. Tu prends ? 👇 1.Dc6+ ! mate en deux. 1.Dxg3 ?? f1=D perd (po",
@@ -12,8 +44,8 @@
    "permalink": "https://www.instagram.com/reel/DgS2bDdKSi8/",
    "timestamp": "2026-11-28T18:01:42+0000",
    "insights": {
-    "views": 208,
-    "reach": 138,
+    "views": 212,
+    "reach": 140,
     "shares": 0,
     "saved": 0,
     "total_interactions": 2
@@ -28,8 +60,8 @@
    "permalink": "https://www.instagram.com/reel/DgSNPCFh65d/",
    "timestamp": "2026-11-28T12:01:48+0000",
    "insights": {
-    "views": 2066,
-    "reach": 1209,
+    "views": 2077,
+    "reach": 1216,
     "shares": 0,
     "saved": 0,
     "total_interactions": 20
@@ -60,8 +92,8 @@
    "permalink": "https://www.instagram.com/reel/DgPocMZJpbb/",
    "timestamp": "2026-11-27T12:01:48+0000",
    "insights": {
-    "views": 1919,
-    "reach": 1193,
+    "views": 1920,
+    "reach": 1194,
     "shares": 0,
     "saved": 0,
     "total_interactions": 10
@@ -220,8 +252,8 @@
    "permalink": "https://www.instagram.com/reel/DgCwd6aCWs1/",
    "timestamp": "2026-11-22T12:01:50+0000",
    "insights": {
-    "views": 2242,
-    "reach": 1434,
+    "views": 2245,
+    "reach": 1436,
     "shares": 0,
     "saved": 1,
     "total_interactions": 10
@@ -284,8 +316,8 @@
    "permalink": "https://www.instagram.com/reel/Df96QpNE4ZX/",
    "timestamp": "2026-11-20T14:51:10+0000",
    "insights": {
-    "views": 3108,
-    "reach": 1998,
+    "views": 3114,
+    "reach": 2001,
     "shares": 1,
     "saved": 1,
     "total_interactions": 23
@@ -446,38 +478,6 @@
    "insights": {
     "views": 198,
     "reach": 136,
-    "shares": 0,
-    "saved": 0,
-    "total_interactions": 1
-   }
-  },
-  {
-   "id": "18579722941079077",
-   "caption": "Tu prends sa dame, ou tu fuis ? 👇 Seul 1.Ce7+ ! gagne (mat en 2) ; 1.Dxc4 Txc4 t",
-   "comments_count": 0,
-   "like_count": 0,
-   "media_product_type": "REELS",
-   "permalink": "https://www.instagram.com/reel/Dfu3PvSgNPf/",
-   "timestamp": "2026-11-14T18:36:16+0000",
-   "insights": {
-    "views": 206,
-    "reach": 142,
-    "shares": 0,
-    "saved": 0,
-    "total_interactions": 0
-   }
-  },
-  {
-   "id": "18099494258407219",
-   "caption": "Quel pion prends-tu ? 👇 Seul 1.Rxc4 ! gagne ; 1.axb4 perd la course et 1.a6 ne f",
-   "comments_count": 0,
-   "like_count": 1,
-   "media_product_type": "REELS",
-   "permalink": "https://www.instagram.com/reel/DfuQkmSFB3Q/",
-   "timestamp": "2026-11-14T12:58:18+0000",
-   "insights": {
-    "views": 230,
-    "reach": 153,
     "shares": 0,
     "saved": 0,
     "total_interactions": 1
