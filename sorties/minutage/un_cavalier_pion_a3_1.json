@@ -1,0 +1,177 @@
+{
+ "nom": "un_cavalier_pion_a3_1",
+ "tempo": 1.0,
+ "duree_s": 20.42,
+ "hook": {
+  "texte": "One knight:|draw, or mate?",
+  "fin": 2.92
+ },
+ "question": {
+  "texte": "One knight:|draw, or mate?",
+  "t": 17.22
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "One knight: draw or mate?"
+  },
+  {
+   "t": 2.92,
+   "texte": "Check?"
+  },
+  {
+   "t": 4.14,
+   "texte": "He slips to b1."
+  },
+  {
+   "t": 5.92,
+   "texte": "Draw."
+  },
+  {
+   "t": 6.98,
+   "texte": "No check!"
+  },
+  {
+   "t": 8.18,
+   "texte": "King to c2."
+  },
+  {
+   "t": 9.76,
+   "texte": "He has one square."
+  },
+  {
+   "t": 11.58,
+   "texte": "Knight to c1."
+  },
+  {
+   "t": 13.24,
+   "texte": "His pawn must move."
+  },
+  {
+   "t": 15.18,
+   "texte": "Knight to b3 checkmate!"
+  },
+  {
+   "t": 18.1,
+   "texte": "So with one knight left ask"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.7,
+   "coup": "Ka2",
+   "badge": null
+  },
+  {
+   "t": 4.14,
+   "coup": "Nc1+",
+   "badge": "gaffe"
+  },
+  {
+   "t": 4.52,
+   "coup": "Kb1",
+   "badge": null
+  },
+  {
+   "t": 8.5,
+   "coup": "Kc2",
+   "badge": "brillant"
+  },
+  {
+   "t": 10.06,
+   "coup": "Ka1",
+   "badge": null
+  },
+  {
+   "t": 11.86,
+   "coup": "Nc1",
+   "badge": null
+  },
+  {
+   "t": 13.66,
+   "coup": "a2",
+   "badge": null
+  },
+  {
+   "t": 15.64,
+   "coup": "Nb3#",
+   "badge": "mat"
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.0,
+   "type": "fleches"
+  },
+  {
+   "t": 0.7,
+   "type": "coup"
+  },
+  {
+   "t": 0.7,
+   "type": "zoom"
+  },
+  {
+   "t": 1.1,
+   "type": "sticker"
+  },
+  {
+   "t": 4.14,
+   "type": "coup"
+  },
+  {
+   "t": 4.52,
+   "type": "coup"
+  },
+  {
+   "t": 5.92,
+   "type": "sticker"
+  },
+  {
+   "t": 6.93,
+   "type": "position"
+  },
+  {
+   "t": 8.5,
+   "type": "coup"
+  },
+  {
+   "t": 9.76,
+   "type": "sticker"
+  },
+  {
+   "t": 10.06,
+   "type": "coup"
+  },
+  {
+   "t": 11.86,
+   "type": "coup"
+  },
+  {
+   "t": 13.66,
+   "type": "coup"
+  },
+  {
+   "t": 15.64,
+   "type": "coup"
+  },
+  {
+   "t": 15.64,
+   "type": "zoom"
+  },
+  {
+   "t": 16.72,
+   "type": "sticker"
+  },
+  {
+   "t": 19.81,
+   "type": "position"
+  }
+ ],
+ "musique": "losing_your_marbles.mp3"
+}
