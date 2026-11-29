@@ -1,0 +1,177 @@
+{
+ "nom": "un_cavalier_pion_a3_1_fr",
+ "tempo": 1.0,
+ "duree_s": 22.92,
+ "hook": {
+  "texte": "Un seul cavalier :|nulle ou mat ?",
+  "fin": 3.0
+ },
+ "question": {
+  "texte": "Un seul cavalier :|nulle ou mat ?",
+  "t": 19.72
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "Un seul cavalier  nulle ou mat ?"
+  },
+  {
+   "t": 3.0,
+   "texte": "Échec ?"
+  },
+  {
+   "t": 4.74,
+   "texte": "Il file en b1."
+  },
+  {
+   "t": 6.76,
+   "texte": "Nulle."
+  },
+  {
+   "t": 7.94,
+   "texte": "Pas d'échec !"
+  },
+  {
+   "t": 9.52,
+   "texte": "Roi en c2."
+  },
+  {
+   "t": 11.76,
+   "texte": "Il n'a qu'une case."
+  },
+  {
+   "t": 13.42,
+   "texte": "Cavalier en c1."
+  },
+  {
+   "t": 15.2,
+   "texte": "Son pion doit avancer."
+  },
+  {
+   "t": 16.88,
+   "texte": "Cavalier en b3  mat !"
+  },
+  {
+   "t": 19.6,
+   "texte": "Alors avec un seul cavalier demande-toi"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.7,
+   "coup": "Ka2",
+   "badge": null
+  },
+  {
+   "t": 4.74,
+   "coup": "Nc1+",
+   "badge": "gaffe"
+  },
+  {
+   "t": 5.26,
+   "coup": "Kb1",
+   "badge": null
+  },
+  {
+   "t": 10.36,
+   "coup": "Kc2",
+   "badge": "brillant"
+  },
+  {
+   "t": 12.3,
+   "coup": "Ka1",
+   "badge": null
+  },
+  {
+   "t": 13.96,
+   "coup": "Nc1",
+   "badge": null
+  },
+  {
+   "t": 15.68,
+   "coup": "a2",
+   "badge": null
+  },
+  {
+   "t": 17.4,
+   "coup": "Nb3#",
+   "badge": "mat"
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.0,
+   "type": "fleches"
+  },
+  {
+   "t": 0.7,
+   "type": "coup"
+  },
+  {
+   "t": 0.7,
+   "type": "zoom"
+  },
+  {
+   "t": 1.62,
+   "type": "sticker"
+  },
+  {
+   "t": 4.74,
+   "type": "coup"
+  },
+  {
+   "t": 5.26,
+   "type": "coup"
+  },
+  {
+   "t": 6.76,
+   "type": "sticker"
+  },
+  {
+   "t": 7.89,
+   "type": "position"
+  },
+  {
+   "t": 10.36,
+   "type": "coup"
+  },
+  {
+   "t": 11.76,
+   "type": "sticker"
+  },
+  {
+   "t": 12.3,
+   "type": "coup"
+  },
+  {
+   "t": 13.96,
+   "type": "coup"
+  },
+  {
+   "t": 15.68,
+   "type": "coup"
+  },
+  {
+   "t": 17.4,
+   "type": "coup"
+  },
+  {
+   "t": 17.4,
+   "type": "zoom"
+  },
+  {
+   "t": 18.3,
+   "type": "sticker"
+  },
+  {
+   "t": 22.11,
+   "type": "position"
+  }
+ ],
+ "musique": "kitty_down_the_stairs.mp3"
+}
