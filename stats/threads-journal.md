@@ -291,3 +291,5 @@ jeton Threads renouvelé (valable 60 jours)
 ### 2026-11-28 18:02 publications/threads/trois_echecs_e1_1.json
 jeton Threads renouvelé (valable 59 jours)
 {"reseau": "threads", "id": "17917868700475747"}
+### 2026-11-29 09:02 publications/threads/quelle_prend_dame_b4_1.json
+{"reseau": "threads", "id": "17951130153359319"}
