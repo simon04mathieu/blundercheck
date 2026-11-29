@@ -1575,3 +1575,8 @@
 ### commandes/perso_un_cavalier_pion_a3_1_fr.json
     voix réutilisée (0 crédit)
     OK /home/runner/work/blundercheck/blundercheck/sorties/un_cavalier_pion_a3_1_fr.mp4 {"voix_brute_s": 22.8, "tempo": 1.0, "video_s": 22.8, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "kitty_down_the_stairs.mp3", "mots_transcrits": 42, "minutage": "11 phrases, 8 coups, 0 pauses"}
+## 2026-11-29 22:51 UTC · run 46319993473
+### commandes/test_voix29.json
+    essai e_charlie IKne3meq5aSn9XLyUdCD 0.4
+    essai f_will bIHbv24MWmeRgasZH58o 0.4
+    OK /home/runner/work/blundercheck/blundercheck/sorties/echantillons {"versions": 0, "essais": 6}
