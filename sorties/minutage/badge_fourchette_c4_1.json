@@ -1,0 +1,127 @@
+{
+ "nom": "badge_fourchette_c4_1",
+ "tempo": 1.0,
+ "duree_s": 14.9,
+ "hook": {
+  "texte": "Did he just|blunder?",
+  "fin": 1.84
+ },
+ "question": {
+  "texte": "Did he just|blunder?",
+  "t": 11.7
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "Did he just blunder?"
+  },
+  {
+   "t": 1.84,
+   "texte": "Knight to e5 check!"
+  },
+  {
+   "t": 4.18,
+   "texte": "King and rook forked."
+  },
+  {
+   "t": 6.5,
+   "texte": "The king moves you take the rook."
+  },
+  {
+   "t": 9.1,
+   "texte": "He takes back your king eats his pawn."
+  },
+  {
+   "t": 12.68,
+   "texte": "So when a rook steps up ask"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.7,
+   "coup": "Rc4",
+   "badge": null
+  },
+  {
+   "t": 2.12,
+   "coup": "Ne5+",
+   "badge": null
+  },
+  {
+   "t": 6.84,
+   "coup": "Kc5",
+   "badge": null
+  },
+  {
+   "t": 7.64,
+   "coup": "Nxc4",
+   "badge": null
+  },
+  {
+   "t": 9.24,
+   "coup": "Kxc4",
+   "badge": null
+  },
+  {
+   "t": 10.66,
+   "coup": "Kxg3",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.0,
+   "type": "fleches"
+  },
+  {
+   "t": 0.48,
+   "type": "sticker"
+  },
+  {
+   "t": 0.7,
+   "type": "coup"
+  },
+  {
+   "t": 0.7,
+   "type": "zoom"
+  },
+  {
+   "t": 2.12,
+   "type": "coup"
+  },
+  {
+   "t": 4.18,
+   "type": "fleches"
+  },
+  {
+   "t": 5.26,
+   "type": "sticker"
+  },
+  {
+   "t": 6.84,
+   "type": "coup"
+  },
+  {
+   "t": 7.64,
+   "type": "coup"
+  },
+  {
+   "t": 9.24,
+   "type": "coup"
+  },
+  {
+   "t": 10.66,
+   "type": "coup"
+  },
+  {
+   "t": 14.35,
+   "type": "position"
+  }
+ ],
+ "musique": "got_him_from_behind.mp3"
+}
