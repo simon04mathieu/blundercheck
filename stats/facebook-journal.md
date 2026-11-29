@@ -282,3 +282,5 @@
 {"reseau": "facebook", "id": "4520834221489246", "ok": true}
 ### 2026-11-29 12:02 publications/facebook/badge_fourchette_c4_1.json
 {"reseau": "facebook", "id": "1180316541045660", "ok": true}
+### 2026-11-29 15:01 publications/facebook/un_cavalier_pion_a3_1.json
+{"reseau": "facebook", "id": "1694063012093692", "ok": true}
