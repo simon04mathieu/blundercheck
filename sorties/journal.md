@@ -1617,3 +1617,8 @@
 ### commandes/perso_tour_pat_b8_1.json
     voix réutilisée (0 crédit)
     OK /home/runner/work/blundercheck/blundercheck/sorties/tour_pat_b8_1.mp4 {"voix_brute_s": 22.1, "tempo": 1.0, "video_s": 22.1, "voice_id": "IKne3meq5aSn9XLyUdCD", "musique": "baby_animals_playing.mp3", "mots_transcrits": 47, "minutage": "11 phrases, 9 coups, 0 pauses"}
+## 2026-11-30 00:16 UTC · run 46327822477
+### commandes/perso_dame_offerte_e8_1.json
+    voix réutilisée (0 crédit)
+    Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+    OK /home/runner/work/blundercheck/blundercheck/sorties/dame_offerte_e8_1.mp4 {"voix_brute_s": 20.1, "tempo": 1.0, "video_s": 20.1, "voice_id": "IKne3meq5aSn9XLyUdCD", "musique": "chicago.mp3", "mots_transcrits": 36, "minutage": "11 phrases, 8 coups, 0 pauses"}

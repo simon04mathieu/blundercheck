@@ -20,7 +20,7 @@
    "texte": "No!"
   },
   {
-   "t": 3.34,
+   "t": 3.38,
    "texte": "His rook checks."
   },
   {
@@ -28,11 +28,11 @@
    "texte": "Your queen blocks he takes."
   },
   {
-   "t": 7.18,
+   "t": 7.16,
    "texte": "Your rook blocks..."
   },
   {
-   "t": 8.28,
+   "t": 8.26,
    "texte": "and you're mated."
   },
   {
@@ -48,7 +48,7 @@
    "texte": "Follow."
   },
   {
-   "t": 15.92,
+   "t": 15.9,
    "texte": "It's cheaper than a queen."
   },
   {
@@ -63,7 +63,7 @@
    "badge": null
   },
   {
-   "t": 3.34,
+   "t": 3.38,
    "coup": "Qxc5",
    "badge": "gaffe"
   },
@@ -73,7 +73,7 @@
    "badge": null
   },
   {
-   "t": 5.26,
+   "t": 5.24,
    "coup": "Qc1",
    "badge": null
   },
@@ -88,7 +88,7 @@
    "badge": null
   },
   {
-   "t": 8.28,
+   "t": 8.26,
    "coup": "Rxe1#",
    "badge": "mat"
   },
@@ -117,11 +117,11 @@
    "type": "zoom"
   },
   {
-   "t": 1.06,
+   "t": 1.04,
    "type": "sticker"
   },
   {
-   "t": 3.34,
+   "t": 3.38,
    "type": "coup"
   },
   {
@@ -133,7 +133,7 @@
    "type": "fleches"
   },
   {
-   "t": 5.26,
+   "t": 5.24,
    "type": "coup"
   },
   {
@@ -145,11 +145,11 @@
    "type": "coup"
   },
   {
-   "t": 8.28,
+   "t": 8.26,
    "type": "coup"
   },
   {
-   "t": 8.28,
+   "t": 8.26,
    "type": "sticker"
   },
   {
@@ -165,7 +165,7 @@
    "type": "sticker"
   },
   {
-   "t": 15.92,
+   "t": 15.9,
    "type": "zoom"
   },
   {
