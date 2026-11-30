@@ -1,0 +1,178 @@
+{
+ "nom": "tour_pat_b8_1_fr",
+ "tempo": 1.0,
+ "duree_s": 20.16,
+ "hook": {
+  "texte": "Tour gratuite :|tu la prends ?",
+  "fin": 2.9
+ },
+ "question": {
+  "texte": "Tour gratuite :|tu la prends ?",
+  "t": 16.96
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "Tour gratuite  tu la prends ?"
+  },
+  {
+   "t": 2.9,
+   "texte": "Si tu prends son roi ne peut plus bouger."
+  },
+  {
+   "t": 5.86,
+   "texte": "Pat !"
+  },
+  {
+   "t": 6.84,
+   "texte": "D'abord échec en b8."
+  },
+  {
+   "t": 8.84,
+   "texte": "Il mange ton pion."
+  },
+  {
+   "t": 10.7,
+   "texte": "Retour en b7  clouée !"
+  },
+  {
+   "t": 13.58,
+   "texte": "Tu échanges les tours ton roi mène ton pion gagne."
+  },
+  {
+   "t": 17.74,
+   "texte": "Alors la prochaine fois demande-toi"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.7,
+   "coup": "Rf7",
+   "badge": null
+  },
+  {
+   "t": 3.4,
+   "coup": "Rxf7",
+   "badge": "gaffe"
+  },
+  {
+   "t": 7.86,
+   "coup": "Rb8+",
+   "badge": "brillant"
+  },
+  {
+   "t": 9.02,
+   "coup": "Kxh7",
+   "badge": null
+  },
+  {
+   "t": 11.2,
+   "coup": "Rb7",
+   "badge": "brillant"
+  },
+  {
+   "t": 13.76,
+   "coup": "Kg6",
+   "badge": null
+  },
+  {
+   "t": 14.08,
+   "coup": "Rxf7",
+   "badge": null
+  },
+  {
+   "t": 14.94,
+   "coup": "Kxf7",
+   "badge": null
+  },
+  {
+   "t": 15.5,
+   "coup": "Kc5",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.0,
+   "type": "fleches"
+  },
+  {
+   "t": 0.7,
+   "type": "coup"
+  },
+  {
+   "t": 0.7,
+   "type": "zoom"
+  },
+  {
+   "t": 1.26,
+   "type": "sticker"
+  },
+  {
+   "t": 3.4,
+   "type": "coup"
+  },
+  {
+   "t": 5.86,
+   "type": "sticker"
+  },
+  {
+   "t": 6.79,
+   "type": "position"
+  },
+  {
+   "t": 7.86,
+   "type": "coup"
+  },
+  {
+   "t": 9.02,
+   "type": "coup"
+  },
+  {
+   "t": 11.2,
+   "type": "coup"
+  },
+  {
+   "t": 12.2,
+   "type": "fleches"
+  },
+  {
+   "t": 12.2,
+   "type": "sticker"
+  },
+  {
+   "t": 13.76,
+   "type": "coup"
+  },
+  {
+   "t": 14.08,
+   "type": "coup"
+  },
+  {
+   "t": 14.94,
+   "type": "coup"
+  },
+  {
+   "t": 15.5,
+   "type": "coup"
+  },
+  {
+   "t": 16.14,
+   "type": "fleches"
+  },
+  {
+   "t": 16.5,
+   "type": "sticker"
+  },
+  {
+   "t": 19.21,
+   "type": "position"
+  }
+ ],
+ "musique": "corny_candy.mp3"
+}
