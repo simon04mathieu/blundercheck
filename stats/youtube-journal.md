@@ -2457,3 +2457,6 @@
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "188"}
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "188"}
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "188"}
+{"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "188"}
+### 2026-11-30 15:01 publications/youtube/tour_pat_b8_1.json
+{"id": "Jyefr6mosx4", "url": "https://www.youtube.com/shorts/Jyefr6mosx4", "statut": "public", "publier_le": null}
