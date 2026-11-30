@@ -2419,3 +2419,4 @@
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "188"}
 ### 2026-11-30 09:01 publications/youtube/dame_offerte_e8_1.json
 {"id": "YfWu5ZagGJA", "url": "https://www.youtube.com/shorts/YfWu5ZagGJA", "statut": "public", "publier_le": null}
+{"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "188"}
