@@ -44,11 +44,11 @@
    "texte": "You trade rooks your king leads your pawn wins."
   },
   {
-   "t": 17.28,
+   "t": 17.3,
    "texte": "Follow if you'd have grabbed it."
   },
   {
-   "t": 18.98,
+   "t": 19.0,
    "texte": "No judgment."
   },
   {
@@ -93,7 +93,7 @@
    "badge": null
   },
   {
-   "t": 14.72,
+   "t": 14.76,
    "coup": "Kxf7",
    "badge": null
   },
@@ -166,7 +166,7 @@
    "type": "coup"
   },
   {
-   "t": 14.72,
+   "t": 14.76,
    "type": "coup"
   },
   {
@@ -180,6 +180,18 @@
   {
    "t": 16.28,
    "type": "sticker"
+  },
+  {
+   "t": 17.68,
+   "type": "zoom"
+  },
+  {
+   "t": 19.16,
+   "type": "fleches"
+  },
+  {
+   "t": 20.9,
+   "type": "fleches"
   },
   {
    "t": 21.47,
