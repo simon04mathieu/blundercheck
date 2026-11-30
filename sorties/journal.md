@@ -1591,3 +1591,6 @@
 ### commandes/perso_dame_offerte_e8_1_fr.json
     voix générée : 232 caractères
     OK /home/runner/work/blundercheck/blundercheck/sorties/dame_offerte_e8_1_fr.mp4 {"voix_brute_s": 20.3, "tempo": 1.0, "video_s": 20.4, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "losing_your_marbles.mp3", "mots_transcrits": 44, "minutage": "10 phrases, 8 coups, 0 pauses"}
+### commandes/perso_quelle_prend_f1_1.json
+    voix générée : 274 caractères
+    OK /home/runner/work/blundercheck/blundercheck/sorties/quelle_prend_f1_1.mp4 {"voix_brute_s": 23.0, "tempo": 1.0, "video_s": 23.0, "voice_id": "TxGEqnHWrfWFTfGW9XjX", "musique": "got_him_from_behind.mp3", "mots_transcrits": 52, "minutage": "12 phrases, 10 coups, 0 pauses"}
