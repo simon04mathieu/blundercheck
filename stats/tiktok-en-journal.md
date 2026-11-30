@@ -2169,3 +2169,4 @@ Reference&#32;&#35;15&#46;d4f8da17&#46;1795791095&#46;12e17fb6
 ### 2026-11-30 00:19 publications/tiktok-en/tour_pat_b8_1.json
 {"publish_id": "v_inbox_file~v2.7713752131215624214", "mode": "brouillon", "vie_privee": null, "legende": "Free rook on f7. Take it, or not? 👇 1.Rb8+! then 2.Rb7! wins. 1.Rxf7?? is stalemate (composed position). One new puzzle every day. Analyze your own game: blundercheck.app/try\n\nFound it? Follow, a new puzzle drops every day.\n\n#chess #chesstactics #chesspuzzle #chesstok #chessgame"}
 {"compte": "BlunderCheck • Chess", "utilisateur": "blundercheck.ches", "abonnes": 73, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
+{"compte": "BlunderCheck • Chess", "utilisateur": "blundercheck.ches", "abonnes": 73, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}

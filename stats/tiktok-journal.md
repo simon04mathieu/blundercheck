@@ -2203,3 +2203,4 @@ http.client.IncompleteRead: IncompleteRead(263 bytes read)
 ### 2026-11-30 00:19 publications/tiktok/tour_pat_b8_1_fr.json
 {"publish_id": "v_inbox_file~v2.7713751819793565718", "mode": "brouillon", "vie_privee": null, "legende": "Tour gratuite en f7. Tu la prends ? 👇 1.Tb8+ ! puis 2.Tb7 ! gagne. 1.Txf7 ?? pat (position composée). Un défi d'échecs par jour.\n\nTrouvé ? Abonne-toi, un nouveau défi chaque jour.\n\n#echecs #chess #echecsfr #chesstok #puzzle"}
 {"compte": "BlunderCheck", "utilisateur": "blundercheckapp", "abonnes": 22, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
+{"compte": "BlunderCheck", "utilisateur": "blundercheckapp", "abonnes": 22, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
