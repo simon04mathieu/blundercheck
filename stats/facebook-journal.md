@@ -290,3 +290,5 @@
 {"reseau": "facebook", "id": "2567929453701635", "ok": true}
 ### 2026-11-30 12:03 publications/facebook/badge_enfilade_d8_1.json
 {"reseau": "facebook", "id": "2231537441113013", "ok": true}
+### 2026-11-30 15:01 publications/facebook/tour_pat_b8_1.json
+{"reseau": "facebook", "id": "2067444250880569", "ok": true}
