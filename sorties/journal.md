@@ -1585,3 +1585,6 @@
     voix générée : 166 caractères
     Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
     OK /home/runner/work/blundercheck/blundercheck/sorties/badge_enfilade_d8_1.mp4 {"voix_brute_s": 14.3, "tempo": 1.0, "video_s": 14.4, "voice_id": "TxGEqnHWrfWFTfGW9XjX", "musique": "sneaky_spelunking.mp3", "mots_transcrits": 32, "minutage": "9 phrases, 4 coups, 0 pauses"}
+### commandes/perso_dame_offerte_e8_1.json
+    voix générée : 202 caractères
+    OK /home/runner/work/blundercheck/blundercheck/sorties/dame_offerte_e8_1.mp4 {"voix_brute_s": 20.1, "tempo": 1.0, "video_s": 20.1, "voice_id": "IKne3meq5aSn9XLyUdCD", "musique": "chicago.mp3", "mots_transcrits": 36, "minutage": "11 phrases, 8 coups, 0 pauses"}

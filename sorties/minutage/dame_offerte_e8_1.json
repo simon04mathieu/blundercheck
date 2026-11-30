@@ -1,0 +1,173 @@
+{
+ "nom": "dame_offerte_e8_1",
+ "tempo": 1.0,
+ "duree_s": 19.96,
+ "hook": {
+  "texte": "Free queen:|take it?",
+  "fin": 2.28
+ },
+ "question": {
+  "texte": "Free queen:|take it?",
+  "t": 16.76
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "Free queen: take it?"
+  },
+  {
+   "t": 2.28,
+   "texte": "No!"
+  },
+  {
+   "t": 3.38,
+   "texte": "His rook checks."
+  },
+  {
+   "t": 4.78,
+   "texte": "Your queen blocks he takes."
+  },
+  {
+   "t": 7.18,
+   "texte": "Your rook blocks..."
+  },
+  {
+   "t": 8.26,
+   "texte": "and you're mated."
+  },
+  {
+   "t": 10.3,
+   "texte": "Instead: rook to e8."
+  },
+  {
+   "t": 12.9,
+   "texte": "Checkmate!"
+  },
+  {
+   "t": 14.6,
+   "texte": "Follow."
+  },
+  {
+   "t": 15.92,
+   "texte": "It's cheaper than a queen."
+  },
+  {
+   "t": 17.8,
+   "texte": "So before you grab it ask"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.7,
+   "coup": "Qc5",
+   "badge": null
+  },
+  {
+   "t": 3.38,
+   "coup": "Qxc5",
+   "badge": "gaffe"
+  },
+  {
+   "t": 3.76,
+   "coup": "Ra1+",
+   "badge": null
+  },
+  {
+   "t": 5.26,
+   "coup": "Qc1",
+   "badge": null
+  },
+  {
+   "t": 6.1,
+   "coup": "Rxc1+",
+   "badge": null
+  },
+  {
+   "t": 7.62,
+   "coup": "Re1",
+   "badge": null
+  },
+  {
+   "t": 8.26,
+   "coup": "Rxe1#",
+   "badge": "mat"
+  },
+  {
+   "t": 11.88,
+   "coup": "Re8#",
+   "badge": "mat"
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.0,
+   "type": "fleches"
+  },
+  {
+   "t": 0.7,
+   "type": "coup"
+  },
+  {
+   "t": 0.7,
+   "type": "zoom"
+  },
+  {
+   "t": 1.06,
+   "type": "sticker"
+  },
+  {
+   "t": 3.38,
+   "type": "coup"
+  },
+  {
+   "t": 3.76,
+   "type": "coup"
+  },
+  {
+   "t": 4.78,
+   "type": "fleches"
+  },
+  {
+   "t": 5.26,
+   "type": "coup"
+  },
+  {
+   "t": 6.1,
+   "type": "coup"
+  },
+  {
+   "t": 7.62,
+   "type": "coup"
+  },
+  {
+   "t": 8.26,
+   "type": "coup"
+  },
+  {
+   "t": 8.26,
+   "type": "sticker"
+  },
+  {
+   "t": 10.25,
+   "type": "position"
+  },
+  {
+   "t": 11.88,
+   "type": "coup"
+  },
+  {
+   "t": 12.9,
+   "type": "sticker"
+  },
+  {
+   "t": 19.33,
+   "type": "position"
+  }
+ ],
+ "musique": "chicago.mp3"
+}
