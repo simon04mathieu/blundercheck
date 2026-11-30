@@ -1,0 +1,169 @@
+{
+ "nom": "dame_offerte_e8_1_fr",
+ "tempo": 1.0,
+ "duree_s": 20.44,
+ "hook": {
+  "texte": "Dame gratuite :|tu la prends ?",
+  "fin": 2.86
+ },
+ "question": {
+  "texte": "Dame gratuite :|tu la prends ?",
+  "t": 17.24
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "Dame gratuite  tu la prends ?"
+  },
+  {
+   "t": 2.86,
+   "texte": "Non !"
+  },
+  {
+   "t": 3.94,
+   "texte": "Sa tour fait échec."
+  },
+  {
+   "t": 5.48,
+   "texte": "Ta dame bloque il prend."
+  },
+  {
+   "t": 7.68,
+   "texte": "Ta tour bloque..."
+  },
+  {
+   "t": 8.98,
+   "texte": "et tu es mat."
+  },
+  {
+   "t": 10.56,
+   "texte": "Plutôt tour en e8."
+  },
+  {
+   "t": 12.42,
+   "texte": "Échec et mat !"
+  },
+  {
+   "t": 14.32,
+   "texte": "Abonne-toi : ça coûte moins cher qu'une dame."
+  },
+  {
+   "t": 17.6,
+   "texte": "Alors avant de te servir demande-toi"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.7,
+   "coup": "Qc5",
+   "badge": null
+  },
+  {
+   "t": 3.94,
+   "coup": "Qxc5",
+   "badge": "gaffe"
+  },
+  {
+   "t": 4.2,
+   "coup": "Ra1+",
+   "badge": null
+  },
+  {
+   "t": 5.96,
+   "coup": "Qc1",
+   "badge": null
+  },
+  {
+   "t": 6.72,
+   "coup": "Rxc1+",
+   "badge": null
+  },
+  {
+   "t": 8.06,
+   "coup": "Re1",
+   "badge": null
+  },
+  {
+   "t": 8.98,
+   "coup": "Rxe1#",
+   "badge": "mat"
+  },
+  {
+   "t": 11.22,
+   "coup": "Re8#",
+   "badge": "mat"
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.0,
+   "type": "fleches"
+  },
+  {
+   "t": 0.7,
+   "type": "coup"
+  },
+  {
+   "t": 0.7,
+   "type": "zoom"
+  },
+  {
+   "t": 1.3,
+   "type": "sticker"
+  },
+  {
+   "t": 3.94,
+   "type": "coup"
+  },
+  {
+   "t": 4.2,
+   "type": "coup"
+  },
+  {
+   "t": 5.48,
+   "type": "fleches"
+  },
+  {
+   "t": 5.96,
+   "type": "coup"
+  },
+  {
+   "t": 6.72,
+   "type": "coup"
+  },
+  {
+   "t": 8.06,
+   "type": "coup"
+  },
+  {
+   "t": 8.98,
+   "type": "coup"
+  },
+  {
+   "t": 8.98,
+   "type": "sticker"
+  },
+  {
+   "t": 10.51,
+   "type": "position"
+  },
+  {
+   "t": 11.22,
+   "type": "coup"
+  },
+  {
+   "t": 12.42,
+   "type": "sticker"
+  },
+  {
+   "t": 19.57,
+   "type": "position"
+  }
+ ],
+ "musique": "losing_your_marbles.mp3"
+}
