@@ -4,7 +4,7 @@
  "duree_s": 20.44,
  "hook": {
   "texte": "Dame gratuite :|tu la prends ?",
-  "fin": 2.86
+  "fin": 2.84
  },
  "question": {
   "texte": "Dame gratuite :|tu la prends ?",
@@ -16,7 +16,7 @@
    "texte": "Dame gratuite  tu la prends ?"
   },
   {
-   "t": 2.86,
+   "t": 2.84,
    "texte": "Non !"
   },
   {
@@ -24,7 +24,7 @@
    "texte": "Sa tour fait échec."
   },
   {
-   "t": 5.48,
+   "t": 5.5,
    "texte": "Ta dame bloque il prend."
   },
   {
@@ -32,7 +32,7 @@
    "texte": "Ta tour bloque..."
   },
   {
-   "t": 8.98,
+   "t": 8.96,
    "texte": "et tu es mat."
   },
   {
@@ -40,11 +40,11 @@
    "texte": "Plutôt tour en e8."
   },
   {
-   "t": 12.42,
+   "t": 12.5,
    "texte": "Échec et mat !"
   },
   {
-   "t": 14.32,
+   "t": 14.33,
    "texte": "Abonne-toi : ça coûte moins cher qu'une dame."
   },
   {
@@ -84,12 +84,12 @@
    "badge": null
   },
   {
-   "t": 8.98,
+   "t": 8.96,
    "coup": "Rxe1#",
    "badge": "mat"
   },
   {
-   "t": 11.22,
+   "t": 11.24,
    "coup": "Re8#",
    "badge": "mat"
   }
@@ -125,7 +125,7 @@
    "type": "coup"
   },
   {
-   "t": 5.48,
+   "t": 5.5,
    "type": "fleches"
   },
   {
@@ -141,11 +141,11 @@
    "type": "coup"
   },
   {
-   "t": 8.98,
+   "t": 8.96,
    "type": "coup"
   },
   {
-   "t": 8.98,
+   "t": 8.96,
    "type": "sticker"
   },
   {
@@ -153,12 +153,24 @@
    "type": "position"
   },
   {
-   "t": 11.22,
+   "t": 11.24,
    "type": "coup"
   },
   {
-   "t": 12.42,
+   "t": 12.5,
    "type": "sticker"
+  },
+  {
+   "t": 15.38,
+   "type": "zoom"
+  },
+  {
+   "t": 16.04,
+   "type": "fleches"
+  },
+  {
+   "t": 18.46,
+   "type": "fleches"
   },
   {
    "t": 19.57,
