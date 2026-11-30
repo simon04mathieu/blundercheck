@@ -1,0 +1,29 @@
+{
+ "legende": "Free queen. Take it, or not? 👇 1.Re8# ! 1.Qxc5?? gets you mated (composed position). One new puzzle every day.\n\n#chess #chesstactics #chesspuzzle",
+ "envoyer_apres": "2026-11-30T10:00:00+01:00",
+ "fichier": "sorties/dame_offerte_e8_1.mp4",
+ "concept": "dame_offerte_e8",
+ "format": "TACTIQUE",
+ "langue": "en",
+ "duree": 20.1,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "tactique",
+  "langue": "en",
+  "duree_s": 20,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "dame_offerte_e8",
+  "niveau": "900",
+  "hook": "plan_large_0.7s+coup_noir+zoom+fleche+tag+tactique_avant_3s",
+  "interet": "mater",
+  "pieces": 11,
+  "look": "corail",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "oui",
+  "voix_nom": "Charlie"
+ }
+}

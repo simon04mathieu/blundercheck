@@ -1,0 +1,33 @@
+{
+ "legende": "Dame gratuite. Tu la prends ? 👇 1.Te8# ! 1.Dxc5 ?? et c'est toi qui es mat (position composée). Un défi d'échecs par jour. #echecs #chess #echecsfr",
+ "envoyer_apres": "2026-11-30T00:00:00+01:00",
+ "heure_conseillee": "2026-11-30T13:00:00+01:00",
+ "repere": "13 h · dame_offerte_e8_1_fr · 20.4 s",
+ "ia": true,
+ "marque": true,
+ "fichier": "sorties/dame_offerte_e8_1_fr.mp4",
+ "concept": "dame_offerte_e8",
+ "format": "TACTIQUE",
+ "langue": "fr",
+ "duree": 20.4,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "tactique",
+  "langue": "fr",
+  "duree_s": 20,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "dame_offerte_e8",
+  "niveau": "900",
+  "hook": "plan_large_0.7s+coup_noir+zoom+fleche+tag+tactique_avant_3s",
+  "interet": "mater",
+  "pieces": 11,
+  "look": "ardoise",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "oui"
+ },
+ "paire": "dame_offerte_e8_1"
+}

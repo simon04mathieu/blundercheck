@@ -1,0 +1,29 @@
+{
+ "legende": "Queen or knight? Only one wins 👇 1.Nxf1+! then 2.Qd2+!! (composed position). One new puzzle every day.\n\n#chess #chesstactics #chesspuzzle",
+ "envoyer_apres": "2026-11-30T19:00:00+01:00",
+ "fichier": "sorties/quelle_prend_f1_1.mp4",
+ "concept": "quelle_prend_f1",
+ "format": "TACTIQUE",
+ "langue": "en",
+ "duree": 23.0,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "tactique",
+  "langue": "en",
+  "duree_s": 23,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "quelle_prend_f1",
+  "niveau": "1900",
+  "hook": "plan_large_0.7s+coup_noir+zoom+fleche+tag+tactique_avant_3s",
+  "interet": "gagner_finale",
+  "pieces": 6,
+  "look": "mono",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "oui",
+  "voix_nom": "Josh"
+ }
+}

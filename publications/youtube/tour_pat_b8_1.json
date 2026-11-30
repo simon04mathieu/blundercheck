@@ -1,0 +1,36 @@
+{
+ "titre": "Free rook on f7. Take it, or not? ♟️ #chess #shorts",
+ "description": "Free rook on f7. Take it, or not? 👇 1.Rb8+! then 2.Rb7! wins. 1.Rxf7?? is stalemate (composed position). One new puzzle every day.\n\nAnalyze your own game, free: https://blundercheck.app/try?src=youtube-en\n\n#chess #shorts",
+ "tags": [
+  "chess",
+  "checkmate",
+  "chess tactics",
+  "chess puzzle"
+ ],
+ "envoyer_apres": "2026-11-30T16:00:00+01:00",
+ "fichier": "sorties/tour_pat_b8_1.mp4",
+ "concept": "tour_pat_b8",
+ "format": "TACTIQUE",
+ "langue": "en",
+ "duree": 22.1,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "finale",
+  "langue": "en",
+  "duree_s": 22,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "legende",
+  "fin": "boucle",
+  "motif": "tour_pat_b8",
+  "niveau": "1600",
+  "hook": "plan_large_0.7s+coup_noir+zoom+fleche+tag+tactique_avant_3s",
+  "interet": "gagner_finale",
+  "pieces": 6,
+  "look": "emeraude",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "oui",
+  "voix_nom": "Charlie"
+ }
+}
