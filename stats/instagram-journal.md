@@ -169,3 +169,5 @@
 {"reseau": "instagram", "id": "17957171268296689"}
 ### 2026-11-29 18:01 publications/instagram/un_cavalier_pion_a3_1_fr.json
 {"reseau": "instagram", "id": "17922516822465145"}
+### 2026-11-30 12:03 publications/instagram/dame_offerte_e8_1_fr.json
+{"reseau": "instagram", "id": "18040209656899623"}

@@ -288,3 +288,5 @@
 {"reseau": "facebook", "id": "1537461231529230", "ok": true}
 ### 2026-11-30 09:01 publications/facebook/dame_offerte_e8_1.json
 {"reseau": "facebook", "id": "2567929453701635", "ok": true}
+### 2026-11-30 12:03 publications/facebook/badge_enfilade_d8_1.json
+{"reseau": "facebook", "id": "2231537441113013", "ok": true}
