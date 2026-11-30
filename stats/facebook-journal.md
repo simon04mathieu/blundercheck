@@ -292,3 +292,5 @@
 {"reseau": "facebook", "id": "2231537441113013", "ok": true}
 ### 2026-11-30 15:01 publications/facebook/tour_pat_b8_1.json
 {"reseau": "facebook", "id": "2067444250880569", "ok": true}
+### 2026-11-30 18:02 publications/facebook/quelle_prend_f1_1.json
+{"reseau": "facebook", "id": "4752142321674349", "ok": true}
