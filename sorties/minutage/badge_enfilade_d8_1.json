@@ -1,0 +1,125 @@
+{
+ "nom": "badge_enfilade_d8_1",
+ "tempo": 1.0,
+ "duree_s": 14.36,
+ "hook": {
+  "texte": "He just blundered.|See why?",
+  "fin": 2.38
+ },
+ "question": {
+  "texte": "He just blundered.|See why?",
+  "t": 11.16
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "He just blundered."
+  },
+  {
+   "t": 1.5,
+   "texte": "See why?"
+  },
+  {
+   "t": 2.38,
+   "texte": "Bishop to d8 check!"
+  },
+  {
+   "t": 4.7,
+   "texte": "His king has to step aside."
+  },
+  {
+   "t": 6.54,
+   "texte": "And right behind him?"
+  },
+  {
+   "t": 8.04,
+   "texte": "His rook."
+  },
+  {
+   "t": 9.16,
+   "texte": "Gone!"
+  },
+  {
+   "t": 10.16,
+   "texte": "Two bishops against none."
+  },
+  {
+   "t": 12.22,
+   "texte": "So when a rook moves ask"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.7,
+   "coup": "Rh4",
+   "badge": null
+  },
+  {
+   "t": 2.98,
+   "coup": "Bd8+",
+   "badge": "brillant"
+  },
+  {
+   "t": 5.14,
+   "coup": "Kf7",
+   "badge": null
+  },
+  {
+   "t": 9.16,
+   "coup": "Bxh4",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.0,
+   "type": "fleches"
+  },
+  {
+   "t": 0.4,
+   "type": "sticker"
+  },
+  {
+   "t": 0.7,
+   "type": "coup"
+  },
+  {
+   "t": 0.7,
+   "type": "zoom"
+  },
+  {
+   "t": 2.98,
+   "type": "coup"
+  },
+  {
+   "t": 4.7,
+   "type": "fleches"
+  },
+  {
+   "t": 5.14,
+   "type": "coup"
+  },
+  {
+   "t": 8.04,
+   "type": "sticker"
+  },
+  {
+   "t": 9.16,
+   "type": "coup"
+  },
+  {
+   "t": 10.16,
+   "type": "sticker"
+  },
+  {
+   "t": 13.75,
+   "type": "position"
+  }
+ ],
+ "musique": "sneaky_spelunking.mp3"
+}
