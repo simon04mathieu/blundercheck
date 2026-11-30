@@ -286,3 +286,5 @@
 {"reseau": "facebook", "id": "1694063012093692", "ok": true}
 ### 2026-11-29 18:02 publications/facebook/abc_deux_pions_c6_1.json
 {"reseau": "facebook", "id": "1537461231529230", "ok": true}
+### 2026-11-30 09:01 publications/facebook/dame_offerte_e8_1.json
+{"reseau": "facebook", "id": "2567929453701635", "ok": true}
