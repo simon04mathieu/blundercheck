@@ -36,7 +36,7 @@
    "texte": "His rook."
   },
   {
-   "t": 9.16,
+   "t": 9.1,
    "texte": "Gone!"
   },
   {
@@ -65,7 +65,7 @@
    "badge": null
   },
   {
-   "t": 9.16,
+   "t": 9.1,
    "coup": "Bxh4",
    "badge": null
   }
@@ -81,16 +81,16 @@
    "type": "fleches"
   },
   {
-   "t": 0.4,
-   "type": "sticker"
-  },
-  {
    "t": 0.7,
    "type": "coup"
   },
   {
    "t": 0.7,
    "type": "zoom"
+  },
+  {
+   "t": 1.5,
+   "type": "sticker"
   },
   {
    "t": 2.98,
@@ -109,7 +109,7 @@
    "type": "sticker"
   },
   {
-   "t": 9.16,
+   "t": 9.1,
    "type": "coup"
   },
   {
@@ -117,7 +117,7 @@
    "type": "sticker"
   },
   {
-   "t": 13.75,
+   "t": 13.79,
    "type": "position"
   }
  ],

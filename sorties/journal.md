@@ -1600,3 +1600,8 @@
 ### commandes/perso_tour_pat_b8_1_fr.json
     voix générée : 233 caractères
     OK /home/runner/work/blundercheck/blundercheck/sorties/tour_pat_b8_1_fr.mp4 {"voix_brute_s": 20.0, "tempo": 1.0, "video_s": 20.0, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "corny_candy.mp3", "mots_transcrits": 47, "minutage": "8 phrases, 9 coups, 0 pauses"}
+## 2026-11-30 00:12 UTC · run 46327331303
+### commandes/perso_badge_enfilade_d8_1.json
+    voix réutilisée (0 crédit)
+    Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+    OK /home/runner/work/blundercheck/blundercheck/sorties/badge_enfilade_d8_1.mp4 {"voix_brute_s": 14.3, "tempo": 1.0, "video_s": 14.4, "voice_id": "TxGEqnHWrfWFTfGW9XjX", "musique": "sneaky_spelunking.mp3", "mots_transcrits": 32, "minutage": "9 phrases, 4 coups, 0 pauses"}
