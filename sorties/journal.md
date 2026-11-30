@@ -1594,3 +1594,6 @@
 ### commandes/perso_quelle_prend_f1_1.json
     voix générée : 274 caractères
     OK /home/runner/work/blundercheck/blundercheck/sorties/quelle_prend_f1_1.mp4 {"voix_brute_s": 23.0, "tempo": 1.0, "video_s": 23.0, "voice_id": "TxGEqnHWrfWFTfGW9XjX", "musique": "got_him_from_behind.mp3", "mots_transcrits": 52, "minutage": "12 phrases, 10 coups, 0 pauses"}
+### commandes/perso_tour_pat_b8_1.json
+    voix générée : 242 caractères
+    OK /home/runner/work/blundercheck/blundercheck/sorties/tour_pat_b8_1.mp4 {"voix_brute_s": 22.1, "tempo": 1.0, "video_s": 22.1, "voice_id": "IKne3meq5aSn9XLyUdCD", "musique": "baby_animals_playing.mp3", "mots_transcrits": 47, "minutage": "11 phrases, 9 coups, 0 pauses"}

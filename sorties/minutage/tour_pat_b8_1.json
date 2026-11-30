@@ -1,0 +1,190 @@
+{
+ "nom": "tour_pat_b8_1",
+ "tempo": 1.0,
+ "duree_s": 22.2,
+ "hook": {
+  "texte": "Free rook:|take it, or not?",
+  "fin": 3.2
+ },
+ "question": {
+  "texte": "Free rook:|take it, or not?",
+  "t": 19.0
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "Free rook: take it or not?"
+  },
+  {
+   "t": 3.2,
+   "texte": "Take?"
+  },
+  {
+   "t": 4.06,
+   "texte": "His king can't move."
+  },
+  {
+   "t": 5.92,
+   "texte": "Stalemate!"
+  },
+  {
+   "t": 7.28,
+   "texte": "Check first, on b8."
+  },
+  {
+   "t": 9.26,
+   "texte": "He eats your pawn."
+  },
+  {
+   "t": 10.82,
+   "texte": "Now back to b7 pinned!"
+  },
+  {
+   "t": 13.56,
+   "texte": "You trade rooks your king leads your pawn wins."
+  },
+  {
+   "t": 17.28,
+   "texte": "Follow if you'd have grabbed it."
+  },
+  {
+   "t": 18.98,
+   "texte": "No judgment."
+  },
+  {
+   "t": 20.12,
+   "texte": "So next time ask"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.7,
+   "coup": "Rf7",
+   "badge": null
+  },
+  {
+   "t": 4.06,
+   "coup": "Rxf7",
+   "badge": "gaffe"
+  },
+  {
+   "t": 7.9,
+   "coup": "Rb8+",
+   "badge": "brillant"
+  },
+  {
+   "t": 9.36,
+   "coup": "Kxh7",
+   "badge": null
+  },
+  {
+   "t": 11.26,
+   "coup": "Rb7",
+   "badge": "brillant"
+  },
+  {
+   "t": 13.72,
+   "coup": "Kg6",
+   "badge": null
+  },
+  {
+   "t": 14.0,
+   "coup": "Rxf7",
+   "badge": null
+  },
+  {
+   "t": 14.72,
+   "coup": "Kxf7",
+   "badge": null
+  },
+  {
+   "t": 15.08,
+   "coup": "Kc5",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.0,
+   "type": "fleches"
+  },
+  {
+   "t": 0.7,
+   "type": "coup"
+  },
+  {
+   "t": 0.7,
+   "type": "zoom"
+  },
+  {
+   "t": 0.92,
+   "type": "sticker"
+  },
+  {
+   "t": 4.06,
+   "type": "coup"
+  },
+  {
+   "t": 5.92,
+   "type": "sticker"
+  },
+  {
+   "t": 7.23,
+   "type": "position"
+  },
+  {
+   "t": 7.9,
+   "type": "coup"
+  },
+  {
+   "t": 9.36,
+   "type": "coup"
+  },
+  {
+   "t": 11.26,
+   "type": "coup"
+  },
+  {
+   "t": 12.36,
+   "type": "fleches"
+  },
+  {
+   "t": 12.36,
+   "type": "sticker"
+  },
+  {
+   "t": 13.72,
+   "type": "coup"
+  },
+  {
+   "t": 14.0,
+   "type": "coup"
+  },
+  {
+   "t": 14.72,
+   "type": "coup"
+  },
+  {
+   "t": 15.08,
+   "type": "coup"
+  },
+  {
+   "t": 15.86,
+   "type": "fleches"
+  },
+  {
+   "t": 16.28,
+   "type": "sticker"
+  },
+  {
+   "t": 21.47,
+   "type": "position"
+  }
+ ],
+ "musique": "baby_animals_playing.mp3"
+}
