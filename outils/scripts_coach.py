@@ -2295,3 +2295,30 @@ _V = {
 }
 PERSO.update({k: {"cote": c, "sous_titres": "phrase", "hook": h, "script": sc, "voix": _lu(sc)} for k, (c, h, sc) in _V.items()})
 QUESTIONS.update({k: v[1] for k, v in _V.items()})
+
+# 30/11 (Producteur) : file du Scénariste du 29/11 (dame offerte e8 : 1.Re8# / 1.Qxc5?? mat ; TEST badge BLUNDER n° 3 : 1…Rh4?? 0,00 → +7,6 d24, 1.Bd8+ ;
+# tour gratuite pat b8 : 1.Rb8+! Kxh7 2.Rb7! / 1.Rxf7?? pat ; quelle pièce prend f1 : 1.Nxf1+! (mat) / 1.Qxf1? Qxh7 nulle) ; python-chess + Stockfish 16 d22-24
+# Follow parlé court et varié (Simon 30/11) sur E1, E3, E4, F1 ; sans Follow : E2 (badge) et F2 (comparaison)
+DE8A = "fen:1k6/ppp5/4R3/1q6/2Q5/8/r4PPP/6K1_b_-_-_0_1"   # avant …Qc5 ; 1.Re8# seul, 1.Qxc5?? Ra1+ … mat
+DE8B = "fen:1k6/ppp5/4R3/2q5/2Q5/8/r4PPP/6K1_w_-_-_1_2"
+BD8A = "fen:2K5/4k1p1/1B1p4/7r/8/8/6PP/5B2_b_-_-_0_1"     # avant …Rh4?? (0,00 → +7,6 d24) ; 1.Bd8+ seul gagnant
+TP8A = "fen:7k/1R5P/1K6/8/8/8/4Pr2/8_b_-_-_0_1"          # avant …Rf7 ; 1.Rb8+ seul gagnant, 1.Rxf7 pat
+TP8B = "fen:7k/1R3r1P/1K6/8/8/8/4P3/8_w_-_-_1_2"
+QF1A = "fen:8/3q3P/5K2/8/5Q2/4N3/3k4/4r3_b_-_-_0_1"       # avant …Rf1 ; 1.Nxf1+ mat, 1.Qxf1 Qxh7 = 0,0
+QF1B = "fen:8/3q3P/5K2/8/5Q2/4N3/3k4/5r2_w_-_-_1_2"
+_W = {
+"dame_offerte_e8_1": ("blancs", "Free queen:|take it?",
+"""[p """ + DE8A + """] [f c4c5] Free [m Qc5] [z c6 1.2 1.2] queen: [s tag c5 1.4 FREE_QUEEN?] take it? [h] No! [m Qxc5 gaffe] His rook [m Ra1+] checks. [f a1g1] Your queen [m Qc1] blocks, he [m Rxc1+] takes. Your rook [m Re1] blocks... [m Rxe1# mat] [s tag g1 1.4 YOU'RE_MATED] and you're mated. [p """ + DE8B + """] Instead: rook [m Re8# mat] [x impact] to e8. [s tag e8 1.6 CHECKMATE] Checkmate! Follow. It's cheaper than a queen. So before you grab it, [p """ + DE8A + """] ask"""),
+"badge_enfilade_d8_1": ("blancs", "He just blundered.|See why?",
+"""[p """ + BD8A + """] [f h5h4] He [m Rh4] [z e5 1.15 1.2] just [s tag h4 1.4 BLUNDER_−7.6] blundered. See why? [h] Bishop to [m Bd8+ brillant] [x impact] d8, check! [f d8h4] His king [m Kf7] has to step aside. And right behind him? [s tag h4 1.3 SKEWER] His rook. [m Bxh4] [x impact] Gone! [s tag h4 1.4 2_BISHOPS_UP] Two bishops against none. So when a rook moves, [p """ + BD8A + """] ask"""),
+"tour_pat_b8_1": ("blancs", "Free rook:|take it, or not?",
+"""[p """ + TP8A + """] [f b7f7] Free [m Rf7] [z e7 1.15 1.2] rook: [s tag f7 1.4 FREE_ROOK?] take it, or not? [h] Take? [m Rxf7 gaffe] His king can't move. [s tag h8 1.4 STALEMATE] Stalemate! [p """ + TP8B + """] Check first, [m Rb8+ brillant] on b8. He [m Kxh7] eats your pawn. Now back [m Rb7 brillant] [x impact] to b7: [f b7h7] [s tag f7 1.4 PINNED] pinned! You [m Kg6] trade [m Rxf7] rooks, [m Kxf7] your king [m Kc5] leads, [f e2e8] your pawn [s tag e2 1.4 WINNING] wins. Follow if you'd have grabbed it. No judgment. So next time, [p """ + TP8A + """] ask"""),
+"quelle_prend_f1_1": ("blancs", "Queen or knight:|which takes?",
+"""[p """ + QF1A + """] [f f4f1 e3f1] Queen [m Rf1] [z e3 1.15 1.2] or knight: [s tag f1 1.4 WHICH_ONE?] which takes? [h] Queen? [m Qxf1 gaffe] He eats [m Qxh7] your pawn. [s tag h7 1.3 DRAW] Only a draw. [p """ + QF1B + """] Knight, [m Nxf1+ brillant] [x impact] check! His king [m Ke2] steps up. Now give him [m Qd2+ brillant] [x impact] your queen! [s tag d2 1.3 !!] He [m Qxd2] takes, your knight [m Nxd2] takes back, his king [m Kxd2] takes the knight. And you [m h8=Q] [z h8 1.3 1.2] [s tag h8 1.6 NEW_QUEEN] queen! Follow. My knight worked hard for this. So before you grab a rook, [p """ + QF1A + """] ask"""),
+"dame_offerte_e8_1_fr": ("blancs", "Dame gratuite :|tu la prends ?",
+"""[p """ + DE8A + """] [f c4c5] Dame [m Qc5] [z c6 1.2 1.2] gratuite : [s tag c5 1.4 GRATUITE_?] tu la prends ? [h] Non ! [m Qxc5 gaffe] Sa tour [m Ra1+] fait échec. [f a1g1] Ta dame [m Qc1] bloque, il [m Rxc1+] prend. Ta tour [m Re1] bloque... [m Rxe1# mat] [s tag g1 1.4 TU_ES_MAT] et tu es mat. [p """ + DE8B + """] Plutôt tour [m Re8# mat] [x impact] en e8. [s tag e8 1.6 MAT] Échec et mat ! Abonne-toi : ça coûte moins cher qu'une dame. Alors avant de te servir, [p """ + DE8A + """] demande-toi"""),
+"tour_pat_b8_1_fr": ("blancs", "Tour gratuite :|tu la prends ?",
+"""[p """ + TP8A + """] [f b7f7] Tour [m Rf7] [z e7 1.15 1.2] gratuite : [s tag f7 1.4 GRATUITE_?] tu la prends ? [h] Si tu [m Rxf7 gaffe] prends, son roi ne peut plus bouger. [s tag h8 1.4 PAT] Pat ! [p """ + TP8B + """] D'abord échec [m Rb8+ brillant] en b8. Il [m Kxh7] mange ton pion. Retour [m Rb7 brillant] [x impact] en b7 : [f b7h7] [s tag f7 1.4 CLOUÉE] clouée ! Tu [m Kg6] échanges [m Rxf7] les tours, [m Kxf7] ton roi [m Kc5] mène, [f e2e8] ton pion [s tag e2 1.4 GAGNÉ] gagne. Alors la prochaine fois, [p """ + TP8A + """] demande-toi"""),
+}
+PERSO.update({k: {"cote": c, "sous_titres": "phrase", "hook": h, "script": sc, "voix": _lu(sc)} for k, (c, h, sc) in _W.items()})
+QUESTIONS.update({k: v[1] for k, v in _W.items()})
