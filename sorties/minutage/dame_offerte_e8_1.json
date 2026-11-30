@@ -20,7 +20,7 @@
    "texte": "No!"
   },
   {
-   "t": 3.38,
+   "t": 3.34,
    "texte": "His rook checks."
   },
   {
@@ -32,7 +32,7 @@
    "texte": "Your rook blocks..."
   },
   {
-   "t": 8.26,
+   "t": 8.28,
    "texte": "and you're mated."
   },
   {
@@ -63,7 +63,7 @@
    "badge": null
   },
   {
-   "t": 3.38,
+   "t": 3.34,
    "coup": "Qxc5",
    "badge": "gaffe"
   },
@@ -88,7 +88,7 @@
    "badge": null
   },
   {
-   "t": 8.26,
+   "t": 8.28,
    "coup": "Rxe1#",
    "badge": "mat"
   },
@@ -121,7 +121,7 @@
    "type": "sticker"
   },
   {
-   "t": 3.38,
+   "t": 3.34,
    "type": "coup"
   },
   {
@@ -145,11 +145,11 @@
    "type": "coup"
   },
   {
-   "t": 8.26,
+   "t": 8.28,
    "type": "coup"
   },
   {
-   "t": 8.26,
+   "t": 8.28,
    "type": "sticker"
   },
   {
@@ -163,6 +163,18 @@
   {
    "t": 12.9,
    "type": "sticker"
+  },
+  {
+   "t": 15.92,
+   "type": "zoom"
+  },
+  {
+   "t": 16.44,
+   "type": "fleches"
+  },
+  {
+   "t": 18.36,
+   "type": "fleches"
   },
   {
    "t": 19.33,
