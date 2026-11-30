@@ -2481,3 +2481,4 @@
 ### 2026-11-30 18:01 publications/youtube/quelle_prend_f1_1.json
 {"id": "UWdavtFt3Jk", "url": "https://www.youtube.com/shorts/UWdavtFt3Jk", "statut": "public", "publier_le": null}
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "189"}
+{"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "189"}
