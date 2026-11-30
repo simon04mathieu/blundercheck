@@ -2202,3 +2202,4 @@ http.client.IncompleteRead: IncompleteRead(263 bytes read)
 {"publish_id": "v_inbox_file~v2.7713751628008425474", "mode": "brouillon", "vie_privee": null, "legende": "Dame gratuite. Tu la prends ? 👇 1.Te8# ! 1.Dxc5 ?? et c'est toi qui es mat (position composée). Un défi d'échecs par jour.\n\nSeuls les vrais joueurs trouvent. Trouvé ? Abonne-toi.\n\n#echecs #chess #echecsfr #chesstok #puzzle"}
 ### 2026-11-30 00:19 publications/tiktok/tour_pat_b8_1_fr.json
 {"publish_id": "v_inbox_file~v2.7713751819793565718", "mode": "brouillon", "vie_privee": null, "legende": "Tour gratuite en f7. Tu la prends ? 👇 1.Tb8+ ! puis 2.Tb7 ! gagne. 1.Txf7 ?? pat (position composée). Un défi d'échecs par jour.\n\nTrouvé ? Abonne-toi, un nouveau défi chaque jour.\n\n#echecs #chess #echecsfr #chesstok #puzzle"}
+{"compte": "BlunderCheck", "utilisateur": "blundercheckapp", "abonnes": 22, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
