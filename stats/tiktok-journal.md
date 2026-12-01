@@ -2354,3 +2354,4 @@ http.client.IncompleteRead: IncompleteRead(263 bytes read)
 ### 2026-12-01 00:12 publications/tiktok/quelle_prend_e5_1_fr.json
 {"publish_id": "v_inbox_file~v2.7714121389522946070", "mode": "brouillon", "vie_privee": null, "legende": "Cavalier ou fou : qui prend ? 👇 1.Fxe5+ ! gagne les deux tours. 1.Cxe5 ?? mat en un (position composée). Un défi d'échecs par jour.\n\nRaté ? Abonne-toi, tu auras le prochain.\n\n#echecs #chess #echecsfr #chesstok #puzzle\n\nMusic: \"Fluffing a Duck\" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/"}
 {"compte": "BlunderCheck", "utilisateur": "blundercheckapp", "abonnes": 22, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
+{"compte": "BlunderCheck", "utilisateur": "blundercheckapp", "abonnes": 22, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
