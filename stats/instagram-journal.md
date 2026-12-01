@@ -173,3 +173,5 @@
 {"reseau": "instagram", "id": "18040209656899623"}
 ### 2026-11-30 18:02 publications/instagram/tour_pat_b8_1_fr.json
 {"reseau": "instagram", "id": "17989341708102403"}
+### 2026-12-01 12:02 publications/instagram/quelle_prend_e5_1_fr.json
+{"reseau": "instagram", "id": "18100965773134002"}

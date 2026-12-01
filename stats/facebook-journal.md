@@ -296,3 +296,5 @@
 {"reseau": "facebook", "id": "4752142321674349", "ok": true}
 ### 2026-12-01 09:01 publications/facebook/quelle_prend_e5_1.json
 {"reseau": "facebook", "id": "996579516401868", "ok": true}
+### 2026-12-01 12:02 publications/facebook/fou_pion_mat_c7_1.json
+{"reseau": "facebook", "id": "1981583479914491", "ok": true}
