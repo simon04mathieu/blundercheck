@@ -2634,3 +2634,6 @@
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "189"}
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "189"}
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "189"}
+{"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "189"}
+### 2026-12-01 18:01 publications/youtube/ni_pion_ni_dame_a8_1.json
+{"id": "FUsRUVG55Ec", "url": "https://www.youtube.com/shorts/FUsRUVG55Ec", "statut": "public", "publier_le": null}
