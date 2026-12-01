@@ -1,0 +1,28 @@
+{
+ "legende": "He's about to queen. Draw, or checkmate? 👇 1.Kb6!! and a pawn gives mate (composed position). One new puzzle every day.\n\n#chess #chesstactics #chesspuzzle",
+ "envoyer_apres": "2026-12-01T13:00:00+01:00",
+ "fichier": "sorties/fou_pion_mat_c7_1.mp4",
+ "concept": "fou_pion_mat_c7",
+ "format": "TACTIQUE",
+ "langue": "en",
+ "duree": 22.6,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "finale",
+  "langue": "en",
+  "duree_s": 23,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "fou_pion_mat_c7",
+  "niveau": "1600",
+  "hook": "plan_large+fleches_0s+coup_noir_0.7s+zoom+tag+tactique_avant_3s",
+  "interet": "gagner_finale",
+  "pieces": 6,
+  "look": "corail",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non"
+ }
+}

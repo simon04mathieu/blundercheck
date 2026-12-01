@@ -1,0 +1,30 @@
+{
+ "legende": "One pawn move. Can you see why it's a blunder? 👇 6.Qh5+! g6 7.Nxg6! wins the rook (Stockfish: −6.9). One new puzzle every day.\n\nAnalyze your own game, free: blundercheck.app/try?src=facebook\n\n#chess #chesstactics #chesspuzzle",
+ "envoyer_apres": "2026-12-01T16:00:00+01:00",
+ "fichier": "sorties/site_gaffe_f6_1.mp4",
+ "concept": "site_gaffe_f6",
+ "format": "TACTIQUE",
+ "langue": "en",
+ "duree": 19.0,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "ouverture",
+  "langue": "en",
+  "duree_s": 19,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "video+legende",
+  "fin": "boucle",
+  "motif": "site_gaffe_f6",
+  "niveau": "1200",
+  "hook": "plan_large+fleches_0s+coup_noir_0.7s+zoom+tag+tactique_avant_3s",
+  "interet": "piege_ouverture",
+  "pieces": 32,
+  "look": "ardoise",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "site": "oui",
+  "badge": "etiquette BLUNDER −6.9"
+ }
+}

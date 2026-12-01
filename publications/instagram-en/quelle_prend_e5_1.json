@@ -1,0 +1,28 @@
+{
+ "legende": "Knight or bishop: which takes? 👇 1.Bxe5+! wins both rooks. 1.Nxe5?? is mate in one (composed position). One new puzzle every day.\n\n#chess #chesstactics #chesspuzzle",
+ "envoyer_apres": "2026-12-01T10:00:00+01:00",
+ "fichier": "sorties/quelle_prend_e5_1.mp4",
+ "concept": "quelle_prend_e5",
+ "format": "TACTIQUE",
+ "langue": "en",
+ "duree": 18.8,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "tactique",
+  "langue": "en",
+  "duree_s": 19,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "quelle_prend_e5",
+  "niveau": "900",
+  "hook": "plan_large+fleches_0s+coup_noir_0.7s+zoom+tag+tactique_avant_3s",
+  "interet": "gagner_materiel",
+  "pieces": 9,
+  "look": "papier",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "oui"
+ }
+}

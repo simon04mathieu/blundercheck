@@ -1,0 +1,29 @@
+{
+ "legende": "Cavalier ou fou : qui prend ? 👇 1.Fxe5+ ! gagne les deux tours. 1.Cxe5 ?? mat en un (position composée). Un défi d'échecs par jour.\n\n#echecs #chess #echecsfr",
+ "envoyer_apres": "2026-12-01T13:00:00+01:00",
+ "fichier": "sorties/quelle_prend_e5_1_fr.mp4",
+ "concept": "quelle_prend_e5",
+ "format": "TACTIQUE",
+ "langue": "fr",
+ "duree": 19.1,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "tactique",
+  "langue": "fr",
+  "duree_s": 19,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "quelle_prend_e5",
+  "niveau": "900",
+  "hook": "plan_large+fleches_0s+coup_noir_0.7s+zoom+tag+tactique_avant_3s",
+  "interet": "gagner_materiel",
+  "pieces": 9,
+  "look": "mono",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "oui"
+ },
+ "paire": "quelle_prend_e5_1"
+}

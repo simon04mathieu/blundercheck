@@ -1,0 +1,32 @@
+{
+ "legende": "Take the pawn, or make a queen? Neither 👇 1.Ra8+!! and mate in two more moves (composed position). One new puzzle every day. #chess #chesstactics #chesspuzzle",
+ "envoyer_apres": "2026-12-01T00:00:00+01:00",
+ "heure_conseillee": "2026-12-01T19:00:00+01:00",
+ "repere": "19 h · ni_pion_ni_dame_a8_1 · 23.2 s",
+ "ia": true,
+ "marque": true,
+ "fichier": "sorties/ni_pion_ni_dame_a8_1.mp4",
+ "concept": "ni_pion_ni_dame_a8",
+ "format": "TACTIQUE",
+ "langue": "en",
+ "duree": 23.2,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "tactique",
+  "langue": "en",
+  "duree_s": 23,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "ni_pion_ni_dame_a8",
+  "niveau": "1900",
+  "hook": "plan_large+fleches_0s+coup_noir_0.7s+zoom+tag+tactique_avant_3s",
+  "interet": "gagner_finale",
+  "pieces": 6,
+  "look": "bois",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "oui"
+ }
+}

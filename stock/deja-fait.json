@@ -253,12 +253,12 @@
   "concept": "badge_enfilade_d8",
   "sujet": "One rook move loses the game. Why? ♟️",
   "reseaux": {
-   "youtube": "programmé 2026-11-30",
-   "tiktok-en": "programmé 2026-11-30",
-   "facebook": "programmé 2026-11-30",
-   "threads": "programmé 2026-11-30"
+   "youtube": "publié 2026-11-30",
+   "tiktok-en": "publié 2026-11-30",
+   "facebook": "publié 2026-11-30",
+   "threads": "publié 2026-11-30"
   },
-  "statut": "programmé",
+  "statut": "publié",
   "test": null,
   "variante": null,
   "position_depart": "2K5/4k1p1/1B1p4/7r/8/8/6PP/5B2 b",
@@ -636,12 +636,12 @@
   "concept": "dame_offerte_e8",
   "sujet": "Free queen. Take it, or not? ♟️",
   "reseaux": {
-   "youtube": "programmé 2026-11-30",
-   "tiktok-en": "programmé 2026-11-30",
-   "facebook": "programmé 2026-11-30",
-   "threads": "programmé 2026-11-30"
+   "youtube": "publié 2026-11-30",
+   "tiktok-en": "publié 2026-11-30",
+   "facebook": "publié 2026-11-30",
+   "threads": "publié 2026-11-30"
   },
-  "statut": "programmé",
+  "statut": "publié",
   "test": null,
   "variante": null,
   "position_depart": "1k6/ppp5/4R3/1q6/2Q5/8/r4PPP/6K1 b",
@@ -665,10 +665,10 @@
   "concept": "dame_offerte_e8",
   "sujet": "Dame gratuite. Tu la prends ? 👇 1.Te8# ! 1.Dxc5 ?? et c'est toi qui es mat (position composée). Un défi d'éche",
   "reseaux": {
-   "tiktok": "programmé 2026-11-30",
-   "instagram": "programmé 2026-11-30"
+   "tiktok": "publié 2026-11-30",
+   "instagram": "publié 2026-11-30"
   },
-  "statut": "programmé",
+  "statut": "publié",
   "test": null,
   "variante": null,
   "position_depart": "1k6/ppp5/4R3/1q6/2Q5/8/r4PPP/6K1 b",
@@ -1745,6 +1745,62 @@
   "ligne_uci": "h5h6 h8g8 d3f5 g8h8 f5g6 h8g8 h6h7 g8h8 f6f7"
  },
  {
+  "nom": "fou_pion_mat_c7_1",
+  "langue": "en",
+  "concept": "fou_pion_mat_c7",
+  "sujet": "He's about to queen. Draw, or checkmate? ♟️",
+  "reseaux": {
+   "youtube": "programmé 2026-12-01",
+   "tiktok-en": "programmé 2026-12-01",
+   "facebook": "programmé 2026-12-01",
+   "threads": "programmé 2026-12-01"
+  },
+  "statut": "programmé",
+  "test": null,
+  "variante": null,
+  "position_depart": "2B5/k7/2P5/2K5/3p4/8/6p1/8 b",
+  "position_finale": "2B5/k7/2P5/2K5/3p4/8/6p1/8 b",
+  "positions": [
+   "1k6/1B6/1KP5/8/3p4/8/6p1/8 b",
+   "1k6/1B6/1KP5/8/3p4/8/8/6q1 w",
+   "1k6/1BP5/1K6/8/3p4/8/8/6q1 b",
+   "1kB5/8/1KP5/8/3p4/8/6p1/8 w",
+   "2B5/k7/2P5/2K5/3p4/8/6p1/8 b",
+   "8/kB6/2P5/2K5/3p4/8/6p1/8 w",
+   "k1B5/8/1KP5/8/3p4/8/6p1/8 b",
+   "k1B5/8/2P5/2K5/3p4/8/6p1/8 w",
+   "k7/1B6/2P5/2K5/3p4/8/6p1/8 b"
+  ],
+  "ligne_uci": ""
+ },
+ {
+  "nom": "fou_pion_mat_c7_1_fr",
+  "langue": "fr",
+  "concept": "fou_pion_mat_c7",
+  "sujet": "Il va faire dame. Nulle, ou mat ? 👇 1.Rb6 !! et c'est un pion qui mate (position composée). Un défi d'échecs p",
+  "reseaux": {
+   "tiktok": "programmé 2026-12-01",
+   "instagram": "programmé 2026-12-01"
+  },
+  "statut": "programmé",
+  "test": null,
+  "variante": null,
+  "position_depart": "2B5/k7/2P5/2K5/3p4/8/6p1/8 b",
+  "position_finale": "2B5/k7/2P5/2K5/3p4/8/6p1/8 b",
+  "positions": [
+   "1k6/1B6/1KP5/8/3p4/8/6p1/8 b",
+   "1k6/1B6/1KP5/8/3p4/8/8/6q1 w",
+   "1k6/1BP5/1K6/8/3p4/8/8/6q1 b",
+   "1kB5/8/1KP5/8/3p4/8/6p1/8 w",
+   "2B5/k7/2P5/2K5/3p4/8/6p1/8 b",
+   "8/kB6/2P5/2K5/3p4/8/6p1/8 w",
+   "k1B5/8/1KP5/8/3p4/8/6p1/8 b",
+   "k1B5/8/2P5/2K5/3p4/8/6p1/8 w",
+   "k7/1B6/2P5/2K5/3p4/8/6p1/8 b"
+  ],
+  "ligne_uci": ""
+ },
+ {
   "nom": "fourchette_g5_1",
   "langue": "en",
   "concept": "fourchette_g5",
@@ -2443,6 +2499,37 @@
    "8/8/8/8/8/8/R7/5K1k b",
    "8/8/8/8/R7/8/p7/5K1k w",
    "8/8/8/8/R7/p7/8/5K1k b"
+  ],
+  "ligne_uci": ""
+ },
+ {
+  "nom": "ni_pion_ni_dame_a8_1",
+  "langue": "en",
+  "concept": "ni_pion_ni_dame_a8",
+  "sujet": "Take the pawn, or make a queen? ♟️",
+  "reseaux": {
+   "youtube": "programmé 2026-12-01",
+   "tiktok-en": "programmé 2026-12-01",
+   "facebook": "programmé 2026-12-01",
+   "threads": "programmé 2026-12-01"
+  },
+  "statut": "programmé",
+  "test": null,
+  "variante": null,
+  "position_depart": "6R1/k1P5/2K5/8/5q2/8/6p1/8 b",
+  "position_finale": "6R1/k1P5/2K5/8/5q2/8/6p1/8 b",
+  "positions": [
+   "2Q3R1/k7/2K5/8/8/2q5/6p1/8 w",
+   "2Q3R1/k7/2K5/8/8/8/3q2p1/8 b",
+   "2Q5/k7/2K5/8/8/8/3q2p1/8 w",
+   "6R1/k1P5/2K5/8/5q2/8/6p1/8 b",
+   "6R1/k1P5/2K5/8/8/8/3q2p1/8 w",
+   "8/k1P5/2K5/8/8/8/3q2R1/8 b",
+   "8/k1P5/2K5/8/8/8/6q1/8 w",
+   "8/kQ6/2K5/8/8/8/3q2p1/8 b",
+   "R7/k1P5/2K5/8/8/8/3q2p1/8 b",
+   "k1Q5/8/2K5/8/8/8/3q2p1/8 b",
+   "k7/2P5/2K5/8/8/8/3q2p1/8 w"
   ],
   "ligne_uci": ""
  },
@@ -4976,17 +5063,69 @@
   "ligne_uci": ""
  },
  {
+  "nom": "quelle_prend_e5_1",
+  "langue": "en",
+  "concept": "quelle_prend_e5",
+  "sujet": "Knight or bishop? One of them gets you mated. ♟️",
+  "reseaux": {
+   "youtube": "programmé 2026-12-01",
+   "tiktok-en": "programmé 2026-12-01",
+   "facebook": "programmé 2026-12-01",
+   "threads": "programmé 2026-12-01"
+  },
+  "statut": "programmé",
+  "test": null,
+  "variante": null,
+  "position_depart": "3r3k/8/2N5/7r/5B2/8/5PPP/6K1 b",
+  "position_finale": "3r3k/8/2N5/7r/5B2/8/5PPP/6K1 b",
+  "positions": [
+   "3N2k1/8/8/4B3/8/8/5PPP/6K1 b",
+   "3r2k1/8/2N5/4B3/8/8/5PPP/6K1 w",
+   "3r3k/8/2N5/4B3/8/8/5PPP/6K1 b",
+   "3r3k/8/2N5/4r3/5B2/8/5PPP/6K1 w",
+   "3r3k/8/2N5/7r/5B2/8/5PPP/6K1 b",
+   "3r3k/8/8/4N3/5B2/8/5PPP/6K1 b",
+   "7k/8/8/4N3/5B2/8/5PPP/3r2K1 w"
+  ],
+  "ligne_uci": ""
+ },
+ {
+  "nom": "quelle_prend_e5_1_fr",
+  "langue": "fr",
+  "concept": "quelle_prend_e5",
+  "sujet": "Cavalier ou fou : qui prend ? 👇 1.Fxe5+ ! gagne les deux tours. 1.Cxe5 ?? mat en un (position composée). Un dé",
+  "reseaux": {
+   "tiktok": "programmé 2026-12-01",
+   "instagram": "programmé 2026-12-01"
+  },
+  "statut": "programmé",
+  "test": null,
+  "variante": null,
+  "position_depart": "3r3k/8/2N5/7r/5B2/8/5PPP/6K1 b",
+  "position_finale": "3r3k/8/2N5/7r/5B2/8/5PPP/6K1 b",
+  "positions": [
+   "3N2k1/8/8/4B3/8/8/5PPP/6K1 b",
+   "3r2k1/8/2N5/4B3/8/8/5PPP/6K1 w",
+   "3r3k/8/2N5/4B3/8/8/5PPP/6K1 b",
+   "3r3k/8/2N5/4r3/5B2/8/5PPP/6K1 w",
+   "3r3k/8/2N5/7r/5B2/8/5PPP/6K1 b",
+   "3r3k/8/8/4N3/5B2/8/5PPP/6K1 b",
+   "7k/8/8/4N3/5B2/8/5PPP/3r2K1 w"
+  ],
+  "ligne_uci": ""
+ },
+ {
   "nom": "quelle_prend_f1_1",
   "langue": "en",
   "concept": "quelle_prend_f1",
   "sujet": "Queen or knight? Only one wins. ♟️",
   "reseaux": {
-   "youtube": "programmé 2026-11-30",
-   "tiktok-en": "programmé 2026-11-30",
-   "facebook": "programmé 2026-11-30",
-   "threads": "programmé 2026-11-30"
+   "youtube": "publié 2026-11-30",
+   "tiktok-en": "publié 2026-11-30",
+   "facebook": "publié 2026-11-30",
+   "threads": "publié 2026-11-30"
   },
-  "statut": "programmé",
+  "statut": "publié",
   "test": null,
   "variante": null,
   "position_depart": "8/3q3P/5K2/8/5Q2/4N3/3k4/4r3 b",
@@ -5870,6 +6009,33 @@
   "ligne_uci": "f6d7 f3e5 g4d1 b5d7 d8d7 e5d7 e8d7 e1d1"
  },
  {
+  "nom": "site_gaffe_f6_1",
+  "langue": "en",
+  "concept": "site_gaffe_f6",
+  "sujet": "One pawn move. Can you see why it's a blunder? ♟️",
+  "reseaux": {
+   "youtube": "programmé 2026-12-01",
+   "tiktok-en": "programmé 2026-12-01",
+   "facebook": "programmé 2026-12-01",
+   "threads": "programmé 2026-12-01"
+  },
+  "statut": "programmé",
+  "test": null,
+  "variante": null,
+  "position_depart": "rn1qk1nr/pbpp1ppp/1p1bp3/4N3/3P1B2/4P3/PPP2PPP/RN1QKB1R b",
+  "position_finale": "rn1qk1nr/pbpp1ppp/1p1bp3/4N3/3P1B2/4P3/PPP2PPP/RN1QKB1R b",
+  "positions": [
+   "rn1qk1nQ/pbpp4/1p1bppp1/8/3P1B2/4P3/PPP2PPP/RN2KB1R b",
+   "rn1qk1nr/pbpp1ppp/1p1bp3/4N3/3P1B2/4P3/PPP2PPP/RN1QKB1R b",
+   "rn1qk1nr/pbpp2pp/1p1bpp2/4N2Q/3P1B2/4P3/PPP2PPP/RN2KB1R b",
+   "rn1qk1nr/pbpp2pp/1p1bpp2/4N3/3P1B2/4P3/PPP2PPP/RN1QKB1R w",
+   "rn1qk1nr/pbpp3p/1p1bppN1/7Q/3P1B2/4P3/PPP2PPP/RN2KB1R b",
+   "rn1qk1nr/pbpp3p/1p1bppp1/4N2Q/3P1B2/4P3/PPP2PPP/RN2KB1R w",
+   "rn1qk1nr/pbpp4/1p1bppp1/7Q/3P1B2/4P3/PPP2PPP/RN2KB1R w"
+  ],
+  "ligne_uci": ""
+ },
+ {
   "nom": "six_echecs_b2_1",
   "langue": "en",
   "concept": "six_echecs_b2",
@@ -6518,12 +6684,12 @@
   "concept": "tour_pat_b8",
   "sujet": "Free rook on f7. Take it, or not? ♟️",
   "reseaux": {
-   "youtube": "programmé 2026-11-30",
-   "tiktok-en": "programmé 2026-11-30",
-   "facebook": "programmé 2026-11-30",
-   "threads": "programmé 2026-11-30"
+   "youtube": "publié 2026-11-30",
+   "tiktok-en": "publié 2026-11-30",
+   "facebook": "publié 2026-11-30",
+   "threads": "publié 2026-11-30"
   },
-  "statut": "programmé",
+  "statut": "publié",
   "test": null,
   "variante": null,
   "position_depart": "7k/1R5P/1K6/8/8/8/4Pr2/8 b",
@@ -6548,10 +6714,10 @@
   "concept": "tour_pat_b8",
   "sujet": "Tour gratuite en f7. Tu la prends ? 👇 1.Tb8+ ! puis 2.Tb7 ! gagne. 1.Txf7 ?? pat (position composée). Un défi ",
   "reseaux": {
-   "tiktok": "programmé 2026-11-30",
-   "instagram": "programmé 2026-11-30"
+   "tiktok": "publié 2026-11-30",
+   "instagram": "publié 2026-11-30"
   },
-  "statut": "programmé",
+  "statut": "publié",
   "test": null,
   "variante": null,
   "position_depart": "7k/1R5P/1K6/8/8/8/4Pr2/8 b",
