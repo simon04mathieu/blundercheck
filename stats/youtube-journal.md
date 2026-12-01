@@ -2617,3 +2617,4 @@
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "189"}
 ### 2026-12-01 15:01 publications/youtube/site_gaffe_f6_1.json
 {"id": "nd2_lphS7Z8", "url": "https://www.youtube.com/shorts/nd2_lphS7Z8", "statut": "public", "publier_le": null}
+{"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "189"}
