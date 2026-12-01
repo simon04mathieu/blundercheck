@@ -2597,3 +2597,4 @@
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "189"}
 ### 2026-12-01 12:01 publications/youtube/fou_pion_mat_c7_1.json
 {"id": "tRNCht3Tt1U", "url": "https://www.youtube.com/shorts/tRNCht3Tt1U", "statut": "public", "publier_le": null}
+{"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "189"}
