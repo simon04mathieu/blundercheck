@@ -2314,3 +2314,12 @@ Reference&#32;&#35;15&#46;d4f8da17&#46;1795791095&#46;12e17fb6
 {"compte": "BlunderCheck • Chess", "utilisateur": "blundercheck.ches", "abonnes": 75, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
 {"compte": "BlunderCheck • Chess", "utilisateur": "blundercheck.ches", "abonnes": 75, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
 {"compte": "BlunderCheck • Chess", "utilisateur": "blundercheck.ches", "abonnes": 75, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
+{"compte": "BlunderCheck • Chess", "utilisateur": "blundercheck.ches", "abonnes": 75, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
+### 2026-12-01 00:12 publications/tiktok-en/fou_pion_mat_c7_1.json
+{"publish_id": "v_inbox_file~v2.7714121315326068759", "mode": "brouillon", "vie_privee": null, "legende": "He's about to queen. Draw, or checkmate? 👇 1.Kb6!! and a pawn gives mate (composed position). One new puzzle every day.\n\nGot it in 3 seconds? Follow and prove it tomorrow.\n\n#chess #chesstactics #chesspuzzle #chesstok #chessgame"}
+### 2026-12-01 00:12 publications/tiktok-en/ni_pion_ni_dame_a8_1.json
+ÉCHEC : TikTok PUT https://open-upload-i18n.tiktokapis.com/upload -> 404 : null
+### 2026-12-01 00:12 publications/tiktok-en/quelle_prend_e5_1.json
+{"publish_id": "v_inbox_file~v2.7714121548738594839", "mode": "brouillon", "vie_privee": null, "legende": "Knight or bishop: which takes? 👇 1.Bxe5+! wins both rooks. 1.Nxe5?? is mate in one (composed position). One new puzzle every day.\n\nFound it? Follow, a new puzzle drops every day.\n\n#chess #chesstactics #chesspuzzle #chesstok #chessgame"}
+### 2026-12-01 00:12 publications/tiktok-en/site_gaffe_f6_1.json
+{"publish_id": "v_inbox_file~v2.7714119258577471510", "mode": "brouillon", "vie_privee": null, "legende": "One pawn move. Can you see why it's a blunder? 👇 6.Qh5+! g6 7.Nxg6! wins the rook (Stockfish: −6.9). One new puzzle every day. Analyze your own game: blundercheck.app/try\n\nOnly real players find this. Found it? Follow.\n\n#chess #chesstactics #chesspuzzle #chesstok #chessgame"}
