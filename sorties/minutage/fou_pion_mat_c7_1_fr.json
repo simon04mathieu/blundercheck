@@ -1,0 +1,197 @@
+{
+ "nom": "fou_pion_mat_c7_1_fr",
+ "tempo": 1.0,
+ "duree_s": 21.36,
+ "hook": {
+  "texte": "Il fait dame :|nulle ou mat ?",
+  "fin": 3.0
+ },
+ "question": {
+  "texte": "Il fait dame :|nulle ou mat ?",
+  "t": 18.16
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "Il fait dame  nulle ou mat ?"
+  },
+  {
+   "t": 3.0,
+   "texte": "Échec ?"
+  },
+  {
+   "t": 3.94,
+   "texte": "Son roi s'écarte."
+  },
+  {
+   "t": 5.4,
+   "texte": "Tu perds."
+  },
+  {
+   "t": 6.64,
+   "texte": "Plutôt le coup de roi tranquille !"
+  },
+  {
+   "t": 8.9,
+   "texte": "Il n'a qu'une case."
+  },
+  {
+   "t": 10.14,
+   "texte": "Fou en b7."
+  },
+  {
+   "t": 11.96,
+   "texte": "Il a sa dame..."
+  },
+  {
+   "t": 13.24,
+   "texte": "trop tard."
+  },
+  {
+   "t": 14.12,
+   "texte": "C'est un pion qui mate !"
+  },
+  {
+   "t": 16.23,
+   "texte": "Abonne-toi, le pion a pris la grosse tête."
+  },
+  {
+   "t": 18.66,
+   "texte": "Alors quand son pion fonce demande-toi"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.7,
+   "coup": "Ka8",
+   "badge": null
+  },
+  {
+   "t": 3.94,
+   "coup": "Bb7+",
+   "badge": "gaffe"
+  },
+  {
+   "t": 4.52,
+   "coup": "Ka7",
+   "badge": null
+  },
+  {
+   "t": 7.9,
+   "coup": "Kb6",
+   "badge": "brillant"
+  },
+  {
+   "t": 9.42,
+   "coup": "Kb8",
+   "badge": null
+  },
+  {
+   "t": 10.6,
+   "coup": "Bb7",
+   "badge": null
+  },
+  {
+   "t": 12.28,
+   "coup": "g1=Q",
+   "badge": null
+  },
+  {
+   "t": 14.88,
+   "coup": "c7#",
+   "badge": "mat"
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.0,
+   "type": "fleches"
+  },
+  {
+   "t": 0.7,
+   "type": "coup"
+  },
+  {
+   "t": 0.7,
+   "type": "zoom"
+  },
+  {
+   "t": 1.3,
+   "type": "sticker"
+  },
+  {
+   "t": 3.94,
+   "type": "coup"
+  },
+  {
+   "t": 4.52,
+   "type": "coup"
+  },
+  {
+   "t": 5.4,
+   "type": "sticker"
+  },
+  {
+   "t": 6.59,
+   "type": "position"
+  },
+  {
+   "t": 7.9,
+   "type": "coup"
+  },
+  {
+   "t": 8.9,
+   "type": "fleches"
+  },
+  {
+   "t": 9.22,
+   "type": "sticker"
+  },
+  {
+   "t": 9.42,
+   "type": "coup"
+  },
+  {
+   "t": 10.6,
+   "type": "coup"
+  },
+  {
+   "t": 11.96,
+   "type": "fleches"
+  },
+  {
+   "t": 12.28,
+   "type": "coup"
+  },
+  {
+   "t": 13.24,
+   "type": "sticker"
+  },
+  {
+   "t": 14.88,
+   "type": "coup"
+  },
+  {
+   "t": 14.88,
+   "type": "zoom"
+  },
+  {
+   "t": 16.23,
+   "type": "sticker"
+  },
+  {
+   "t": 16.88,
+   "type": "fleches"
+  },
+  {
+   "t": 20.53,
+   "type": "position"
+  }
+ ],
+ "musique": "got_him_from_behind.mp3"
+}

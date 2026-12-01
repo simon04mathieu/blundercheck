@@ -1630,3 +1630,6 @@
     voix générée : 213 caractères
     Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
     OK /home/runner/work/blundercheck/blundercheck/sorties/fou_pion_mat_c7_1.mp4 {"voix_brute_s": 22.6, "tempo": 1.0, "video_s": 22.6, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "baby_animals_playing.mp3", "mots_transcrits": 40, "minutage": "11 phrases, 8 coups, 0 pauses"}
+### commandes/perso_fou_pion_mat_c7_1_fr.json
+    voix générée : 266 caractères
+    OK /home/runner/work/blundercheck/blundercheck/sorties/fou_pion_mat_c7_1_fr.mp4 {"voix_brute_s": 21.2, "tempo": 1.0, "video_s": 21.2, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "got_him_from_behind.mp3", "mots_transcrits": 59, "minutage": "12 phrases, 8 coups, 0 pauses"}
