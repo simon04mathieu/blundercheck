@@ -1636,3 +1636,6 @@
 ### commandes/perso_ni_pion_ni_dame_a8_1.json
     voix générée : 215 caractères
     OK /home/runner/work/blundercheck/blundercheck/sorties/ni_pion_ni_dame_a8_1.mp4 {"voix_brute_s": 23.1, "tempo": 1.0, "video_s": 23.2, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "chicago.mp3", "mots_transcrits": 38, "minutage": "13 phrases, 10 coups, 0 pauses"}
+### commandes/perso_quelle_prend_e5_1.json
+    voix générée : 198 caractères
+    OK /home/runner/work/blundercheck/blundercheck/sorties/quelle_prend_e5_1.mp4 {"voix_brute_s": 18.7, "tempo": 1.0, "video_s": 18.8, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "sneaky_spelunking.mp3", "mots_transcrits": 35, "minutage": "11 phrases, 6 coups, 0 pauses"}

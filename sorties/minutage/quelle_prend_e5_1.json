@@ -1,0 +1,163 @@
+{
+ "nom": "quelle_prend_e5_1",
+ "tempo": 1.0,
+ "duree_s": 18.78,
+ "hook": {
+  "texte": "Knight or bishop:|which takes?",
+  "fin": 2.66
+ },
+ "question": {
+  "texte": "Knight or bishop:|which takes?",
+  "t": 15.58
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "Knight or bishop which takes?"
+  },
+  {
+   "t": 2.66,
+   "texte": "Knight?"
+  },
+  {
+   "t": 3.92,
+   "texte": "Rook down."
+  },
+  {
+   "t": 5.02,
+   "texte": "You're mated."
+  },
+  {
+   "t": 6.32,
+   "texte": "Bishop, check!"
+  },
+  {
+   "t": 8.14,
+   "texte": "His king runs."
+  },
+  {
+   "t": 9.78,
+   "texte": "Now your knight eats the other rook!"
+  },
+  {
+   "t": 12.4,
+   "texte": "Two rooks, gone."
+  },
+  {
+   "t": 14.26,
+   "texte": "Your follow?"
+  },
+  {
+   "t": 15.34,
+   "texte": "Also free."
+  },
+  {
+   "t": 16.9,
+   "texte": "So before you grab it ask"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.7,
+   "coup": "Re5",
+   "badge": null
+  },
+  {
+   "t": 3.92,
+   "coup": "Nxe5",
+   "badge": "gaffe"
+  },
+  {
+   "t": 4.26,
+   "coup": "Rd1#",
+   "badge": "mat"
+  },
+  {
+   "t": 7.2,
+   "coup": "Bxe5+",
+   "badge": "brillant"
+  },
+  {
+   "t": 8.56,
+   "coup": "Kg8",
+   "badge": null
+  },
+  {
+   "t": 10.44,
+   "coup": "Nxd8",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.0,
+   "type": "fleches"
+  },
+  {
+   "t": 0.7,
+   "type": "coup"
+  },
+  {
+   "t": 0.7,
+   "type": "zoom"
+  },
+  {
+   "t": 1.28,
+   "type": "sticker"
+  },
+  {
+   "t": 3.92,
+   "type": "coup"
+  },
+  {
+   "t": 4.26,
+   "type": "coup"
+  },
+  {
+   "t": 5.02,
+   "type": "sticker"
+  },
+  {
+   "t": 6.27,
+   "type": "position"
+  },
+  {
+   "t": 7.2,
+   "type": "coup"
+  },
+  {
+   "t": 8.14,
+   "type": "fleches"
+  },
+  {
+   "t": 8.56,
+   "type": "coup"
+  },
+  {
+   "t": 10.44,
+   "type": "coup"
+  },
+  {
+   "t": 10.44,
+   "type": "zoom"
+  },
+  {
+   "t": 12.4,
+   "type": "sticker"
+  },
+  {
+   "t": 15.34,
+   "type": "fleches"
+  },
+  {
+   "t": 18.19,
+   "type": "position"
+  }
+ ],
+ "musique": "sneaky_spelunking.mp3"
+}
