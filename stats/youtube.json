@@ -1,5 +1,5 @@
 {
- "date": "2026-12-01T13:41:17.561652+00:00",
+ "date": "2026-12-01T13:51:13.955868+00:00",
  "chaine": {
   "id": "UCOeNkeulS5bvT5MQ9ZjhqmA",
   "nom": "BlunderCheck",
@@ -21,7 +21,7 @@
    "publiee": "2026-12-01T09:01:39Z",
    "statut": "public",
    "duree": "PT19S",
-   "vues": 2079,
+   "vues": 2137,
    "jaime": 31,
    "commentaires": 0
   },
@@ -30,7 +30,7 @@
    "publiee": "2026-11-30T18:01:55Z",
    "statut": "public",
    "duree": "PT24S",
-   "vues": 3003,
+   "vues": 3025,
    "jaime": 14,
    "commentaires": 0
   },
@@ -40,7 +40,7 @@
    "statut": "public",
    "duree": "PT23S",
    "vues": 1291,
-   "jaime": 6,
+   "jaime": 5,
    "commentaires": 0
   },
   "xizKlqz4BQs": {
@@ -48,7 +48,7 @@
    "publiee": "2026-11-30T12:01:46Z",
    "statut": "public",
    "duree": "PT15S",
-   "vues": 5464,
+   "vues": 5486,
    "jaime": 13,
    "commentaires": 1
   },
@@ -57,8 +57,8 @@
    "publiee": "2026-11-30T09:01:42Z",
    "statut": "public",
    "duree": "PT21S",
-   "vues": 3582,
-   "jaime": 28,
+   "vues": 3589,
+   "jaime": 27,
    "commentaires": 6
   },
   "h4JWD7cVM20": {
@@ -75,7 +75,7 @@
    "publiee": "2026-11-29T15:01:34Z",
    "statut": "public",
    "duree": "PT21S",
-   "vues": 20439,
+   "vues": 20506,
    "jaime": 74,
    "commentaires": 8
   },
@@ -93,7 +93,7 @@
    "publiee": "2026-11-29T09:01:34Z",
    "statut": "public",
    "duree": "PT16S",
-   "vues": 11377,
+   "vues": 11437,
    "jaime": 24,
    "commentaires": 3
   },
@@ -102,8 +102,8 @@
    "publiee": "2026-11-28T18:01:33Z",
    "statut": "public",
    "duree": "PT27S",
-   "vues": 11282,
-   "jaime": 28,
+   "vues": 11337,
+   "jaime": 29,
    "commentaires": 2
   },
   "T7QgeYRpFwo": {
@@ -129,7 +129,7 @@
    "publiee": "2026-11-28T09:01:28Z",
    "statut": "public",
    "duree": "PT13S",
-   "vues": 19793,
+   "vues": 19807,
    "jaime": 39,
    "commentaires": 6
   },
@@ -1353,7 +1353,7 @@
    "publiee": "2026-10-24T18:32:00Z",
    "statut": "public",
    "duree": "PT23S",
-   "vues": 1039,
+   "vues": 1037,
    "jaime": 8,
    "commentaires": 1
   },
