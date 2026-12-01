@@ -1,0 +1,147 @@
+{
+ "nom": "site_gaffe_f6_1",
+ "tempo": 1.0,
+ "duree_s": 19.0,
+ "hook": {
+  "texte": "One pawn move:|spot the blunder?",
+  "fin": 2.68
+ },
+ "question": {
+  "texte": "One pawn move:|spot the blunder?",
+  "t": 15.8
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "One pawn move spot the blunder?"
+  },
+  {
+   "t": 2.68,
+   "texte": "Queen check!"
+  },
+  {
+   "t": 4.16,
+   "texte": "He blocks, or gets mated."
+  },
+  {
+   "t": 6.5,
+   "texte": "Now the knight jumps in!"
+  },
+  {
+   "t": 8.42,
+   "texte": "He takes it and his corner rook is gone."
+  },
+  {
+   "t": 11.34,
+   "texte": "BlunderCheck flags your own blunders free."
+  },
+  {
+   "t": 14.94,
+   "texte": "Link on our channel."
+  },
+  {
+   "t": 16.76,
+   "texte": "So before you push a pawn ask"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.7,
+   "coup": "f6",
+   "badge": "gaffe"
+  },
+  {
+   "t": 3.18,
+   "coup": "Qh5+",
+   "badge": "brillant"
+  },
+  {
+   "t": 4.32,
+   "coup": "g6",
+   "badge": null
+  },
+  {
+   "t": 7.06,
+   "coup": "Nxg6",
+   "badge": "brillant"
+  },
+  {
+   "t": 8.52,
+   "coup": "hxg6",
+   "badge": null
+  },
+  {
+   "t": 9.72,
+   "coup": "Qxh8",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.0,
+   "type": "fleches"
+  },
+  {
+   "t": 0.7,
+   "type": "coup"
+  },
+  {
+   "t": 0.7,
+   "type": "zoom"
+  },
+  {
+   "t": 1.28,
+   "type": "sticker"
+  },
+  {
+   "t": 3.18,
+   "type": "coup"
+  },
+  {
+   "t": 4.16,
+   "type": "fleches"
+  },
+  {
+   "t": 4.32,
+   "type": "coup"
+  },
+  {
+   "t": 7.06,
+   "type": "coup"
+  },
+  {
+   "t": 8.42,
+   "type": "sticker"
+  },
+  {
+   "t": 8.52,
+   "type": "coup"
+  },
+  {
+   "t": 9.72,
+   "type": "coup"
+  },
+  {
+   "t": 10.0,
+   "type": "sticker"
+  },
+  {
+   "t": 12.4,
+   "type": "fleches"
+  },
+  {
+   "t": 13.8,
+   "type": "sticker"
+  },
+  {
+   "t": 18.43,
+   "type": "position"
+  }
+ ],
+ "musique": "chicago.mp3"
+}

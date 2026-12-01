@@ -1642,3 +1642,6 @@
 ### commandes/perso_quelle_prend_e5_1_fr.json
     voix générée : 223 caractères
     OK /home/runner/work/blundercheck/blundercheck/sorties/quelle_prend_e5_1_fr.mp4 {"voix_brute_s": 19.0, "tempo": 1.0, "video_s": 19.1, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "fluffing_a_duck.mp3", "mots_transcrits": 40, "minutage": "10 phrases, 6 coups, 0 pauses"}
+### commandes/perso_site_gaffe_f6_1.json
+    voix générée : 234 caractères
+    OK /home/runner/work/blundercheck/blundercheck/sorties/site_gaffe_f6_1.mp4 {"voix_brute_s": 19.0, "tempo": 1.0, "video_s": 19.0, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "chicago.mp3", "mots_transcrits": 45, "minutage": "8 phrases, 6 coups, 0 pauses"}
