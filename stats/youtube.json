@@ -1,5 +1,5 @@
 {
- "date": "2026-12-01T11:31:16.941634+00:00",
+ "date": "2026-12-01T11:41:17.717697+00:00",
  "chaine": {
   "id": "UCOeNkeulS5bvT5MQ9ZjhqmA",
   "nom": "BlunderCheck",
@@ -12,7 +12,7 @@
    "publiee": "2026-12-01T09:01:39Z",
    "statut": "public",
    "duree": "PT19S",
-   "vues": 1147,
+   "vues": 1153,
    "jaime": 15,
    "commentaires": 0
   },
@@ -21,8 +21,8 @@
    "publiee": "2026-11-30T18:01:55Z",
    "statut": "public",
    "duree": "PT24S",
-   "vues": 2190,
-   "jaime": 11,
+   "vues": 2245,
+   "jaime": 12,
    "commentaires": 0
   },
   "Jyefr6mosx4": {
@@ -39,7 +39,7 @@
    "publiee": "2026-11-30T12:01:46Z",
    "statut": "public",
    "duree": "PT15S",
-   "vues": 5068,
+   "vues": 5090,
    "jaime": 11,
    "commentaires": 1
   },
@@ -48,7 +48,7 @@
    "publiee": "2026-11-30T09:01:42Z",
    "statut": "public",
    "duree": "PT21S",
-   "vues": 3456,
+   "vues": 3309,
    "jaime": 26,
    "commentaires": 6
   },
@@ -57,7 +57,7 @@
    "publiee": "2026-11-29T18:01:34Z",
    "statut": "public",
    "duree": "PT24S",
-   "vues": 2989,
+   "vues": 2998,
    "jaime": 16,
    "commentaires": 1
   },
@@ -66,7 +66,7 @@
    "publiee": "2026-11-29T15:01:34Z",
    "statut": "public",
    "duree": "PT21S",
-   "vues": 19594,
+   "vues": 19647,
    "jaime": 72,
    "commentaires": 6
   },
@@ -75,7 +75,7 @@
    "publiee": "2026-11-29T12:01:37Z",
    "statut": "public",
    "duree": "PT17S",
-   "vues": 3010,
+   "vues": 3002,
    "jaime": 11,
    "commentaires": 0
   },
@@ -84,7 +84,7 @@
    "publiee": "2026-11-29T09:01:34Z",
    "statut": "public",
    "duree": "PT16S",
-   "vues": 10980,
+   "vues": 10989,
    "jaime": 24,
    "commentaires": 3
   },
@@ -93,7 +93,7 @@
    "publiee": "2026-11-28T18:01:33Z",
    "statut": "public",
    "duree": "PT27S",
-   "vues": 11146,
+   "vues": 11156,
    "jaime": 28,
    "commentaires": 2
   },
@@ -120,7 +120,7 @@
    "publiee": "2026-11-28T09:01:28Z",
    "statut": "public",
    "duree": "PT13S",
-   "vues": 19550,
+   "vues": 19565,
    "jaime": 38,
    "commentaires": 5
   },
@@ -129,8 +129,8 @@
    "publiee": "2026-11-27T18:01:30Z",
    "statut": "public",
    "duree": "PT18S",
-   "vues": 13159,
-   "jaime": 33,
+   "vues": 13108,
+   "jaime": 32,
    "commentaires": 0
   },
   "hFbwJ9bO00I": {
@@ -138,7 +138,7 @@
    "publiee": "2026-11-27T15:01:34Z",
    "statut": "public",
    "duree": "PT14S",
-   "vues": 13581,
+   "vues": 13545,
    "jaime": 29,
    "commentaires": 3
   },
@@ -147,7 +147,7 @@
    "publiee": "2026-11-27T12:01:41Z",
    "statut": "public",
    "duree": "PT10S",
-   "vues": 19072,
+   "vues": 19080,
    "jaime": 41,
    "commentaires": 7
   },
@@ -1344,7 +1344,7 @@
    "publiee": "2026-10-24T18:32:00Z",
    "statut": "public",
    "duree": "PT23S",
-   "vues": 1039,
+   "vues": 1037,
    "jaime": 8,
    "commentaires": 1
   },
