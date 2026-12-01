@@ -1645,3 +1645,8 @@
 ### commandes/perso_site_gaffe_f6_1.json
     voix générée : 234 caractères
     OK /home/runner/work/blundercheck/blundercheck/sorties/site_gaffe_f6_1.mp4 {"voix_brute_s": 19.0, "tempo": 1.0, "video_s": 19.0, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "chicago.mp3", "mots_transcrits": 45, "minutage": "8 phrases, 6 coups, 0 pauses"}
+## 2026-12-01 13:35 UTC · run 46654520568
+### commandes/perso_quelle_prend_e5_1.json
+    voix réutilisée (0 crédit)
+    Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+    OK /home/runner/work/blundercheck/blundercheck/sorties/quelle_prend_e5_1.mp4 {"voix_brute_s": 18.7, "tempo": 1.0, "video_s": 18.8, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "sneaky_spelunking.mp3", "mots_transcrits": 35, "minutage": "11 phrases, 6 coups, 0 pauses"}
