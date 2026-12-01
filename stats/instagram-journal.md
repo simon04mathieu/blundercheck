@@ -175,3 +175,5 @@
 {"reseau": "instagram", "id": "17989341708102403"}
 ### 2026-12-01 12:02 publications/instagram/quelle_prend_e5_1_fr.json
 {"reseau": "instagram", "id": "18100965773134002"}
+### 2026-12-01 18:01 publications/instagram/fou_pion_mat_c7_1_fr.json
+{"reseau": "instagram", "id": "17932150212427554"}

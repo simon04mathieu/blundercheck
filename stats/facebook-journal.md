@@ -300,3 +300,5 @@
 {"reseau": "facebook", "id": "1981583479914491", "ok": true}
 ### 2026-12-01 15:01 publications/facebook/site_gaffe_f6_1.json
 {"reseau": "facebook", "id": "1627591915246301", "ok": true}
+### 2026-12-01 18:01 publications/facebook/ni_pion_ni_dame_a8_1.json
+{"reseau": "facebook", "id": "29402762119382242", "ok": true}
