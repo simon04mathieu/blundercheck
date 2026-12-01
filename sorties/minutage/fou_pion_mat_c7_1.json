@@ -1,0 +1,189 @@
+{
+ "nom": "fou_pion_mat_c7_1",
+ "tempo": 1.0,
+ "duree_s": 22.66,
+ "hook": {
+  "texte": "He's queening:|draw, or mate?",
+  "fin": 3.42
+ },
+ "question": {
+  "texte": "He's queening:|draw, or mate?",
+  "t": 19.46
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "He's queening: draw or mate?"
+  },
+  {
+   "t": 3.42,
+   "texte": "Check?"
+  },
+  {
+   "t": 4.74,
+   "texte": "His king steps aside."
+  },
+  {
+   "t": 6.78,
+   "texte": "You lose."
+  },
+  {
+   "t": 8.04,
+   "texte": "Instead, the quiet king move!"
+  },
+  {
+   "t": 11.44,
+   "texte": "He has one square."
+  },
+  {
+   "t": 13.2,
+   "texte": "Bishop to b7."
+  },
+  {
+   "t": 15.08,
+   "texte": "He gets his queen..."
+  },
+  {
+   "t": 16.86,
+   "texte": "too late."
+  },
+  {
+   "t": 18.28,
+   "texte": "A pawn gives checkmate!"
+  },
+  {
+   "t": 20.26,
+   "texte": "So when his pawn runs ask"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.7,
+   "coup": "Ka8",
+   "badge": null
+  },
+  {
+   "t": 4.74,
+   "coup": "Bb7+",
+   "badge": "gaffe"
+  },
+  {
+   "t": 5.26,
+   "coup": "Ka7",
+   "badge": null
+  },
+  {
+   "t": 9.3,
+   "coup": "Kb6",
+   "badge": "brillant"
+  },
+  {
+   "t": 12.0,
+   "coup": "Kb8",
+   "badge": null
+  },
+  {
+   "t": 13.54,
+   "coup": "Bb7",
+   "badge": null
+  },
+  {
+   "t": 15.42,
+   "coup": "g1=Q",
+   "badge": null
+  },
+  {
+   "t": 18.64,
+   "coup": "c7#",
+   "badge": "mat"
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.0,
+   "type": "fleches"
+  },
+  {
+   "t": 0.7,
+   "type": "coup"
+  },
+  {
+   "t": 0.7,
+   "type": "zoom"
+  },
+  {
+   "t": 1.34,
+   "type": "sticker"
+  },
+  {
+   "t": 4.74,
+   "type": "coup"
+  },
+  {
+   "t": 5.26,
+   "type": "coup"
+  },
+  {
+   "t": 6.78,
+   "type": "sticker"
+  },
+  {
+   "t": 7.99,
+   "type": "position"
+  },
+  {
+   "t": 9.3,
+   "type": "coup"
+  },
+  {
+   "t": 11.44,
+   "type": "fleches"
+  },
+  {
+   "t": 11.76,
+   "type": "sticker"
+  },
+  {
+   "t": 12.0,
+   "type": "coup"
+  },
+  {
+   "t": 13.54,
+   "type": "coup"
+  },
+  {
+   "t": 15.08,
+   "type": "fleches"
+  },
+  {
+   "t": 15.42,
+   "type": "coup"
+  },
+  {
+   "t": 16.86,
+   "type": "sticker"
+  },
+  {
+   "t": 18.64,
+   "type": "coup"
+  },
+  {
+   "t": 18.64,
+   "type": "zoom"
+  },
+  {
+   "t": 20.26,
+   "type": "sticker"
+  },
+  {
+   "t": 21.97,
+   "type": "position"
+  }
+ ],
+ "musique": "baby_animals_playing.mp3"
+}

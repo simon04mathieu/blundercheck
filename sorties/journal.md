@@ -1625,3 +1625,8 @@
 ### commandes/perso_dame_offerte_e8_1_fr.json
     voix réutilisée (0 crédit)
     OK /home/runner/work/blundercheck/blundercheck/sorties/dame_offerte_e8_1_fr.mp4 {"voix_brute_s": 20.3, "tempo": 1.0, "video_s": 20.4, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "losing_your_marbles.mp3", "mots_transcrits": 44, "minutage": "10 phrases, 8 coups, 0 pauses"}
+## 2026-12-01 00:05 UTC · run 46542105565
+### commandes/perso_fou_pion_mat_c7_1.json
+    voix générée : 213 caractères
+    Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+    OK /home/runner/work/blundercheck/blundercheck/sorties/fou_pion_mat_c7_1.mp4 {"voix_brute_s": 22.6, "tempo": 1.0, "video_s": 22.6, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "baby_animals_playing.mp3", "mots_transcrits": 40, "minutage": "11 phrases, 8 coups, 0 pauses"}
