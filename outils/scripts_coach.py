@@ -2322,3 +2322,30 @@ _W = {
 }
 PERSO.update({k: {"cote": c, "sous_titres": "phrase", "hook": h, "script": sc, "voix": _lu(sc)} for k, (c, h, sc) in _W.items()})
 QUESTIONS.update({k: v[1] for k, v in _W.items()})
+
+# 1/12 (Producteur) : file du Scénariste du 30/11 (quelle pièce prend e5 : 1.Bxe5+! / 1.Nxe5?? Rd1# ; fou et pion c7 : 1.Kb6!! mat en 3 / 1.Bb7+? perdu ;
+# 1re vidéo « valeur du site » : 5…f6?? +0,1 → +7,0 d24, 6.Qh5+ g6 7.Nxg6 ; ni pion ni dame : 1.Ra8+!! mat en 3, 1.c8=Q? nulle, 1.Rxg2? perdu) ;
+# python-chess + Stockfish 17 d22-30. E2 : roi noir parti de a7 (et non b8, où il aurait pris le fou c8). E4 : 1.Rxg2? perd (mat en 11), pas nulle.
+QE5A = "fen:3r3k/8/2N5/7r/5B2/8/5PPP/6K1_b_-_-_0_1"     # avant …Re5 ; 1.Bxe5+ seul gagnant, 1.Nxe5?? Rd1#
+QE5B = "fen:3r3k/8/2N5/4r3/5B2/8/5PPP/6K1_w_-_-_1_2"
+FC7A = "fen:2B5/k7/2P5/2K5/3p4/8/6p1/8_b_-_-_0_1"        # avant …Ka8 ; 1.Kb6!! mat en 3 (seul), 1.Bb7+? −6
+FC7B = "fen:k1B5/8/2P5/2K5/3p4/8/6p1/8_w_-_-_1_2"
+SF6A = "fen:rn1qk1nr/pbpp1ppp/1p1bp3/4N3/3P1B2/4P3/PPP2PPP/RN1QKB1R_b_KQkq_-_2_5"   # avant …f6?? (+0,1 → +7,0)
+NA8A = "fen:6R1/k1P5/2K5/8/5q2/8/6p1/8_b_-_-_0_1"        # avant …Qd2 ; 1.Ra8+!! mat en 3, 1.c8=Q? Qc3+ nulle, 1.Rxg2? Qxg2+ perdu
+NA8B = "fen:6R1/k1P5/2K5/8/8/8/3q2p1/8_w_-_-_1_2"
+_X = {
+"quelle_prend_e5_1": ("blancs", "Knight or bishop:|which takes?",
+"""[p """ + QE5A + """] [f c6e5 f4e5] Knight [m Re5] [z e5 1.15 1.2] or bishop: [s tag e5 1.4 WHICH_ONE?] which takes? [h] Knight? [m Nxe5 gaffe] Rook [m Rd1# mat] [x impact] down. [s tag g1 1.4 YOU'RE_MATED] You're mated. [p """ + QE5B + """] Bishop, [m Bxe5+ brillant] [x impact] check! [f e5h8] His king [m Kg8] runs. Now your knight [m Nxd8] [x impact] [z d7 1.2 1.2] eats the other rook! [s tag d8 1.6 2_ROOKS_GONE] Two rooks, gone. Your follow? [f e5g7] Also free. So before you grab it, [p """ + QE5A + """] ask"""),
+"fou_pion_mat_c7_1": ("blancs", "He's queening:|draw, or mate?",
+"""[p """ + FC7A + """] [f g2g1 d4d3] He's [m Ka8] [z c6 1.15 1.2] queening: [s tag b8 1.4 DRAW_OR_MATE?] draw, or mate? [h] Check? [m Bb7+ gaffe] His king [m Ka7] steps aside. [s tag a7 1.4 YOU_LOSE] You lose. [p """ + FC7B + """] Instead, the quiet [m Kb6 brillant] [x impact] king move! [f a8b8] He has [s tag b8 1.3 ONE_SQUARE] one [m Kb8] square. Bishop [m Bb7] to b7. [f c6c7] He gets [m g1=Q] his queen... [s tag g1 1.3 NEW_QUEEN] too late. A pawn [m c7# mat] [x impact] [z b7 1.3 1.2] gives checkmate! [s tag b8 1.6 PAWN_MATE] So when his pawn runs, [p """ + FC7A + """] ask"""),
+"site_gaffe_f6_1": ("blancs", "One pawn move:|spot the blunder?",
+"""[p """ + SF6A + """] [f f7f6] One pawn [m f6 gaffe] [z f6 1.15 1.2] move: [s tag f6 1.4 BLUNDER_−6.9] spot the blunder? [h] Queen [m Qh5+ brillant] check! [f h5e8] He [m g6] blocks, or gets mated. Now the knight [m Nxg6 brillant] [x impact] jumps in! [s tag g6 1.4 KNIGHT_SACRIFICE] He [m hxg6] takes it, and his corner [m Qxh8] [x impact] rook [s tag h8 1.6 ROOK_GONE] is gone. BlunderCheck flags [f f7f6] your own blunders, [s tag e4 2.2 blundercheck.app/try] free. Link on our channel. So before you push a pawn, [p """ + SF6A + """] ask"""),
+"ni_pion_ni_dame_a8_1": ("blancs", "Take the pawn,|or queen?",
+"""[p """ + NA8A + """] [f g8g2 c7c8] Take [m Qd2] [z c6 1.15 1.2] the pawn, [s tag c8 1.4 PAWN_OR_QUEEN?] or queen? [h] Pawn? [m Rxg2 gaffe] His queen [m Qxg2+] takes. [s tag g2 1.4 YOU_LOSE] You lose. [p """ + NA8B + """] Queen? [m c8=Q gaffe] Endless [m Qc3+] checks. [s tag c3 1.4 DRAW] [p """ + NA8B + """] Neither! [m Ra8+ brillant] [x impact] [s tag a8 1.4 !!] Wave goodbye to your rook, [f a7a8] and follow, he'd want that. King [m Kxa8] takes. Now queen, [m c8=Q+] check! One [m Ka7] square left. [m Qb7# mat] [x impact] [z b7 1.3 1.2] Mate! [s tag b7 1.6 CHECKMATE] So next time, [p """ + NA8A + """] ask"""),
+"quelle_prend_e5_1_fr": ("blancs", "Cavalier ou fou :|qui prend ?",
+"""[p """ + QE5A + """] [f c6e5 f4e5] Cavalier [m Re5] [z e5 1.15 1.2] ou fou : [s tag e5 1.4 LEQUEL_?] qui prend ? [h] Le cavalier ? [m Nxe5 gaffe] Tour [m Rd1# mat] [x impact] en d1. [s tag g1 1.4 TU_ES_MAT] Tu es mat. [p """ + QE5B + """] Le fou, [m Bxe5+ brillant] [x impact] échec ! [f e5h8] Son roi [m Kg8] file. Ton cavalier [m Nxd8] [x impact] [z d7 1.2 1.2] mange l'autre tour ! [s tag d8 1.6 2_TOURS_EN_MOINS] Deux tours offertes. L'abonnement [f e5g7] aussi, c'est cadeau. Alors avant de te servir, [p """ + QE5A + """] demande-toi"""),
+"fou_pion_mat_c7_1_fr": ("blancs", "Il fait dame :|nulle ou mat ?",
+"""[p """ + FC7A + """] [f g2g1 d4d3] Il fait [m Ka8] [z c6 1.15 1.2] dame : [s tag b8 1.4 NULLE_OU_MAT_?] nulle ou mat ? [h] Échec ? [m Bb7+ gaffe] Son roi [m Ka7] s'écarte. [s tag a7 1.4 TU_PERDS] Tu perds. [p """ + FC7B + """] Plutôt le coup de roi [m Kb6 brillant] [x impact] tranquille ! [f a8b8] Il n'a [s tag b8 1.3 UNE_CASE] qu'une [m Kb8] case. Fou [m Bb7] en b7. [f c6c7] Il a [m g1=Q] sa dame... [s tag g1 1.3 NOUVELLE_DAME] trop tard. C'est un pion [m c7# mat] [x impact] [z b7 1.3 1.2] qui mate ! [s tag b8 1.6 MAT_AU_PION] Abonne-toi, [f c7c8] le pion a pris la grosse tête. Alors quand son pion fonce, [p """ + FC7A + """] demande-toi"""),
+}
+PERSO.update({k: {"cote": c, "sous_titres": "phrase", "hook": h, "script": sc, "voix": _lu(sc)} for k, (c, h, sc) in _X.items()})
+QUESTIONS.update({k: v[1] for k, v in _X.items()})
