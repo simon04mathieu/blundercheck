@@ -1,0 +1,159 @@
+{
+ "nom": "quelle_prend_e5_1_fr",
+ "tempo": 1.0,
+ "duree_s": 19.2,
+ "hook": {
+  "texte": "Cavalier ou fou :|qui prend ?",
+  "fin": 3.42
+ },
+ "question": {
+  "texte": "Cavalier ou fou :|qui prend ?",
+  "t": 16.0
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "Cavalier ou fou  qui prend ?"
+  },
+  {
+   "t": 3.42,
+   "texte": "Le cavalier ?"
+  },
+  {
+   "t": 4.14,
+   "texte": "Tour en d1."
+  },
+  {
+   "t": 5.76,
+   "texte": "Tu es mat."
+  },
+  {
+   "t": 7.46,
+   "texte": "Le fou, échec !"
+  },
+  {
+   "t": 9.36,
+   "texte": "Son roi file."
+  },
+  {
+   "t": 10.48,
+   "texte": "Ton cavalier mange l'autre tour !"
+  },
+  {
+   "t": 12.36,
+   "texte": "Deux tours offertes."
+  },
+  {
+   "t": 13.7,
+   "texte": "L'abonnement aussi, c'est cadeau."
+  },
+  {
+   "t": 15.88,
+   "texte": "Alors avant de te servir demande-toi"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.7,
+   "coup": "Re5",
+   "badge": null
+  },
+  {
+   "t": 4.14,
+   "coup": "Nxe5",
+   "badge": "gaffe"
+  },
+  {
+   "t": 4.76,
+   "coup": "Rd1#",
+   "badge": "mat"
+  },
+  {
+   "t": 8.38,
+   "coup": "Bxe5+",
+   "badge": "brillant"
+  },
+  {
+   "t": 9.88,
+   "coup": "Kg8",
+   "badge": null
+  },
+  {
+   "t": 11.06,
+   "coup": "Nxd8",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.0,
+   "type": "fleches"
+  },
+  {
+   "t": 0.7,
+   "type": "coup"
+  },
+  {
+   "t": 0.7,
+   "type": "zoom"
+  },
+  {
+   "t": 1.1,
+   "type": "sticker"
+  },
+  {
+   "t": 4.14,
+   "type": "coup"
+  },
+  {
+   "t": 4.76,
+   "type": "coup"
+  },
+  {
+   "t": 5.76,
+   "type": "sticker"
+  },
+  {
+   "t": 7.41,
+   "type": "position"
+  },
+  {
+   "t": 8.38,
+   "type": "coup"
+  },
+  {
+   "t": 9.36,
+   "type": "fleches"
+  },
+  {
+   "t": 9.88,
+   "type": "coup"
+  },
+  {
+   "t": 11.06,
+   "type": "coup"
+  },
+  {
+   "t": 11.06,
+   "type": "zoom"
+  },
+  {
+   "t": 12.36,
+   "type": "sticker"
+  },
+  {
+   "t": 14.12,
+   "type": "fleches"
+  },
+  {
+   "t": 18.17,
+   "type": "position"
+  }
+ ],
+ "musique": "fluffing_a_duck.mp3"
+}
