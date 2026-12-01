@@ -2576,3 +2576,4 @@
 ### 2026-12-01 09:01 publications/youtube/quelle_prend_e5_1.json
 {"id": "dX9ENnT3vy8", "url": "https://www.youtube.com/shorts/dX9ENnT3vy8", "statut": "public", "publier_le": null}
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "189"}
+{"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "189"}
