@@ -298,3 +298,5 @@
 {"reseau": "facebook", "id": "996579516401868", "ok": true}
 ### 2026-12-01 12:02 publications/facebook/fou_pion_mat_c7_1.json
 {"reseau": "facebook", "id": "1981583479914491", "ok": true}
+### 2026-12-01 15:01 publications/facebook/site_gaffe_f6_1.json
+{"reseau": "facebook", "id": "1627591915246301", "ok": true}
