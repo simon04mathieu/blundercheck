@@ -92,6 +92,24 @@ def construire(nom, mots):
         if cible != t0:
             actions = [((cible if (a_[1] == "coup" and i == i0) or (a_[1] == "zoom" and abs(a_[0] - t0) <= 0.1) else a_[0]),) + a_[1:]
                        for i, a_ in enumerate(actions)]
+    # 1/12 (Simon) : « la tour part hyper vite, on a pas le temps de voir » (mat du couloir, riposte à 0,3 s du coup précédent)
+    # -> deux coups consécutifs sont toujours espacés d'au moins ECART_COUPS s ; ce qui est collé au coup (flèche, autocollant,
+    # bruitage) le suit, et la fin de la vidéo est repoussée du retard accumulé.
+    ECART_COUPS = 1.0; duree_plus = 0.0
+    idx = [i for i, a_ in enumerate(actions) if a_[1] == "coup"]
+    if len(idx) > 1:
+        orig = [actions[i][0] for i in idx]
+        neufs = [orig[0]]
+        for t_ in orig[1:]:
+            neufs.append(max(t_, neufs[-1] + ECART_COUPS))
+        decal = [n_ - o_ for n_, o_ in zip(neufs, orig)]
+        if any(d_ > 0 for d_ in decal):
+            def _dec(t_):
+                k = max([j for j in range(len(orig)) if t_ >= orig[j] - 1e-9], default=-1)
+                return decal[k] if k >= 0 else 0.0
+            actions = [(a_[0] + _dec(a_[0]),) + a_[1:] for a_ in actions]
+            retard = decal[-1]
+            if retard > 0.3: duree_plus = retard - 0.3
     # sous-titres : groupes de 2 à 5 mots, coupés sur la ponctuation
     caps = []; cur = []; t0 = None
     for t, (s, e) in zip(toks, times):
@@ -103,7 +121,7 @@ def construire(nom, mots):
     if cur:
         caps.append((t0, times[-1][1], " ".join(cur)))
     caps = [(a, b, re.sub(r"[,:]$", "", c)) for a, b, c in caps]
-    duree = times[-1][1] + 0.3
+    duree = times[-1][1] + 0.3 + duree_plus
     spec = {"duree": duree, "captions": caps, "actions": actions, "noirs": cote == "noirs"}
     if not opts and nom in HOOKS:  # coach : bandeau jusqu'à la fin de la première phrase
         fin = next((e for t, (s, e) in zip(toks, times) if t["w"][-1] in ".!?…"), 2.0)
