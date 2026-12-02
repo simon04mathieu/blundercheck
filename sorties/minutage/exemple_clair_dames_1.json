@@ -107,12 +107,12 @@
    "type": "sticker"
   },
   {
-   "t": 7.92,
-   "type": "coup"
+   "t": 7.9,
+   "type": "position"
   },
   {
-   "t": 8.33,
-   "type": "position"
+   "t": 7.92,
+   "type": "coup"
   },
   {
    "t": 8.66,
@@ -138,5 +138,6 @@
    "t": 20.71,
    "type": "position"
   }
- ]
+ ],
+ "musique": "got_him_from_behind.mp3"
 }
