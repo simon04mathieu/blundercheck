@@ -1720,3 +1720,19 @@
     voix réutilisée (0 crédit)
     Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
     OK /home/runner/work/blundercheck/blundercheck/sorties/exemple_clair_dame_1.mp4 {"voix_brute_s": 28.7, "tempo": 1.0, "video_s": 28.8, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "chicago.mp3", "mots_transcrits": 70, "minutage": "8 phrases, 4 coups, 0 pauses"}
+## 2026-12-02 10:11 UTC · run 46856493071
+### commandes/perso_exemple_clair_dames_1.json
+ÉCHEC :
+    voix générée : 264 caractères
+    Traceback (most recent call last):
+      File "/home/runner/work/blundercheck/blundercheck/outils/fabrique.py", line 250, in <module>
+        res = {"echantillons": lambda c: (echantillons(c), {}), "perso": video_voix, "coach": video_voix, "boucle": boucle, "gaffe": gaffe, "test_voix": test_voix,
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      File "/home/runner/work/blundercheck/blundercheck/outils/fabrique.py", line 155, in video_voix
+        coach.run(spec, muet, fx, tempo)
+      File "/home/runner/work/blundercheck/blundercheck/outils/coach.py", line 386, in run
+        mv = b.parse_san(san)
+             ^^^^^^^^^^^^^^^^
+      File "/home/runner/work/blundercheck/blundercheck/outils/chess/__init__.py", line 3207, in parse_san
+        raise IllegalMoveError(f"illegal san: {san!r} in {self.fen()}")
+    chess.IllegalMoveError: illegal san: 'Ke7' in 4k1K1/3q4/8/8/4N3/7Q/8/8 w - - 1 2

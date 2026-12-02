@@ -1,0 +1,142 @@
+{
+ "nom": "exemple_clair_dames_1",
+ "tempo": 1.0,
+ "duree_s": 22.2,
+ "hook": {
+  "texte": "Queen takes,|or knight checks?",
+  "fin": 3.1
+ },
+ "question": {
+  "texte": "Queen takes,|or knight checks?",
+  "t": 19.0
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "Queen takes, or knight checks?"
+  },
+  {
+   "t": 3.1,
+   "texte": "Queen takes?"
+  },
+  {
+   "t": 4.44,
+   "texte": "He takes back only a draw."
+  },
+  {
+   "t": 7.62,
+   "texte": "Knight to f6 forks his king and his queen."
+  },
+  {
+   "t": 11.06,
+   "texte": "His king steps aside and the knight takes his queen!"
+  },
+  {
+   "t": 14.86,
+   "texte": "Follow for more forks I promise they're not all this lucky."
+  },
+  {
+   "t": 19.34,
+   "texte": "So: queen takes or knight checks?"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.7,
+   "coup": "Qd7",
+   "badge": null
+  },
+  {
+   "t": 4.44,
+   "coup": "Qxd7+",
+   "badge": "gaffe"
+  },
+  {
+   "t": 5.44,
+   "coup": "Kxd7",
+   "badge": null
+  },
+  {
+   "t": 7.92,
+   "coup": "Nf6+",
+   "badge": null
+  },
+  {
+   "t": 11.46,
+   "coup": "Ke7",
+   "badge": null
+  },
+  {
+   "t": 13.12,
+   "coup": "Nxd7",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.0,
+   "type": "fleches"
+  },
+  {
+   "t": 0.6,
+   "type": "fleches"
+  },
+  {
+   "t": 0.7,
+   "type": "coup"
+  },
+  {
+   "t": 0.7,
+   "type": "zoom"
+  },
+  {
+   "t": 4.44,
+   "type": "coup"
+  },
+  {
+   "t": 5.44,
+   "type": "coup"
+  },
+  {
+   "t": 6.6,
+   "type": "sticker"
+  },
+  {
+   "t": 7.92,
+   "type": "coup"
+  },
+  {
+   "t": 8.33,
+   "type": "position"
+  },
+  {
+   "t": 8.66,
+   "type": "fleches"
+  },
+  {
+   "t": 8.66,
+   "type": "sticker"
+  },
+  {
+   "t": 11.46,
+   "type": "coup"
+  },
+  {
+   "t": 13.12,
+   "type": "coup"
+  },
+  {
+   "t": 14.86,
+   "type": "sticker"
+  },
+  {
+   "t": 20.71,
+   "type": "position"
+  }
+ ]
+}
