@@ -1655,3 +1655,6 @@
     voix générée : 152 caractères
     Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
     OK /home/runner/work/blundercheck/blundercheck/sorties/badge_promo_f8_1.mp4 {"voix_brute_s": 14.5, "tempo": 1.0, "video_s": 14.5, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "sneaky_spelunking.mp3", "mots_transcrits": 31, "minutage": "7 phrases, 4 coups, 0 pauses"}
+### commandes/perso_dames_cavalier_f6_1.json
+    voix générée : 238 caractères
+    OK /home/runner/work/blundercheck/blundercheck/sorties/dames_cavalier_f6_1.mp4 {"voix_brute_s": 22.7, "tempo": 1.0, "video_s": 22.8, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "zoobeedoo.mp3", "mots_transcrits": 45, "minutage": "9 phrases, 6 coups, 0 pauses"}

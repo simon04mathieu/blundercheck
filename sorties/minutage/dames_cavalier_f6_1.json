@@ -1,0 +1,163 @@
+{
+ "nom": "dames_cavalier_f6_1",
+ "tempo": 1.0,
+ "duree_s": 22.78,
+ "hook": {
+  "texte": "Both queens hang:|take, or check?",
+  "fin": 3.54
+ },
+ "question": {
+  "texte": "Both queens hang:|take, or check?",
+  "t": 19.58
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "Both queens hang take, or check?"
+  },
+  {
+   "t": 3.54,
+   "texte": "Take?"
+  },
+  {
+   "t": 4.9,
+   "texte": "He takes back only a draw."
+  },
+  {
+   "t": 7.88,
+   "texte": "Check!"
+  },
+  {
+   "t": 9.08,
+   "texte": "Knight to f6 forks his king and his queen."
+  },
+  {
+   "t": 12.6,
+   "texte": "Follow for more forks."
+  },
+  {
+   "t": 14.42,
+   "texte": "Mostly forks."
+  },
+  {
+   "t": 16.18,
+   "texte": "His king steps aside and the knight takes his queen!"
+  },
+  {
+   "t": 20.14,
+   "texte": "So when both queens hang ask"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.7,
+   "coup": "Qd7",
+   "badge": null
+  },
+  {
+   "t": 4.9,
+   "coup": "Qxd7+",
+   "badge": "gaffe"
+  },
+  {
+   "t": 5.9,
+   "coup": "Kxd7",
+   "badge": null
+  },
+  {
+   "t": 9.4,
+   "coup": "Nf6+",
+   "badge": null
+  },
+  {
+   "t": 16.6,
+   "coup": "Ke7",
+   "badge": null
+  },
+  {
+   "t": 18.32,
+   "coup": "Nxd7",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.0,
+   "type": "fleches"
+  },
+  {
+   "t": 0.7,
+   "type": "coup"
+  },
+  {
+   "t": 0.7,
+   "type": "zoom"
+  },
+  {
+   "t": 1.52,
+   "type": "sticker"
+  },
+  {
+   "t": 1.78,
+   "type": "sticker"
+  },
+  {
+   "t": 4.9,
+   "type": "coup"
+  },
+  {
+   "t": 5.9,
+   "type": "coup"
+  },
+  {
+   "t": 6.94,
+   "type": "sticker"
+  },
+  {
+   "t": 8.71,
+   "type": "position"
+  },
+  {
+   "t": 9.4,
+   "type": "coup"
+  },
+  {
+   "t": 10.16,
+   "type": "fleches"
+  },
+  {
+   "t": 10.16,
+   "type": "sticker"
+  },
+  {
+   "t": 14.42,
+   "type": "fleches"
+  },
+  {
+   "t": 16.6,
+   "type": "coup"
+  },
+  {
+   "t": 18.32,
+   "type": "coup"
+  },
+  {
+   "t": 18.32,
+   "type": "zoom"
+  },
+  {
+   "t": 20.14,
+   "type": "sticker"
+  },
+  {
+   "t": 22.09,
+   "type": "position"
+  }
+ ],
+ "musique": "zoobeedoo.mp3"
+}
