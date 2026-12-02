@@ -177,3 +177,5 @@
 {"reseau": "instagram", "id": "18100965773134002"}
 ### 2026-12-01 18:01 publications/instagram/fou_pion_mat_c7_1_fr.json
 {"reseau": "instagram", "id": "17932150212427554"}
+### 2026-12-02 12:02 publications/instagram/tour_libre_b2_1_fr.json
+{"reseau": "instagram", "id": "17917391175561049"}

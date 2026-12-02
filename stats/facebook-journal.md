@@ -304,3 +304,5 @@
 {"reseau": "facebook", "id": "29402762119382242", "ok": true}
 ### 2026-12-02 09:01 publications/facebook/tour_libre_b2_1.json
 {"reseau": "facebook", "id": "1156872716759263", "ok": true}
+### 2026-12-02 12:02 publications/facebook/badge_promo_f8_1.json
+{"reseau": "facebook", "id": "1834362837495067", "ok": true}
