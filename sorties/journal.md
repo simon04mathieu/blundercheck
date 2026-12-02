@@ -1667,3 +1667,6 @@
 ### commandes/perso_tour_libre_b2_1.json
     voix générée : 204 caractères
     OK /home/runner/work/blundercheck/blundercheck/sorties/tour_libre_b2_1.mp4 {"voix_brute_s": 19.8, "tempo": 1.0, "video_s": 19.8, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "got_him_from_behind.mp3", "mots_transcrits": 39, "minutage": "9 phrases, 4 coups, 0 pauses"}
+### commandes/perso_tour_libre_b2_1_fr.json
+    voix générée : 253 caractères
+    OK /home/runner/work/blundercheck/blundercheck/sorties/tour_libre_b2_1_fr.mp4 {"voix_brute_s": 21.8, "tempo": 1.0, "video_s": 21.8, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "fluffing_a_duck.mp3", "mots_transcrits": 51, "minutage": "9 phrases, 4 coups, 0 pauses"}

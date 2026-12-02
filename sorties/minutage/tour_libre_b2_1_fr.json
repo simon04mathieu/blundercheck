@@ -1,0 +1,145 @@
+{
+ "nom": "tour_libre_b2_1_fr",
+ "tempo": 1.0,
+ "duree_s": 21.84,
+ "hook": {
+  "texte": "Tour gratuite :|tu la prends, ou pas ?",
+  "fin": 3.48
+ },
+ "question": {
+  "texte": "Tour gratuite :|tu la prends, ou pas ?",
+  "t": 18.64
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "Tour gratuite  tu la prends ou pas ?"
+  },
+  {
+   "t": 3.48,
+   "texte": "Tu la prends ?"
+  },
+  {
+   "t": 4.62,
+   "texte": "Tour en d1."
+  },
+  {
+   "t": 5.72,
+   "texte": "Tu es mat."
+  },
+  {
+   "t": 7.54,
+   "texte": "Non !"
+  },
+  {
+   "t": 8.54,
+   "texte": "Dame en e8  échec et mat !"
+  },
+  {
+   "t": 11.29,
+   "texte": "Ses pions ont enfermé son roi."
+  },
+  {
+   "t": 14.44,
+   "texte": "Abonne-toi : contrairement à cette tour c'est vraiment gratuit."
+  },
+  {
+   "t": 19.02,
+   "texte": "Alors quand une tour est gratuite demande-toi"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.7,
+   "coup": "Rb2",
+   "badge": null
+  },
+  {
+   "t": 4.62,
+   "coup": "Qxb2",
+   "badge": "gaffe"
+  },
+  {
+   "t": 5.62,
+   "coup": "Rd1#",
+   "badge": "mat"
+  },
+  {
+   "t": 8.94,
+   "coup": "Qe8#",
+   "badge": "mat"
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.0,
+   "type": "fleches"
+  },
+  {
+   "t": 0.7,
+   "type": "coup"
+  },
+  {
+   "t": 0.7,
+   "type": "zoom"
+  },
+  {
+   "t": 1.22,
+   "type": "sticker"
+  },
+  {
+   "t": 4.62,
+   "type": "coup"
+  },
+  {
+   "t": 5.62,
+   "type": "coup"
+  },
+  {
+   "t": 6.42,
+   "type": "fleches"
+  },
+  {
+   "t": 6.42,
+   "type": "sticker"
+  },
+  {
+   "t": 8.19,
+   "type": "position"
+  },
+  {
+   "t": 8.94,
+   "type": "coup"
+  },
+  {
+   "t": 8.94,
+   "type": "zoom"
+  },
+  {
+   "t": 11.29,
+   "type": "fleches"
+  },
+  {
+   "t": 11.29,
+   "type": "sticker"
+  },
+  {
+   "t": 15.7,
+   "type": "fleches"
+  },
+  {
+   "t": 17.12,
+   "type": "sticker"
+  },
+  {
+   "t": 21.01,
+   "type": "position"
+  }
+ ],
+ "musique": "fluffing_a_duck.mp3"
+}
