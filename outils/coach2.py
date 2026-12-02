@@ -94,6 +94,10 @@ def construire(nom, mots):
         if cible != t0:
             actions = [((cible if (a_[1] == "coup" and i == i0) or (a_[1] == "zoom" and abs(a_[0] - t0) <= 0.1) else a_[0]),) + a_[1:]
                        for i, a_ in enumerate(actions)]
+    # 2/12 11 h 50 (Simon, « masterclass, un poil plus resserré ») : le zoom d'entrée collé au 1er coup est d'au moins 1,24 (tous les agents, quel que soit le script)
+    if i0 is not None:
+        t0_ = actions[i0][0]
+        actions = [((a_[0], a_[1], (a_[2][0], max(float(a_[2][1]), 1.24), a_[2][2])) if (a_[1] == "zoom" and abs(a_[0] - t0_) <= 0.1) else a_) for a_ in actions]
     # 1/12 (Simon) : « la tour part hyper vite, on a pas le temps de voir » (mat du couloir, riposte à 0,3 s du coup précédent)
     # -> deux coups consécutifs sont toujours espacés d'au moins ECART_COUPS s ; ce qui est collé au coup (flèche, autocollant,
     # bruitage) le suit, et la fin de la vidéo est repoussée du retard accumulé.
