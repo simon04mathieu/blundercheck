@@ -1661,3 +1661,6 @@
 ### commandes/perso_dames_cavalier_f6_1_fr.json
     voix générée : 296 caractères
     OK /home/runner/work/blundercheck/blundercheck/sorties/dames_cavalier_f6_1_fr.mp4 {"voix_brute_s": 23.6, "tempo": 1.0, "video_s": 23.6, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "sneaky_spelunking.mp3", "mots_transcrits": 55, "minutage": "9 phrases, 6 coups, 0 pauses"}
+### commandes/perso_sans_pat_a1_1.json
+    voix générée : 175 caractères
+    OK /home/runner/work/blundercheck/blundercheck/sorties/sans_pat_a1_1.mp4 {"voix_brute_s": 18.7, "tempo": 1.0, "video_s": 18.8, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "zoobeedoo.mp3", "mots_transcrits": 32, "minutage": "9 phrases, 6 coups, 0 pauses"}

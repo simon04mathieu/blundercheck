@@ -1,0 +1,163 @@
+{
+ "nom": "sans_pat_a1_1",
+ "tempo": 1.0,
+ "duree_s": 18.76,
+ "hook": {
+  "texte": "One slip is stalemate:|which move wins?",
+  "fin": 3.76
+ },
+ "question": {
+  "texte": "One slip is stalemate:|which move wins?",
+  "t": 15.56
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "One slip is stalemate which move wins?"
+  },
+  {
+   "t": 3.76,
+   "texte": "Queen to c2?"
+  },
+  {
+   "t": 5.46,
+   "texte": "Stalemate."
+  },
+  {
+   "t": 6.7,
+   "texte": "King up?"
+  },
+  {
+   "t": 8.04,
+   "texte": "Stalemate too."
+  },
+  {
+   "t": 9.74,
+   "texte": "Quiet knight to c4!"
+  },
+  {
+   "t": 11.86,
+   "texte": "He gets one square."
+  },
+  {
+   "t": 13.48,
+   "texte": "Queen to b2 checkmate!"
+  },
+  {
+   "t": 16.74,
+   "texte": "So before you move ask"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.7,
+   "coup": "Ka1",
+   "badge": null
+  },
+  {
+   "t": 5.46,
+   "coup": "Qc2",
+   "badge": "gaffe"
+  },
+  {
+   "t": 8.04,
+   "coup": "Kb4",
+   "badge": "gaffe"
+  },
+  {
+   "t": 10.42,
+   "coup": "Nc4",
+   "badge": "brillant"
+  },
+  {
+   "t": 12.14,
+   "coup": "Kb1",
+   "badge": null
+  },
+  {
+   "t": 15.28,
+   "coup": "Qb2#",
+   "badge": "mat"
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.0,
+   "type": "fleches"
+  },
+  {
+   "t": 0.5,
+   "type": "sticker"
+  },
+  {
+   "t": 0.7,
+   "type": "coup"
+  },
+  {
+   "t": 0.7,
+   "type": "zoom"
+  },
+  {
+   "t": 5.46,
+   "type": "coup"
+  },
+  {
+   "t": 5.46,
+   "type": "sticker"
+  },
+  {
+   "t": 6.65,
+   "type": "position"
+  },
+  {
+   "t": 8.04,
+   "type": "coup"
+  },
+  {
+   "t": 8.04,
+   "type": "zoom"
+  },
+  {
+   "t": 8.04,
+   "type": "sticker"
+  },
+  {
+   "t": 9.69,
+   "type": "position"
+  },
+  {
+   "t": 10.42,
+   "type": "coup"
+  },
+  {
+   "t": 11.86,
+   "type": "fleches"
+  },
+  {
+   "t": 12.14,
+   "type": "coup"
+  },
+  {
+   "t": 15.28,
+   "type": "coup"
+  },
+  {
+   "t": 15.28,
+   "type": "zoom"
+  },
+  {
+   "t": 16.74,
+   "type": "sticker"
+  },
+  {
+   "t": 18.21,
+   "type": "position"
+  }
+ ],
+ "musique": "zoobeedoo.mp3"
+}
