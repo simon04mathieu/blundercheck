@@ -2406,9 +2406,9 @@ EN0 = "fen:r1b1k2r/ppp2ppp/3p4/2b5/3qPPn1/2NB4/PPP3PP/R1BQ1R1K_w_kq_-_3_11"
 ALB0 = "fen:r2qk2r/ppp1bppp/2n4n/4P3/1PPp1Pb1/P4N2/3NP1PP/R1BQKB1R_w_KQkq_-_1_9"
 _EX2 = {
 "exemple_vrai_englund_1": ("noirs", "Your queen is attacked:|run, or check?",
-"""[p """ + EN0 + """] [m Nb5] [z d4e5 1.14 1.2] [f b5d4] Queen attacked: [s tag d4 1.2 QUEEN_ATTACKED] run, [f d4g1] or check? [h] [m Qg1+ brillant] Check! [f g1h1] The king can't move: [f h1g1] only the rook can take. [m Rxg1] [f f2h1] Now the knight [m Nf2# mat] [x impact] jumps in: checkmate! [s tag h1 1.5 SMOTHERED_MATE] Follow for more traps: I sacrifice queens so you don't have to. So when your queen is attacked: [p """ + EN0 + """] run, or check?"""),
+"""[p """ + EN0 + """] [m Nb5] [z d4e5 1.24 1.2] [f b5d4] Queen attacked: [s tag d4 1.2 QUEEN_ATTACKED] run, [f d4g1] or check? [h] [m Qg1+ brillant] Check! [f g1h1] The king can't move: [f h1g1] only the rook can take. [m Rxg1] [f f2h1] Now the knight [m Nf2# mat] [x impact] jumps in: checkmate! [s tag h1 1.5 SMOTHERED_MATE] Follow for more traps: I sacrifice queens so you don't have to. So when your queen is attacked: [p """ + EN0 + """] run, or check?"""),
 "exemple_vrai_albin_1": ("noirs", "Bishop attacked:|retreat, or check?",
-"""[p """ + ALB0 + """] [m h3] [z d4e5 1.14 1.2] [f h3g4] Bishop attacked: [s tag g4 1.2 BISHOP_ATTACKED] retreat, [f e7h4] or check? [h] [m Bh4+ brillant] Check! [f h4e1] [m Nxh4] White takes. [m Qxh4+] [f h4e1] Queen takes back: check! [m g3] [f h4g3] He blocks. [m Qxg3#] [x impact] Checkmate! [s tag g3 1.5 CHECKMATE] Follow for more traps: I give away bishops, never followers. So when your bishop is attacked: [p """ + ALB0 + """] retreat, or check?"""),
+"""[p """ + ALB0 + """] [m h3] [z d4e5 1.24 1.2] [f h3g4] Bishop attacked: [s tag g4 1.2 BISHOP_ATTACKED] retreat, [f e7h4] or check? [h] [m Bh4+ brillant] Check! [f h4e1] [m Nxh4] White takes. [m Qxh4+] [f h4e1] Queen takes back: check! [m g3] [f h4g3] He blocks. [m Qxg3#] [x impact] Checkmate! [s tag g3 1.5 CHECKMATE] Follow for more traps: I give away bishops, never followers. So when your bishop is attacked: [p """ + ALB0 + """] retreat, or check?"""),
 }
 PERSO.update({k: {"cote": c, "sous_titres": "phrase", "hook": h, "script": sc, "voix": _lu(sc)} for k, (c, h, sc) in _EX2.items()})
 QUESTIONS.update({k: v[1] for k, v in _EX2.items()})
