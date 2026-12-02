@@ -107,12 +107,12 @@
    "type": "sticker"
   },
   {
-   "t": 7.34,
-   "type": "coup"
+   "t": 7.32,
+   "type": "position"
   },
   {
-   "t": 7.77,
-   "type": "position"
+   "t": 7.34,
+   "type": "coup"
   },
   {
    "t": 9.14,
@@ -134,5 +134,6 @@
    "t": 20.41,
    "type": "position"
   }
- ]
+ ],
+ "musique": "corny_candy.mp3"
 }
