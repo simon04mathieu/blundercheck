@@ -46,6 +46,11 @@
  ],
  "coups": [
   {
+   "t": 0.7,
+   "coup": "Red8",
+   "badge": null
+  },
+  {
    "t": 6.92,
    "coup": "Qxd8+",
    "badge": "brillant"
@@ -70,6 +75,10 @@
   {
    "t": 0.0,
    "type": "fleches"
+  },
+  {
+   "t": 0.7,
+   "type": "coup"
   },
   {
    "t": 0.82,
