@@ -1,0 +1,138 @@
+{
+ "nom": "exemple_clair_promo_1",
+ "tempo": 1.0,
+ "duree_s": 21.62,
+ "hook": {
+  "texte": "Promote: queen,|or rook?",
+  "fin": 2.9
+ },
+ "question": {
+  "texte": "Promote: queen,|or rook?",
+  "t": 18.42
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "Promote: queen, or rook?"
+  },
+  {
+   "t": 2.9,
+   "texte": "Rook?"
+  },
+  {
+   "t": 4.16,
+   "texte": "He just steps aside nothing."
+  },
+  {
+   "t": 7.0,
+   "texte": "Queen to f8 check, and she eyes the rook on h6."
+  },
+  {
+   "t": 11.62,
+   "texte": "His king steps aside and the queen takes it!"
+  },
+  {
+   "t": 15.12,
+   "texte": "Follow for more promotions I never ask twice."
+  },
+  {
+   "t": 19.02,
+   "texte": "So: promote the queen or the rook?"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.7,
+   "coup": "Rh6",
+   "badge": null
+  },
+  {
+   "t": 4.16,
+   "coup": "f8=R+",
+   "badge": "gaffe"
+  },
+  {
+   "t": 5.16,
+   "coup": "Kd7",
+   "badge": null
+  },
+  {
+   "t": 7.34,
+   "coup": "f8=Q+",
+   "badge": "brillant"
+  },
+  {
+   "t": 12.04,
+   "coup": "Kd7",
+   "badge": null
+  },
+  {
+   "t": 13.7,
+   "coup": "Qxh6",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.0,
+   "type": "fleches"
+  },
+  {
+   "t": 0.7,
+   "type": "coup"
+  },
+  {
+   "t": 0.7,
+   "type": "zoom"
+  },
+  {
+   "t": 1.28,
+   "type": "sticker"
+  },
+  {
+   "t": 4.16,
+   "type": "coup"
+  },
+  {
+   "t": 5.16,
+   "type": "coup"
+  },
+  {
+   "t": 6.6,
+   "type": "sticker"
+  },
+  {
+   "t": 7.34,
+   "type": "coup"
+  },
+  {
+   "t": 7.77,
+   "type": "position"
+  },
+  {
+   "t": 9.14,
+   "type": "fleches"
+  },
+  {
+   "t": 12.04,
+   "type": "coup"
+  },
+  {
+   "t": 13.7,
+   "type": "coup"
+  },
+  {
+   "t": 15.12,
+   "type": "sticker"
+  },
+  {
+   "t": 20.41,
+   "type": "position"
+  }
+ ]
+}

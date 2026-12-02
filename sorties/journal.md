@@ -1739,3 +1739,18 @@
 ### commandes/perso_exemple_clair_pat_1.json
     voix générée : 209 caractères
     OK /home/runner/work/blundercheck/blundercheck/sorties/exemple_clair_pat_1.mp4 {"voix_brute_s": 19.5, "tempo": 1.0, "video_s": 19.6, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "losing_your_marbles.mp3", "mots_transcrits": 40, "minutage": "7 phrases, 5 coups, 0 pauses"}
+### commandes/perso_exemple_clair_promo_1.json
+ÉCHEC :
+    voix générée : 238 caractères
+    Traceback (most recent call last):
+      File "/home/runner/work/blundercheck/blundercheck/outils/fabrique.py", line 250, in <module>
+        res = {"echantillons": lambda c: (echantillons(c), {}), "perso": video_voix, "coach": video_voix, "boucle": boucle, "gaffe": gaffe, "test_voix": test_voix,
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      File "/home/runner/work/blundercheck/blundercheck/outils/fabrique.py", line 155, in video_voix
+        coach.run(spec, muet, fx, tempo)
+      File "/home/runner/work/blundercheck/blundercheck/outils/coach.py", line 386, in run
+        mv = b.parse_san(san)
+             ^^^^^^^^^^^^^^^^
+      File "/home/runner/work/blundercheck/blundercheck/outils/chess/__init__.py", line 3207, in parse_san
+        raise IllegalMoveError(f"illegal san: {san!r} in {self.fen()}")
+    chess.IllegalMoveError: illegal san: 'f8=Q+' in 5RK1/3k4/7r/8/8/8/8/7N w - - 1 3
