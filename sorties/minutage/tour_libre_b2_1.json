@@ -1,0 +1,145 @@
+{
+ "nom": "tour_libre_b2_1",
+ "tempo": 1.0,
+ "duree_s": 19.68,
+ "hook": {
+  "texte": "Free rook:|take it, or not?",
+  "fin": 1.9
+ },
+ "question": {
+  "texte": "Free rook:|take it, or not?",
+  "t": 16.48
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "Free rook: take it or not?"
+  },
+  {
+   "t": 1.9,
+   "texte": "Take it?"
+  },
+  {
+   "t": 3.62,
+   "texte": "Rook to d1."
+  },
+  {
+   "t": 5.16,
+   "texte": "You're mated."
+  },
+  {
+   "t": 6.32,
+   "texte": "Don't!"
+  },
+  {
+   "t": 7.52,
+   "texte": "Queen to e8 checkmate!"
+  },
+  {
+   "t": 10.76,
+   "texte": "His pawns locked his own king in."
+  },
+  {
+   "t": 12.8,
+   "texte": "Follow: unlike that rook it's actually free."
+  },
+  {
+   "t": 16.68,
+   "texte": "So when a rook looks free ask"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.7,
+   "coup": "Rb2",
+   "badge": null
+  },
+  {
+   "t": 3.62,
+   "coup": "Qxb2",
+   "badge": "gaffe"
+  },
+  {
+   "t": 4.62,
+   "coup": "Rd1#",
+   "badge": "mat"
+  },
+  {
+   "t": 8.52,
+   "coup": "Qe8#",
+   "badge": "mat"
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.0,
+   "type": "fleches"
+  },
+  {
+   "t": 0.54,
+   "type": "sticker"
+  },
+  {
+   "t": 0.7,
+   "type": "coup"
+  },
+  {
+   "t": 0.7,
+   "type": "zoom"
+  },
+  {
+   "t": 3.62,
+   "type": "coup"
+  },
+  {
+   "t": 4.62,
+   "type": "coup"
+  },
+  {
+   "t": 5.32,
+   "type": "fleches"
+  },
+  {
+   "t": 5.32,
+   "type": "sticker"
+  },
+  {
+   "t": 6.43,
+   "type": "position"
+  },
+  {
+   "t": 8.52,
+   "type": "coup"
+  },
+  {
+   "t": 8.52,
+   "type": "zoom"
+  },
+  {
+   "t": 10.76,
+   "type": "fleches"
+  },
+  {
+   "t": 10.76,
+   "type": "sticker"
+  },
+  {
+   "t": 13.96,
+   "type": "fleches"
+  },
+  {
+   "t": 15.46,
+   "type": "sticker"
+  },
+  {
+   "t": 18.75,
+   "type": "position"
+  }
+ ],
+ "musique": "got_him_from_behind.mp3"
+}
