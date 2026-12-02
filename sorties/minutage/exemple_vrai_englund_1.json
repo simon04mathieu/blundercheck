@@ -1,55 +1,39 @@
 {
  "nom": "exemple_vrai_englund_1",
  "tempo": 1.0,
- "duree_s": 30.8,
+ "duree_s": 18.42,
  "hook": {
   "texte": "Your queen is attacked:|run, or check?",
-  "fin": 4.3
+  "fin": 2.82
  },
  "question": {
   "texte": "Your queen is attacked:|run, or check?",
-  "t": 27.6
+  "t": 15.22
  },
  "phrases": [
   {
    "t": 0.0,
-   "texte": "Your queen is attacked run away, or give a check?"
+   "texte": "Queen attacked: run or check?"
   },
   {
-   "t": 4.3,
-   "texte": "Run away?"
+   "t": 2.82,
+   "texte": "Check!"
   },
   {
-   "t": 5.9,
-   "texte": "That's what most players do."
+   "t": 3.98,
+   "texte": "The king can't move only the rook can take."
   },
   {
-   "t": 7.7,
-   "texte": "But look at his king boxed in by its own pawns."
+   "t": 7.22,
+   "texte": "Now the knight jumps in checkmate!"
   },
   {
-   "t": 11.84,
-   "texte": "The queen checks him!"
-  },
-  {
-   "t": 13.62,
-   "texte": "The rook has to take her."
-  },
-  {
-   "t": 15.12,
-   "texte": "And now the knight jumps in checkmate!"
-  },
-  {
-   "t": 18.64,
-   "texte": "His own rook and pawns locked the king in."
-  },
-  {
-   "t": 21.88,
+   "t": 10.18,
    "texte": "Follow for more traps I sacrifice queens so you don't have to."
   },
   {
-   "t": 26.74,
-   "texte": "So when your queen is attacked run away, or give a check?"
+   "t": 15.08,
+   "texte": "So when your queen is attacked run, or check?"
   }
  ],
  "coups": [
@@ -59,17 +43,17 @@
    "badge": null
   },
   {
-   "t": 11.84,
+   "t": 2.82,
    "coup": "Qg1+",
    "badge": "brillant"
   },
   {
-   "t": 14.3,
+   "t": 7.22,
    "coup": "Rxg1",
    "badge": null
   },
   {
-   "t": 16.08,
+   "t": 8.22,
    "coup": "Nf2#",
    "badge": "mat"
   }
@@ -93,43 +77,43 @@
    "type": "zoom"
   },
   {
-   "t": 1.62,
+   "t": 1.24,
    "type": "sticker"
   },
   {
-   "t": 2.22,
+   "t": 1.5,
    "type": "fleches"
   },
   {
-   "t": 9.1,
-   "type": "fleches"
-  },
-  {
-   "t": 11.84,
+   "t": 2.82,
    "type": "coup"
   },
   {
-   "t": 13.62,
+   "t": 3.98,
    "type": "fleches"
   },
   {
-   "t": 14.3,
-   "type": "coup"
-  },
-  {
-   "t": 16.08,
-   "type": "coup"
-  },
-  {
-   "t": 17.3,
+   "t": 5.4,
    "type": "fleches"
   },
   {
-   "t": 18.64,
+   "t": 7.22,
+   "type": "coup"
+  },
+  {
+   "t": 7.22,
+   "type": "fleches"
+  },
+  {
+   "t": 8.22,
+   "type": "coup"
+  },
+  {
+   "t": 10.6,
    "type": "sticker"
   },
   {
-   "t": 28.95,
+   "t": 17.33,
    "type": "position"
   }
  ],
