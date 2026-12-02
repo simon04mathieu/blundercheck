@@ -28,7 +28,7 @@
    "texte": "The other rook has to take back: his king has no squares."
   },
   {
-   "t": 13.72,
+   "t": 13.74,
    "texte": "Now your rook takes checkmate!"
   },
   {
@@ -109,7 +109,7 @@
    "type": "coup"
   },
   {
-   "t": 11.9,
+   "t": 11.92,
    "type": "fleches"
   },
   {
@@ -121,7 +121,7 @@
    "type": "sticker"
   },
   {
-   "t": 26.29,
+   "t": 26.33,
    "type": "position"
   }
  ],
