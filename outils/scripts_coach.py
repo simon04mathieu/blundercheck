@@ -2399,3 +2399,16 @@ _EX4 = {
 }
 PERSO.update({k: {"cote": c, "sous_titres": "phrase", "hook": h, "script": sc, "voix": _lu(sc)} for k, (c, h, sc) in _EX4.items()})
 QUESTIONS.update({k: v[1] for k, v in _EX4.items()})
+
+# 2/12 11 h 40 (Claude) : 2 exemples issus de VRAIES positions de pièges (pieges-candidats n° 6 Englund, n° 18 Albin ; Lichess, lignes vérifiées python-chess) après le retour de Simon
+# (« le 1er mouvement sort de nulle part », « un bébé trouve la réponse », « pas de flèches ») : le coup d'installation est la vraie gaffe de la partie (Nb5, h3), jamais un coup absurde.
+EN0 = "fen:r1b1k2r/ppp2ppp/3p4/2b5/3qPPn1/2NB4/PPP3PP/R1BQ1R1K_w_kq_-_3_11"
+ALB0 = "fen:r2qk2r/ppp1bppp/2n4n/4P3/1PPp1Pb1/P4N2/3NP1PP/R1BQKB1R_w_KQkq_-_1_9"
+_EX2 = {
+"exemple_vrai_englund_1": ("noirs", "Your queen is attacked:|run, or check?",
+"""[p """ + EN0 + """] [m Nb5] [z d4e5 1.06 1.2] [f b5d4] Your queen is attacked: [s tag d4 1.4 QUEEN_ATTACKED] run away, [f d4g1] or give a check? [h] Run away? That's what most players do. But look at his king: [f g2h2] boxed in by its own pawns. [m Qg1+ brillant] The queen checks him! [f g1h1] The rook has to [m Rxg1] take her. And now the knight [m Nf2# mat] [x impact] jumps in: [f f2h1] checkmate! [s tag h1 1.5 SMOTHERED_MATE] His own rook and pawns locked the king in. Follow for more traps: I sacrifice queens so you don't have to. So when your queen is attacked: [p """ + EN0 + """] run away, or give a check?"""),
+"exemple_vrai_albin_1": ("noirs", "Bishop attacked:|retreat, or check?",
+"""[p """ + ALB0 + """] [m h3] [z d4e5 1.06 1.2] [f h3g4] Your bishop is attacked: [s tag g4 1.4 BISHOP_ATTACKED] retreat, [f e7h4] or give a check? [h] Retreat? Fine. But watch this. [m Bh4+ brillant] [f h4e1] The other bishop jumps in with check! White [m Nxh4] takes it. And now the queen [m Qxh4+] takes back, [f h4e1] check! The pawn has to [m g3] block. And the queen [m Qxg3#] [x impact] takes again: checkmate! [s tag g3 1.5 CHECKMATE] Follow for more traps: I give away bishops, never followers. So when your bishop is attacked: [p """ + ALB0 + """] retreat, or check?"""),
+}
+PERSO.update({k: {"cote": c, "sous_titres": "phrase", "hook": h, "script": sc, "voix": _lu(sc)} for k, (c, h, sc) in _EX2.items()})
+QUESTIONS.update({k: v[1] for k, v in _EX2.items()})
