@@ -1670,3 +1670,8 @@
 ### commandes/perso_tour_libre_b2_1_fr.json
     voix générée : 253 caractères
     OK /home/runner/work/blundercheck/blundercheck/sorties/tour_libre_b2_1_fr.mp4 {"voix_brute_s": 21.8, "tempo": 1.0, "video_s": 21.8, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "fluffing_a_duck.mp3", "mots_transcrits": 51, "minutage": "9 phrases, 4 coups, 0 pauses"}
+## 2026-12-02 00:13 UTC · run 46776891840
+### commandes/perso_badge_promo_f8_1.json
+    voix réutilisée (0 crédit)
+    Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+    OK /home/runner/work/blundercheck/blundercheck/sorties/badge_promo_f8_1.mp4 {"voix_brute_s": 14.5, "tempo": 1.0, "video_s": 14.5, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "sneaky_spelunking.mp3", "mots_transcrits": 31, "minutage": "7 phrases, 4 coups, 0 pauses"}
