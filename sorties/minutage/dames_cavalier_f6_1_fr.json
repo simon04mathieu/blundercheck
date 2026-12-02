@@ -1,14 +1,14 @@
 {
  "nom": "dames_cavalier_f6_1_fr",
  "tempo": 1.0,
- "duree_s": 23.74,
+ "duree_s": 23.9,
  "hook": {
   "texte": "Deux dames en prise :|tu prends, ou échec ?",
-  "fin": 3.72
+  "fin": 3.46
  },
  "question": {
   "texte": "Deux dames en prise :|tu prends, ou échec ?",
-  "t": 20.54
+  "t": 20.7
  },
  "phrases": [
   {
@@ -16,35 +16,35 @@
    "texte": "Deux dames en prise  tu prends, ou échec ?"
   },
   {
-   "t": 3.72,
+   "t": 3.46,
    "texte": "Tu prends ?"
   },
   {
-   "t": 5.42,
+   "t": 4.4,
    "texte": "Il reprend  nulle."
   },
   {
-   "t": 7.56,
+   "t": 5.96,
    "texte": "Échec !"
   },
   {
-   "t": 9.5,
+   "t": 8.02,
    "texte": "Cavalier en f6  fourchette sur le roi et la dame."
   },
   {
-   "t": 13.88,
-   "texte": "Abonne-toi pour d'autres fourchettes."
-  },
-  {
-   "t": 15.98,
-   "texte": "Surtout des fourchettes."
-  },
-  {
-   "t": 17.58,
+   "t": 13.18,
    "texte": "Son roi s'écarte et le cavalier prend la dame !"
   },
   {
-   "t": 20.74,
+   "t": 16.73,
+   "texte": "Abonne-toi pour d'autres fourchettes."
+  },
+  {
+   "t": 18.64,
+   "texte": "Surtout des fourchettes."
+  },
+  {
+   "t": 20.78,
    "texte": "Alors quand deux dames sont en prise, demande-toi"
   }
  ],
@@ -55,27 +55,27 @@
    "badge": null
   },
   {
-   "t": 5.42,
+   "t": 3.46,
    "coup": "Qxd7+",
    "badge": "gaffe"
   },
   {
-   "t": 6.42,
+   "t": 4.48,
    "coup": "Kxd7",
    "badge": null
   },
   {
-   "t": 10.06,
+   "t": 8.56,
    "coup": "Nf6+",
    "badge": null
   },
   {
-   "t": 18.06,
+   "t": 13.7,
    "coup": "Ke7",
    "badge": null
   },
   {
-   "t": 19.36,
+   "t": 15.06,
    "coup": "Nxd7",
    "badge": null
   }
@@ -99,63 +99,63 @@
    "type": "zoom"
   },
   {
-   "t": 1.48,
+   "t": 1.72,
    "type": "sticker"
   },
   {
-   "t": 2.48,
+   "t": 2.08,
    "type": "sticker"
   },
   {
-   "t": 5.42,
+   "t": 3.46,
    "type": "coup"
   },
   {
-   "t": 6.42,
+   "t": 4.48,
    "type": "coup"
   },
   {
-   "t": 7.44,
+   "t": 5.45,
    "type": "sticker"
   },
   {
-   "t": 8.27,
+   "t": 5.91,
    "type": "position"
   },
   {
-   "t": 10.06,
+   "t": 8.56,
    "type": "coup"
   },
   {
-   "t": 11.3,
+   "t": 10.18,
    "type": "fleches"
   },
   {
-   "t": 11.3,
+   "t": 10.18,
    "type": "sticker"
   },
   {
-   "t": 15.98,
-   "type": "fleches"
-  },
-  {
-   "t": 18.06,
+   "t": 13.7,
    "type": "coup"
   },
   {
-   "t": 19.36,
+   "t": 15.06,
    "type": "coup"
   },
   {
-   "t": 19.36,
+   "t": 15.06,
    "type": "zoom"
   },
   {
-   "t": 20.74,
+   "t": 16.73,
    "type": "sticker"
   },
   {
-   "t": 22.93,
+   "t": 18.64,
+   "type": "sticker"
+  },
+  {
+   "t": 23.09,
    "type": "position"
   }
  ],
