@@ -302,3 +302,5 @@
 {"reseau": "facebook", "id": "1627591915246301", "ok": true}
 ### 2026-12-01 18:01 publications/facebook/ni_pion_ni_dame_a8_1.json
 {"reseau": "facebook", "id": "29402762119382242", "ok": true}
+### 2026-12-02 09:01 publications/facebook/tour_libre_b2_1.json
+{"reseau": "facebook", "id": "1156872716759263", "ok": true}
