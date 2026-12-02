@@ -2499,3 +2499,8 @@ http.client.IncompleteRead: IncompleteRead(263 bytes read)
 {"compte": "BlunderCheck", "utilisateur": "blundercheckapp", "abonnes": 22, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
 {"compte": "BlunderCheck", "utilisateur": "blundercheckapp", "abonnes": 22, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
 {"compte": "BlunderCheck", "utilisateur": "blundercheckapp", "abonnes": 22, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
+{"compte": "BlunderCheck", "utilisateur": "blundercheckapp", "abonnes": 22, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
+### 2026-12-02 00:19 publications/tiktok/dames_cavalier_f6_1_fr.json
+{"publish_id": "v_inbox_file~v2.7714494259478497302", "mode": "brouillon", "vie_privee": null, "legende": "Deux dames en prise : tu prends, ou échec ? 👇 1.Cf6+ ! fourchette roi-dame. 1.Dxd7+ ? Rxd7 est nulle (position composée). Un défi d'échecs par jour.\n\nTrouvé en 3 secondes ? Abonne-toi et prouve-le demain.\n\n#echecs #chess #echecsfr #chesstok #puzzle"}
+### 2026-12-02 00:19 publications/tiktok/tour_libre_b2_1_fr.json
+{"publish_id": "v_inbox_file~v2.7714494297390794774", "mode": "brouillon", "vie_privee": null, "legende": "Tour gratuite : tu la prends, ou pas ? 👇 1.De8# est mat. 1.Dxb2 ?? Td1# (position composée). Un défi d'échecs par jour.\n\nRaté ? Abonne-toi, tu auras le prochain.\n\n#echecs #chess #echecsfr #chesstok #puzzle\n\nMusic: \"Fluffing a Duck\" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/"}
