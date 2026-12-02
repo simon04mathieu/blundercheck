@@ -1,0 +1,116 @@
+{
+ "nom": "exemple_clair_dame_1",
+ "tempo": 1.0,
+ "duree_s": 28.82,
+ "hook": {
+  "texte": "Save the queen,|or take the rook?",
+  "fin": 3.04
+ },
+ "question": {
+  "texte": "Save the queen,|or take the rook?",
+  "t": 25.62
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "Save the queen or take the rook?"
+  },
+  {
+   "t": 3.04,
+   "texte": "His king is stuck behind its own pawns."
+  },
+  {
+   "t": 6.18,
+   "texte": "So the queen takes the rook check!"
+  },
+  {
+   "t": 9.32,
+   "texte": "The other rook has to take back: his king has no squares."
+  },
+  {
+   "t": 13.72,
+   "texte": "Now your rook takes checkmate!"
+  },
+  {
+   "t": 16.82,
+   "texte": "His pawns locked his own king in."
+  },
+  {
+   "t": 19.76,
+   "texte": "Follow for a trap a day I only sacrifice queens on purpose."
+  },
+  {
+   "t": 24.46,
+   "texte": "So when your queen hangs save the queen or take the rook?"
+  }
+ ],
+ "coups": [
+  {
+   "t": 6.92,
+   "coup": "Qxd8+",
+   "badge": "brillant"
+  },
+  {
+   "t": 10.04,
+   "coup": "Rxd8",
+   "badge": null
+  },
+  {
+   "t": 14.4,
+   "coup": "Rxd8#",
+   "badge": "mat"
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.0,
+   "type": "fleches"
+  },
+  {
+   "t": 0.82,
+   "type": "sticker"
+  },
+  {
+   "t": 3.98,
+   "type": "fleches"
+  },
+  {
+   "t": 6.92,
+   "type": "coup"
+  },
+  {
+   "t": 6.92,
+   "type": "zoom"
+  },
+  {
+   "t": 9.32,
+   "type": "fleches"
+  },
+  {
+   "t": 10.04,
+   "type": "coup"
+  },
+  {
+   "t": 11.9,
+   "type": "fleches"
+  },
+  {
+   "t": 14.4,
+   "type": "coup"
+  },
+  {
+   "t": 16.82,
+   "type": "sticker"
+  },
+  {
+   "t": 26.31,
+   "type": "position"
+  }
+ ],
+ "musique": "chicago.mp3"
+}
