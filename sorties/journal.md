@@ -1770,3 +1770,6 @@
     voix générée : 346 caractères
     Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
     OK /home/runner/work/blundercheck/blundercheck/sorties/exemple_vrai_albin_1.mp4 {"voix_brute_s": 25.7, "tempo": 1.0, "video_s": 25.7, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "baby_animals_playing.mp3", "mots_transcrits": 62, "minutage": "11 phrases, 6 coups, 0 pauses"}
+### commandes/perso_exemple_vrai_englund_1.json
+    voix générée : 392 caractères
+    OK /home/runner/work/blundercheck/blundercheck/sorties/exemple_vrai_englund_1.mp4 {"voix_brute_s": 30.7, "tempo": 1.0, "video_s": 30.8, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "fluffing_a_duck.mp3", "mots_transcrits": 78, "minutage": "10 phrases, 4 coups, 0 pauses"}

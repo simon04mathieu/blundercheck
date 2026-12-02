@@ -1,0 +1,137 @@
+{
+ "nom": "exemple_vrai_englund_1",
+ "tempo": 1.0,
+ "duree_s": 30.8,
+ "hook": {
+  "texte": "Your queen is attacked:|run, or check?",
+  "fin": 4.3
+ },
+ "question": {
+  "texte": "Your queen is attacked:|run, or check?",
+  "t": 27.6
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "Your queen is attacked run away, or give a check?"
+  },
+  {
+   "t": 4.3,
+   "texte": "Run away?"
+  },
+  {
+   "t": 5.9,
+   "texte": "That's what most players do."
+  },
+  {
+   "t": 7.7,
+   "texte": "But look at his king boxed in by its own pawns."
+  },
+  {
+   "t": 11.84,
+   "texte": "The queen checks him!"
+  },
+  {
+   "t": 13.62,
+   "texte": "The rook has to take her."
+  },
+  {
+   "t": 15.12,
+   "texte": "And now the knight jumps in checkmate!"
+  },
+  {
+   "t": 18.64,
+   "texte": "His own rook and pawns locked the king in."
+  },
+  {
+   "t": 21.88,
+   "texte": "Follow for more traps I sacrifice queens so you don't have to."
+  },
+  {
+   "t": 26.74,
+   "texte": "So when your queen is attacked run away, or give a check?"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.7,
+   "coup": "Nb5",
+   "badge": null
+  },
+  {
+   "t": 11.84,
+   "coup": "Qg1+",
+   "badge": "brillant"
+  },
+  {
+   "t": 14.3,
+   "coup": "Rxg1",
+   "badge": null
+  },
+  {
+   "t": 16.08,
+   "coup": "Nf2#",
+   "badge": "mat"
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.0,
+   "type": "fleches"
+  },
+  {
+   "t": 0.7,
+   "type": "coup"
+  },
+  {
+   "t": 0.7,
+   "type": "zoom"
+  },
+  {
+   "t": 1.62,
+   "type": "sticker"
+  },
+  {
+   "t": 2.22,
+   "type": "fleches"
+  },
+  {
+   "t": 9.1,
+   "type": "fleches"
+  },
+  {
+   "t": 11.84,
+   "type": "coup"
+  },
+  {
+   "t": 13.62,
+   "type": "fleches"
+  },
+  {
+   "t": 14.3,
+   "type": "coup"
+  },
+  {
+   "t": 16.08,
+   "type": "coup"
+  },
+  {
+   "t": 17.3,
+   "type": "fleches"
+  },
+  {
+   "t": 18.64,
+   "type": "sticker"
+  },
+  {
+   "t": 28.95,
+   "type": "position"
+  }
+ ],
+ "musique": "fluffing_a_duck.mp3"
+}
