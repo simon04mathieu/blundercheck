@@ -308,3 +308,5 @@
 {"reseau": "facebook", "id": "1834362837495067", "ok": true}
 ### 2026-12-02 15:01 publications/facebook/dames_cavalier_f6_1.json
 {"reseau": "facebook", "id": "4561065824114973", "ok": true}
+### 2026-12-02 18:02 publications/facebook/sans_pat_a1_1.json
+{"reseau": "facebook", "id": "1653397269859434", "ok": true}

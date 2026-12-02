@@ -179,3 +179,5 @@
 {"reseau": "instagram", "id": "17932150212427554"}
 ### 2026-12-02 12:02 publications/instagram/tour_libre_b2_1_fr.json
 {"reseau": "instagram", "id": "17917391175561049"}
+### 2026-12-02 18:02 publications/instagram/dames_cavalier_f6_1_fr.json
+{"reseau": "instagram", "id": "18026164658927461"}

@@ -281,3 +281,5 @@ jeton Instagram EN renouvelé (valable 60 jours)
 {"reseau": "instagram-en", "id": "18098821916485596"}
 ### 2026-12-02 15:02 publications/instagram-en/dames_cavalier_f6_1.json
 {"reseau": "instagram-en", "id": "17916570252592426"}
+### 2026-12-02 18:03 publications/instagram-en/sans_pat_a1_1.json
+{"reseau": "instagram-en", "id": "18127802815935318"}
