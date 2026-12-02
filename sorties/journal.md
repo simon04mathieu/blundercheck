@@ -1765,3 +1765,8 @@
 ### commandes/perso_exemple_clair_promo_1.json
     voix réutilisée (0 crédit)
     OK /home/runner/work/blundercheck/blundercheck/sorties/exemple_clair_promo_1.mp4 {"voix_brute_s": 21.5, "tempo": 1.0, "video_s": 21.6, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "corny_candy.mp3", "mots_transcrits": 45, "minutage": "7 phrases, 6 coups, 0 pauses"}
+## 2026-12-02 10:36 UTC · run 46862562834
+### commandes/perso_exemple_vrai_albin_1.json
+    voix générée : 346 caractères
+    Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+    OK /home/runner/work/blundercheck/blundercheck/sorties/exemple_vrai_albin_1.mp4 {"voix_brute_s": 25.7, "tempo": 1.0, "video_s": 25.7, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "baby_animals_playing.mp3", "mots_transcrits": 62, "minutage": "11 phrases, 6 coups, 0 pauses"}

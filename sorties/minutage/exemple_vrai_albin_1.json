@@ -1,0 +1,155 @@
+{
+ "nom": "exemple_vrai_albin_1",
+ "tempo": 1.0,
+ "duree_s": 25.8,
+ "hook": {
+  "texte": "Bishop attacked:|retreat, or check?",
+  "fin": 3.42
+ },
+ "question": {
+  "texte": "Bishop attacked:|retreat, or check?",
+  "t": 22.6
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "Your bishop is attacked retreat, or give a check?"
+  },
+  {
+   "t": 3.42,
+   "texte": "Retreat?"
+  },
+  {
+   "t": 4.32,
+   "texte": "Fine."
+  },
+  {
+   "t": 5.26,
+   "texte": "But watch this."
+  },
+  {
+   "t": 6.62,
+   "texte": "The other bishop jumps in with check!"
+  },
+  {
+   "t": 9.14,
+   "texte": "White takes it."
+  },
+  {
+   "t": 10.52,
+   "texte": "And now the queen takes back check!"
+  },
+  {
+   "t": 13.1,
+   "texte": "The pawn has to block."
+  },
+  {
+   "t": 14.82,
+   "texte": "And the queen takes again checkmate!"
+  },
+  {
+   "t": 18.0,
+   "texte": "Follow for more traps I give away bishops never followers."
+  },
+  {
+   "t": 21.74,
+   "texte": "So when your bishop is attacked retreat, or check?"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.7,
+   "coup": "h3",
+   "badge": null
+  },
+  {
+   "t": 6.62,
+   "coup": "Bh4+",
+   "badge": "brillant"
+  },
+  {
+   "t": 9.36,
+   "coup": "Nxh4",
+   "badge": null
+  },
+  {
+   "t": 11.22,
+   "coup": "Qxh4+",
+   "badge": null
+  },
+  {
+   "t": 13.88,
+   "coup": "g3",
+   "badge": null
+  },
+  {
+   "t": 15.3,
+   "coup": "Qxg3#",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.0,
+   "type": "fleches"
+  },
+  {
+   "t": 0.7,
+   "type": "coup"
+  },
+  {
+   "t": 0.7,
+   "type": "zoom"
+  },
+  {
+   "t": 1.52,
+   "type": "sticker"
+  },
+  {
+   "t": 1.92,
+   "type": "fleches"
+  },
+  {
+   "t": 6.62,
+   "type": "coup"
+  },
+  {
+   "t": 6.62,
+   "type": "fleches"
+  },
+  {
+   "t": 9.36,
+   "type": "coup"
+  },
+  {
+   "t": 11.22,
+   "type": "coup"
+  },
+  {
+   "t": 12.18,
+   "type": "fleches"
+  },
+  {
+   "t": 13.88,
+   "type": "coup"
+  },
+  {
+   "t": 15.3,
+   "type": "coup"
+  },
+  {
+   "t": 18.0,
+   "type": "sticker"
+  },
+  {
+   "t": 24.17,
+   "type": "position"
+  }
+ ],
+ "musique": "baby_animals_playing.mp3"
+}
