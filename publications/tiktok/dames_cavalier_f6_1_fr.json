@@ -1,0 +1,33 @@
+{
+ "legende": "Deux dames en prise : tu prends, ou échec ? 👇 1.Cf6+ ! fourchette roi-dame. 1.Dxd7+ ? Rxd7 est nulle (position composée). Un défi d'échecs par jour. #echecs #chess #echecsfr",
+ "envoyer_apres": "2026-12-02T00:00:00+01:00",
+ "heure_conseillee": "2026-12-02T19:00:00+01:00",
+ "repere": "19 h · dames_cavalier_f6_1_fr · 23.9 s",
+ "ia": true,
+ "marque": true,
+ "fichier": "sorties/dames_cavalier_f6_1_fr.mp4",
+ "concept": "dames_cavalier_f6",
+ "format": "TACTIQUE",
+ "langue": "fr",
+ "duree": 23.9,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "tactique",
+  "langue": "fr",
+  "duree_s": 24,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "dames_cavalier_f6",
+  "niveau": "1600",
+  "hook": "plan_large+fleches_0s+coup_noir_0.7s+zoom+tag+tactique_avant_3s",
+  "interet": "gagner_materiel",
+  "pieces": 4,
+  "look": "emeraude",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "oui"
+ },
+ "paire": "dames_cavalier_f6_1"
+}

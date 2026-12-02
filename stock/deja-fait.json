@@ -300,6 +300,31 @@
   "ligne_uci": ""
  },
  {
+  "nom": "badge_promo_f8_1",
+  "langue": "en",
+  "concept": "badge_promo_f8",
+  "sujet": "He just blundered. Can you see why? ♟️",
+  "reseaux": {
+   "youtube": "programmé 2026-12-02",
+   "tiktok-en": "programmé 2026-12-02",
+   "facebook": "programmé 2026-12-02",
+   "threads": "programmé 2026-12-02"
+  },
+  "statut": "programmé",
+  "test": null,
+  "variante": null,
+  "position_depart": "3k2K1/5P2/8/8/8/8/7r/7N b",
+  "position_finale": "3k2K1/5P2/8/8/8/8/7r/7N b",
+  "positions": [
+   "3k1QK1/8/7r/8/8/8/8/7N b",
+   "3k2K1/5P2/7r/8/8/8/8/7N w",
+   "3k2K1/5P2/8/8/8/8/7r/7N b",
+   "5QK1/3k4/7r/8/8/8/8/7N w",
+   "6K1/3k4/7Q/8/8/8/8/7N b"
+  ],
+  "ligne_uci": ""
+ },
+ {
   "nom": "badge_tour_h6_1",
   "langue": "en",
   "concept": "badge_tour_h6",
@@ -762,6 +787,58 @@
    "8/8/1k6/5n2/2N5/3Qq3/2K5/8 b",
    "8/8/2k5/5n2/2N5/3Qq3/2K5/8 w",
    "8/8/2k5/5n2/8/3QN3/2K5/8 b"
+  ],
+  "ligne_uci": ""
+ },
+ {
+  "nom": "dames_cavalier_f6_1",
+  "langue": "en",
+  "concept": "dames_cavalier_f6",
+  "sujet": "Both queens hang. Take, or check? ♟️",
+  "reseaux": {
+   "youtube": "programmé 2026-12-02",
+   "tiktok-en": "programmé 2026-12-02",
+   "facebook": "programmé 2026-12-02",
+   "threads": "programmé 2026-12-02"
+  },
+  "statut": "programmé",
+  "test": null,
+  "variante": null,
+  "position_depart": "3qk1K1/8/8/8/4N3/7Q/8/8 b",
+  "position_finale": "3qk1K1/8/8/8/4N3/7Q/8/8 b",
+  "positions": [
+   "3qk1K1/8/8/8/4N3/7Q/8/8 b",
+   "4k1K1/3Q4/8/8/4N3/8/8/8 b",
+   "4k1K1/3q4/5N2/8/8/7Q/8/8 b",
+   "4k1K1/3q4/8/8/4N3/7Q/8/8 w",
+   "6K1/3Nk3/8/8/8/7Q/8/8 b",
+   "6K1/3k4/8/8/4N3/8/8/8 w",
+   "6K1/3qk3/5N2/8/8/7Q/8/8 w"
+  ],
+  "ligne_uci": ""
+ },
+ {
+  "nom": "dames_cavalier_f6_1_fr",
+  "langue": "fr",
+  "concept": "dames_cavalier_f6",
+  "sujet": "Deux dames en prise : tu prends, ou échec ? 👇 1.Cf6+ ! fourchette roi-dame. 1.Dxd7+ ? Rxd7 est nulle (position",
+  "reseaux": {
+   "tiktok": "programmé 2026-12-02",
+   "instagram": "programmé 2026-12-02"
+  },
+  "statut": "programmé",
+  "test": null,
+  "variante": null,
+  "position_depart": "3qk1K1/8/8/8/4N3/7Q/8/8 b",
+  "position_finale": "3qk1K1/8/8/8/4N3/7Q/8/8 b",
+  "positions": [
+   "3qk1K1/8/8/8/4N3/7Q/8/8 b",
+   "4k1K1/3Q4/8/8/4N3/8/8/8 b",
+   "4k1K1/3q4/5N2/8/8/7Q/8/8 b",
+   "4k1K1/3q4/8/8/4N3/7Q/8/8 w",
+   "6K1/3Nk3/8/8/8/7Q/8/8 b",
+   "6K1/3k4/8/8/4N3/8/8/8 w",
+   "6K1/3qk3/5N2/8/8/7Q/8/8 w"
   ],
   "ligne_uci": ""
  },
@@ -1750,12 +1827,12 @@
   "concept": "fou_pion_mat_c7",
   "sujet": "He's about to queen. Draw, or checkmate? ♟️",
   "reseaux": {
-   "youtube": "programmé 2026-12-01",
-   "tiktok-en": "programmé 2026-12-01",
-   "facebook": "programmé 2026-12-01",
-   "threads": "programmé 2026-12-01"
+   "youtube": "publié 2026-12-01",
+   "tiktok-en": "publié 2026-12-01",
+   "facebook": "publié 2026-12-01",
+   "threads": "publié 2026-12-01"
   },
-  "statut": "programmé",
+  "statut": "publié",
   "test": null,
   "variante": null,
   "position_depart": "2B5/k7/2P5/2K5/3p4/8/6p1/8 b",
@@ -1779,10 +1856,10 @@
   "concept": "fou_pion_mat_c7",
   "sujet": "Il va faire dame. Nulle, ou mat ? 👇 1.Rb6 !! et c'est un pion qui mate (position composée). Un défi d'échecs p",
   "reseaux": {
-   "tiktok": "programmé 2026-12-01",
-   "instagram": "programmé 2026-12-01"
+   "tiktok": "publié 2026-12-01",
+   "instagram": "publié 2026-12-01"
   },
-  "statut": "programmé",
+  "statut": "publié",
   "test": null,
   "variante": null,
   "position_depart": "2B5/k7/2P5/2K5/3p4/8/6p1/8 b",
@@ -2508,12 +2585,12 @@
   "concept": "ni_pion_ni_dame_a8",
   "sujet": "Take the pawn, or make a queen? ♟️",
   "reseaux": {
-   "youtube": "programmé 2026-12-01",
-   "tiktok-en": "programmé 2026-12-01",
-   "facebook": "programmé 2026-12-01",
-   "threads": "programmé 2026-12-01"
+   "youtube": "publié 2026-12-01",
+   "tiktok-en": "publié 2026-12-01",
+   "facebook": "publié 2026-12-01",
+   "threads": "publié 2026-12-01"
   },
-  "statut": "programmé",
+  "statut": "publié",
   "test": null,
   "variante": null,
   "position_depart": "6R1/k1P5/2K5/8/5q2/8/6p1/8 b",
@@ -5068,12 +5145,12 @@
   "concept": "quelle_prend_e5",
   "sujet": "Knight or bishop? One of them gets you mated. ♟️",
   "reseaux": {
-   "youtube": "programmé 2026-12-01",
-   "tiktok-en": "programmé 2026-12-01",
-   "facebook": "programmé 2026-12-01",
-   "threads": "programmé 2026-12-01"
+   "youtube": "publié 2026-12-01",
+   "tiktok-en": "publié 2026-12-01",
+   "facebook": "publié 2026-12-01",
+   "threads": "publié 2026-12-01"
   },
-  "statut": "programmé",
+  "statut": "publié",
   "test": null,
   "variante": null,
   "position_depart": "3r3k/8/2N5/7r/5B2/8/5PPP/6K1 b",
@@ -5095,10 +5172,10 @@
   "concept": "quelle_prend_e5",
   "sujet": "Cavalier ou fou : qui prend ? 👇 1.Fxe5+ ! gagne les deux tours. 1.Cxe5 ?? mat en un (position composée). Un dé",
   "reseaux": {
-   "tiktok": "programmé 2026-12-01",
-   "instagram": "programmé 2026-12-01"
+   "tiktok": "publié 2026-12-01",
+   "instagram": "publié 2026-12-01"
   },
-  "statut": "programmé",
+  "statut": "publié",
   "test": null,
   "variante": null,
   "position_depart": "3r3k/8/2N5/7r/5B2/8/5PPP/6K1 b",
@@ -5866,6 +5943,33 @@
   "ligne_uci": "g2g3 c8c3 g3h4 d8d2 e2d2 b7e4 d2g2 c3h3"
  },
  {
+  "nom": "sans_pat_a1_1",
+  "langue": "en",
+  "concept": "sans_pat_a1",
+  "sujet": "He has no legal move left. Which move wins? ♟️",
+  "reseaux": {
+   "youtube": "programmé 2026-12-02",
+   "tiktok-en": "programmé 2026-12-02",
+   "facebook": "programmé 2026-12-02",
+   "threads": "programmé 2026-12-02"
+  },
+  "statut": "programmé",
+  "test": null,
+  "variante": null,
+  "position_depart": "8/8/8/K7/8/N7/6Q1/1k6 b",
+  "position_finale": "8/8/8/K7/8/N7/6Q1/1k6 b",
+  "positions": [
+   "8/8/8/8/1K6/N7/6Q1/k7 b",
+   "8/8/8/K7/2N5/8/1Q6/1k6 b",
+   "8/8/8/K7/2N5/8/6Q1/1k6 w",
+   "8/8/8/K7/2N5/8/6Q1/k7 b",
+   "8/8/8/K7/8/N7/2Q5/k7 b",
+   "8/8/8/K7/8/N7/6Q1/1k6 b",
+   "8/8/8/K7/8/N7/6Q1/k7 w"
+  ],
+  "ligne_uci": ""
+ },
+ {
   "nom": "scandi_degagement_1",
   "langue": "en",
   "concept": "scandi_degagement",
@@ -6014,12 +6118,12 @@
   "concept": "site_gaffe_f6",
   "sujet": "One pawn move. Can you see why it's a blunder? ♟️",
   "reseaux": {
-   "youtube": "programmé 2026-12-01",
-   "tiktok-en": "programmé 2026-12-01",
-   "facebook": "programmé 2026-12-01",
-   "threads": "programmé 2026-12-01"
+   "youtube": "publié 2026-12-01",
+   "tiktok-en": "publié 2026-12-01",
+   "facebook": "publié 2026-12-01",
+   "threads": "publié 2026-12-01"
   },
-  "statut": "programmé",
+  "statut": "publié",
   "test": null,
   "variante": null,
   "position_depart": "rn1qk1nr/pbpp1ppp/1p1bp3/4N3/3P1B2/4P3/PPP2PPP/RN1QKB1R b",
@@ -6531,6 +6635,54 @@
    "5Q2/7k/4B3/3K4/8/7r/8/q7 b",
    "5Q2/7k/4B3/3K4/8/r7/8/q7 w",
    "5Q2/7k/8/3K1B2/8/r7/8/q7 b"
+  ],
+  "ligne_uci": ""
+ },
+ {
+  "nom": "tour_libre_b2_1",
+  "langue": "en",
+  "concept": "tour_libre_b2",
+  "sujet": "A free rook! Take it, or not? ♟️",
+  "reseaux": {
+   "youtube": "programmé 2026-12-02",
+   "tiktok-en": "programmé 2026-12-02",
+   "facebook": "programmé 2026-12-02",
+   "threads": "programmé 2026-12-02"
+  },
+  "statut": "programmé",
+  "test": null,
+  "variante": null,
+  "position_depart": "6k1/5ppp/8/1Q6/3r4/8/r4PPP/6K1 b",
+  "position_finale": "6k1/5ppp/8/1Q6/3r4/8/r4PPP/6K1 b",
+  "positions": [
+   "4Q1k1/5ppp/8/8/3r4/8/1r3PPP/6K1 b",
+   "6k1/5ppp/8/1Q6/3r4/8/1r3PPP/6K1 w",
+   "6k1/5ppp/8/1Q6/3r4/8/r4PPP/6K1 b",
+   "6k1/5ppp/8/8/3r4/8/1Q3PPP/6K1 b",
+   "6k1/5ppp/8/8/8/8/1Q3PPP/3r2K1 w"
+  ],
+  "ligne_uci": ""
+ },
+ {
+  "nom": "tour_libre_b2_1_fr",
+  "langue": "fr",
+  "concept": "tour_libre_b2",
+  "sujet": "Tour gratuite : tu la prends, ou pas ? 👇 1.De8# est mat. 1.Dxb2 ?? Td1# (position composée). Un défi d'échecs ",
+  "reseaux": {
+   "tiktok": "programmé 2026-12-02",
+   "instagram": "programmé 2026-12-02"
+  },
+  "statut": "programmé",
+  "test": null,
+  "variante": null,
+  "position_depart": "6k1/5ppp/8/1Q6/3r4/8/r4PPP/6K1 b",
+  "position_finale": "6k1/5ppp/8/1Q6/3r4/8/r4PPP/6K1 b",
+  "positions": [
+   "4Q1k1/5ppp/8/8/3r4/8/1r3PPP/6K1 b",
+   "6k1/5ppp/8/1Q6/3r4/8/1r3PPP/6K1 w",
+   "6k1/5ppp/8/1Q6/3r4/8/r4PPP/6K1 b",
+   "6k1/5ppp/8/8/3r4/8/1Q3PPP/6K1 b",
+   "6k1/5ppp/8/8/8/8/1Q3PPP/3r2K1 w"
   ],
   "ligne_uci": ""
  },

@@ -1,0 +1,38 @@
+{
+ "titre": "He just blundered. Can you see why? ♟️ #chess #shorts",
+ "description": "He just blundered. Can you see why? 👇 1.f8=Q+! Kd7 2.Qxh6 and the rook falls (Stockfish: mate, composed position). One new puzzle every day.\n\n#chess #shorts",
+ "tags": [
+  "chess",
+  "checkmate",
+  "chess tactics",
+  "chess puzzle"
+ ],
+ "envoyer_apres": "2026-12-02T13:00:00+01:00",
+ "fichier": "sorties/badge_promo_f8_1.mp4",
+ "concept": "badge_promo_f8",
+ "format": "TACTIQUE",
+ "langue": "en",
+ "duree": 14.5,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "tactique",
+  "langue": "en",
+  "duree_s": 14,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "badge_promo_f8",
+  "niveau": "1200",
+  "hook": "plan_large+fleches_0s+coup_noir_0.7s+zoom+tag+tactique_avant_3s",
+  "interet": "gagner_materiel",
+  "pieces": 5,
+  "look": "corail",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "test_badge": "oui",
+  "badge": "etiquette BLUNDER −M8",
+  "badge_t": 0.34
+ }
+}

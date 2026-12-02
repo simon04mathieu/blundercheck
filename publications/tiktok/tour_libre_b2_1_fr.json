@@ -1,0 +1,33 @@
+{
+ "legende": "Tour gratuite : tu la prends, ou pas ? 👇 1.De8# est mat. 1.Dxb2 ?? Td1# (position composée). Un défi d'échecs par jour. #echecs #chess #echecsfr",
+ "envoyer_apres": "2026-12-02T00:00:00+01:00",
+ "heure_conseillee": "2026-12-02T13:00:00+01:00",
+ "repere": "13 h · tour_libre_b2_1_fr · 21.8 s",
+ "ia": true,
+ "marque": true,
+ "fichier": "sorties/tour_libre_b2_1_fr.mp4",
+ "concept": "tour_libre_b2",
+ "format": "TACTIQUE",
+ "langue": "fr",
+ "duree": 21.8,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "tactique",
+  "langue": "fr",
+  "duree_s": 22,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "tour_libre_b2",
+  "niveau": "900",
+  "hook": "plan_large+fleches_0s+coup_noir_0.7s+zoom+tag+tactique_avant_3s",
+  "interet": "mater",
+  "pieces": 11,
+  "look": "mono",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "oui"
+ },
+ "paire": "tour_libre_b2_1"
+}

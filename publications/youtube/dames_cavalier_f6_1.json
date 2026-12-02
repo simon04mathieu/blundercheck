@@ -1,0 +1,35 @@
+{
+ "titre": "Both queens hang. Take, or check? ♟️ #chess #shorts",
+ "description": "Both queens hang. Take, or check? 👇 1.Nf6+! forks king and queen. 1.Qxd7+? Kxd7 is a draw (composed position). One new puzzle every day.\n\nAnalyze your own game, free: https://blundercheck.app/try?src=youtube-en\n\n#chess #shorts",
+ "tags": [
+  "chess",
+  "checkmate",
+  "chess tactics",
+  "chess puzzle"
+ ],
+ "envoyer_apres": "2026-12-02T16:00:00+01:00",
+ "fichier": "sorties/dames_cavalier_f6_1.mp4",
+ "concept": "dames_cavalier_f6",
+ "format": "TACTIQUE",
+ "langue": "en",
+ "duree": 22.0,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "tactique",
+  "langue": "en",
+  "duree_s": 22,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "dames_cavalier_f6",
+  "niveau": "1600",
+  "hook": "plan_large+fleches_0s+coup_noir_0.7s+zoom+tag+tactique_avant_3s",
+  "interet": "gagner_materiel",
+  "pieces": 4,
+  "look": "bois",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "oui"
+ }
+}

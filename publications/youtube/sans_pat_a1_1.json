@@ -1,0 +1,35 @@
+{
+ "titre": "He has no legal move left. Which move wins? ♟️ #chess #shorts",
+ "description": "He has no legal move left. Which move wins? 👇 1.Nc4! Kb1 2.Qb2# — almost everything else is stalemate (composed position). One new puzzle every day.\n\n#chess #shorts",
+ "tags": [
+  "chess",
+  "checkmate",
+  "chess tactics",
+  "chess puzzle"
+ ],
+ "envoyer_apres": "2026-12-02T19:00:00+01:00",
+ "fichier": "sorties/sans_pat_a1_1.mp4",
+ "concept": "sans_pat_a1",
+ "format": "TACTIQUE",
+ "langue": "en",
+ "duree": 18.8,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "finale",
+  "langue": "en",
+  "duree_s": 19,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "sans_pat_a1",
+  "niveau": "1800",
+  "hook": "plan_large+fleches_0s+coup_noir_0.7s+zoom+tag+tactique_avant_3s",
+  "interet": "mater",
+  "pieces": 4,
+  "look": "papier",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non"
+ }
+}

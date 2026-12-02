@@ -1,0 +1,35 @@
+{
+ "titre": "A free rook! Take it, or not? ♟️ #chess #shorts",
+ "description": "A free rook! Take it, or not? 👇 1.Qe8# is mate. 1.Qxb2?? Rd1# (composed position). One new puzzle every day.\n\n#chess #shorts",
+ "tags": [
+  "chess",
+  "checkmate",
+  "chess tactics",
+  "chess puzzle"
+ ],
+ "envoyer_apres": "2026-12-02T10:00:00+01:00",
+ "fichier": "sorties/tour_libre_b2_1.mp4",
+ "concept": "tour_libre_b2",
+ "format": "TACTIQUE",
+ "langue": "en",
+ "duree": 19.8,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "tactique",
+  "langue": "en",
+  "duree_s": 20,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "tour_libre_b2",
+  "niveau": "900",
+  "hook": "plan_large+fleches_0s+coup_noir_0.7s+zoom+tag+tactique_avant_3s",
+  "interet": "mater",
+  "pieces": 11,
+  "look": "ardoise",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "oui"
+ }
+}
