@@ -55,12 +55,12 @@
    "badge": null
   },
   {
-   "t": 5.46,
+   "t": 3.92,
    "coup": "Qc2",
    "badge": "gaffe"
   },
   {
-   "t": 8.04,
+   "t": 7.0,
    "coup": "Kb4",
    "badge": "gaffe"
   },
@@ -75,7 +75,7 @@
    "badge": null
   },
   {
-   "t": 15.28,
+   "t": 13.84,
    "coup": "Qb2#",
    "badge": "mat"
   }
@@ -91,10 +91,6 @@
    "type": "fleches"
   },
   {
-   "t": 0.5,
-   "type": "sticker"
-  },
-  {
    "t": 0.7,
    "type": "coup"
   },
@@ -103,7 +99,11 @@
    "type": "zoom"
   },
   {
-   "t": 5.46,
+   "t": 1.88,
+   "type": "sticker"
+  },
+  {
+   "t": 3.92,
    "type": "coup"
   },
   {
@@ -115,11 +115,11 @@
    "type": "position"
   },
   {
-   "t": 8.04,
+   "t": 7.0,
    "type": "coup"
   },
   {
-   "t": 8.04,
+   "t": 7.0,
    "type": "zoom"
   },
   {
@@ -143,11 +143,11 @@
    "type": "coup"
   },
   {
-   "t": 15.28,
+   "t": 13.84,
    "type": "coup"
   },
   {
-   "t": 15.28,
+   "t": 13.84,
    "type": "zoom"
   },
   {
