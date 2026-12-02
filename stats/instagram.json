@@ -1,8 +1,56 @@
 {
- "releve": "2026-12-01T07:18:16Z",
+ "releve": "2026-12-02T14:09:00Z",
  "compte": "blundercheckapp",
  "abonnes": 7,
  "publications": [
+  {
+   "id": "17917391175561049",
+   "caption": "Tour gratuite : tu la prends, ou pas ? 👇 1.De8# est mat. 1.Dxb2 ?? Td1# (positio",
+   "comments_count": 0,
+   "like_count": 1,
+   "media_product_type": "REELS",
+   "permalink": "https://www.instagram.com/reel/DgcgcKPMPgW/",
+   "timestamp": "2026-12-02T12:02:07+0000",
+   "insights": {
+    "views": 164,
+    "reach": 132,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 1
+   }
+  },
+  {
+   "id": "17932150212427554",
+   "caption": "Il va faire dame. Nulle, ou mat ? 👇 1.Rb6 !! et c'est un pion qui mate (position",
+   "comments_count": 0,
+   "like_count": 1,
+   "media_product_type": "REELS",
+   "permalink": "https://www.instagram.com/reel/Dgakzucxu8h/",
+   "timestamp": "2026-12-01T18:01:43+0000",
+   "insights": {
+    "views": 158,
+    "reach": 110,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 1
+   }
+  },
+  {
+   "id": "18100965773134002",
+   "caption": "Cavalier ou fou : qui prend ? 👇 1.Fxe5+ ! gagne les deux tours. 1.Cxe5 ?? mat en",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "REELS",
+   "permalink": "https://www.instagram.com/reel/DgZ7pPvz3KC/",
+   "timestamp": "2026-12-01T12:02:02+0000",
+   "insights": {
+    "views": 256,
+    "reach": 185,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0
+   }
+  },
   {
    "id": "17989341708102403",
    "caption": "Tour gratuite en f7. Tu la prends ? 👇 1.Tb8+ ! puis 2.Tb7 ! gagne. 1.Txf7 ?? pat",
@@ -12,8 +60,8 @@
    "permalink": "https://www.instagram.com/reel/DgYAEKjBW40/",
    "timestamp": "2026-11-30T18:02:09+0000",
    "insights": {
-    "views": 219,
-    "reach": 128,
+    "views": 223,
+    "reach": 130,
     "shares": 0,
     "saved": 0,
     "total_interactions": 3
@@ -28,8 +76,8 @@
    "permalink": "https://www.instagram.com/reel/DgXW81WN4yD/",
    "timestamp": "2026-11-30T12:02:59+0000",
    "insights": {
-    "views": 1891,
-    "reach": 1216,
+    "views": 1898,
+    "reach": 1220,
     "shares": 0,
     "saved": 0,
     "total_interactions": 8
@@ -172,8 +220,8 @@
    "permalink": "https://www.instagram.com/reel/DgLICXHB0Sy/",
    "timestamp": "2026-11-25T18:01:44+0000",
    "insights": {
-    "views": 1852,
-    "reach": 1114,
+    "views": 1854,
+    "reach": 1115,
     "shares": 0,
     "saved": 0,
     "total_interactions": 8
@@ -188,8 +236,8 @@
    "permalink": "https://www.instagram.com/reel/DgKe2MROj_T/",
    "timestamp": "2026-11-25T12:01:46+0000",
    "insights": {
-    "views": 183,
-    "reach": 122,
+    "views": 185,
+    "reach": 123,
     "shares": 0,
     "saved": 0,
     "total_interactions": 2
@@ -316,8 +364,8 @@
    "permalink": "https://www.instagram.com/reel/DgAxMKaGfUs/",
    "timestamp": "2026-11-21T17:29:40+0000",
    "insights": {
-    "views": 2363,
-    "reach": 1501,
+    "views": 2364,
+    "reach": 1502,
     "shares": 0,
     "saved": 0,
     "total_interactions": 12
@@ -348,7 +396,7 @@
    "permalink": "https://www.instagram.com/reel/Df96QpNE4ZX/",
    "timestamp": "2026-11-20T14:51:10+0000",
    "insights": {
-    "views": 3114,
+    "views": 3115,
     "reach": 2001,
     "shares": 1,
     "saved": 1,
@@ -433,54 +481,6 @@
     "shares": 0,
     "saved": 0,
     "total_interactions": 2
-   }
-  },
-  {
-   "id": "17897339808613968",
-   "caption": "Tu prends sa tour, ou tu fuis ? 👇 Seul 1.Td8+ ! gagne : 1...Rh7 2.hxg3 et le pio",
-   "comments_count": 0,
-   "like_count": 2,
-   "media_product_type": "REELS",
-   "permalink": "https://www.instagram.com/reel/Df2BIguEXpi/",
-   "timestamp": "2026-11-17T13:17:19+0000",
-   "insights": {
-    "views": 216,
-    "reach": 155,
-    "shares": 0,
-    "saved": 0,
-    "total_interactions": 2
-   }
-  },
-  {
-   "id": "17989761354092060",
-   "caption": "Quel pion prend ? 👇 Seul 1.fxg6 ! gagne ; 1.hxg6 n'est que nulle (Stockfish 16, ",
-   "comments_count": 0,
-   "like_count": 1,
-   "media_product_type": "REELS",
-   "permalink": "https://www.instagram.com/reel/Dfz9tLnjE66/",
-   "timestamp": "2026-11-16T18:08:52+0000",
-   "insights": {
-    "views": 206,
-    "reach": 143,
-    "shares": 0,
-    "saved": 0,
-    "total_interactions": 1
-   }
-  },
-  {
-   "id": "18503529562098341",
-   "caption": "Tu prends sa dame, ou tu fuis ? 👇 Seul 1.Cf6+ ! gagne : sa dame est clouée (1...",
-   "comments_count": 0,
-   "like_count": 0,
-   "media_product_type": "REELS",
-   "permalink": "https://www.instagram.com/reel/Dfzpk-Hgc3R/",
-   "timestamp": "2026-11-16T15:13:02+0000",
-   "insights": {
-    "views": 189,
-    "reach": 141,
-    "shares": 0,
-    "saved": 0,
-    "total_interactions": 0
    }
   }
  ],
