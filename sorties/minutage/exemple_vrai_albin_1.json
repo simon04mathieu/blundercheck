@@ -1,58 +1,46 @@
 {
  "nom": "exemple_vrai_albin_1",
  "tempo": 1.0,
- "duree_s": 25.8,
+ "duree_s": 18.1,
  "hook": {
   "texte": "Bishop attacked:|retreat, or check?",
-  "fin": 3.42
+  "fin": 3.18
  },
  "question": {
   "texte": "Bishop attacked:|retreat, or check?",
-  "t": 22.6
+  "t": 14.9
  },
  "phrases": [
   {
    "t": 0.0,
-   "texte": "Your bishop is attacked retreat, or give a check?"
+   "texte": "Bishop attacked: retreat or check?"
   },
   {
-   "t": 3.42,
-   "texte": "Retreat?"
+   "t": 3.18,
+   "texte": "Check!"
   },
   {
-   "t": 4.32,
-   "texte": "Fine."
+   "t": 4.2,
+   "texte": "White takes."
   },
   {
-   "t": 5.26,
-   "texte": "But watch this."
+   "t": 5.44,
+   "texte": "Queen takes back check!"
   },
   {
-   "t": 6.62,
-   "texte": "The other bishop jumps in with check!"
+   "t": 7.84,
+   "texte": "He blocks."
   },
   {
-   "t": 9.14,
-   "texte": "White takes it."
+   "t": 8.84,
+   "texte": "Checkmate!"
   },
   {
-   "t": 10.52,
-   "texte": "And now the queen takes back check!"
-  },
-  {
-   "t": 13.1,
-   "texte": "The pawn has to block."
-  },
-  {
-   "t": 14.82,
-   "texte": "And the queen takes again checkmate!"
-  },
-  {
-   "t": 18.0,
+   "t": 10.04,
    "texte": "Follow for more traps I give away bishops never followers."
   },
   {
-   "t": 21.74,
+   "t": 14.82,
    "texte": "So when your bishop is attacked retreat, or check?"
   }
  ],
@@ -63,27 +51,27 @@
    "badge": null
   },
   {
-   "t": 6.62,
+   "t": 3.18,
    "coup": "Bh4+",
    "badge": "brillant"
   },
   {
-   "t": 9.36,
+   "t": 4.2,
    "coup": "Nxh4",
    "badge": null
   },
   {
-   "t": 11.22,
+   "t": 5.44,
    "coup": "Qxh4+",
    "badge": null
   },
   {
-   "t": 13.88,
+   "t": 7.84,
    "coup": "g3",
    "badge": null
   },
   {
-   "t": 15.3,
+   "t": 8.84,
    "coup": "Qxg3#",
    "badge": null
   }
@@ -107,47 +95,51 @@
    "type": "zoom"
   },
   {
-   "t": 1.52,
+   "t": 1.26,
    "type": "sticker"
   },
   {
-   "t": 1.92,
+   "t": 1.76,
    "type": "fleches"
   },
   {
-   "t": 6.62,
+   "t": 3.18,
    "type": "coup"
   },
   {
-   "t": 6.62,
+   "t": 4.2,
    "type": "fleches"
   },
   {
-   "t": 9.36,
+   "t": 4.2,
    "type": "coup"
   },
   {
-   "t": 11.22,
+   "t": 5.44,
    "type": "coup"
   },
   {
-   "t": 12.18,
+   "t": 5.44,
    "type": "fleches"
   },
   {
-   "t": 13.88,
+   "t": 7.84,
    "type": "coup"
   },
   {
-   "t": 15.3,
+   "t": 7.84,
+   "type": "fleches"
+  },
+  {
+   "t": 8.84,
    "type": "coup"
   },
   {
-   "t": 18.0,
+   "t": 10.04,
    "type": "sticker"
   },
   {
-   "t": 24.17,
+   "t": 16.55,
    "type": "position"
   }
  ],
