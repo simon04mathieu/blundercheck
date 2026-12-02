@@ -1,0 +1,163 @@
+{
+ "nom": "dames_cavalier_f6_1_fr",
+ "tempo": 1.0,
+ "duree_s": 23.74,
+ "hook": {
+  "texte": "Deux dames en prise :|tu prends, ou échec ?",
+  "fin": 3.72
+ },
+ "question": {
+  "texte": "Deux dames en prise :|tu prends, ou échec ?",
+  "t": 20.54
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "Deux dames en prise  tu prends, ou échec ?"
+  },
+  {
+   "t": 3.72,
+   "texte": "Tu prends ?"
+  },
+  {
+   "t": 5.42,
+   "texte": "Il reprend  nulle."
+  },
+  {
+   "t": 7.56,
+   "texte": "Échec !"
+  },
+  {
+   "t": 9.5,
+   "texte": "Cavalier en f6  fourchette sur le roi et la dame."
+  },
+  {
+   "t": 13.88,
+   "texte": "Abonne-toi pour d'autres fourchettes."
+  },
+  {
+   "t": 15.98,
+   "texte": "Surtout des fourchettes."
+  },
+  {
+   "t": 17.58,
+   "texte": "Son roi s'écarte et le cavalier prend la dame !"
+  },
+  {
+   "t": 20.74,
+   "texte": "Alors quand deux dames sont en prise, demande-toi"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.7,
+   "coup": "Qd7",
+   "badge": null
+  },
+  {
+   "t": 5.42,
+   "coup": "Qxd7+",
+   "badge": "gaffe"
+  },
+  {
+   "t": 6.42,
+   "coup": "Kxd7",
+   "badge": null
+  },
+  {
+   "t": 10.06,
+   "coup": "Nf6+",
+   "badge": null
+  },
+  {
+   "t": 18.06,
+   "coup": "Ke7",
+   "badge": null
+  },
+  {
+   "t": 19.36,
+   "coup": "Nxd7",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.0,
+   "type": "fleches"
+  },
+  {
+   "t": 0.7,
+   "type": "coup"
+  },
+  {
+   "t": 0.7,
+   "type": "zoom"
+  },
+  {
+   "t": 1.48,
+   "type": "sticker"
+  },
+  {
+   "t": 2.48,
+   "type": "sticker"
+  },
+  {
+   "t": 5.42,
+   "type": "coup"
+  },
+  {
+   "t": 6.42,
+   "type": "coup"
+  },
+  {
+   "t": 7.44,
+   "type": "sticker"
+  },
+  {
+   "t": 8.27,
+   "type": "position"
+  },
+  {
+   "t": 10.06,
+   "type": "coup"
+  },
+  {
+   "t": 11.3,
+   "type": "fleches"
+  },
+  {
+   "t": 11.3,
+   "type": "sticker"
+  },
+  {
+   "t": 15.98,
+   "type": "fleches"
+  },
+  {
+   "t": 18.06,
+   "type": "coup"
+  },
+  {
+   "t": 19.36,
+   "type": "coup"
+  },
+  {
+   "t": 19.36,
+   "type": "zoom"
+  },
+  {
+   "t": 20.74,
+   "type": "sticker"
+  },
+  {
+   "t": 22.93,
+   "type": "position"
+  }
+ ],
+ "musique": "sneaky_spelunking.mp3"
+}
