@@ -2383,3 +2383,19 @@ EXB = "fen:2r1r1k1/5ppp/8/8/8/8/3Q1PPP/3R2K1_b_-_-_0_1"
 _EXA_SC = ("""[p """ + EXB + """] [m Red8] [z d4e5 1.06 1.2] [f d8d2] Save the queen, [s tag d2 1.4 QUEEN_HANGS] or take the rook? [h] His king is stuck behind [f f7h7 g8h8] its own pawns. So the queen [m Qxd8+ brillant] [z e8 1.12 1.6] takes the rook, check! [f d8g8] The other rook [m Rxd8] has to take back: his king [f g8f8 g8h8] has no squares. Now your rook [m Rxd8# mat] [x impact] takes, checkmate! [s tag g7 1.5 BACK_RANK] His pawns locked his own king in. Follow for a trap a day: I only sacrifice queens on purpose. So when your queen hangs, [p """ + EXB + """] save the queen, or take the rook?""")
 PERSO.update({"exemple_clair_dame_1": {"cote": "blancs", "sous_titres": "phrase", "hook": "Save the queen,|or take the rook?", "script": _EXA_SC, "voix": _lu(_EXA_SC)}})
 QUESTIONS.update({"exemple_clair_dame_1": "Save the queen,|or take the rook?"})
+
+# 2/12 (Claude) : 4 EXEMPLES de plus pour Simon, mêmes positions vérifiées que tour_libre / dames_cavalier / sans_pat / badge_promo, réécrites aux règles du jour :
+# règle d'or (coup d'installation + zoom doux ensemble en tête, plan large à l'image 0), vrai dilemme binaire, flèches calées sur la voix, Follow drôle, boucle exacte.
+BP2 = "fen:3k2K1/5P2/7r/8/8/8/8/7N_w_-_-_1_2"
+_EX4 = {
+"exemple_clair_tour_1": ("blancs", "Free rook:|take it, or not?",
+"""[p """ + TLA + """] [m Rb2] [z d4e5 1.06 1.2] [f b5b2] Free rook: take it, [s tag b2 1.4 FREE_ROOK?] or not? [h] Take it? [m Qxb2 gaffe] His rook [m Rd1# mat] [x impact] [f d4d1] drops to d1, [f d1g1] [s tag g1 1.4 YOU'RE_MATED] and you're mated. [p """ + TLB + """] Don't! Queen [m Qe8# mat] [x impact] to e8: [f e8g8] checkmate! [f f7h7] [s tag g7 1.5 BACK_RANK] His pawns locked his own king in. Follow for more traps: that rook was free, my advice isn't. So, free rook: [p """ + TLA + """] take it, or not?"""),
+"exemple_clair_dames_1": ("blancs", "Queen takes,|or knight checks?",
+"""[p """ + DCA + """] [m Qd7] [z e6 1.06 1.2] [f h3d7] Queen takes, [f e4f6] or knight checks? [h] Queen takes? [m Qxd7+ gaffe] He [m Kxd7] takes back: [s tag d7 1.4 DRAW] only a draw. [p """ + DCB + """] Knight [m Nf6+] [x impact] to f6 [f f6e8 f6d7] [s tag f6 1.4 FORK] forks his king and his queen. His king [m Ke7] steps aside, and the knight [m Nxd7] [x impact] takes his queen! [s tag d7 1.5 QUEEN_WON] Follow for more forks: I promise they're not all this lucky. So: queen takes, [p """ + DCA + """] or knight checks?"""),
+"exemple_clair_pat_1": ("blancs", "Move the queen,|or the knight?",
+"""[p """ + SPA + """] [m Ka1] [z c3 1.06 1.2] [f g2c2] Move the queen, [f a3c4] or the knight? [h] Queen [m Qc2 gaffe] to c2? [s tag a1 1.4 STALEMATE] Stalemate. [p """ + SPB + """] Knight [m Nc4 brillant] [x impact] to c4! [f a1b1] He gets one square: [m Kb1] [f g2b2] now the queen [m Qb2# mat] [x impact] to b2: checkmate! [s tag b2 1.5 CHECKMATE] Follow for a tactic a day: stalemate is not included. So: move the queen, [p """ + SPA + """] or the knight?"""),
+"exemple_clair_promo_1": ("blancs", "Promote: queen,|or rook?",
+"""[p """ + BPA + """] [m Rh6] [z e6 1.06 1.2] [f f7f8] Promote: queen, [s tag f8 1.2 QUEEN?] or rook? [h] Rook? [m f8=R+ gaffe] He [m Kd7] just steps aside: [s tag f8 1.4 NOTHING] nothing. [p """ + BP2 + """] Queen [m f8=Q+ brillant] [x impact] to f8: check, [f f8d8 f8h6] and she eyes the rook on h6. His king [m Kd7] steps aside, and the queen [m Qxh6] [x impact] takes it! [s tag h6 1.5 ROOK_WON] Follow for more promotions: I never ask twice. So: promote the queen, [p """ + BPA + """] or the rook?"""),
+}
+PERSO.update({k: {"cote": c, "sous_titres": "phrase", "hook": h, "script": sc, "voix": _lu(sc)} for k, (c, h, sc) in _EX4.items()})
+QUESTIONS.update({k: v[1] for k, v in _EX4.items()})
