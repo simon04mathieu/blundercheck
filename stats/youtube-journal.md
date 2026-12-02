@@ -2789,3 +2789,6 @@
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "189"}
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "190"}
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "190"}
+{"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "190"}
+### 2026-12-02 18:01 publications/youtube/sans_pat_a1_1.json
+{"id": "XI7PbZQd9oI", "url": "https://www.youtube.com/shorts/XI7PbZQd9oI", "statut": "public", "publier_le": null}
