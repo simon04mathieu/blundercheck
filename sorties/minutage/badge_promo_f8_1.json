@@ -1,0 +1,121 @@
+{
+ "nom": "badge_promo_f8_1",
+ "tempo": 1.0,
+ "duree_s": 14.58,
+ "hook": {
+  "texte": "He just blundered:|see why?",
+  "fin": 2.68
+ },
+ "question": {
+  "texte": "He just blundered:|see why?",
+  "t": 11.38
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "He just blundered."
+  },
+  {
+   "t": 1.58,
+   "texte": "See why?"
+  },
+  {
+   "t": 2.68,
+   "texte": "Pawn to f8 queen, check!"
+  },
+  {
+   "t": 5.64,
+   "texte": "And she eyes the rook on h6."
+  },
+  {
+   "t": 8.4,
+   "texte": "His king steps aside."
+  },
+  {
+   "t": 10.2,
+   "texte": "Queen takes it!"
+  },
+  {
+   "t": 12.16,
+   "texte": "So when a rook wanders off ask"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.7,
+   "coup": "Rh6",
+   "badge": null
+  },
+  {
+   "t": 4.04,
+   "coup": "f8=Q+",
+   "badge": null
+  },
+  {
+   "t": 8.8,
+   "coup": "Kd7",
+   "badge": null
+  },
+  {
+   "t": 10.5,
+   "coup": "Qxh6",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.0,
+   "type": "fleches"
+  },
+  {
+   "t": 0.14,
+   "type": "sticker"
+  },
+  {
+   "t": 0.7,
+   "type": "coup"
+  },
+  {
+   "t": 0.7,
+   "type": "zoom"
+  },
+  {
+   "t": 4.04,
+   "type": "coup"
+  },
+  {
+   "t": 5.64,
+   "type": "fleches"
+  },
+  {
+   "t": 5.64,
+   "type": "sticker"
+  },
+  {
+   "t": 8.8,
+   "type": "coup"
+  },
+  {
+   "t": 10.5,
+   "type": "coup"
+  },
+  {
+   "t": 10.5,
+   "type": "zoom"
+  },
+  {
+   "t": 12.16,
+   "type": "sticker"
+  },
+  {
+   "t": 13.93,
+   "type": "position"
+  }
+ ],
+ "musique": "sneaky_spelunking.mp3"
+}
