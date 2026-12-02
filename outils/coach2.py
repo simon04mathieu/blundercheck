@@ -87,8 +87,10 @@ def construire(nom, mots):
     # 26/11 (Simon) : « la première image ne doit pas être zoomée : un premier plan large de 0,3-0,4 s, puis zoom et mouvement
     # en même temps » -> le 1er coup et le zoom collé dessus sont jamais avant 0,7 s (28/11), quel que soit le calage de la voix
     i0 = next((i for i, a_ in enumerate(actions) if a_[1] == "coup"), None)
-    if i0 is not None and actions[i0][0] < 1.0:
-        t0 = actions[i0][0]; cible = max(t0, 0.70)  # 28/11 (Simon) : « un poil trop vite », compromis à 0,7 s (avant : 0,4 s), sinon la voix décide
+    # 2/12 (Simon, RÈGLE D'OR) : « UN MOUVEMENT ENTRE 0,4 ET 0,8 SEC » : le 1er coup tombe TOUJOURS dans [0,7 ; 0,8] s (0,7 = le compromis du 28/11),
+    # qu'il soit trop tôt ou trop tard dans le script ; un script doit donc commencer par un coup (coup d'installation) avant la voix.
+    if i0 is not None:
+        t0 = actions[i0][0]; cible = t0 if 0.70 <= t0 <= 0.80 else 0.70
         if cible != t0:
             actions = [((cible if (a_[1] == "coup" and i == i0) or (a_[1] == "zoom" and abs(a_[0] - t0) <= 0.1) else a_[0]),) + a_[1:]
                        for i, a_ in enumerate(actions)]
