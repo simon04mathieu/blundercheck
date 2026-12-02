@@ -2772,3 +2772,4 @@
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "189"}
 ### 2026-12-02 15:01 publications/youtube/dames_cavalier_f6_1.json
 {"id": "o29Uv-K4JqE", "url": "https://www.youtube.com/shorts/o29Uv-K4JqE", "statut": "public", "publier_le": null}
+{"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "189"}
