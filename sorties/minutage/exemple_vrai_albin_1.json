@@ -4,7 +4,7 @@
  "duree_s": 18.1,
  "hook": {
   "texte": "Bishop attacked:|retreat, or check?",
-  "fin": 3.18
+  "fin": 2.5
  },
  "question": {
   "texte": "Bishop attacked:|retreat, or check?",
@@ -16,7 +16,7 @@
    "texte": "Bishop attacked: retreat or check?"
   },
   {
-   "t": 3.18,
+   "t": 2.5,
    "texte": "Check!"
   },
   {
@@ -24,23 +24,23 @@
    "texte": "White takes."
   },
   {
-   "t": 5.44,
+   "t": 5.34,
    "texte": "Queen takes back check!"
   },
   {
-   "t": 7.84,
+   "t": 7.54,
    "texte": "He blocks."
   },
   {
-   "t": 8.84,
+   "t": 8.76,
    "texte": "Checkmate!"
   },
   {
-   "t": 10.04,
+   "t": 9.84,
    "texte": "Follow for more traps I give away bishops never followers."
   },
   {
-   "t": 14.82,
+   "t": 14.56,
    "texte": "So when your bishop is attacked retreat, or check?"
   }
  ],
@@ -51,7 +51,7 @@
    "badge": null
   },
   {
-   "t": 3.18,
+   "t": 2.5,
    "coup": "Bh4+",
    "badge": "brillant"
   },
@@ -61,17 +61,17 @@
    "badge": null
   },
   {
-   "t": 5.44,
+   "t": 5.34,
    "coup": "Qxh4+",
    "badge": null
   },
   {
-   "t": 7.84,
+   "t": 7.54,
    "coup": "g3",
    "badge": null
   },
   {
-   "t": 8.84,
+   "t": 8.76,
    "coup": "Qxg3#",
    "badge": null
   }
@@ -95,15 +95,15 @@
    "type": "zoom"
   },
   {
-   "t": 1.26,
+   "t": 1.16,
    "type": "sticker"
   },
   {
-   "t": 1.76,
+   "t": 1.62,
    "type": "fleches"
   },
   {
-   "t": 3.18,
+   "t": 2.5,
    "type": "coup"
   },
   {
@@ -115,31 +115,31 @@
    "type": "coup"
   },
   {
-   "t": 5.44,
+   "t": 5.34,
    "type": "coup"
   },
   {
-   "t": 5.44,
+   "t": 5.34,
    "type": "fleches"
   },
   {
-   "t": 7.84,
+   "t": 7.54,
    "type": "coup"
   },
   {
-   "t": 7.84,
+   "t": 7.54,
    "type": "fleches"
   },
   {
-   "t": 8.84,
+   "t": 8.76,
    "type": "coup"
   },
   {
-   "t": 10.04,
+   "t": 9.84,
    "type": "sticker"
   },
   {
-   "t": 16.55,
+   "t": 16.53,
    "type": "position"
   }
  ],
