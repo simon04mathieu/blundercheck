@@ -1,0 +1,137 @@
+{
+ "nom": "exemple_clair_tour_1",
+ "tempo": 1.0,
+ "duree_s": 21.7,
+ "hook": {
+  "texte": "Free rook:|take it, or not?",
+  "fin": 3.4
+ },
+ "question": {
+  "texte": "Free rook:|take it, or not?",
+  "t": 18.5
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "Free rook: take it or not?"
+  },
+  {
+   "t": 3.4,
+   "texte": "Take it?"
+  },
+  {
+   "t": 4.7,
+   "texte": "His rook drops to d1 and you're mated."
+  },
+  {
+   "t": 7.9,
+   "texte": "Don't!"
+  },
+  {
+   "t": 8.96,
+   "texte": "Queen to e8 checkmate!"
+  },
+  {
+   "t": 11.44,
+   "texte": "His pawns locked his own king in."
+  },
+  {
+   "t": 14.02,
+   "texte": "Follow for more traps that rook was free my advice isn't."
+  },
+  {
+   "t": 18.86,
+   "texte": "So, free rook take it, or not?"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.7,
+   "coup": "Rb2",
+   "badge": null
+  },
+  {
+   "t": 4.7,
+   "coup": "Qxb2",
+   "badge": "gaffe"
+  },
+  {
+   "t": 5.7,
+   "coup": "Rd1#",
+   "badge": "mat"
+  },
+  {
+   "t": 9.26,
+   "coup": "Qe8#",
+   "badge": "mat"
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.0,
+   "type": "fleches"
+  },
+  {
+   "t": 0.7,
+   "type": "coup"
+  },
+  {
+   "t": 0.7,
+   "type": "zoom"
+  },
+  {
+   "t": 1.52,
+   "type": "sticker"
+  },
+  {
+   "t": 4.7,
+   "type": "coup"
+  },
+  {
+   "t": 5.7,
+   "type": "coup"
+  },
+  {
+   "t": 5.7,
+   "type": "fleches"
+  },
+  {
+   "t": 6.68,
+   "type": "fleches"
+  },
+  {
+   "t": 6.68,
+   "type": "sticker"
+  },
+  {
+   "t": 8.43,
+   "type": "position"
+  },
+  {
+   "t": 9.26,
+   "type": "coup"
+  },
+  {
+   "t": 10.18,
+   "type": "fleches"
+  },
+  {
+   "t": 11.44,
+   "type": "fleches"
+  },
+  {
+   "t": 11.44,
+   "type": "sticker"
+  },
+  {
+   "t": 20.31,
+   "type": "position"
+  }
+ ],
+ "musique": "sneaky_spelunking.mp3"
+}

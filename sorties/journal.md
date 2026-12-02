@@ -1754,3 +1754,6 @@
       File "/home/runner/work/blundercheck/blundercheck/outils/chess/__init__.py", line 3207, in parse_san
         raise IllegalMoveError(f"illegal san: {san!r} in {self.fen()}")
     chess.IllegalMoveError: illegal san: 'f8=Q+' in 5RK1/3k4/7r/8/8/8/8/7N w - - 1 3
+### commandes/perso_exemple_clair_tour_1.json
+    voix générée : 233 caractères
+    OK /home/runner/work/blundercheck/blundercheck/sorties/exemple_clair_tour_1.mp4 {"voix_brute_s": 21.6, "tempo": 1.0, "video_s": 21.6, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "sneaky_spelunking.mp3", "mots_transcrits": 46, "minutage": "8 phrases, 4 coups, 0 pauses"}
