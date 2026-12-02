@@ -319,3 +319,5 @@ jeton Threads renouvelé (valable 59 jours)
 {"reseau": "threads", "id": "18133015666853692"}
 ### 2026-12-02 12:02 publications/threads/badge_promo_f8_1.json
 {"reseau": "threads", "id": "18125407930821450"}
+### 2026-12-02 15:02 publications/threads/dames_cavalier_f6_1.json
+{"reseau": "threads", "id": "18144214753723823"}
