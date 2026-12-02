@@ -1684,3 +1684,6 @@
 ### commandes/perso_sans_pat_a1_1.json
     voix réutilisée (0 crédit)
     OK /home/runner/work/blundercheck/blundercheck/sorties/sans_pat_a1_1.mp4 {"voix_brute_s": 18.7, "tempo": 1.0, "video_s": 18.8, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "zoobeedoo.mp3", "mots_transcrits": 32, "minutage": "9 phrases, 6 coups, 0 pauses"}
+### commandes/perso_tour_libre_b2_1.json
+    voix réutilisée (0 crédit)
+    OK /home/runner/work/blundercheck/blundercheck/sorties/tour_libre_b2_1.mp4 {"voix_brute_s": 19.8, "tempo": 1.0, "video_s": 19.8, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "got_him_from_behind.mp3", "mots_transcrits": 39, "minutage": "9 phrases, 4 coups, 0 pauses"}
