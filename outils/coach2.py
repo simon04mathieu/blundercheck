@@ -109,7 +109,14 @@ def construire(nom, mots):
             def _dec(t_):
                 k = max([j for j in range(len(orig)) if t_ >= orig[j] - 1e-9], default=-1)
                 return decal[k] if k >= 0 else 0.0
-            actions = [(a_[0] + _dec(a_[0]),) + a_[1:] for a_ in actions]
+            def _nouv(a_):   # 2/12 : une position/flèche/zoom ne doit jamais passer APRÈS le coup suivant (sinon le coup s'applique sur l'ancien plateau : « illegal san »)
+                t_ = a_[0]
+                if a_[1] == "coup": return t_ + _dec(t_)
+                n_ = t_ + _dec(t_)
+                suiv = [j for j in range(len(orig)) if orig[j] > t_ + 1e-9]
+                if suiv: n_ = min(n_, neufs[suiv[0]] - 0.02)
+                return n_
+            actions = [(_nouv(a_),) + a_[1:] for a_ in actions]
             retard = decal[-1]
             if retard > 0.3: duree_plus = retard - 0.3
     # sous-titres : groupes de 2 à 5 mots, coupés sur la ponctuation
