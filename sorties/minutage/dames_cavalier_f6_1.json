@@ -1,14 +1,14 @@
 {
  "nom": "dames_cavalier_f6_1",
  "tempo": 1.0,
- "duree_s": 22.78,
+ "duree_s": 21.94,
  "hook": {
   "texte": "Both queens hang:|take, or check?",
-  "fin": 3.54
+  "fin": 3.42
  },
  "question": {
   "texte": "Both queens hang:|take, or check?",
-  "t": 19.58
+  "t": 18.74
  },
  "phrases": [
   {
@@ -16,35 +16,35 @@
    "texte": "Both queens hang take, or check?"
   },
   {
-   "t": 3.54,
+   "t": 3.42,
    "texte": "Take?"
   },
   {
-   "t": 4.9,
+   "t": 4.62,
    "texte": "He takes back only a draw."
   },
   {
-   "t": 7.88,
+   "t": 7.48,
    "texte": "Check!"
   },
   {
-   "t": 9.08,
+   "t": 8.66,
    "texte": "Knight to f6 forks his king and his queen."
   },
   {
-   "t": 12.6,
-   "texte": "Follow for more forks."
-  },
-  {
-   "t": 14.42,
-   "texte": "Mostly forks."
-  },
-  {
-   "t": 16.18,
+   "t": 12.12,
    "texte": "His king steps aside and the knight takes his queen!"
   },
   {
-   "t": 20.14,
+   "t": 15.66,
+   "texte": "Follow for more forks."
+  },
+  {
+   "t": 17.5,
+   "texte": "Mostly forks."
+  },
+  {
+   "t": 19.28,
    "texte": "So when both queens hang ask"
   }
  ],
@@ -55,27 +55,27 @@
    "badge": null
   },
   {
-   "t": 4.9,
+   "t": 3.42,
    "coup": "Qxd7+",
    "badge": "gaffe"
   },
   {
-   "t": 5.9,
+   "t": 4.74,
    "coup": "Kxd7",
    "badge": null
   },
   {
-   "t": 9.4,
+   "t": 8.96,
    "coup": "Nf6+",
    "badge": null
   },
   {
-   "t": 16.6,
+   "t": 12.54,
    "coup": "Ke7",
    "badge": null
   },
   {
-   "t": 18.32,
+   "t": 14.1,
    "coup": "Nxd7",
    "badge": null
   }
@@ -99,63 +99,63 @@
    "type": "zoom"
   },
   {
-   "t": 1.52,
+   "t": 1.66,
    "type": "sticker"
   },
   {
-   "t": 1.78,
+   "t": 2.0,
    "type": "sticker"
   },
   {
-   "t": 4.9,
+   "t": 3.42,
    "type": "coup"
   },
   {
-   "t": 5.9,
+   "t": 4.74,
    "type": "coup"
   },
   {
-   "t": 6.94,
+   "t": 5.82,
    "type": "sticker"
   },
   {
-   "t": 8.71,
+   "t": 7.43,
    "type": "position"
   },
   {
-   "t": 9.4,
+   "t": 8.96,
    "type": "coup"
   },
   {
-   "t": 10.16,
+   "t": 9.66,
    "type": "fleches"
   },
   {
-   "t": 10.16,
+   "t": 9.66,
    "type": "sticker"
   },
   {
-   "t": 14.42,
-   "type": "fleches"
-  },
-  {
-   "t": 16.6,
+   "t": 12.54,
    "type": "coup"
   },
   {
-   "t": 18.32,
+   "t": 14.1,
    "type": "coup"
   },
   {
-   "t": 18.32,
+   "t": 14.1,
    "type": "zoom"
   },
   {
-   "t": 20.14,
+   "t": 15.66,
    "type": "sticker"
   },
   {
-   "t": 22.09,
+   "t": 17.5,
+   "type": "sticker"
+  },
+  {
+   "t": 21.33,
    "type": "position"
   }
  ],
