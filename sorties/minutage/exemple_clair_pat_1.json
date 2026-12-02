@@ -1,0 +1,134 @@
+{
+ "nom": "exemple_clair_pat_1",
+ "tempo": 1.0,
+ "duree_s": 19.74,
+ "hook": {
+  "texte": "Move the queen,|or the knight?",
+  "fin": 2.6
+ },
+ "question": {
+  "texte": "Move the queen,|or the knight?",
+  "t": 16.54
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "Move the queen or the knight?"
+  },
+  {
+   "t": 2.6,
+   "texte": "Queen to c2?"
+  },
+  {
+   "t": 4.26,
+   "texte": "Stalemate."
+  },
+  {
+   "t": 5.68,
+   "texte": "Knight to c4!"
+  },
+  {
+   "t": 7.58,
+   "texte": "He gets one square now the queen to b2 checkmate!"
+  },
+  {
+   "t": 12.52,
+   "texte": "Follow for a tactic a day stalemate is not included."
+  },
+  {
+   "t": 16.96,
+   "texte": "So: move the queen or the knight?"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.7,
+   "coup": "Ka1",
+   "badge": null
+  },
+  {
+   "t": 2.8,
+   "coup": "Qc2",
+   "badge": "gaffe"
+  },
+  {
+   "t": 6.0,
+   "coup": "Nc4",
+   "badge": "brillant"
+  },
+  {
+   "t": 9.22,
+   "coup": "Kb1",
+   "badge": null
+  },
+  {
+   "t": 10.22,
+   "coup": "Qb2#",
+   "badge": "mat"
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.0,
+   "type": "fleches"
+  },
+  {
+   "t": 0.7,
+   "type": "coup"
+  },
+  {
+   "t": 0.7,
+   "type": "zoom"
+  },
+  {
+   "t": 0.72,
+   "type": "fleches"
+  },
+  {
+   "t": 2.8,
+   "type": "coup"
+  },
+  {
+   "t": 4.26,
+   "type": "sticker"
+  },
+  {
+   "t": 5.63,
+   "type": "position"
+  },
+  {
+   "t": 6.0,
+   "type": "coup"
+  },
+  {
+   "t": 7.58,
+   "type": "fleches"
+  },
+  {
+   "t": 9.22,
+   "type": "coup"
+  },
+  {
+   "t": 9.22,
+   "type": "fleches"
+  },
+  {
+   "t": 10.22,
+   "type": "coup"
+  },
+  {
+   "t": 12.92,
+   "type": "sticker"
+  },
+  {
+   "t": 18.91,
+   "type": "position"
+  }
+ ],
+ "musique": "losing_your_marbles.mp3"
+}

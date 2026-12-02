@@ -1736,3 +1736,6 @@
       File "/home/runner/work/blundercheck/blundercheck/outils/chess/__init__.py", line 3207, in parse_san
         raise IllegalMoveError(f"illegal san: {san!r} in {self.fen()}")
     chess.IllegalMoveError: illegal san: 'Ke7' in 4k1K1/3q4/8/8/4N3/7Q/8/8 w - - 1 2
+### commandes/perso_exemple_clair_pat_1.json
+    voix générée : 209 caractères
+    OK /home/runner/work/blundercheck/blundercheck/sorties/exemple_clair_pat_1.mp4 {"voix_brute_s": 19.5, "tempo": 1.0, "video_s": 19.6, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "losing_your_marbles.mp3", "mots_transcrits": 40, "minutage": "7 phrases, 5 coups, 0 pauses"}
