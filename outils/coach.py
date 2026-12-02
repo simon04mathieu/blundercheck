@@ -434,7 +434,13 @@ def run(spec, out_video, out_wav, tempo=1.0):
                     icons = [(mv.to_square, badge)]; badge_fx(at, badge)
                     if badge in ("mat", "gaffe") and len(zooms) < 3 and not any(abs(z0 - at) < 4 for z0, *_ in zooms):  # 29/10 (Simon) : 2-3 zooms au bon moment (gaffe, mat), jamais à moins de 4 s d'intervalle
                         fz, dz = (1.35, 1.1) if badge == "gaffe" else (1.5, 1.8)  # règle 12 : zoom au payoff (et sur la gaffe, pour le rythme)
-                        zooms.append((at, chess.square_name(mv.to_square), fz, dz))
+                        zsq = chess.square_name(mv.to_square)
+                        if badge == "mat" and b.king(b.turn) is not None:   # 2/12 : au mat, le zoom cadre la pièce qui mate ET le roi maté (le roi ne sort jamais du cadre)
+                            ks = b.king(b.turn)
+                            zsq += chess.square_name(ks)
+                            span = max(abs(chess.square_file(mv.to_square) - chess.square_file(ks)), abs(chess.square_rank(mv.to_square) - chess.square_rank(ks)))
+                            fz = min(fz, 8.0 / (span + 2.5))
+                        zooms.append((at, zsq, fz, dz))
                 anim = None
                 frame = image(b, last, None, icons, arrows, stickers, t, zf)
             else:
