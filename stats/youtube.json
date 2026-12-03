@@ -1,5 +1,5 @@
 {
- "date": "2026-12-03T23:31:25.428342+00:00",
+ "date": "2026-12-03T23:41:18.624214+00:00",
  "chaine": {
   "id": "UCOeNkeulS5bvT5MQ9ZjhqmA",
   "nom": "BlunderCheck",
@@ -21,7 +21,7 @@
    "publiee": "2026-12-03T15:01:39Z",
    "statut": "public",
    "duree": "PT19S",
-   "vues": 584,
+   "vues": 1034,
    "jaime": 9,
    "commentaires": 0
   },
@@ -30,8 +30,8 @@
    "publiee": "2026-12-03T12:01:41Z",
    "statut": "public",
    "duree": "PT19S",
-   "vues": 1154,
-   "jaime": 20,
+   "vues": 1171,
+   "jaime": 19,
    "commentaires": 0
   },
   "2Jc9NcemlTY": {
@@ -48,7 +48,7 @@
    "publiee": "2026-12-02T18:01:31Z",
    "statut": "public",
    "duree": "PT19S",
-   "vues": 5700,
+   "vues": 5710,
    "jaime": 26,
    "commentaires": 7
   },
@@ -66,7 +66,7 @@
    "publiee": "2026-12-02T12:02:15Z",
    "statut": "public",
    "duree": "PT15S",
-   "vues": 23513,
+   "vues": 23804,
    "jaime": 35,
    "commentaires": 8
   },
@@ -75,7 +75,7 @@
    "publiee": "2026-12-02T09:01:40Z",
    "statut": "public",
    "duree": "PT20S",
-   "vues": 2666,
+   "vues": 2667,
    "jaime": 19,
    "commentaires": 1
   },
@@ -84,7 +84,7 @@
    "publiee": "2026-12-01T18:01:39Z",
    "statut": "public",
    "duree": "PT24S",
-   "vues": 21108,
+   "vues": 21126,
    "jaime": 74,
    "commentaires": 2
   },
@@ -93,8 +93,8 @@
    "publiee": "2026-12-01T15:01:30Z",
    "statut": "public",
    "duree": "PT20S",
-   "vues": 1426,
-   "jaime": 9,
+   "vues": 1454,
+   "jaime": 10,
    "commentaires": 0
   },
   "tRNCht3Tt1U": {
@@ -111,7 +111,7 @@
    "publiee": "2026-12-01T09:01:39Z",
    "statut": "public",
    "duree": "PT19S",
-   "vues": 15595,
+   "vues": 15608,
    "jaime": 90,
    "commentaires": 2
   },
@@ -264,7 +264,7 @@
    "publiee": "2026-11-26T18:01:36Z",
    "statut": "public",
    "duree": "PT14S",
-   "vues": 17618,
+   "vues": 17619,
    "jaime": 35,
    "commentaires": 3
   },
@@ -435,7 +435,7 @@
    "publiee": "2026-11-22T09:02:55Z",
    "statut": "public",
    "duree": "PT14S",
-   "vues": 10119,
+   "vues": 10120,
    "jaime": 46,
    "commentaires": 2
   },
