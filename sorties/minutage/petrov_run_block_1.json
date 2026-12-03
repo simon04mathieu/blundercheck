@@ -1,14 +1,14 @@
 {
  "nom": "petrov_run_block_1",
  "tempo": 1.0,
- "duree_s": 29.66,
+ "duree_s": 25.14,
  "hook": {
   "texte": "Knight attacked:|run, or block?",
-  "fin": 3.28
+  "fin": 3.54
  },
  "question": {
   "texte": "Knight attacked:|run, or block?",
-  "t": 26.46
+  "t": 21.94
  },
  "phrases": [
   {
@@ -16,43 +16,35 @@
    "texte": "Knight attacked: run or block?"
   },
   {
-   "t": 3.28,
+   "t": 3.54,
    "texte": "Run?"
   },
   {
-   "t": 4.44,
-   "texte": "Knight to c6 check from the queen behind it and the knight hits yours."
+   "t": 4.58,
+   "texte": "Knight to c6 discovered check, and it hits your queen."
   },
   {
-   "t": 9.8,
-   "texte": "You block, he takes."
+   "t": 9.32,
+   "texte": "Forced, queen gone."
   },
   {
-   "t": 11.8,
-   "texte": "Queen gone."
+   "t": 11.84,
+   "texte": "Block with the queen!"
   },
   {
-   "t": 13.14,
-   "texte": "Block with your queen!"
+   "t": 13.74,
+   "texte": "He takes, d6 pins his knight."
   },
   {
-   "t": 14.88,
-   "texte": "He takes your knight."
+   "t": 16.72,
+   "texte": "He defends, piece back!"
   },
   {
-   "t": 16.76,
-   "texte": "Pawn d6: his knight is pinned."
+   "t": 18.8,
+   "texte": "Follow: cheaper than a queen."
   },
   {
-   "t": 19.94,
-   "texte": "He defends, you win it back!"
-  },
-  {
-   "t": 22.54,
-   "texte": "Follow: it's cheaper than a queen."
-  },
-  {
-   "t": 25.72,
+   "t": 21.34,
    "texte": "So when your knight is attacked run, or block?"
   }
  ],
@@ -63,47 +55,47 @@
    "badge": null
   },
   {
-   "t": 4.44,
+   "t": 3.54,
    "coup": "Nf6",
    "badge": "gaffe"
   },
   {
-   "t": 5.44,
+   "t": 5.02,
    "coup": "Nc6+",
    "badge": "brillant"
   },
   {
-   "t": 10.64,
+   "t": 9.32,
    "coup": "Qe7",
    "badge": null
   },
   {
-   "t": 11.64,
+   "t": 10.32,
    "coup": "Nxe7",
    "badge": null
   },
   {
-   "t": 13.38,
+   "t": 12.1,
    "coup": "Qe7",
    "badge": "brillant"
   },
   {
-   "t": 15.0,
+   "t": 13.86,
    "coup": "Qxe4",
    "badge": null
   },
   {
-   "t": 17.14,
+   "t": 14.86,
    "coup": "d6",
    "badge": null
   },
   {
-   "t": 20.98,
+   "t": 16.82,
    "coup": "d4",
    "badge": null
   },
   {
-   "t": 21.98,
+   "t": 17.82,
    "coup": "dxe5",
    "badge": null
   }
@@ -127,75 +119,75 @@
    "type": "zoom"
   },
   {
-   "t": 1.54,
+   "t": 1.52,
    "type": "sticker"
   },
   {
-   "t": 1.8,
+   "t": 1.76,
    "type": "fleches"
   },
   {
-   "t": 4.44,
+   "t": 3.54,
    "type": "coup"
   },
   {
-   "t": 5.44,
+   "t": 5.02,
    "type": "coup"
   },
   {
-   "t": 6.66,
+   "t": 6.6,
    "type": "fleches"
   },
   {
-   "t": 8.12,
+   "t": 7.38,
    "type": "fleches"
   },
   {
-   "t": 10.64,
+   "t": 9.32,
    "type": "coup"
   },
   {
-   "t": 11.64,
+   "t": 10.32,
    "type": "coup"
   },
   {
-   "t": 11.64,
+   "t": 10.32,
    "type": "sticker"
   },
   {
-   "t": 13.36,
+   "t": 11.91,
    "type": "position"
   },
   {
-   "t": 13.38,
+   "t": 12.1,
    "type": "coup"
   },
   {
-   "t": 15.0,
+   "t": 13.86,
    "type": "coup"
   },
   {
-   "t": 17.14,
+   "t": 14.86,
    "type": "coup"
   },
   {
-   "t": 17.14,
+   "t": 14.86,
    "type": "fleches"
   },
   {
-   "t": 20.98,
+   "t": 16.82,
    "type": "coup"
   },
   {
-   "t": 21.98,
+   "t": 17.82,
    "type": "coup"
   },
   {
-   "t": 21.98,
+   "t": 17.82,
    "type": "sticker"
   },
   {
-   "t": 28.63,
+   "t": 23.89,
    "type": "position"
   }
  ],

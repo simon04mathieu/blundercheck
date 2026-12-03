@@ -1803,3 +1803,8 @@
 ### commandes/perso_rubinstein_dame_c7_1.json
     voix générée : 260 caractères
     OK /home/runner/work/blundercheck/blundercheck/sorties/rubinstein_dame_c7_1.mp4 {"voix_brute_s": 21.9, "tempo": 1.0, "video_s": 22.0, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "corny_candy.mp3", "mots_transcrits": 53, "minutage": "9 phrases, 6 coups, 0 pauses"}
+## 2026-12-03 00:11 UTC · run 47000972906
+### commandes/perso_petrov_run_block_1.json
+    voix générée : 266 caractères
+    Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+    OK /home/runner/work/blundercheck/blundercheck/sorties/petrov_run_block_1.mp4 {"voix_brute_s": 25.1, "tempo": 1.0, "video_s": 25.2, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "zoobeedoo.mp3", "mots_transcrits": 47, "minutage": "9 phrases, 10 coups, 0 pauses"}
