@@ -1,5 +1,5 @@
 {
- "date": "2026-12-03T15:21:17.278045+00:00",
+ "date": "2026-12-03T15:31:19.157427+00:00",
  "chaine": {
   "id": "UCOeNkeulS5bvT5MQ9ZjhqmA",
   "nom": "BlunderCheck",
@@ -12,7 +12,7 @@
    "publiee": "2026-12-03T15:01:39Z",
    "statut": "public",
    "duree": "PT19S",
-   "vues": 9,
+   "vues": 14,
    "jaime": 0,
    "commentaires": 0
   },
@@ -39,7 +39,7 @@
    "publiee": "2026-12-02T18:01:31Z",
    "statut": "public",
    "duree": "PT19S",
-   "vues": 2225,
+   "vues": 2286,
    "jaime": 22,
    "commentaires": 5
   },
@@ -57,8 +57,8 @@
    "publiee": "2026-12-02T12:02:15Z",
    "statut": "public",
    "duree": "PT15S",
-   "vues": 11984,
-   "jaime": 27,
+   "vues": 12314,
+   "jaime": 29,
    "commentaires": 6
   },
   "Q5HWfSUOrVg": {
@@ -66,7 +66,7 @@
    "publiee": "2026-12-02T09:01:40Z",
    "statut": "public",
    "duree": "PT20S",
-   "vues": 1908,
+   "vues": 1910,
    "jaime": 16,
    "commentaires": 1
   },
@@ -75,7 +75,7 @@
    "publiee": "2026-12-01T18:01:39Z",
    "statut": "public",
    "duree": "PT24S",
-   "vues": 18201,
+   "vues": 18242,
    "jaime": 70,
    "commentaires": 1
   },
@@ -102,9 +102,9 @@
    "publiee": "2026-12-01T09:01:39Z",
    "statut": "public",
    "duree": "PT19S",
-   "vues": 14683,
+   "vues": 14693,
    "jaime": 89,
-   "commentaires": 1
+   "commentaires": 2
   },
   "UWdavtFt3Jk": {
    "titre": "Queen or knight? Only one wins. ♟️ #chess #shorts",
@@ -1632,7 +1632,7 @@
    "publiee": "2026-10-21T14:31:44Z",
    "statut": "public",
    "duree": "PT24S",
-   "vues": 4,
+   "vues": 1,
    "jaime": 1,
    "commentaires": 0
   },
