@@ -4,7 +4,7 @@
  "duree_s": 22.14,
  "hook": {
   "texte": "Guarded pawn:|take it, or leave it?",
-  "fin": 2.66
+  "fin": 2.62
  },
  "question": {
   "texte": "Guarded pawn:|take it, or leave it?",
@@ -16,19 +16,19 @@
    "texte": "Guarded pawn: take it or leave it?"
   },
   {
-   "t": 2.66,
+   "t": 2.62,
    "texte": "Take it!"
   },
   {
-   "t": 4.68,
+   "t": 4.7,
    "texte": "He takes your knight."
   },
   {
-   "t": 6.14,
+   "t": 6.16,
    "texte": "A blunder?"
   },
   {
-   "t": 7.46,
+   "t": 7.48,
    "texte": "Bishop to c7!"
   },
   {
@@ -36,7 +36,7 @@
    "texte": "His queen is trapped her own pieces box her in and c7 is protected."
   },
   {
-   "t": 14.58,
+   "t": 14.6,
    "texte": "She takes, you take back."
   },
   {
@@ -44,7 +44,7 @@
    "texte": "You win the queen!"
   },
   {
-   "t": 18.26,
+   "t": 18.28,
    "texte": "So when you see a guarded pawn: take it or leave it?"
   }
  ],
@@ -55,12 +55,12 @@
    "badge": null
   },
   {
-   "t": 4.68,
+   "t": 2.62,
    "coup": "Nxd5",
    "badge": "brillant"
   },
   {
-   "t": 5.68,
+   "t": 4.8,
    "coup": "cxd5",
    "badge": null
   },
@@ -99,7 +99,7 @@
    "type": "zoom"
   },
   {
-   "t": 1.12,
+   "t": 1.16,
    "type": "sticker"
   },
   {
@@ -107,15 +107,15 @@
    "type": "fleches"
   },
   {
-   "t": 4.68,
+   "t": 2.62,
    "type": "coup"
   },
   {
-   "t": 5.68,
+   "t": 4.8,
    "type": "coup"
   },
   {
-   "t": 7.02,
+   "t": 6.16,
    "type": "sticker"
   },
   {
@@ -127,7 +127,7 @@
    "type": "fleches"
   },
   {
-   "t": 10.76,
+   "t": 10.78,
    "type": "fleches"
   },
   {
@@ -147,7 +147,7 @@
    "type": "sticker"
   },
   {
-   "t": 20.65,
+   "t": 20.67,
    "type": "position"
   }
  ],
