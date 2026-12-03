@@ -2639,3 +2639,4 @@ Reference&#32;&#35;15&#46;d4f8da17&#46;1795791095&#46;12e17fb6
 {"publish_id": "v_inbox_file~v2.7714861284029892630", "mode": "brouillon", "vie_privee": null, "legende": "Your bishop is attacked: retreat, or check? 👇 Bh4+! Nxh4 Qxh4+ g3 Qxg3#. (Albin Countergambit, real Lichess games) One new trap every day.\n\nFound it? Follow, a new puzzle drops every day.\n\n#chess #chesstactics #chesstraps #chesspuzzle #chesstok #chessgame"}
 {"compte": "BlunderCheck • Chess", "utilisateur": "blundercheck.ches", "abonnes": 87, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
 {"compte": "BlunderCheck • Chess", "utilisateur": "blundercheck.ches", "abonnes": 87, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
+{"compte": "BlunderCheck • Chess", "utilisateur": "blundercheck.ches", "abonnes": 87, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
