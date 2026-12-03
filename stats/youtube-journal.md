@@ -2947,3 +2947,4 @@
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "193"}
 ### 2026-12-03 18:01 publications/youtube/rubinstein_dame_c7_1.json
 {"id": "-6RUJmd8XFU", "url": "https://www.youtube.com/shorts/-6RUJmd8XFU", "statut": "public", "publier_le": null}
+{"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "193"}
