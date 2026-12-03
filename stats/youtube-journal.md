@@ -2885,3 +2885,4 @@
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "190"}
 ### 2026-12-03 09:01 publications/youtube/petrov_run_block_1.json
 {"id": "2Jc9NcemlTY", "url": "https://www.youtube.com/shorts/2Jc9NcemlTY", "statut": "public", "publier_le": null}
+{"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "190"}
