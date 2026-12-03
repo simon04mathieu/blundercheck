@@ -2412,3 +2412,21 @@ _EX2 = {
 }
 PERSO.update({k: {"cote": c, "sous_titres": "phrase", "hook": h, "script": sc, "voix": _lu(sc)} for k, (c, h, sc) in _EX2.items()})
 QUESTIONS.update({k: v[1] for k, v in _EX2.items()})
+
+# 3/12 (Producteur) : file du 3/12. Petrov (e4 e5 Nf3 Nf6 Nxe5 Nxe4 Qe2 : 4…Nf6?? 5.Nc6+ gagne la dame ; 4…Qe7! 5.Qxe4 d6 6.d4 dxe5 rend la pièce)
+# et piège de Rubinstein (GD refusé, 12…f5 13.Nxd5! cxd5 14.Bc7 Qxc7 15.Qxc7, +5) : python-chess + Stockfish 16 vérifiés ; jumeaux FR Englund et Albin.
+PRA = "fen:rnbqkb1r/pppp1ppp/8/4N3/4n3/8/PPPP1PPP/RNBQKB1R_w_KQkq_-_0_4"
+PRB = "fen:rnbqkb1r/pppp1ppp/8/4N3/4n3/8/PPPPQPPP/RNB1KB1R_b_KQkq_-_1_4"
+RUA = "fen:r1bqr1k1/1p1nbppp/p1p5/3p4/3PnB2/2NBPN2/PPQ2PPP/2R2RK1_b_-_-_3_12"
+_P3 = {
+"petrov_run_block_1": ("noirs", "Knight attacked:|run, or block?",
+"""[p """ + PRA + """] [m Qe2] [z d4e5 1.24 1.2] [f e2e4] Knight attacked: [s tag e4 1.2 KNIGHT_ATTACKED] run, [f d8e7] or block? [h] Run? [m Nf6 gaffe] Knight [m Nc6+ brillant] [x impact] to c6: [f e2e8] check from the queen behind it, [f c6d8] and the knight hits yours. You block, [m Qe7] he [m Nxe7] [s tag e7 1.4 QUEEN_LOST] takes. Queen gone. [p """ + PRB + """] Block [m Qe7 brillant] with your queen! He [m Qxe4] takes your knight. Pawn [m d6] [f e7e4] d6: his knight is pinned. He defends, [m d4] you [m dxe5] [s tag e5 1.4 PIECE_BACK] win it back! Follow: it's cheaper than a queen. So when your knight is attacked: [p """ + PRA + """] run, or block?"""),
+"rubinstein_dame_c7_1": ("blancs", "Guarded pawn:|take it, or leave it?",
+"""[p """ + RUA + """] [m f5] [z d4e5 1.24 1.2] [f c3d5] Guarded pawn: [s tag d5 1.2 GUARDED] take it, [f c6d5] or leave it? [h] Take it! [m Nxd5 brillant] [x impact] He [m cxd5] takes your knight. [s tag d5 1.2 KNIGHT_LOST?] A blunder? Bishop [m Bc7 brillant] [x impact] to c7! [f c7d8] His queen is trapped: [f d8e8 d8e7] her own pieces box her in, [f c2c7] and c7 is protected. She [m Qxc7] takes, you [m Qxc7] [x impact] [s tag c7 1.5 QUEEN_WON] take back. You win the queen! So when you see a guarded pawn: [p """ + RUA + """] take it, or leave it?"""),
+"exemple_vrai_englund_1_fr": ("noirs", "Ta dame est attaquée :|fuir, ou échec ?",
+"""[p """ + EN0 + """] [m Nb5] [z d4e5 1.24 1.2] [f b5d4] Dame attaquée : [s tag d4 1.2 DAME_ATTAQUÉE] fuir, [f d4g1] ou échec ? [h] [m Qg1+ brillant] Échec ! [f g1h1] Le roi est bloqué : [f h1g1] seule la tour peut prendre. [m Rxg1] [f f2h1] Et le cavalier [m Nf2# mat] [x impact] arrive : échec et mat ! [s tag h1 1.5 MAT_ÉTOUFFÉ] Abonne-toi : je sacrifie mes dames pour que tu n'aies pas à le faire. Alors quand ta dame est attaquée : [p """ + EN0 + """] fuir, ou échec ?"""),
+"exemple_vrai_albin_1_fr": ("noirs", "Fou attaqué :|reculer, ou échec ?",
+"""[p """ + ALB0 + """] [m h3] [z d4e5 1.24 1.2] [f h3g4] Fou attaqué : [s tag g4 1.2 FOU_ATTAQUÉ] reculer, [f e7h4] ou échec ? [h] [m Bh4+ brillant] Échec ! [f h4e1] [m Nxh4] Les Blancs prennent. [m Qxh4+] [f h4e1] La dame reprend : échec ! [m g3] [f h4g3] Il bloque. [m Qxg3#] [x impact] Échec et mat ! [s tag g3 1.5 ÉCHEC_ET_MAT] Abonne-toi : je donne mes fous, jamais mes abonnés. Alors quand ton fou est attaqué : [p """ + ALB0 + """] reculer, ou échec ?"""),
+}
+PERSO.update({k: {"cote": c, "sous_titres": "phrase", "hook": h, "script": sc, "voix": _lu(sc)} for k, (c, h, sc) in _P3.items()})
+QUESTIONS.update({k: v[1] for k, v in _P3.items()})
