@@ -1,0 +1,121 @@
+{
+ "nom": "exemple_vrai_englund_1_fr",
+ "tempo": 1.0,
+ "duree_s": 22.44,
+ "hook": {
+  "texte": "Ta dame est attaquée :|fuir, ou échec ?",
+  "fin": 3.78
+ },
+ "question": {
+  "texte": "Ta dame est attaquée :|fuir, ou échec ?",
+  "t": 19.24
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "Dame attaquée  fuir, ou échec ?"
+  },
+  {
+   "t": 3.78,
+   "texte": "Échec !"
+  },
+  {
+   "t": 5.44,
+   "texte": "Le roi est bloqué  seule la tour peut prendre."
+  },
+  {
+   "t": 9.38,
+   "texte": "Et le cavalier arrive  échec et mat !"
+  },
+  {
+   "t": 13.28,
+   "texte": "Abonne-toi : je sacrifie mes dames pour que tu n'aies pas à le faire."
+  },
+  {
+   "t": 18.76,
+   "texte": "Alors quand ta dame est attaquée : fuir, ou échec ?"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.7,
+   "coup": "Nb5",
+   "badge": null
+  },
+  {
+   "t": 3.78,
+   "coup": "Qg1+",
+   "badge": "brillant"
+  },
+  {
+   "t": 9.38,
+   "coup": "Rxg1",
+   "badge": null
+  },
+  {
+   "t": 10.38,
+   "coup": "Nf2#",
+   "badge": "mat"
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.0,
+   "type": "fleches"
+  },
+  {
+   "t": 0.7,
+   "type": "coup"
+  },
+  {
+   "t": 0.7,
+   "type": "zoom"
+  },
+  {
+   "t": 1.42,
+   "type": "sticker"
+  },
+  {
+   "t": 2.0,
+   "type": "fleches"
+  },
+  {
+   "t": 3.78,
+   "type": "coup"
+  },
+  {
+   "t": 5.44,
+   "type": "fleches"
+  },
+  {
+   "t": 7.04,
+   "type": "fleches"
+  },
+  {
+   "t": 9.38,
+   "type": "coup"
+  },
+  {
+   "t": 9.38,
+   "type": "fleches"
+  },
+  {
+   "t": 10.38,
+   "type": "coup"
+  },
+  {
+   "t": 13.36,
+   "type": "sticker"
+  },
+  {
+   "t": 20.77,
+   "type": "position"
+  }
+ ],
+ "musique": "baby_animals_playing.mp3"
+}
