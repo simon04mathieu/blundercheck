@@ -1,0 +1,155 @@
+{
+ "nom": "rubinstein_dame_c7_1",
+ "tempo": 1.0,
+ "duree_s": 22.14,
+ "hook": {
+  "texte": "Guarded pawn:|take it, or leave it?",
+  "fin": 2.66
+ },
+ "question": {
+  "texte": "Guarded pawn:|take it, or leave it?",
+  "t": 18.94
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "Guarded pawn: take it or leave it?"
+  },
+  {
+   "t": 2.66,
+   "texte": "Take it!"
+  },
+  {
+   "t": 4.68,
+   "texte": "He takes your knight."
+  },
+  {
+   "t": 6.14,
+   "texte": "A blunder?"
+  },
+  {
+   "t": 7.46,
+   "texte": "Bishop to c7!"
+  },
+  {
+   "t": 9.28,
+   "texte": "His queen is trapped her own pieces box her in and c7 is protected."
+  },
+  {
+   "t": 14.58,
+   "texte": "She takes, you take back."
+  },
+  {
+   "t": 16.74,
+   "texte": "You win the queen!"
+  },
+  {
+   "t": 18.26,
+   "texte": "So when you see a guarded pawn: take it or leave it?"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.7,
+   "coup": "f5",
+   "badge": null
+  },
+  {
+   "t": 4.68,
+   "coup": "Nxd5",
+   "badge": "brillant"
+  },
+  {
+   "t": 5.68,
+   "coup": "cxd5",
+   "badge": null
+  },
+  {
+   "t": 7.76,
+   "coup": "Bc7",
+   "badge": "brillant"
+  },
+  {
+   "t": 14.88,
+   "coup": "Qxc7",
+   "badge": null
+  },
+  {
+   "t": 15.88,
+   "coup": "Qxc7",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.0,
+   "type": "fleches"
+  },
+  {
+   "t": 0.7,
+   "type": "coup"
+  },
+  {
+   "t": 0.7,
+   "type": "zoom"
+  },
+  {
+   "t": 1.12,
+   "type": "sticker"
+  },
+  {
+   "t": 1.76,
+   "type": "fleches"
+  },
+  {
+   "t": 4.68,
+   "type": "coup"
+  },
+  {
+   "t": 5.68,
+   "type": "coup"
+  },
+  {
+   "t": 7.02,
+   "type": "sticker"
+  },
+  {
+   "t": 7.76,
+   "type": "coup"
+  },
+  {
+   "t": 9.28,
+   "type": "fleches"
+  },
+  {
+   "t": 10.76,
+   "type": "fleches"
+  },
+  {
+   "t": 12.26,
+   "type": "fleches"
+  },
+  {
+   "t": 14.88,
+   "type": "coup"
+  },
+  {
+   "t": 15.88,
+   "type": "coup"
+  },
+  {
+   "t": 15.88,
+   "type": "sticker"
+  },
+  {
+   "t": 20.65,
+   "type": "position"
+  }
+ ],
+ "musique": "corny_candy.mp3"
+}

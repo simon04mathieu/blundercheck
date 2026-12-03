@@ -1800,3 +1800,6 @@
 ### commandes/perso_petrov_run_block_1.json
     voix générée : 330 caractères
     OK /home/runner/work/blundercheck/blundercheck/sorties/petrov_run_block_1.mp4 {"voix_brute_s": 29.1, "tempo": 1.0, "video_s": 29.2, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "zoobeedoo.mp3", "mots_transcrits": 61, "minutage": "11 phrases, 10 coups, 0 pauses"}
+### commandes/perso_rubinstein_dame_c7_1.json
+    voix générée : 260 caractères
+    OK /home/runner/work/blundercheck/blundercheck/sorties/rubinstein_dame_c7_1.mp4 {"voix_brute_s": 21.9, "tempo": 1.0, "video_s": 22.0, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "corny_candy.mp3", "mots_transcrits": 53, "minutage": "9 phrases, 6 coups, 0 pauses"}
