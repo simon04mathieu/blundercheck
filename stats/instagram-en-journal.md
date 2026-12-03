@@ -290,3 +290,5 @@ jeton Instagram EN renouvelé (valable 60 jours)
 ### 2026-12-03 15:21 publications/instagram-en/exemple_vrai_albin_1.json
 ÉCHEC :
 ÉCHEC : Instagram EN encodage trop long (10 min)
+### 2026-12-03 15:25 publications/instagram-en/exemple_vrai_albin_1.json
+{"reseau": "instagram-en", "id": "18035836913683712"}
