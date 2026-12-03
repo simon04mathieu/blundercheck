@@ -312,3 +312,5 @@
 {"reseau": "facebook", "id": "1653397269859434", "ok": true}
 ### 2026-12-03 09:01 publications/facebook/petrov_run_block_1.json
 {"reseau": "facebook", "id": "2037956290233518", "ok": true}
+### 2026-12-03 12:02 publications/facebook/exemple_vrai_englund_1.json
+{"reseau": "facebook", "id": "2333642860806611", "ok": true}
