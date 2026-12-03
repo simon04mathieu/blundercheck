@@ -2625,3 +2625,12 @@ Reference&#32;&#35;15&#46;d4f8da17&#46;1795791095&#46;12e17fb6
 {"compte": "BlunderCheck • Chess", "utilisateur": "blundercheck.ches", "abonnes": 87, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
 {"compte": "BlunderCheck • Chess", "utilisateur": "blundercheck.ches", "abonnes": 87, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
 {"compte": "BlunderCheck • Chess", "utilisateur": "blundercheck.ches", "abonnes": 87, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
+{"compte": "BlunderCheck • Chess", "utilisateur": "blundercheck.ches", "abonnes": 87, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
+### 2026-12-03 00:14 publications/tiktok-en/exemple_vrai_albin_1.json
+ÉCHEC : TikTok PUT https://open-upload-i18n.tiktokapis.com/upload -> 404 : null
+### 2026-12-03 00:14 publications/tiktok-en/exemple_vrai_englund_1.json
+{"publish_id": "v_inbox_file~v2.7714863984926689302", "mode": "brouillon", "vie_privee": null, "legende": "Your queen is attacked: run, or check? 👇 Qg1+!! and Nf2 is smothered mate. (Englund Gambit, real Lichess games) One new trap every day.\n\nToo easy? Follow and try tomorrow's.\n\n#chess #chesstactics #chesstraps #chesspuzzle #chesstok #chessgame\n\nMusic: \"Fluffing a Duck\" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/"}
+### 2026-12-03 00:14 publications/tiktok-en/petrov_run_block_1.json
+{"publish_id": "v_inbox_file~v2.7714863641954404374", "mode": "brouillon", "vie_privee": null, "legende": "Your knight is attacked: run, or block? 👇 4…Nf6?? 5.Nc6+ wins your queen. 4…Qe7! holds. (Petrov Defence, real opening trap) One new trap every day.\n\nOnly real players find this. Found it? Follow.\n\n#chess #chesstactics #chesstraps #chesspuzzle #chesstok #chessgame"}
+### 2026-12-03 00:14 publications/tiktok-en/rubinstein_dame_c7_1.json
+{"publish_id": "v_inbox_file~v2.7714863775803230211", "mode": "brouillon", "vie_privee": null, "legende": "That pawn is guarded: take it, or leave it? 👇 13.Nxd5! cxd5 14.Bc7 traps the queen. (Queen's Gambit, Rubinstein trap) One new trap every day.\n\nGot it in 3 seconds? Follow and prove it tomorrow.\n\n#chess #chesstactics #chesstraps #chesspuzzle #chesstok #chessgame"}
