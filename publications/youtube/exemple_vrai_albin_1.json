@@ -1,0 +1,36 @@
+{
+ "titre": "Your bishop is attacked: retreat, or check? ♟️ #chess #shorts",
+ "description": "Your bishop is attacked: retreat, or check? 👇 Bh4+! Nxh4 Qxh4+ g3 Qxg3#. (Albin Countergambit, real Lichess games) Find your own missed mates, free: https://blundercheck.app/try?src=youtube-en\n\n#chess #shorts",
+ "tags": [
+  "chess",
+  "chess traps",
+  "chess openings",
+  "chess tactics"
+ ],
+ "envoyer_apres": "2026-12-03T16:00:00+01:00",
+ "fichier": "sorties/exemple_vrai_albin_1.mp4",
+ "concept": "exemple_vrai_albin",
+ "format": "TACTIQUE",
+ "langue": "en",
+ "duree": 18.1,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "piège d'ouverture",
+  "langue": "en",
+  "duree_s": 18,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "exemple_vrai_albin",
+  "niveau": "1600",
+  "hook": "plan_large+coup_0.7s+zoom1.24+fleches+tag",
+  "interet": "mater",
+  "pieces": 29,
+  "look": "papier",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "oui",
+  "reel": "oui"
+ }
+}

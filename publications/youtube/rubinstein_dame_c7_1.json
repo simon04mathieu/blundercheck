@@ -1,0 +1,36 @@
+{
+ "titre": "That pawn is guarded: take it, or leave it? ♟️ #chess #shorts",
+ "description": "That pawn is guarded: take it, or leave it? 👇 13.Nxd5! cxd5 14.Bc7 traps the queen. (Queen's Gambit, Rubinstein trap) One new trap every day.\n\n#chess #shorts",
+ "tags": [
+  "chess",
+  "chess traps",
+  "chess openings",
+  "chess tactics"
+ ],
+ "envoyer_apres": "2026-12-03T19:00:00+01:00",
+ "fichier": "sorties/rubinstein_dame_c7_1.mp4",
+ "concept": "rubinstein_dame_c7",
+ "format": "TACTIQUE",
+ "langue": "en",
+ "duree": 22.1,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "piège d'ouverture",
+  "langue": "en",
+  "duree_s": 22,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "rubinstein_dame_c7",
+  "niveau": "1900",
+  "hook": "plan_large+coup_0.7s+zoom1.24+fleches+tag",
+  "interet": "gagner la dame",
+  "pieces": 30,
+  "look": "bois",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}

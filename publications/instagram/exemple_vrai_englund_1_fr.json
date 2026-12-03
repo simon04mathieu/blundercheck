@@ -1,0 +1,30 @@
+{
+ "legende": "Ta dame est attaquée : fuir, ou échec ? 👇 Dg1+ !! puis Cf2 mat étouffé. (gambit Englund, vraies parties Lichess) Un piège d'échecs par jour.\n\n#echecs #chess #echecsfr",
+ "envoyer_apres": "2026-12-03T13:00:00+01:00",
+ "fichier": "sorties/exemple_vrai_englund_1_fr.mp4",
+ "concept": "exemple_vrai_englund",
+ "format": "TACTIQUE",
+ "langue": "fr",
+ "duree": 22.4,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "piège d'ouverture",
+  "langue": "fr",
+  "duree_s": 22,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "exemple_vrai_englund",
+  "niveau": "1200",
+  "hook": "plan_large+coup_0.7s+zoom1.24+fleches+tag",
+  "interet": "mater",
+  "pieces": 29,
+  "look": "papier",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "oui",
+  "reel": "oui"
+ },
+ "paire": "exemple_vrai_englund_1"
+}

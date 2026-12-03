@@ -1,0 +1,29 @@
+{
+ "legende": "Your knight is attacked: run, or block? 👇 4…Nf6?? 5.Nc6+ wins your queen. 4…Qe7! holds. (Petrov Defence, real opening trap) One new trap every day.\n\n#chess #chesstactics #chesstraps",
+ "envoyer_apres": "2026-12-03T10:00:00+01:00",
+ "fichier": "sorties/petrov_run_block_1.mp4",
+ "concept": "petrov_run_block",
+ "format": "TACTIQUE",
+ "langue": "en",
+ "duree": 25.1,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "piège d'ouverture",
+  "langue": "en",
+  "duree_s": 25,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "petrov_run_block",
+  "niveau": "900",
+  "hook": "plan_large+coup_0.7s+zoom1.24+fleches+tag",
+  "interet": "gagner la dame",
+  "pieces": 30,
+  "look": "ardoise",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "oui",
+  "reel": "oui"
+ }
+}

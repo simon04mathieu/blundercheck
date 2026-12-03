@@ -1,0 +1,33 @@
+{
+ "legende": "Your queen is attacked: run, or check? 👇 Qg1+!! and Nf2 is smothered mate. (Englund Gambit, real Lichess games) One new trap every day. #chess #chesstactics #chesstraps",
+ "envoyer_apres": "2026-12-03T00:00:00+01:00",
+ "heure_conseillee": "2026-12-03T13:00:00+01:00",
+ "repere": "13 h · exemple_vrai_englund_1 · 18.4 s",
+ "ia": true,
+ "marque": true,
+ "fichier": "sorties/exemple_vrai_englund_1.mp4",
+ "concept": "exemple_vrai_englund",
+ "format": "TACTIQUE",
+ "langue": "en",
+ "duree": 18.4,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "piège d'ouverture",
+  "langue": "en",
+  "duree_s": 18,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "exemple_vrai_englund",
+  "niveau": "1200",
+  "hook": "plan_large+coup_0.7s+zoom1.24+fleches+tag",
+  "interet": "mater",
+  "pieces": 29,
+  "look": "papier",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "oui",
+  "reel": "oui"
+ }
+}
