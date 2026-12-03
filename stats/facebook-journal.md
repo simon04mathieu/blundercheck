@@ -310,3 +310,5 @@
 {"reseau": "facebook", "id": "4561065824114973", "ok": true}
 ### 2026-12-02 18:02 publications/facebook/sans_pat_a1_1.json
 {"reseau": "facebook", "id": "1653397269859434", "ok": true}
+### 2026-12-03 09:01 publications/facebook/petrov_run_block_1.json
+{"reseau": "facebook", "id": "2037956290233518", "ok": true}
