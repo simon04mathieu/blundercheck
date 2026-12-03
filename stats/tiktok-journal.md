@@ -2655,3 +2655,4 @@ http.client.IncompleteRead: IncompleteRead(263 bytes read)
 ### 2026-12-03 00:14 publications/tiktok/exemple_vrai_englund_1_fr.json
 {"publish_id": "v_inbox_file~v2.7714863641954371606", "mode": "brouillon", "vie_privee": null, "legende": "Ta dame est attaquée : fuir, ou échec ? 👇 Dg1+ !! puis Cf2 mat étouffé. (gambit Englund, vraies parties Lichess) Un piège d'échecs par jour.\n\nÉcris ton coup en commentaire, puis abonne-toi pour celui de demain.\n\n#echecs #chess #echecsfr #chesstok #puzzle"}
 {"compte": "BlunderCheck", "utilisateur": "blundercheckapp", "abonnes": 22, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
+{"compte": "BlunderCheck", "utilisateur": "blundercheckapp", "abonnes": 22, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
