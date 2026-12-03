@@ -1,0 +1,147 @@
+{
+ "nom": "exemple_vrai_albin_1_fr",
+ "tempo": 1.0,
+ "duree_s": 20.88,
+ "hook": {
+  "texte": "Fou attaqué :|reculer, ou échec ?",
+  "fin": 3.24
+ },
+ "question": {
+  "texte": "Fou attaqué :|reculer, ou échec ?",
+  "t": 17.68
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "Fou attaqué  reculer, ou échec ?"
+  },
+  {
+   "t": 3.24,
+   "texte": "Échec !"
+  },
+  {
+   "t": 4.3,
+   "texte": "Les Blancs prennent."
+  },
+  {
+   "t": 6.28,
+   "texte": "La dame reprend  échec !"
+  },
+  {
+   "t": 8.46,
+   "texte": "Il bloque."
+  },
+  {
+   "t": 10.0,
+   "texte": "Échec et mat !"
+  },
+  {
+   "t": 12.1,
+   "texte": "Abonne-toi : je donne mes fous jamais mes abonnés."
+  },
+  {
+   "t": 17.0,
+   "texte": "Alors quand ton fou est attaqué : reculer, ou échec ?"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.7,
+   "coup": "h3",
+   "badge": null
+  },
+  {
+   "t": 3.24,
+   "coup": "Bh4+",
+   "badge": "brillant"
+  },
+  {
+   "t": 4.3,
+   "coup": "Nxh4",
+   "badge": null
+  },
+  {
+   "t": 6.28,
+   "coup": "Qxh4+",
+   "badge": null
+  },
+  {
+   "t": 8.46,
+   "coup": "g3",
+   "badge": null
+  },
+  {
+   "t": 10.0,
+   "coup": "Qxg3#",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.0,
+   "type": "fleches"
+  },
+  {
+   "t": 0.7,
+   "type": "coup"
+  },
+  {
+   "t": 0.7,
+   "type": "zoom"
+  },
+  {
+   "t": 1.5,
+   "type": "sticker"
+  },
+  {
+   "t": 1.82,
+   "type": "fleches"
+  },
+  {
+   "t": 3.24,
+   "type": "coup"
+  },
+  {
+   "t": 4.3,
+   "type": "fleches"
+  },
+  {
+   "t": 4.3,
+   "type": "coup"
+  },
+  {
+   "t": 6.28,
+   "type": "coup"
+  },
+  {
+   "t": 6.28,
+   "type": "fleches"
+  },
+  {
+   "t": 8.46,
+   "type": "coup"
+  },
+  {
+   "t": 8.46,
+   "type": "fleches"
+  },
+  {
+   "t": 10.0,
+   "type": "coup"
+  },
+  {
+   "t": 12.1,
+   "type": "sticker"
+  },
+  {
+   "t": 19.32,
+   "type": "position"
+  }
+ ],
+ "musique": "sneaky_spelunking.mp3"
+}
