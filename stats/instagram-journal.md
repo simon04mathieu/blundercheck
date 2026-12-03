@@ -183,3 +183,5 @@
 {"reseau": "instagram", "id": "18026164658927461"}
 ### 2026-12-03 12:02 publications/instagram/exemple_vrai_englund_1_fr.json
 {"reseau": "instagram", "id": "18454541230130748"}
+### 2026-12-03 18:02 publications/instagram/exemple_vrai_albin_1_fr.json
+{"reseau": "instagram", "id": "18081990269738036"}

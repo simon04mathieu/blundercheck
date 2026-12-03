@@ -316,3 +316,5 @@
 {"reseau": "facebook", "id": "2333642860806611", "ok": true}
 ### 2026-12-03 15:01 publications/facebook/exemple_vrai_albin_1.json
 {"reseau": "facebook", "id": "1124653503739468", "ok": true}
+### 2026-12-03 18:02 publications/facebook/rubinstein_dame_c7_1.json
+{"reseau": "facebook", "id": "1698981835201951", "ok": true}

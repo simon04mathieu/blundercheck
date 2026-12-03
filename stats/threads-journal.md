@@ -332,3 +332,5 @@ jeton Threads renouvelé (valable 59 jours)
 ÉCHEC : Threads encodage trop long (10 min)
 ### 2026-12-03 15:24 publications/threads/exemple_vrai_albin_1.json
 {"reseau": "threads", "id": "18116928935163489"}
+### 2026-12-03 18:03 publications/threads/rubinstein_dame_c7_1.json
+{"reseau": "threads", "id": "18118221647150853"}
