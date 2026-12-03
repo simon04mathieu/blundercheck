@@ -1,8 +1,56 @@
 {
- "releve": "2026-12-02T14:09:00Z",
+ "releve": "2026-12-03T18:29:00Z",
  "compte": "blundercheckapp",
  "abonnes": 7,
  "publications": [
+  {
+   "id": "18081990269738036",
+   "caption": "Ton fou est attaqué : reculer, ou échec ? 👇 Fh4+ et mat en trois. (contre-gambit",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "REELS",
+   "permalink": "https://www.instagram.com/reel/DgfudieRCyz/",
+   "timestamp": "2026-12-03T18:02:20+0000",
+   "insights": {
+    "views": 0,
+    "reach": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0
+   }
+  },
+  {
+   "id": "18454541230130748",
+   "caption": "Ta dame est attaquée : fuir, ou échec ? 👇 Dg1+ !! puis Cf2 mat étouffé. (gambit ",
+   "comments_count": 0,
+   "like_count": 2,
+   "media_product_type": "REELS",
+   "permalink": "https://www.instagram.com/reel/DgfFOk7B0iE/",
+   "timestamp": "2026-12-03T12:01:59+0000",
+   "insights": {
+    "views": 138,
+    "reach": 120,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 2
+   }
+  },
+  {
+   "id": "18026164658927461",
+   "caption": "Deux dames en prise : tu prends, ou échec ? 👇 1.Cf6+ ! fourchette roi-dame. 1.Dx",
+   "comments_count": 0,
+   "like_count": 3,
+   "media_product_type": "REELS",
+   "permalink": "https://www.instagram.com/reel/DgdJnxLoNJ9/",
+   "timestamp": "2026-12-02T18:01:52+0000",
+   "insights": {
+    "views": 163,
+    "reach": 123,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 3
+   }
+  },
   {
    "id": "17917391175561049",
    "caption": "Tour gratuite : tu la prends, ou pas ? 👇 1.De8# est mat. 1.Dxb2 ?? Td1# (positio",
@@ -12,8 +60,8 @@
    "permalink": "https://www.instagram.com/reel/DgcgcKPMPgW/",
    "timestamp": "2026-12-02T12:02:07+0000",
    "insights": {
-    "views": 164,
-    "reach": 132,
+    "views": 165,
+    "reach": 133,
     "shares": 0,
     "saved": 0,
     "total_interactions": 1
@@ -45,7 +93,7 @@
    "timestamp": "2026-12-01T12:02:02+0000",
    "insights": {
     "views": 256,
-    "reach": 185,
+    "reach": 186,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0
@@ -76,8 +124,8 @@
    "permalink": "https://www.instagram.com/reel/DgXW81WN4yD/",
    "timestamp": "2026-11-30T12:02:59+0000",
    "insights": {
-    "views": 1898,
-    "reach": 1220,
+    "views": 1902,
+    "reach": 1221,
     "shares": 0,
     "saved": 0,
     "total_interactions": 8
@@ -396,7 +444,7 @@
    "permalink": "https://www.instagram.com/reel/Df96QpNE4ZX/",
    "timestamp": "2026-11-20T14:51:10+0000",
    "insights": {
-    "views": 3115,
+    "views": 3118,
     "reach": 2001,
     "shares": 1,
     "saved": 1,
@@ -433,54 +481,6 @@
     "shares": 0,
     "saved": 0,
     "total_interactions": 3
-   }
-  },
-  {
-   "id": "18098202134479428",
-   "caption": "Quel pion prend ? 👇 Seul 1.fxe6 ! gagne : 1...dxe6 2.d6 et le pion d file à dame",
-   "comments_count": 0,
-   "like_count": 0,
-   "media_product_type": "REELS",
-   "permalink": "https://www.instagram.com/reel/Df5Gi1ikYaD/",
-   "timestamp": "2026-11-18T18:02:18+0000",
-   "insights": {
-    "views": 213,
-    "reach": 134,
-    "shares": 0,
-    "saved": 0,
-    "total_interactions": 0
-   }
-  },
-  {
-   "id": "18108300878346720",
-   "caption": "Tu prends, ou tu fuis ? 👇 Seul 1.Ff5+ ! gagne : 1...Rb8 2.Dxh2 et ta dame prend ",
-   "comments_count": 0,
-   "like_count": 19,
-   "media_product_type": "REELS",
-   "permalink": "https://www.instagram.com/reel/Df4d45HAdkJ/",
-   "timestamp": "2026-11-18T12:07:05+0000",
-   "insights": {
-    "views": 2761,
-    "reach": 1634,
-    "shares": 0,
-    "saved": 1,
-    "total_interactions": 20
-   }
-  },
-  {
-   "id": "18080437508743516",
-   "caption": "Quel pion tu pousses ? 👇 Seul 1.c6 ! gagne (1...bxc6 2.bxa6 et le pion a6 file) ",
-   "comments_count": 0,
-   "like_count": 2,
-   "media_product_type": "REELS",
-   "permalink": "https://www.instagram.com/reel/Df2idyMAvYD/",
-   "timestamp": "2026-11-17T18:08:33+0000",
-   "insights": {
-    "views": 212,
-    "reach": 140,
-    "shares": 0,
-    "saved": 0,
-    "total_interactions": 2
    }
   }
  ],
