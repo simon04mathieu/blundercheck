@@ -2924,3 +2924,6 @@
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "192"}
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "192"}
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "192"}
+{"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "192"}
+### 2026-12-03 15:01 publications/youtube/exemple_vrai_albin_1.json
+{"id": "D6fjRz6EBlk", "url": "https://www.youtube.com/shorts/D6fjRz6EBlk", "statut": "public", "publier_le": null}
