@@ -314,3 +314,5 @@
 {"reseau": "facebook", "id": "2037956290233518", "ok": true}
 ### 2026-12-03 12:02 publications/facebook/exemple_vrai_englund_1.json
 {"reseau": "facebook", "id": "2333642860806611", "ok": true}
+### 2026-12-03 15:01 publications/facebook/exemple_vrai_albin_1.json
+{"reseau": "facebook", "id": "1124653503739468", "ok": true}
