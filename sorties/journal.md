@@ -1797,3 +1797,6 @@
 ### commandes/perso_exemple_vrai_englund_1_fr.json
     voix générée : 249 caractères
     OK /home/runner/work/blundercheck/blundercheck/sorties/exemple_vrai_englund_1_fr.mp4 {"voix_brute_s": 22.0, "tempo": 1.0, "video_s": 22.0, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "baby_animals_playing.mp3", "mots_transcrits": 46, "minutage": "6 phrases, 4 coups, 0 pauses"}
+### commandes/perso_petrov_run_block_1.json
+    voix générée : 330 caractères
+    OK /home/runner/work/blundercheck/blundercheck/sorties/petrov_run_block_1.mp4 {"voix_brute_s": 29.1, "tempo": 1.0, "video_s": 29.2, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "zoobeedoo.mp3", "mots_transcrits": 61, "minutage": "11 phrases, 10 coups, 0 pauses"}

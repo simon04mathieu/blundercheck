@@ -1,0 +1,203 @@
+{
+ "nom": "petrov_run_block_1",
+ "tempo": 1.0,
+ "duree_s": 29.66,
+ "hook": {
+  "texte": "Knight attacked:|run, or block?",
+  "fin": 3.28
+ },
+ "question": {
+  "texte": "Knight attacked:|run, or block?",
+  "t": 26.46
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "Knight attacked: run or block?"
+  },
+  {
+   "t": 3.28,
+   "texte": "Run?"
+  },
+  {
+   "t": 4.44,
+   "texte": "Knight to c6 check from the queen behind it and the knight hits yours."
+  },
+  {
+   "t": 9.8,
+   "texte": "You block, he takes."
+  },
+  {
+   "t": 11.8,
+   "texte": "Queen gone."
+  },
+  {
+   "t": 13.14,
+   "texte": "Block with your queen!"
+  },
+  {
+   "t": 14.88,
+   "texte": "He takes your knight."
+  },
+  {
+   "t": 16.76,
+   "texte": "Pawn d6: his knight is pinned."
+  },
+  {
+   "t": 19.94,
+   "texte": "He defends, you win it back!"
+  },
+  {
+   "t": 22.54,
+   "texte": "Follow: it's cheaper than a queen."
+  },
+  {
+   "t": 25.72,
+   "texte": "So when your knight is attacked run, or block?"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.7,
+   "coup": "Qe2",
+   "badge": null
+  },
+  {
+   "t": 4.44,
+   "coup": "Nf6",
+   "badge": "gaffe"
+  },
+  {
+   "t": 5.44,
+   "coup": "Nc6+",
+   "badge": "brillant"
+  },
+  {
+   "t": 10.64,
+   "coup": "Qe7",
+   "badge": null
+  },
+  {
+   "t": 11.64,
+   "coup": "Nxe7",
+   "badge": null
+  },
+  {
+   "t": 13.38,
+   "coup": "Qe7",
+   "badge": "brillant"
+  },
+  {
+   "t": 15.0,
+   "coup": "Qxe4",
+   "badge": null
+  },
+  {
+   "t": 17.14,
+   "coup": "d6",
+   "badge": null
+  },
+  {
+   "t": 20.98,
+   "coup": "d4",
+   "badge": null
+  },
+  {
+   "t": 21.98,
+   "coup": "dxe5",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.0,
+   "type": "fleches"
+  },
+  {
+   "t": 0.7,
+   "type": "coup"
+  },
+  {
+   "t": 0.7,
+   "type": "zoom"
+  },
+  {
+   "t": 1.54,
+   "type": "sticker"
+  },
+  {
+   "t": 1.8,
+   "type": "fleches"
+  },
+  {
+   "t": 4.44,
+   "type": "coup"
+  },
+  {
+   "t": 5.44,
+   "type": "coup"
+  },
+  {
+   "t": 6.66,
+   "type": "fleches"
+  },
+  {
+   "t": 8.12,
+   "type": "fleches"
+  },
+  {
+   "t": 10.64,
+   "type": "coup"
+  },
+  {
+   "t": 11.64,
+   "type": "coup"
+  },
+  {
+   "t": 11.64,
+   "type": "sticker"
+  },
+  {
+   "t": 13.36,
+   "type": "position"
+  },
+  {
+   "t": 13.38,
+   "type": "coup"
+  },
+  {
+   "t": 15.0,
+   "type": "coup"
+  },
+  {
+   "t": 17.14,
+   "type": "coup"
+  },
+  {
+   "t": 17.14,
+   "type": "fleches"
+  },
+  {
+   "t": 20.98,
+   "type": "coup"
+  },
+  {
+   "t": 21.98,
+   "type": "coup"
+  },
+  {
+   "t": 21.98,
+   "type": "sticker"
+  },
+  {
+   "t": 28.63,
+   "type": "position"
+  }
+ ],
+ "musique": "zoobeedoo.mp3"
+}
