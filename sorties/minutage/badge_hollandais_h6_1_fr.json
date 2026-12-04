@@ -1,0 +1,124 @@
+{
+ "nom": "badge_hollandais_h6_1_fr",
+ "tempo": 1.0,
+ "duree_s": 21.32,
+ "hook": {
+  "texte": "Fou attaqué :|le sauver, ou donner la dame ?",
+  "fin": 19.13
+ },
+ "question": {
+  "texte": "Fou attaqué :|le sauver, ou donner la dame ?",
+  "t": 18.12
+ },
+ "phrases": [
+  {
+   "t": 1.0,
+   "texte": "Fou attaqué  le sauver, ou donner la dame ?"
+  },
+  {
+   "t": 19.13,
+   "texte": "La dame !"
+  },
+  {
+   "t": 19.15,
+   "texte": "Échec !"
+  },
+  {
+   "t": 19.17,
+   "texte": "La tour prend."
+  },
+  {
+   "t": 19.19,
+   "texte": "Mais le fou a encore une case : échec et mat !"
+  },
+  {
+   "t": 19.28,
+   "texte": "Ses propres pièces l'enferment."
+  },
+  {
+   "t": 19.31,
+   "texte": "Alors quand ton fou est attaqué : le sauver ou donner la dame ?"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.7,
+   "coup": "Rh6",
+   "badge": null
+  },
+  {
+   "t": 19.15,
+   "coup": "Qxh5+",
+   "badge": "brillant"
+  },
+  {
+   "t": 20.15,
+   "coup": "Rxh5",
+   "badge": null
+  },
+  {
+   "t": 21.15,
+   "coup": "Bg6#",
+   "badge": "mat"
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.7,
+   "type": "coup"
+  },
+  {
+   "t": 0.7,
+   "type": "zoom"
+  },
+  {
+   "t": 0.95,
+   "type": "position"
+  },
+  {
+   "t": 1.0,
+   "type": "fleches"
+  },
+  {
+   "t": 17.36,
+   "type": "sticker"
+  },
+  {
+   "t": 17.92,
+   "type": "fleches"
+  },
+  {
+   "t": 19.15,
+   "type": "coup"
+  },
+  {
+   "t": 19.17,
+   "type": "fleches"
+  },
+  {
+   "t": 20.15,
+   "type": "coup"
+  },
+  {
+   "t": 20.15,
+   "type": "sticker"
+  },
+  {
+   "t": 20.15,
+   "type": "fleches"
+  },
+  {
+   "t": 21.15,
+   "type": "coup"
+  },
+  {
+   "t": 21.18,
+   "type": "sticker"
+  },
+  {
+   "t": 21.22,
+   "type": "position"
+  }
+ ]
+}
