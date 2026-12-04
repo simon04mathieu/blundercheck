@@ -71,7 +71,7 @@ def construire(nom, mots):
             elif typ == "f":
                 actions.append((s, "fleches", [(x[:2], x[2:]) for x in mk[1:]]))
             elif typ == "p":  # une position posée sur le premier mot vaut dès l'image 1
-                actions.append((0.0 if not actions and s < 0.6 else s - 0.05, "position", mk[1:]))
+                actions.append((0.0 if not actions else s - 0.05, "position", mk[1:]))  # 4/12 : la 1re position vaut toujours dès 0 s (voix FR démarrée à 1,0 s → « illegal san »)
             elif typ == "s":   # autocollant : genre case durée [texte]
                 actions.append((s, "sticker", tuple(mk[1:])))
             elif typ == "z":   # zoom : case(s) facteur durée ; 29/10 : 3 au plus, à 4 s d'intervalle au moins
