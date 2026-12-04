@@ -1,0 +1,36 @@
+{
+ "titre": "Free knight: take it, or leave it? ♟️ #chess #shorts",
+ "description": "Free knight: take it, or leave it? 👇 6.hxg4?? loses to ...hxg4, ...Qh4 and ...g3. Play 6.c3 instead. (Fishing Pole trap, Ruy Lopez) One new trap every day.\n\n#chess #shorts",
+ "tags": [
+  "chess",
+  "chess traps",
+  "chess openings",
+  "chess tactics"
+ ],
+ "envoyer_apres": "2026-12-04T10:00:00+01:00",
+ "fichier": "sorties/canne_en_1.mp4",
+ "concept": "canne",
+ "format": "TACTIQUE",
+ "langue": "en",
+ "duree": 28.4,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "piège d'ouverture",
+  "langue": "en",
+  "duree_s": 28,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "canne",
+  "niveau": "900",
+  "hook": "plan_large+coup_0.7s+zoom1.24+fleches+tag",
+  "interet": "mater",
+  "pieces": 30,
+  "look": "bois",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "oui",
+  "reel": "oui"
+ }
+}

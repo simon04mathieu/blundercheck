@@ -1,0 +1,33 @@
+{
+ "legende": "Cavalier pris : tu reprends, ou échec ? 👇 7...Fxf2+ ! et mat au coup suivant. (début du pion dame, variante Krause) Un piège d'échecs par jour. #echecs #chess #echecsfr",
+ "envoyer_apres": "2026-12-04T00:00:00+01:00",
+ "heure_conseillee": "2026-12-04T13:00:00+01:00",
+ "repere": "13 h · krause_echec_1_fr · 21.8 s",
+ "ia": true,
+ "marque": true,
+ "fichier": "sorties/krause_echec_1_fr.mp4",
+ "concept": "krause_echec",
+ "format": "TACTIQUE",
+ "langue": "fr",
+ "duree": 21.8,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "piège d'ouverture",
+  "langue": "fr",
+  "duree_s": 22,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "krause_echec",
+  "niveau": "1200",
+  "hook": "plan_large+coup_0.7s+zoom1.24+fleches+tag",
+  "interet": "mater",
+  "pieces": 30,
+  "look": "papier",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "oui",
+  "reel": "oui"
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "legende": "He just blundered. Can you see why? 👇 6...Rh6?? 7.Qxh5+!! Rxh5 8.Bg6#. (Dutch Defence trap) One new trap every day. #chess #chesstactics #chesstraps",
+ "envoyer_apres": "2026-12-04T00:00:00+01:00",
+ "heure_conseillee": "2026-12-04T13:00:00+01:00",
+ "repere": "13 h · badge_hollandais_h6_1 · 17.5 s",
+ "ia": true,
+ "marque": true,
+ "fichier": "sorties/badge_hollandais_h6_1.mp4",
+ "concept": "badge_hollandais",
+ "format": "TACTIQUE",
+ "langue": "en",
+ "duree": 17.5,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "tactique",
+  "langue": "en",
+  "duree_s": 18,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "badge_hollandais",
+  "niveau": "1200",
+  "hook": "plan_large+coup_0.7s+zoom1.24+fleches+tag",
+  "interet": "mater",
+  "pieces": 29,
+  "look": "corail",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}

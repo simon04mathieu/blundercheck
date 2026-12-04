@@ -1,0 +1,36 @@
+{
+ "titre": "Queen grabs a pawn: develop, or hit her? ♟️ #chess #shorts",
+ "description": "Queen grabs a pawn: develop, or hit her? 👇 8.Qxd4?? c5! 9.Qd5 Be6 10.Qc6+ Bd7 11.Qd5 c4 traps the bishop. (Noah's Ark trap, Ruy Lopez) One new trap every day.\n\n#chess #shorts",
+ "tags": [
+  "chess",
+  "chess traps",
+  "chess openings",
+  "chess tactics"
+ ],
+ "envoyer_apres": "2026-12-04T19:00:00+01:00",
+ "fichier": "sorties/noe_en_1.mp4",
+ "concept": "noe",
+ "format": "TACTIQUE",
+ "langue": "en",
+ "duree": 24.1,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "piège d'ouverture",
+  "langue": "en",
+  "duree_s": 24,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "noe",
+  "niveau": "1600",
+  "hook": "plan_large+coup_0.7s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 30,
+  "look": "emeraude",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "oui",
+  "reel": "oui"
+ }
+}

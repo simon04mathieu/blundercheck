@@ -1,0 +1,33 @@
+{
+ "legende": "Attack the bishop: good move, or blunder? 👇 6...Ng4?? 7.Bb5+! Bd7 8.Qxg4! wins a piece. (Sicilian Dragon) One new trap every day. #chess #chesstactics #chesstraps",
+ "envoyer_apres": "2026-12-04T00:00:00+01:00",
+ "heure_conseillee": "2026-12-04T16:00:00+01:00",
+ "repere": "16 h · site_dragon_g4_1 · 18.4 s",
+ "ia": true,
+ "marque": true,
+ "fichier": "sorties/site_dragon_g4_1.mp4",
+ "concept": "site_dragon",
+ "format": "TACTIQUE",
+ "langue": "en",
+ "duree": 18.4,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "ouverture",
+  "langue": "en",
+  "duree_s": 18,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "oui",
+  "fin": "boucle",
+  "motif": "site_dragon",
+  "niveau": "1600",
+  "hook": "plan_large+coup_0.7s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 31,
+  "look": "ardoise",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}
