@@ -1848,3 +1848,6 @@
     voix générée : 231 caractères
     Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
     OK /home/runner/work/blundercheck/blundercheck/sorties/badge_hollandais_h6_1_fr.mp4 {"voix_brute_s": 19.0, "tempo": 1.0, "video_s": 19.0, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "zoobeedoo.mp3", "mots_transcrits": 45, "minutage": "7 phrases, 4 coups, 0 pauses"}
+### commandes/perso_canne_en_1.json
+    voix réutilisée (0 crédit)
+    OK /home/runner/work/blundercheck/blundercheck/sorties/canne_en_1.mp4 {"voix_brute_s": 28.9, "tempo": 1.0, "video_s": 28.9, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "investigations.mp3", "mots_transcrits": 60, "minutage": "13 phrases, 10 coups, 0 pauses"}
