@@ -1,0 +1,121 @@
+{
+ "nom": "krause_echec_1_fr",
+ "tempo": 1.0,
+ "duree_s": 21.82,
+ "hook": {
+  "texte": "Cavalier pris :|tu reprends, ou échec ?",
+  "fin": 3.54
+ },
+ "question": {
+  "texte": "Cavalier pris :|tu reprends, ou échec ?",
+  "t": 18.62
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "Cavalier pris  tu reprends, ou échec ?"
+  },
+  {
+   "t": 3.54,
+   "texte": "Échec !"
+  },
+  {
+   "t": 5.18,
+   "texte": "Son roi ne peut pas prendre : ta dame surveille."
+  },
+  {
+   "t": 9.04,
+   "texte": "Il file."
+  },
+  {
+   "t": 10.28,
+   "texte": "Et la dame arrive  échec et mat !"
+  },
+  {
+   "t": 13.31,
+   "texte": "Abonne-toi : reprendre c'est pour les gens polis."
+  },
+  {
+   "t": 17.86,
+   "texte": "Alors quand ton cavalier est pris : tu reprends ou échec ?"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.7,
+   "coup": "Bxf6",
+   "badge": null
+  },
+  {
+   "t": 3.54,
+   "coup": "Bxf2+",
+   "badge": "brillant"
+  },
+  {
+   "t": 9.04,
+   "coup": "Kd2",
+   "badge": null
+  },
+  {
+   "t": 10.84,
+   "coup": "Qe3#",
+   "badge": "mat"
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.0,
+   "type": "fleches"
+  },
+  {
+   "t": 0.7,
+   "type": "coup"
+  },
+  {
+   "t": 0.7,
+   "type": "zoom"
+  },
+  {
+   "t": 1.3,
+   "type": "sticker"
+  },
+  {
+   "t": 2.02,
+   "type": "fleches"
+  },
+  {
+   "t": 3.54,
+   "type": "coup"
+  },
+  {
+   "t": 5.18,
+   "type": "fleches"
+  },
+  {
+   "t": 9.04,
+   "type": "coup"
+  },
+  {
+   "t": 10.28,
+   "type": "fleches"
+  },
+  {
+   "t": 10.84,
+   "type": "coup"
+  },
+  {
+   "t": 13.31,
+   "type": "sticker"
+  },
+  {
+   "t": 19.85,
+   "type": "position"
+  }
+ ],
+ "musique": "corny_candy.mp3"
+}
