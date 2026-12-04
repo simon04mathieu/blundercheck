@@ -1,0 +1,165 @@
+{
+ "nom": "noe_en_1",
+ "tempo": 1.0,
+ "duree_s": 24.12,
+ "hook": {
+  "texte": "Queen grabs a pawn:|develop, or hit her?",
+  "fin": 4.0
+ },
+ "question": {
+  "texte": "Queen grabs a pawn:|develop, or hit her?",
+  "t": 20.92
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "Queen grabs a pawn develop, or hit her?"
+  },
+  {
+   "t": 4.0,
+   "texte": "Hit her!"
+  },
+  {
+   "t": 4.94,
+   "texte": "She eyes your rook."
+  },
+  {
+   "t": 6.4,
+   "texte": "Block."
+  },
+  {
+   "t": 7.32,
+   "texte": "Check!"
+  },
+  {
+   "t": 8.4,
+   "texte": "Block again."
+  },
+  {
+   "t": 9.94,
+   "texte": "She's back, and now c4!"
+  },
+  {
+   "t": 12.68,
+   "texte": "His bishop has no squares Noah's Ark!"
+  },
+  {
+   "t": 16.22,
+   "texte": "Follow: this channel has more exits than that bishop."
+  },
+  {
+   "t": 20.5,
+   "texte": "So when his queen grabs a pawn: develop, or hit her?"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.7,
+   "coup": "Qxd4",
+   "badge": null
+  },
+  {
+   "t": 4.0,
+   "coup": "c5",
+   "badge": "brillant"
+  },
+  {
+   "t": 5.0,
+   "coup": "Qd5",
+   "badge": null
+  },
+  {
+   "t": 6.4,
+   "coup": "Be6",
+   "badge": null
+  },
+  {
+   "t": 7.4,
+   "coup": "Qc6+",
+   "badge": null
+  },
+  {
+   "t": 8.4,
+   "coup": "Bd7",
+   "badge": null
+  },
+  {
+   "t": 9.94,
+   "coup": "Qd5",
+   "badge": null
+  },
+  {
+   "t": 10.94,
+   "coup": "c4",
+   "badge": "brillant"
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.0,
+   "type": "fleches"
+  },
+  {
+   "t": 0.7,
+   "type": "coup"
+  },
+  {
+   "t": 0.7,
+   "type": "zoom"
+  },
+  {
+   "t": 2.14,
+   "type": "fleches"
+  },
+  {
+   "t": 4.0,
+   "type": "coup"
+  },
+  {
+   "t": 5.0,
+   "type": "coup"
+  },
+  {
+   "t": 5.0,
+   "type": "fleches"
+  },
+  {
+   "t": 6.4,
+   "type": "coup"
+  },
+  {
+   "t": 7.4,
+   "type": "coup"
+  },
+  {
+   "t": 8.4,
+   "type": "coup"
+  },
+  {
+   "t": 9.94,
+   "type": "coup"
+  },
+  {
+   "t": 10.94,
+   "type": "coup"
+  },
+  {
+   "t": 12.72,
+   "type": "fleches"
+  },
+  {
+   "t": 12.72,
+   "type": "sticker"
+  },
+  {
+   "t": 22.67,
+   "type": "position"
+  }
+ ],
+ "musique": "zoobeedoo.mp3"
+}
