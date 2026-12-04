@@ -1840,3 +1840,6 @@
 ### commandes/perso_noe_en_1.json
     voix générée : 266 caractères
     OK /home/runner/work/blundercheck/blundercheck/sorties/noe_en_1.mp4 {"voix_brute_s": 23.8, "tempo": 1.0, "video_s": 23.9, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "zoobeedoo.mp3", "mots_transcrits": 50, "minutage": "10 phrases, 8 coups, 0 pauses"}
+### commandes/perso_site_dragon_g4_1.json
+    voix générée : 216 caractères
+    OK /home/runner/work/blundercheck/blundercheck/sorties/site_dragon_g4_1.mp4 {"voix_brute_s": 17.6, "tempo": 1.0, "video_s": 17.6, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "zoobeedoo.mp3", "mots_transcrits": 37, "minutage": "8 phrases, 6 coups, 0 pauses"}

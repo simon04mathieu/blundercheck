@@ -1,0 +1,155 @@
+{
+ "nom": "site_dragon_g4_1",
+ "tempo": 1.0,
+ "duree_s": 18.42,
+ "hook": {
+  "texte": "Knight attacks:|good, or blunder?",
+  "fin": 3.06
+ },
+ "question": {
+  "texte": "Knight attacks:|good, or blunder?",
+  "t": 15.22
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "Knight attacks: good or blunder?"
+  },
+  {
+   "t": 3.06,
+   "texte": "Check first!"
+  },
+  {
+   "t": 4.64,
+   "texte": "He blocks."
+  },
+  {
+   "t": 5.66,
+   "texte": "Now the queen just takes it!"
+  },
+  {
+   "t": 7.68,
+   "texte": "His bishop can't it's pinned."
+  },
+  {
+   "t": 10.02,
+   "texte": "A whole piece."
+  },
+  {
+   "t": 11.56,
+   "texte": "BlunderCheck finds your blunders free."
+  },
+  {
+   "t": 14.82,
+   "texte": "So when a knight attacks good, or blunder?"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.7,
+   "coup": "Ng4",
+   "badge": null
+  },
+  {
+   "t": 3.06,
+   "coup": "Bb5+",
+   "badge": "brillant"
+  },
+  {
+   "t": 4.64,
+   "coup": "Bd7",
+   "badge": null
+  },
+  {
+   "t": 6.18,
+   "coup": "Qxg4",
+   "badge": "brillant"
+  },
+  {
+   "t": 11.02,
+   "coup": "Bxb5",
+   "badge": null
+  },
+  {
+   "t": 11.02,
+   "coup": "Ndxb5",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.0,
+   "type": "fleches"
+  },
+  {
+   "t": 0.7,
+   "type": "coup"
+  },
+  {
+   "t": 0.7,
+   "type": "zoom"
+  },
+  {
+   "t": 0.72,
+   "type": "sticker"
+  },
+  {
+   "t": 3.06,
+   "type": "coup"
+  },
+  {
+   "t": 3.06,
+   "type": "fleches"
+  },
+  {
+   "t": 4.64,
+   "type": "coup"
+  },
+  {
+   "t": 5.66,
+   "type": "fleches"
+  },
+  {
+   "t": 6.18,
+   "type": "coup"
+  },
+  {
+   "t": 7.68,
+   "type": "fleches"
+  },
+  {
+   "t": 8.88,
+   "type": "fleches"
+  },
+  {
+   "t": 8.88,
+   "type": "sticker"
+  },
+  {
+   "t": 11.02,
+   "type": "coup"
+  },
+  {
+   "t": 11.02,
+   "type": "coup"
+  },
+  {
+   "t": 11.02,
+   "type": "sticker"
+  },
+  {
+   "t": 12.56,
+   "type": "sticker"
+  },
+  {
+   "t": 17.21,
+   "type": "position"
+  }
+ ],
+ "musique": "zoobeedoo.mp3"
+}
