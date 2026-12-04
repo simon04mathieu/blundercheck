@@ -1,0 +1,129 @@
+{
+ "nom": "badge_hollandais_h6_1",
+ "tempo": 1.0,
+ "duree_s": 17.54,
+ "hook": {
+  "texte": "He just blundered.|See why?",
+  "fin": 3.1
+ },
+ "question": {
+  "texte": "He just blundered.|See why?",
+  "t": 14.34
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "He just blundered."
+  },
+  {
+   "t": 1.88,
+   "texte": "See why?"
+  },
+  {
+   "t": 3.1,
+   "texte": "Give your queen!"
+  },
+  {
+   "t": 4.42,
+   "texte": "Check!"
+  },
+  {
+   "t": 5.42,
+   "texte": "His rook takes."
+  },
+  {
+   "t": 7.1,
+   "texte": "But your bishop has one square checkmate!"
+  },
+  {
+   "t": 10.8,
+   "texte": "His own pieces trapped him."
+  },
+  {
+   "t": 13.04,
+   "texte": "So when a rook steps up he just blundered."
+  },
+  {
+   "t": 16.54,
+   "texte": "See why?"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.7,
+   "coup": "Rh6",
+   "badge": null
+  },
+  {
+   "t": 4.42,
+   "coup": "Qxh5+",
+   "badge": "brillant"
+  },
+  {
+   "t": 7.1,
+   "coup": "Rxh5",
+   "badge": null
+  },
+  {
+   "t": 8.1,
+   "coup": "Bg6#",
+   "badge": "mat"
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.44,
+   "type": "sticker"
+  },
+  {
+   "t": 0.7,
+   "type": "coup"
+  },
+  {
+   "t": 0.7,
+   "type": "zoom"
+  },
+  {
+   "t": 3.1,
+   "type": "fleches"
+  },
+  {
+   "t": 4.42,
+   "type": "coup"
+  },
+  {
+   "t": 5.42,
+   "type": "fleches"
+  },
+  {
+   "t": 7.1,
+   "type": "coup"
+  },
+  {
+   "t": 7.1,
+   "type": "sticker"
+  },
+  {
+   "t": 7.1,
+   "type": "fleches"
+  },
+  {
+   "t": 8.1,
+   "type": "coup"
+  },
+  {
+   "t": 11.22,
+   "type": "sticker"
+  },
+  {
+   "t": 15.27,
+   "type": "position"
+  }
+ ],
+ "musique": "investigations.mp3"
+}

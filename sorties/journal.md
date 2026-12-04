@@ -1811,3 +1811,8 @@
 ### commandes/perso_rubinstein_dame_c7_1.json
     voix réutilisée (0 crédit)
     OK /home/runner/work/blundercheck/blundercheck/sorties/rubinstein_dame_c7_1.mp4 {"voix_brute_s": 21.9, "tempo": 1.0, "video_s": 22.0, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "corny_candy.mp3", "mots_transcrits": 53, "minutage": "9 phrases, 6 coups, 0 pauses"}
+## 2026-12-04 00:09 UTC · run 47233610794
+### commandes/perso_badge_hollandais_h6_1.json
+    voix générée : 191 caractères
+    Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+    OK /home/runner/work/blundercheck/blundercheck/sorties/badge_hollandais_h6_1.mp4 {"voix_brute_s": 17.4, "tempo": 1.0, "video_s": 17.4, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "investigations.mp3", "mots_transcrits": 35, "minutage": "9 phrases, 4 coups, 0 pauses"}
