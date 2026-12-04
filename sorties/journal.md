@@ -1854,3 +1854,8 @@
 ### commandes/perso_krause_echec_1_fr.json
     voix réutilisée (0 crédit)
     OK /home/runner/work/blundercheck/blundercheck/sorties/krause_echec_1_fr.mp4 {"voix_brute_s": 21.3, "tempo": 1.0, "video_s": 21.3, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "corny_candy.mp3", "mots_transcrits": 45, "minutage": "7 phrases, 4 coups, 0 pauses"}
+## 2026-12-04 00:21 UTC · run 47235374194
+### commandes/perso_canne_en_1.json
+    voix générée : 288 caractères
+    Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+    OK /home/runner/work/blundercheck/blundercheck/sorties/canne_en_1.mp4 {"voix_brute_s": 28.2, "tempo": 1.0, "video_s": 28.2, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "investigations.mp3", "mots_transcrits": 57, "minutage": "10 phrases, 10 coups, 0 pauses"}

@@ -1,66 +1,54 @@
 {
  "nom": "canne_en_1",
  "tempo": 1.0,
- "duree_s": 29.04,
+ "duree_s": 28.36,
  "hook": {
   "texte": "Free knight:|take it, or leave it?",
-  "fin": 3.32
+  "fin": 3.36
  },
  "question": {
   "texte": "Free knight:|take it, or leave it?",
-  "t": 25.84
+  "t": 25.16
  },
  "phrases": [
   {
-   "t": 0.06,
+   "t": 0.0,
    "texte": "Free knight: take it or leave it?"
   },
   {
-   "t": 3.32,
+   "t": 3.36,
    "texte": "Take it?"
   },
   {
-   "t": 4.54,
-   "texte": "He takes back and the h-file opens."
+   "t": 4.7,
+   "texte": "He takes back the h-file opens."
   },
   {
-   "t": 7.76,
-   "texte": "Your knight runs."
+   "t": 7.94,
+   "texte": "Your knight runs queen h4."
   },
   {
-   "t": 9.3,
-   "texte": "Queen h4."
+   "t": 11.06,
+   "texte": "You make room pawn g3!"
   },
   {
-   "t": 10.84,
-   "texte": "You make room."
+   "t": 13.76,
+   "texte": "Any move, and queen h1 checkmate!"
   },
   {
-   "t": 12.36,
-   "texte": "Pawn g3!"
-  },
-  {
-   "t": 14.22,
-   "texte": "No way out."
-  },
-  {
-   "t": 15.6,
-   "texte": "Checkmate!"
-  },
-  {
-   "t": 16.9,
+   "t": 17.56,
    "texte": "Leave it!"
   },
   {
-   "t": 17.98,
-   "texte": "Play c3, grab the center and his knight looks silly."
+   "t": 18.72,
+   "texte": "Play c3: his attack is a bluff."
   },
   {
-   "t": 22.26,
+   "t": 21.84,
    "texte": "Follow: my traps come with no free knights."
   },
   {
-   "t": 25.9,
+   "t": 25.54,
    "texte": "So, free knight take it, or leave it?"
   }
  ],
@@ -71,47 +59,47 @@
    "badge": null
   },
   {
-   "t": 4.54,
+   "t": 4.7,
    "coup": "hxg4",
    "badge": "gaffe"
   },
   {
-   "t": 5.54,
+   "t": 5.7,
    "coup": "hxg4",
    "badge": null
   },
   {
-   "t": 8.2,
+   "t": 8.32,
    "coup": "Ne1",
    "badge": null
   },
   {
-   "t": 9.3,
+   "t": 9.32,
    "coup": "Qh4",
    "badge": null
   },
   {
-   "t": 11.02,
+   "t": 11.16,
    "coup": "f3",
    "badge": null
   },
   {
-   "t": 12.36,
+   "t": 12.16,
    "coup": "g3",
    "badge": "brillant"
   },
   {
-   "t": 16.6,
+   "t": 14.02,
    "coup": "d4",
    "badge": null
   },
   {
-   "t": 16.6,
+   "t": 15.02,
    "coup": "Qh1#",
    "badge": "mat"
   },
   {
-   "t": 17.98,
+   "t": 18.72,
    "coup": "c3",
    "badge": "meilleur"
   }
@@ -123,7 +111,7 @@
    "type": "position"
   },
   {
-   "t": 0.06,
+   "t": 0.0,
    "type": "fleches"
   },
   {
@@ -135,67 +123,67 @@
    "type": "zoom"
   },
   {
-   "t": 1.56,
+   "t": 1.64,
    "type": "sticker"
   },
   {
-   "t": 4.54,
+   "t": 4.7,
    "type": "coup"
   },
   {
-   "t": 5.54,
+   "t": 5.7,
    "type": "coup"
   },
   {
-   "t": 6.12,
+   "t": 6.82,
    "type": "fleches"
   },
   {
-   "t": 8.2,
+   "t": 8.32,
    "type": "coup"
   },
   {
-   "t": 9.3,
+   "t": 9.32,
    "type": "coup"
   },
   {
-   "t": 9.3,
+   "t": 9.32,
    "type": "fleches"
   },
   {
-   "t": 11.02,
+   "t": 11.16,
    "type": "coup"
   },
   {
-   "t": 12.36,
+   "t": 12.16,
    "type": "coup"
   },
   {
-   "t": 14.22,
+   "t": 13.78,
    "type": "sticker"
   },
   {
-   "t": 16.6,
+   "t": 14.02,
    "type": "coup"
   },
   {
-   "t": 16.6,
+   "t": 15.02,
    "type": "coup"
   },
   {
-   "t": 17.85,
+   "t": 17.89,
    "type": "position"
   },
   {
-   "t": 17.98,
+   "t": 18.72,
    "type": "coup"
   },
   {
-   "t": 17.98,
+   "t": 18.72,
    "type": "fleches"
   },
   {
-   "t": 26.19,
+   "t": 25.83,
    "type": "position"
   }
  ],
