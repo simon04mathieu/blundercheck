@@ -3105,3 +3105,4 @@
 ### 2026-12-04 18:01 publications/youtube/noe_en_1.json
 {"id": "OfT9G18IyUI", "url": "https://www.youtube.com/shorts/OfT9G18IyUI", "statut": "public", "publier_le": null}
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "192"}
+{"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "192"}
