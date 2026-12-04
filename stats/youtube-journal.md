@@ -3042,3 +3042,4 @@
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "192"}
 ### 2026-12-04 09:01 publications/youtube/canne_en_1.json
 {"id": "1yn6aJ_vKmg", "url": "https://www.youtube.com/shorts/1yn6aJ_vKmg", "statut": "public", "publier_le": null}
+{"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "192"}
