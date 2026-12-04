@@ -1843,3 +1843,8 @@
 ### commandes/perso_site_dragon_g4_1.json
     voix générée : 216 caractères
     OK /home/runner/work/blundercheck/blundercheck/sorties/site_dragon_g4_1.mp4 {"voix_brute_s": 17.6, "tempo": 1.0, "video_s": 17.6, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "zoobeedoo.mp3", "mots_transcrits": 37, "minutage": "8 phrases, 6 coups, 0 pauses"}
+## 2026-12-04 00:16 UTC · run 47234752622
+### commandes/perso_badge_hollandais_h6_1_fr.json
+    voix générée : 231 caractères
+    Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+    OK /home/runner/work/blundercheck/blundercheck/sorties/badge_hollandais_h6_1_fr.mp4 {"voix_brute_s": 19.0, "tempo": 1.0, "video_s": 19.0, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "zoobeedoo.mp3", "mots_transcrits": 45, "minutage": "7 phrases, 4 coups, 0 pauses"}

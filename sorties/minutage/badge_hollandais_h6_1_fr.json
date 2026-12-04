@@ -1,43 +1,43 @@
 {
  "nom": "badge_hollandais_h6_1_fr",
  "tempo": 1.0,
- "duree_s": 21.32,
+ "duree_s": 19.48,
  "hook": {
-  "texte": "Fou attaqué :|le sauver, ou donner la dame ?",
-  "fin": 19.13
+  "texte": "Ton fou est attaqué :|tu le sauves, ou tu donnes la dame ?",
+  "fin": 4.89
  },
  "question": {
-  "texte": "Fou attaqué :|le sauver, ou donner la dame ?",
-  "t": 18.12
+  "texte": "Ton fou est attaqué :|tu le sauves, ou tu donnes la dame ?",
+  "t": 16.28
  },
  "phrases": [
   {
-   "t": 1.0,
-   "texte": "Fou attaqué  le sauver, ou donner la dame ?"
+   "t": 0.0,
+   "texte": "Ton fou est attaqué  tu le sauves ou tu donnes la dame ?"
   },
   {
-   "t": 19.13,
-   "texte": "La dame !"
+   "t": 4.89,
+   "texte": "Donne-la !"
   },
   {
-   "t": 19.15,
+   "t": 5.88,
    "texte": "Échec !"
   },
   {
-   "t": 19.17,
-   "texte": "La tour prend."
+   "t": 6.9,
+   "texte": "Sa tour prend."
   },
   {
-   "t": 19.19,
-   "texte": "Mais le fou a encore une case : échec et mat !"
+   "t": 8.4,
+   "texte": "Mais ton fou a une case : échec et mat !"
   },
   {
-   "t": 19.28,
+   "t": 11.92,
    "texte": "Ses propres pièces l'enferment."
   },
   {
-   "t": 19.31,
-   "texte": "Alors quand ton fou est attaqué : le sauver ou donner la dame ?"
+   "t": 14.68,
+   "texte": "Alors, ton fou est attaqué  tu le sauves ou tu donnes la dame ?"
   }
  ],
  "coups": [
@@ -47,23 +47,31 @@
    "badge": null
   },
   {
-   "t": 19.15,
+   "t": 5.88,
    "coup": "Qxh5+",
    "badge": "brillant"
   },
   {
-   "t": 20.15,
+   "t": 8.4,
    "coup": "Rxh5",
    "badge": null
   },
   {
-   "t": 21.15,
+   "t": 9.4,
    "coup": "Bg6#",
    "badge": "mat"
   }
  ],
  "pauses": [],
  "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.4,
+   "type": "fleches"
+  },
   {
    "t": 0.7,
    "type": "coup"
@@ -73,52 +81,45 @@
    "type": "zoom"
   },
   {
-   "t": 0.95,
-   "type": "position"
-  },
-  {
-   "t": 1.0,
-   "type": "fleches"
-  },
-  {
-   "t": 17.36,
+   "t": 1.68,
    "type": "sticker"
   },
   {
-   "t": 17.92,
+   "t": 2.86,
    "type": "fleches"
   },
   {
-   "t": 19.15,
+   "t": 5.88,
    "type": "coup"
   },
   {
-   "t": 19.17,
+   "t": 6.9,
    "type": "fleches"
   },
   {
-   "t": 20.15,
+   "t": 8.4,
    "type": "coup"
   },
   {
-   "t": 20.15,
+   "t": 8.4,
    "type": "sticker"
   },
   {
-   "t": 20.15,
+   "t": 8.4,
    "type": "fleches"
   },
   {
-   "t": 21.15,
+   "t": 9.4,
    "type": "coup"
   },
   {
-   "t": 21.18,
+   "t": 12.22,
    "type": "sticker"
   },
   {
-   "t": 21.22,
+   "t": 17.05,
    "type": "position"
   }
- ]
+ ],
+ "musique": "zoobeedoo.mp3"
 }
