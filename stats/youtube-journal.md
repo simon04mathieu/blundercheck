@@ -3062,3 +3062,4 @@
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "192"}
 ### 2026-12-04 12:01 publications/youtube/badge_hollandais_h6_1.json
 {"id": "mpnB7BZsMKI", "url": "https://www.youtube.com/shorts/mpnB7BZsMKI", "statut": "public", "publier_le": null}
+{"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "192"}
