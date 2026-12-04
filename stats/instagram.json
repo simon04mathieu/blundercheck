@@ -1,22 +1,54 @@
 {
- "releve": "2026-12-03T18:29:00Z",
+ "releve": "2026-12-04T23:32:30Z",
  "compte": "blundercheckapp",
  "abonnes": 7,
  "publications": [
   {
+   "id": "18114117845273704",
+   "caption": "Ton fou est attaqué : tu le sauves, ou tu donnes la dame ? 👇 Dxh5+ !! puis Fg6 m",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "REELS",
+   "permalink": "https://www.instagram.com/reel/DgiTPseJaaL/",
+   "timestamp": "2026-12-04T18:02:11+0000",
+   "insights": {
+    "views": 162,
+    "reach": 113,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0
+   }
+  },
+  {
+   "id": "18002565410825312",
+   "caption": "Cavalier pris : tu reprends, ou échec ? 👇 7...Fxf2+ ! et mat au coup suivant. (d",
+   "comments_count": 0,
+   "like_count": 2,
+   "media_product_type": "REELS",
+   "permalink": "https://www.instagram.com/reel/DghqEG2zXdR/",
+   "timestamp": "2026-12-04T12:02:28+0000",
+   "insights": {
+    "views": 152,
+    "reach": 116,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 2
+   }
+  },
+  {
    "id": "18081990269738036",
    "caption": "Ton fou est attaqué : reculer, ou échec ? 👇 Fh4+ et mat en trois. (contre-gambit",
    "comments_count": 0,
-   "like_count": 0,
+   "like_count": 2,
    "media_product_type": "REELS",
    "permalink": "https://www.instagram.com/reel/DgfudieRCyz/",
    "timestamp": "2026-12-03T18:02:20+0000",
    "insights": {
-    "views": 0,
-    "reach": 0,
+    "views": 184,
+    "reach": 154,
     "shares": 0,
     "saved": 0,
-    "total_interactions": 0
+    "total_interactions": 2
    }
   },
   {
@@ -412,8 +444,8 @@
    "permalink": "https://www.instagram.com/reel/DgAxMKaGfUs/",
    "timestamp": "2026-11-21T17:29:40+0000",
    "insights": {
-    "views": 2364,
-    "reach": 1502,
+    "views": 2369,
+    "reach": 1505,
     "shares": 0,
     "saved": 0,
     "total_interactions": 12
@@ -449,38 +481,6 @@
     "shares": 1,
     "saved": 1,
     "total_interactions": 23
-   }
-  },
-  {
-   "id": "18137094961672751",
-   "caption": "Tu prends, ou tu pousses ? 👇 Seul 1.c6 ! gagne : 1...dxc6 2.dxe6 et le pion file",
-   "comments_count": 0,
-   "like_count": 2,
-   "media_product_type": "REELS",
-   "permalink": "https://www.instagram.com/reel/Df7rcuujb1g/",
-   "timestamp": "2026-11-19T18:03:21+0000",
-   "insights": {
-    "views": 226,
-    "reach": 149,
-    "shares": 0,
-    "saved": 0,
-    "total_interactions": 2
-   }
-  },
-  {
-   "id": "18118733810122664",
-   "caption": "Quel pion tu pousses ? 👇 Seul 1.d6 ! gagne : 1...cxd6 2.cxb6 et le pion file à d",
-   "comments_count": 0,
-   "like_count": 3,
-   "media_product_type": "REELS",
-   "permalink": "https://www.instagram.com/reel/Df7Cn6UAj6n/",
-   "timestamp": "2026-11-19T12:06:32+0000",
-   "insights": {
-    "views": 231,
-    "reach": 146,
-    "shares": 0,
-    "saved": 0,
-    "total_interactions": 3
    }
   }
  ],

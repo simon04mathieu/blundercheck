@@ -1,8 +1,68 @@
 {
- "releve": "2026-12-03T18:30:18Z",
+ "releve": "2026-12-04T23:33:28Z",
  "compte": "blundercheckapp",
  "abonnes": 2,
  "publications": [
+  {
+   "id": "17887352982525196",
+   "media_type": "VIDEO",
+   "permalink": "https://www.threads.com/@blundercheckapp/post/DgiTVpMBmcQ",
+   "text": "Queen grabs a pawn: develop, or hit her? 👇 8.Qxd4?? c5! 9.Qd5 Be6 10.Qc6+ Bd7 11",
+   "timestamp": "2026-12-04T18:02:57+0000",
+   "insights": {
+    "views": 3,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "17919976569520952",
+   "media_type": "VIDEO",
+   "permalink": "https://www.threads.com/@blundercheckapp/post/Dgh-oXYh0Kw",
+   "text": "Attack the bishop: good move, or blunder? 👇 6...Ng4?? 7.Bb5+! Bd7 8.Qxg4! wins a",
+   "timestamp": "2026-12-04T15:01:59+0000",
+   "insights": {
+    "views": 3,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18347662102273331",
+   "media_type": "VIDEO",
+   "permalink": "https://www.threads.com/@blundercheckapp/post/DghqMMhCO8V",
+   "text": "He just blundered. Can you see why? 👇 6...Rh6?? 7.Qxh5+!! Rxh5 8.Bg6#. (Dutch De",
+   "timestamp": "2026-12-04T12:03:22+0000",
+   "insights": {
+    "views": 3,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18117312338153389",
+   "media_type": "VIDEO",
+   "permalink": "https://www.threads.com/@blundercheckapp/post/DghVbObMaa9",
+   "text": "Free knight: take it, or leave it? 👇 6.hxg4?? loses to ...hxg4, ...Qh4 and ...g3",
+   "timestamp": "2026-12-04T09:01:57+0000",
+   "insights": {
+    "views": 1,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
   {
    "id": "18118221647150853",
    "media_type": "VIDEO",
@@ -10,7 +70,7 @@
    "text": "That pawn is guarded: take it, or leave it? 👇 13.Nxd5! cxd5 14.Bc7 traps the que",
    "timestamp": "2026-12-03T18:03:04+0000",
    "insights": {
-    "views": 0,
+    "views": 3,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
@@ -25,7 +85,7 @@
    "text": "Your bishop is attacked: retreat, or check? 👇 Bh4+! Nxh4 Qxh4+ g3 Qxg3#. (Albin ",
    "timestamp": "2026-12-03T15:24:04+0000",
    "insights": {
-    "views": 14,
+    "views": 15,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
@@ -100,7 +160,7 @@
    "text": "He just blundered. Can you see why? 👇 1.f8=Q+! Kd7 2.Qxh6 and the rook falls (St",
    "timestamp": "2026-12-02T12:02:51+0000",
    "insights": {
-    "views": 1,
+    "views": 2,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
@@ -386,66 +446,6 @@
    "timestamp": "2026-11-27T15:01:49+0000",
    "insights": {
     "views": 3,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
-  },
-  {
-   "id": "18644538910023144",
-   "media_type": "VIDEO",
-   "permalink": "https://www.threads.com/@blundercheckapp/post/DgPoieYzlvl",
-   "text": "One knight each. Draw, or checkmate? 👇 1.Nc7#! His own knight blocks the king (c",
-   "timestamp": "2026-11-27T12:02:37+0000",
-   "insights": {
-    "views": 12,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
-  },
-  {
-   "id": "18117896375599531",
-   "media_type": "VIDEO",
-   "permalink": "https://www.threads.com/@blundercheckapp/post/DgPT4ZzAaP2",
-   "text": "A knight hangs twice. Which one takes? 👇 1.Qxe3# is mate. 1.Bxe3? is stalemate (",
-   "timestamp": "2026-11-27T09:02:08+0000",
-   "insights": {
-    "views": 1,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
-  },
-  {
-   "id": "17884442460627416",
-   "media_type": "VIDEO",
-   "permalink": "https://www.threads.com/@blundercheckapp/post/DgNs7X1JUpt",
-   "text": "One slip is stalemate. Which move wins? 👇 1.Qe1# is checkmate. 1.Qg6? 1.Qg4? 1.Q",
-   "timestamp": "2026-11-26T18:02:30+0000",
-   "insights": {
-    "views": 0,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
-  },
-  {
-   "id": "18112015889267840",
-   "media_type": "VIDEO",
-   "permalink": "https://www.threads.com/@blundercheckapp/post/DgNYQMhI-d1",
-   "text": "Mate is coming. Defend, or check? 👇 1.Qe8+! Ka7 2.Qa4+ Kb8 and White repeats: pe",
-   "timestamp": "2026-11-26T15:01:50+0000",
-   "insights": {
-    "views": 0,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
