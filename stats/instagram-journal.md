@@ -187,3 +187,5 @@
 {"reseau": "instagram", "id": "18081990269738036"}
 ### 2026-12-04 12:02 publications/instagram/krause_echec_1_fr.json
 {"reseau": "instagram", "id": "18002565410825312"}
+### 2026-12-04 18:02 publications/instagram/badge_hollandais_h6_1_fr.json
+{"reseau": "instagram", "id": "18114117845273704"}
