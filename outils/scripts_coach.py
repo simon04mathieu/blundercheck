@@ -2430,3 +2430,29 @@ _P3 = {
 }
 PERSO.update({k: {"cote": c, "sous_titres": "phrase", "hook": h, "script": sc, "voix": _lu(sc)} for k, (c, h, sc) in _P3.items()})
 QUESTIONS.update({k: v[1] for k, v in _P3.items()})
+
+# 4/12 (Producteur) : file du 4/12. Fishing Pole (5…h5 6.hxg4?? hxg4 7.Ne1 Qh4 8.f3 g3 9.d4 Qh1#), hollandais (6…Rh6?? 7.Qxh5+! Rxh5 8.Bg6#),
+# Dragon (6…Ng4?? 7.Bb5+ Bd7 8.Qxg4 Bxb5 9.Ndxb5, +3,3), arche de Noé EN (8.Qxd4?? c5 9.Qd5 Be6 10.Qc6+ Bd7 11.Qd5 c4, −1,5 ; remplace l'étude de Réti déjà publiée le 4/11),
+# Krause FR (7.Bxf6?? Bxf2+ 8.Kd2 Qe3#) : python-chess + Stockfish 16 vérifiés.
+FPA = "fen:r1bqkb1r/pppp1ppp/2n5/1B2p3/4P1n1/5N1P/PPPP1PP1/RNBQ1RK1_b_kq_-_0_5"
+FPB = "fen:r1bqkb1r/pppp1pp1/2n5/1B2p2p/4P1n1/5N1P/PPPP1PP1/RNBQ1RK1_w_kq_-_0_6"
+HOA = "fen:rnbqkbnr/ppppp3/8/6pp/3P1p2/3BP1B1/PPP2PPP/RN1QK1NR_b_KQkq_-_1_6"
+DRA = "fen:rnbqkb1r/pp2pp1p/3p1np1/8/3NP3/2N1B3/PPP2PPP/R2QKB1R_b_KQkq_-_1_6"
+NOA = "fen:r1bqkbnr/2p2ppp/p2p4/1p6/3pP3/1B6/PPP2PPP/RNBQK2R_w_KQkq_-_0_8"
+KRA = "fen:rnb1k2r/pp3ppp/1q2pn2/2bP2B1/8/5N2/PPP2PPP/RN1QKB1R_w_KQkq_-_1_7"
+_P4 = {
+"canne_en_1": ("blancs", "Free knight:|take it, or leave it?",
+"""[p """ + FPA + """] [m h5] [z e4f5 1.24 1.2] [f h3g4] Free knight: [s tag g4 1.2 FREE_KNIGHT?] take it, or leave it? [h] Take it? [m hxg4 gaffe] He [m hxg4] takes back, [f h8h1] and the h-file opens. Your knight [m Ne1] runs. [m Qh4] [f h4h2] Queen h4. You [m f3] make room. [m g3 brillant] [x impact] Pawn g3! [s tag h2 1.2 NO_WAY_OUT] No way out. [m d4] [m Qh1# mat] [x impact] Checkmate! [p """ + FPB + """] Leave it! [m c3 meilleur] [f c3d4] Play c3, grab the center, and his knight looks silly. Follow: my traps come with no free knights. So, [p """ + FPA + """] free knight: take it, or leave it?"""),
+"badge_hollandais_h6_1": ("blancs", "He just blundered.|See why?",
+"""[p """ + HOA + """] [m Rh6] [z e5f6 1.24 1.2] He just [s tag h6 1.4 BLUNDER_−M2] blundered. See why? [h] [f d1h5] Give your queen! [m Qxh5+ brillant] [x impact] Check! [f h6h5] His rook takes. [m Rxh5] [s tag h5 1.2 QUEEN_GONE?] [f d3g6] But your bishop [m Bg6# mat] [x impact] has one square: checkmate! [s tag e8 1.5 CHECKMATE] His own pieces trapped him. So when a rook steps up: [p """ + HOA + """] he just blundered. See why?"""),
+"site_dragon_g4_1": ("blancs", "Knight attacks:|good, or blunder?",
+"""[p """ + DRA + """] [m Ng4] [z d4e5 1.24 1.2] [f g4e3] Knight attacks: [s tag e3 1.2 ATTACKED] good, or blunder? [h] [m Bb5+ brillant] [f b5e8] Check first! [m Bd7] He blocks. [f d1g4] Now the queen [m Qxg4 brillant] [x impact] just takes it! [f d7g4] His bishop can't: [f b5e8] [s tag d7 1.4 PINNED] it's pinned. [m Bxb5] [m Ndxb5] [s tag b5 1.4 PIECE_UP] A whole piece. [s tag d4 1.8 BLUNDERCHECK.APP] BlunderCheck finds your blunders, free. So when a knight attacks: [p """ + DRA + """] good, or blunder?"""),
+"noe_en_1": ("noirs", "Queen grabs a pawn:|develop, or hit her?",
+"""[p """ + NOA + """] [m Qxd4] [z d4e5 1.24 1.2] [f g8f6] Queen grabs a pawn: develop, [f c7c5] or hit her? [h] [m c5 brillant] Hit her! [m Qd5] [f d5a8] She eyes your rook. [m Be6] Block. [m Qc6+] Check! [m Bd7] Block again. [m Qd5] She's back, [m c4 brillant] [x impact] and now c4! [f b3a4 b3c2] [s tag b3 1.5 TRAPPED] His bishop has no squares: Noah's Ark! Follow: this channel has more exits than that bishop. So when his queen grabs a pawn: [p """ + NOA + """] develop, or hit her?"""),
+"krause_echec_1_fr": ("noirs", "Cavalier pris :|tu reprends, ou échec ?",
+"""[p """ + KRA + """] [m Bxf6] [z d4e5 1.24 1.2] [f g7f6] Cavalier pris : [s tag f6 1.2 REPRENDRE_?] tu reprends, [f c5f2] ou échec ? [h] [m Bxf2+ brillant] [x impact] Échec ! [f b6f2] Son roi ne peut pas prendre : ta dame surveille. [m Kd2] Il file. [f b6e3] Et la dame [m Qe3# mat] [x impact] arrive : échec et mat ! [s tag e3 1.5 ÉCHEC_ET_MAT] Abonne-toi : reprendre, c'est pour les gens polis. Alors quand ton cavalier est pris : [p """ + KRA + """] tu reprends, ou échec ?"""),
+"badge_hollandais_h6_1_fr": ("blancs", "Fou attaqué :|le sauver, ou donner la dame ?",
+"""[p """ + HOA + """] [m Rh6] [z e5f6 1.24 1.2] [f f4g3] Fou attaqué : [s tag g3 1.2 ATTAQUÉ] le sauver, [f d1h5] ou donner la dame ? [h] La dame ! [m Qxh5+ brillant] [x impact] Échec ! [f h6h5] La tour prend. [m Rxh5] [s tag h5 1.2 DAME_PERDUE_?] [f d3g6] Mais le fou a encore une case : [m Bg6# mat] [x impact] échec et mat ! [s tag e8 1.5 ÉCHEC_ET_MAT] Ses propres pièces l'enferment. Alors quand ton fou est attaqué : [p """ + HOA + """] le sauver, ou donner la dame ?"""),
+}
+PERSO.update({k: {"cote": c, "sous_titres": "phrase", "hook": h, "script": sc, "voix": _lu(sc)} for k, (c, h, sc) in _P4.items()})
+QUESTIONS.update({k: v[1] for k, v in _P4.items()})
