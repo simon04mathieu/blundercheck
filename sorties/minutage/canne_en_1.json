@@ -1,0 +1,203 @@
+{
+ "nom": "canne_en_1",
+ "tempo": 1.0,
+ "duree_s": 29.04,
+ "hook": {
+  "texte": "Free knight:|take it, or leave it?",
+  "fin": 3.32
+ },
+ "question": {
+  "texte": "Free knight:|take it, or leave it?",
+  "t": 25.84
+ },
+ "phrases": [
+  {
+   "t": 0.06,
+   "texte": "Free knight: take it or leave it?"
+  },
+  {
+   "t": 3.32,
+   "texte": "Take it?"
+  },
+  {
+   "t": 4.54,
+   "texte": "He takes back and the h-file opens."
+  },
+  {
+   "t": 7.76,
+   "texte": "Your knight runs."
+  },
+  {
+   "t": 9.3,
+   "texte": "Queen h4."
+  },
+  {
+   "t": 10.84,
+   "texte": "You make room."
+  },
+  {
+   "t": 12.36,
+   "texte": "Pawn g3!"
+  },
+  {
+   "t": 14.22,
+   "texte": "No way out."
+  },
+  {
+   "t": 15.6,
+   "texte": "Checkmate!"
+  },
+  {
+   "t": 16.9,
+   "texte": "Leave it!"
+  },
+  {
+   "t": 17.98,
+   "texte": "Play c3, grab the center and his knight looks silly."
+  },
+  {
+   "t": 22.26,
+   "texte": "Follow: my traps come with no free knights."
+  },
+  {
+   "t": 25.9,
+   "texte": "So, free knight take it, or leave it?"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.7,
+   "coup": "h5",
+   "badge": null
+  },
+  {
+   "t": 4.54,
+   "coup": "hxg4",
+   "badge": "gaffe"
+  },
+  {
+   "t": 5.54,
+   "coup": "hxg4",
+   "badge": null
+  },
+  {
+   "t": 8.2,
+   "coup": "Ne1",
+   "badge": null
+  },
+  {
+   "t": 9.3,
+   "coup": "Qh4",
+   "badge": null
+  },
+  {
+   "t": 11.02,
+   "coup": "f3",
+   "badge": null
+  },
+  {
+   "t": 12.36,
+   "coup": "g3",
+   "badge": "brillant"
+  },
+  {
+   "t": 16.6,
+   "coup": "d4",
+   "badge": null
+  },
+  {
+   "t": 16.6,
+   "coup": "Qh1#",
+   "badge": "mat"
+  },
+  {
+   "t": 17.98,
+   "coup": "c3",
+   "badge": "meilleur"
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.06,
+   "type": "fleches"
+  },
+  {
+   "t": 0.7,
+   "type": "coup"
+  },
+  {
+   "t": 0.7,
+   "type": "zoom"
+  },
+  {
+   "t": 1.06,
+   "type": "sticker"
+  },
+  {
+   "t": 4.54,
+   "type": "coup"
+  },
+  {
+   "t": 5.54,
+   "type": "coup"
+  },
+  {
+   "t": 6.12,
+   "type": "fleches"
+  },
+  {
+   "t": 8.2,
+   "type": "coup"
+  },
+  {
+   "t": 9.3,
+   "type": "coup"
+  },
+  {
+   "t": 9.3,
+   "type": "fleches"
+  },
+  {
+   "t": 11.02,
+   "type": "coup"
+  },
+  {
+   "t": 12.36,
+   "type": "coup"
+  },
+  {
+   "t": 14.22,
+   "type": "sticker"
+  },
+  {
+   "t": 16.6,
+   "type": "coup"
+  },
+  {
+   "t": 16.6,
+   "type": "coup"
+  },
+  {
+   "t": 17.85,
+   "type": "position"
+  },
+  {
+   "t": 17.98,
+   "type": "coup"
+  },
+  {
+   "t": 17.98,
+   "type": "fleches"
+  },
+  {
+   "t": 26.19,
+   "type": "position"
+  }
+ ],
+ "musique": "investigations.mp3"
+}

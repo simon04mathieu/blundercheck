@@ -1831,3 +1831,6 @@
       File "/home/runner/work/blundercheck/blundercheck/outils/chess/__init__.py", line 3207, in parse_san
         raise IllegalMoveError(f"illegal san: {san!r} in {self.fen()}")
     chess.IllegalMoveError: illegal san: 'Rh6' in rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1
+### commandes/perso_canne_en_1.json
+    voix générée : 302 caractères
+    OK /home/runner/work/blundercheck/blundercheck/sorties/canne_en_1.mp4 {"voix_brute_s": 28.9, "tempo": 1.0, "video_s": 28.9, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "investigations.mp3", "mots_transcrits": 60, "minutage": "13 phrases, 10 coups, 0 pauses"}
