@@ -294,3 +294,5 @@ jeton Instagram EN renouvelé (valable 60 jours)
 {"reseau": "instagram-en", "id": "18035836913683712"}
 ### 2026-12-03 18:03 publications/instagram-en/rubinstein_dame_c7_1.json
 {"reseau": "instagram-en", "id": "18118191026271517"}
+### 2026-12-04 09:02 publications/instagram-en/canne_en_1.json
+{"reseau": "instagram-en", "id": "18170917402488079"}

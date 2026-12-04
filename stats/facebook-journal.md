@@ -318,3 +318,5 @@
 {"reseau": "facebook", "id": "1124653503739468", "ok": true}
 ### 2026-12-03 18:02 publications/facebook/rubinstein_dame_c7_1.json
 {"reseau": "facebook", "id": "1698981835201951", "ok": true}
+### 2026-12-04 09:01 publications/facebook/canne_en_1.json
+{"reseau": "facebook", "id": "1094183346990036", "ok": true}

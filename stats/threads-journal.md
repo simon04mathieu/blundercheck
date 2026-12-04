@@ -334,3 +334,5 @@ jeton Threads renouvelé (valable 59 jours)
 {"reseau": "threads", "id": "18116928935163489"}
 ### 2026-12-03 18:03 publications/threads/rubinstein_dame_c7_1.json
 {"reseau": "threads", "id": "18118221647150853"}
+### 2026-12-04 09:02 publications/threads/canne_en_1.json
+{"reseau": "threads", "id": "18117312338153389"}
