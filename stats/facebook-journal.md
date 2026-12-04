@@ -320,3 +320,5 @@
 {"reseau": "facebook", "id": "1698981835201951", "ok": true}
 ### 2026-12-04 09:01 publications/facebook/canne_en_1.json
 {"reseau": "facebook", "id": "1094183346990036", "ok": true}
+### 2026-12-04 12:02 publications/facebook/badge_hollandais_h6_1.json
+{"reseau": "facebook", "id": "1630137738335991", "ok": true}

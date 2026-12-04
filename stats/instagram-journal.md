@@ -185,3 +185,5 @@
 {"reseau": "instagram", "id": "18454541230130748"}
 ### 2026-12-03 18:02 publications/instagram/exemple_vrai_albin_1_fr.json
 {"reseau": "instagram", "id": "18081990269738036"}
+### 2026-12-04 12:02 publications/instagram/krause_echec_1_fr.json
+{"reseau": "instagram", "id": "18002565410825312"}
