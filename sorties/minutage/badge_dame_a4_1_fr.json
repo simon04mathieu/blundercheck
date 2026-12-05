@@ -1,0 +1,142 @@
+{
+ "nom": "badge_dame_a4_1_fr",
+ "tempo": 1.0,
+ "duree_s": 19.0,
+ "hook": {
+  "texte": "Il vient de gaffer.|Tu vois pourquoi ?",
+  "fin": 2.88
+ },
+ "question": {
+  "texte": "Il vient de gaffer.|Tu vois pourquoi ?",
+  "t": 15.8
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "Il vient de gaffer."
+  },
+  {
+   "t": 1.28,
+   "texte": "Tu vois pourquoi ?"
+  },
+  {
+   "t": 2.88,
+   "texte": "Le cavalier au bord !"
+  },
+  {
+   "t": 4.76,
+   "texte": "Sa dame n'a plus une case sûre."
+  },
+  {
+   "t": 7.18,
+   "texte": "Alors elle se vend pour un pion."
+  },
+  {
+   "t": 8.88,
+   "texte": "Prends-la !"
+  },
+  {
+   "t": 10.5,
+   "texte": "Il récupère un cavalier."
+  },
+  {
+   "t": 12.74,
+   "texte": "Tu gardes la dame."
+  },
+  {
+   "t": 14.2,
+   "texte": "Alors quand un cavalier sort trop vite : il vient de gaffer."
+  },
+  {
+   "t": 17.88,
+   "texte": "Tu vois pourquoi ?"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.7,
+   "coup": "Nc6",
+   "badge": null
+  },
+  {
+   "t": 4.76,
+   "coup": "Na4",
+   "badge": "brillant"
+  },
+  {
+   "t": 8.0,
+   "coup": "Qxd4",
+   "badge": null
+  },
+  {
+   "t": 10.5,
+   "coup": "Nxd4",
+   "badge": null
+  },
+  {
+   "t": 11.5,
+   "coup": "Nxd4",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.38,
+   "type": "sticker"
+  },
+  {
+   "t": 0.7,
+   "type": "coup"
+  },
+  {
+   "t": 0.7,
+   "type": "zoom"
+  },
+  {
+   "t": 2.88,
+   "type": "fleches"
+  },
+  {
+   "t": 4.76,
+   "type": "coup"
+  },
+  {
+   "t": 4.76,
+   "type": "fleches"
+  },
+  {
+   "t": 5.16,
+   "type": "fleches"
+  },
+  {
+   "t": 7.18,
+   "type": "sticker"
+  },
+  {
+   "t": 8.0,
+   "type": "coup"
+  },
+  {
+   "t": 10.5,
+   "type": "coup"
+  },
+  {
+   "t": 10.5,
+   "type": "sticker"
+  },
+  {
+   "t": 11.5,
+   "type": "coup"
+  },
+  {
+   "t": 16.97,
+   "type": "position"
+  }
+ ],
+ "musique": "got_him_from_behind.mp3"
+}

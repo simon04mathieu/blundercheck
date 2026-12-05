@@ -1864,3 +1864,6 @@
     voix générée : 228 caractères
     Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
     OK /home/runner/work/blundercheck/blundercheck/sorties/badge_dame_a4_1.mp4 {"voix_brute_s": 18.3, "tempo": 1.0, "video_s": 18.4, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "fluffing_a_duck.mp3", "mots_transcrits": 46, "minutage": "10 phrases, 5 coups, 0 pauses"}
+### commandes/perso_badge_dame_a4_1_fr.json
+    voix générée : 261 caractères
+    OK /home/runner/work/blundercheck/blundercheck/sorties/badge_dame_a4_1_fr.mp4 {"voix_brute_s": 18.7, "tempo": 1.0, "video_s": 18.8, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "got_him_from_behind.mp3", "mots_transcrits": 57, "minutage": "10 phrases, 5 coups, 0 pauses"}
