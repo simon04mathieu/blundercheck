@@ -3218,3 +3218,6 @@
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "193"}
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "193"}
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "193"}
+{"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "193"}
+### 2026-12-05 12:01 publications/youtube/badge_dame_a4_1.json
+{"id": "pEPw3LNUOe0", "url": "https://www.youtube.com/shorts/pEPw3LNUOe0", "statut": "public", "publier_le": null}
