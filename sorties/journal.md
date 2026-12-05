@@ -1873,3 +1873,6 @@
 ### commandes/perso_percee_b6_1.json
     voix générée : 265 caractères
     OK /home/runner/work/blundercheck/blundercheck/sorties/percee_b6_1.mp4 {"voix_brute_s": 23.8, "tempo": 1.0, "video_s": 23.8, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "got_him_from_behind.mp3", "mots_transcrits": 47, "minutage": "10 phrases, 8 coups, 0 pauses"}
+### commandes/perso_percee_b6_1_fr.json
+    voix générée : 279 caractères
+    OK /home/runner/work/blundercheck/blundercheck/sorties/percee_b6_1_fr.mp4 {"voix_brute_s": 23.4, "tempo": 1.0, "video_s": 23.4, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "losing_your_marbles.mp3", "mots_transcrits": 52, "minutage": "10 phrases, 8 coups, 0 pauses"}

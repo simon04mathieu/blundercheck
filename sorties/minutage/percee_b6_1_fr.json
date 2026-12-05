@@ -1,0 +1,173 @@
+{
+ "nom": "percee_b6_1_fr",
+ "tempo": 1.0,
+ "duree_s": 23.78,
+ "hook": {
+  "texte": "Le roi arrive :|pion du bord, ou du milieu ?",
+  "fin": 3.74
+ },
+ "question": {
+  "texte": "Le roi arrive :|pion du bord, ou du milieu ?",
+  "t": 20.58
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "Le roi arrive  pion du bord ou du milieu ?"
+  },
+  {
+   "t": 3.74,
+   "texte": "Le bord ?"
+  },
+  {
+   "t": 4.56,
+   "texte": "Il prend, tu es bloqué."
+  },
+  {
+   "t": 6.8,
+   "texte": "Le milieu !"
+  },
+  {
+   "t": 7.78,
+   "texte": "Il prend."
+  },
+  {
+   "t": 8.6,
+   "texte": "Et l'autre, cadeau !"
+  },
+  {
+   "t": 10.78,
+   "texte": "Il reprend encore."
+  },
+  {
+   "t": 12.34,
+   "texte": "Le dernier pion file  son roi est trop loin."
+  },
+  {
+   "t": 16.36,
+   "texte": "Abonne-toi : trois pions zéro patience."
+  },
+  {
+   "t": 19.94,
+   "texte": "Alors, le roi arrive  pion du bord ou du milieu ?"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.7,
+   "coup": "Kg7",
+   "badge": null
+  },
+  {
+   "t": 4.56,
+   "coup": "a6",
+   "badge": "gaffe"
+  },
+  {
+   "t": 5.56,
+   "coup": "bxa6",
+   "badge": null
+  },
+  {
+   "t": 7.78,
+   "coup": "b6",
+   "badge": "brillant"
+  },
+  {
+   "t": 8.78,
+   "coup": "axb6",
+   "badge": null
+  },
+  {
+   "t": 9.78,
+   "coup": "c6",
+   "badge": "brillant"
+  },
+  {
+   "t": 10.98,
+   "coup": "bxc6",
+   "badge": null
+  },
+  {
+   "t": 13.12,
+   "coup": "a6",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.7,
+   "type": "coup"
+  },
+  {
+   "t": 0.7,
+   "type": "zoom"
+  },
+  {
+   "t": 1.48,
+   "type": "fleches"
+  },
+  {
+   "t": 2.04,
+   "type": "fleches"
+  },
+  {
+   "t": 4.56,
+   "type": "coup"
+  },
+  {
+   "t": 5.56,
+   "type": "coup"
+  },
+  {
+   "t": 6.16,
+   "type": "sticker"
+  },
+  {
+   "t": 7.51,
+   "type": "position"
+  },
+  {
+   "t": 7.78,
+   "type": "coup"
+  },
+  {
+   "t": 7.78,
+   "type": "fleches"
+  },
+  {
+   "t": 8.78,
+   "type": "coup"
+  },
+  {
+   "t": 9.78,
+   "type": "coup"
+  },
+  {
+   "t": 10.98,
+   "type": "coup"
+  },
+  {
+   "t": 13.12,
+   "type": "coup"
+  },
+  {
+   "t": 13.12,
+   "type": "fleches"
+  },
+  {
+   "t": 13.98,
+   "type": "sticker"
+  },
+  {
+   "t": 21.69,
+   "type": "position"
+  }
+ ],
+ "musique": "losing_your_marbles.mp3"
+}
