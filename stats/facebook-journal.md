@@ -326,3 +326,5 @@
 {"reseau": "facebook", "id": "1668084488387473", "ok": true}
 ### 2026-12-04 18:02 publications/facebook/noe_en_1.json
 {"reseau": "facebook", "id": "1650383133061916", "ok": true}
+### 2026-12-05 09:01 publications/facebook/goring_reprise_1.json
+{"reseau": "facebook", "id": "29285204431090526", "ok": true}
