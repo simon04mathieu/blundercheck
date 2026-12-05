@@ -332,3 +332,5 @@
 {"reseau": "facebook", "id": "1490723952990239", "ok": true}
 ### 2026-12-05 15:01 publications/facebook/sicilienne_saut_d5_1.json
 {"reseau": "facebook", "id": "1550819140433005", "ok": true}
+### 2026-12-05 18:02 publications/facebook/percee_b6_1.json
+{"reseau": "facebook", "id": "1567740375113665", "ok": true}

@@ -348,3 +348,6 @@ jeton Threads renouvelé (valable 59 jours)
 {"reseau": "threads", "id": "17999437314048812"}
 ### 2026-12-05 15:02 publications/threads/sicilienne_saut_d5_1.json
 {"reseau": "threads", "id": "18081664547447287"}
+### 2026-12-05 18:02 publications/threads/percee_b6_1.json
+jeton Threads renouvelé (valable 60 jours)
+{"reseau": "threads", "id": "18112982609360321"}

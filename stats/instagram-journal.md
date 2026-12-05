@@ -191,3 +191,5 @@
 {"reseau": "instagram", "id": "18114117845273704"}
 ### 2026-12-05 12:02 publications/instagram/percee_b6_1_fr.json
 {"reseau": "instagram", "id": "17996658867098030"}
+### 2026-12-05 18:02 publications/instagram/badge_dame_a4_1_fr.json
+{"reseau": "instagram", "id": "18142127050640344"}
