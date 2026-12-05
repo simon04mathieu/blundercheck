@@ -1,0 +1,29 @@
+{
+ "legende": "His queen steps in: push, or jump? 👇 10.Nd5! Qb7 11.Qxa6!! Qxa6 12.Nc7+. Find your own blunders, free: https://blundercheck.app/try?src=threads-en\n\n#chess #chesstactics #chesstraps",
+ "envoyer_apres": "2026-12-05T16:00:00+01:00",
+ "fichier": "sorties/sicilienne_saut_d5_1.mp4",
+ "concept": "sicilienne_saut_d5",
+ "format": "TACTIQUE",
+ "langue": "en",
+ "duree": 18.2,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "sacrifice et fourchette",
+  "langue": "en",
+  "duree_s": 18,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "legende",
+  "fin": "boucle",
+  "motif": "sicilienne_saut_d5",
+  "niveau": "1600",
+  "hook": "plan_large+coup_0.7s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 28,
+  "look": "ardoise",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}

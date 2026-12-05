@@ -1,0 +1,29 @@
+{
+ "legende": "King's coming: side pawn, or middle pawn? 👇 2.b6!! axb6 3.c6! and the a-pawn queens. (3 vs 3 breakthrough) One new trap every day.\n\n#chess #chesstactics #chesstraps",
+ "envoyer_apres": "2026-12-05T19:00:00+01:00",
+ "fichier": "sorties/percee_b6_1.mp4",
+ "concept": "percee_b6",
+ "format": "TACTIQUE",
+ "langue": "en",
+ "duree": 23.8,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "finale",
+  "langue": "en",
+  "duree_s": 24,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "percee_b6",
+  "niveau": "1900",
+  "hook": "plan_large+coup_0.7s+zoom1.24+fleches+tag",
+  "interet": "promouvoir",
+  "pieces": 8,
+  "look": "emeraude",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "oui",
+  "reel": "oui"
+ }
+}

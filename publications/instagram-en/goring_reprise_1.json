@@ -1,0 +1,29 @@
+{
+ "legende": "He took your knight: take back, or push? 👇 8...Kxg8?? 9.Qd5+ and mate. 8...cxb2! wins. (Göring Gambit) One new trap every day.\n\n#chess #chesstactics #chesstraps",
+ "envoyer_apres": "2026-12-05T10:00:00+01:00",
+ "fichier": "sorties/goring_reprise_1.mp4",
+ "concept": "goring_reprise",
+ "format": "TACTIQUE",
+ "langue": "en",
+ "duree": 26.7,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "piège d'ouverture",
+  "langue": "en",
+  "duree_s": 27,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "goring_reprise",
+  "niveau": "1000",
+  "hook": "plan_large+coup_0.7s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 29,
+  "look": "bois",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "oui",
+  "reel": "oui"
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "legende": "Il vient de gaffer. Tu vois pourquoi ? 👇 7...Cc6?? 8.Ca4 ! enferme la dame. (défense française) Un piège d'échecs par jour.\n\n#echecs #chess #echecsfr",
+ "envoyer_apres": "2026-12-05T19:00:00+01:00",
+ "fichier": "sorties/badge_dame_a4_1_fr.mp4",
+ "concept": "badge_dame_a4",
+ "format": "TACTIQUE",
+ "langue": "fr",
+ "duree": 18.8,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "tactique",
+  "langue": "fr",
+  "duree_s": 19,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "badge_dame_a4",
+  "niveau": "1200",
+  "hook": "plan_large+coup_0.7s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 30,
+  "look": "corail",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}

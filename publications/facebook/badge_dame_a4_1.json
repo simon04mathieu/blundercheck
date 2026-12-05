@@ -1,0 +1,29 @@
+{
+ "legende": "He just blundered. Can you see why? 👇 7...Nc6?? 8.Na4! traps the queen. (French Defence)\n\n#chess #chesstactics #chesstraps",
+ "envoyer_apres": "2026-12-05T13:00:00+01:00",
+ "fichier": "sorties/badge_dame_a4_1.mp4",
+ "concept": "badge_dame_a4",
+ "format": "TACTIQUE",
+ "langue": "en",
+ "duree": 18.4,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "tactique",
+  "langue": "en",
+  "duree_s": 18,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "badge_dame_a4",
+  "niveau": "1200",
+  "hook": "plan_large+coup_0.7s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 30,
+  "look": "corail",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}
