@@ -1,8 +1,68 @@
 {
- "releve": "2026-12-04T23:33:28Z",
+ "releve": "2026-12-05T22:54:11Z",
  "compte": "blundercheckapp",
  "abonnes": 2,
  "publications": [
+  {
+   "id": "18112982609360321",
+   "media_type": "VIDEO",
+   "permalink": "https://www.threads.com/@blundercheckapp/post/Dgk4G1mhy3i",
+   "text": "King's coming: side pawn, or middle pawn? 👇 2.b6!! axb6 3.c6! and the a-pawn que",
+   "timestamp": "2026-12-05T18:02:43+0000",
+   "insights": {
+    "views": 5,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18081664547447287",
+   "media_type": "VIDEO",
+   "permalink": "https://www.threads.com/@blundercheckapp/post/DgkjbBOvbQT",
+   "text": "His queen steps in: push, or jump? 👇 10.Nd5! Qb7 11.Qxa6!! Qxa6 12.Nc7+. Find yo",
+   "timestamp": "2026-12-05T15:01:58+0000",
+   "insights": {
+    "views": 0,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "17999437314048812",
+   "media_type": "VIDEO",
+   "permalink": "https://www.threads.com/@blundercheckapp/post/DgkO_IkOIYv",
+   "text": "He just blundered. Can you see why? 👇 7...Nc6?? 8.Na4! traps the queen. (French ",
+   "timestamp": "2026-12-05T12:03:24+0000",
+   "insights": {
+    "views": 2,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18140884213655234",
+   "media_type": "VIDEO",
+   "permalink": "https://www.threads.com/@blundercheckapp/post/Dgj6OOjBbjS",
+   "text": "He took your knight: take back, or push? 👇 8...Kxg8?? 9.Qd5+ and mate. 8...cxb2!",
+   "timestamp": "2026-12-05T09:01:58+0000",
+   "insights": {
+    "views": 2,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
   {
    "id": "17887352982525196",
    "media_type": "VIDEO",
@@ -10,7 +70,7 @@
    "text": "Queen grabs a pawn: develop, or hit her? 👇 8.Qxd4?? c5! 9.Qd5 Be6 10.Qc6+ Bd7 11",
    "timestamp": "2026-12-04T18:02:57+0000",
    "insights": {
-    "views": 3,
+    "views": 4,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
@@ -386,66 +446,6 @@
    "timestamp": "2026-11-28T15:01:52+0000",
    "insights": {
     "views": 4,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
-  },
-  {
-   "id": "18091946924276680",
-   "media_type": "VIDEO",
-   "permalink": "https://www.threads.com/@blundercheckapp/post/DgSNVPCTZyj",
-   "text": "He grabbed your knight. Can you punish it? 👇 1.Ra6+! wins the rook (Stockfish, c",
-   "timestamp": "2026-11-28T12:02:37+0000",
-   "insights": {
-    "views": 1,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
-  },
-  {
-   "id": "18204877957380534",
-   "media_type": "VIDEO",
-   "permalink": "https://www.threads.com/@blundercheckapp/post/DgR4pqFOrKA",
-   "text": "His pawn is about to queen. Take it, or not? 👇 1.Rh4# wins. 1.Rxa2?? is stalemat",
-   "timestamp": "2026-11-28T09:01:53+0000",
-   "insights": {
-    "views": 1,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
-  },
-  {
-   "id": "18454823713130631",
-   "media_type": "VIDEO",
-   "permalink": "https://www.threads.com/@blundercheckapp/post/DgQRuz1BmKI",
-   "text": "A royal fork appears. Play it, or not? 👇 1.Nf5+? Kc6! only draws. 1.Rb6+! wins t",
-   "timestamp": "2026-11-27T18:02:35+0000",
-   "insights": {
-    "views": 0,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
-  },
-  {
-   "id": "18145329526618793",
-   "media_type": "VIDEO",
-   "permalink": "https://www.threads.com/@blundercheckapp/post/DgP9CzcSKZb",
-   "text": "Six checks. Which one ends it? 👇 1.Qb2# is the only mate. 1.Qa1+? and 1.Qc4+? on",
-   "timestamp": "2026-11-27T15:01:49+0000",
-   "insights": {
-    "views": 3,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
