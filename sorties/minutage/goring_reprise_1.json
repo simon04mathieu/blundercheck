@@ -1,14 +1,14 @@
 {
  "nom": "goring_reprise_1",
  "tempo": 1.0,
- "duree_s": 27.5,
+ "duree_s": 27.44,
  "hook": {
   "texte": "He took your knight:|take back, or push?",
-  "fin": 3.42
+  "fin": 3.2
  },
  "question": {
   "texte": "He took your knight:|take back, or push?",
-  "t": 24.3
+  "t": 24.24
  },
  "phrases": [
   {
@@ -16,47 +16,47 @@
    "texte": "He took your knight take back, or push?"
   },
   {
-   "t": 3.42,
+   "t": 3.2,
    "texte": "Take back?"
   },
   {
-   "t": 4.68,
-   "texte": "Check!"
+   "t": 4.78,
+   "texte": "He checks!"
   },
   {
-   "t": 5.7,
+   "t": 6.08,
    "texte": "Your king runs and it's mate."
   },
   {
-   "t": 8.12,
+   "t": 8.4,
    "texte": "Push!"
   },
   {
-   "t": 9.36,
+   "t": 9.76,
    "texte": "Now your pawn eyes a rook."
   },
   {
-   "t": 11.68,
+   "t": 12.1,
    "texte": "He checks."
   },
   {
-   "t": 12.8,
+   "t": 13.36,
    "texte": "Block with your queen!"
   },
   {
-   "t": 14.66,
-   "texte": "Trade, then collect the bishop."
+   "t": 15.2,
+   "texte": "He takes, you trade queens then grab the bishop."
   },
   {
-   "t": 17.12,
+   "t": 18.82,
    "texte": "A pawn up."
   },
   {
-   "t": 18.58,
+   "t": 20.28,
    "texte": "Follow: I never take back a good trap."
   },
   {
-   "t": 22.02,
+   "t": 23.74,
    "texte": "So, he took your knight take back, or push?"
   }
  ],
@@ -67,57 +67,57 @@
    "badge": null
   },
   {
-   "t": 5.68,
+   "t": 4.78,
    "coup": "Kxg8",
    "badge": "gaffe"
   },
   {
-   "t": 5.68,
+   "t": 5.78,
    "coup": "Qd5+",
    "badge": null
   },
   {
-   "t": 6.68,
+   "t": 6.78,
    "coup": "Kf8",
    "badge": null
   },
   {
-   "t": 7.68,
+   "t": 7.78,
    "coup": "Qf7#",
    "badge": "mat"
   },
   {
-   "t": 9.36,
+   "t": 9.76,
    "coup": "cxb2",
    "badge": "brillant"
   },
   {
-   "t": 11.8,
+   "t": 12.22,
    "coup": "Qf3+",
    "badge": null
   },
   {
-   "t": 13.08,
+   "t": 13.56,
    "coup": "Qf6",
    "badge": "brillant"
   },
   {
-   "t": 17.38,
+   "t": 15.32,
    "coup": "Bxb2",
    "badge": null
   },
   {
-   "t": 17.38,
+   "t": 16.32,
    "coup": "Qxf3",
    "badge": null
   },
   {
-   "t": 17.38,
+   "t": 17.32,
    "coup": "Nxf3",
    "badge": null
   },
   {
-   "t": 18.38,
+   "t": 18.32,
    "coup": "Rxg8",
    "badge": null
   }
@@ -137,35 +137,35 @@
    "type": "zoom"
   },
   {
-   "t": 1.44,
+   "t": 1.22,
    "type": "fleches"
   },
   {
-   "t": 1.86,
+   "t": 1.96,
    "type": "fleches"
   },
   {
-   "t": 5.68,
+   "t": 4.78,
    "type": "coup"
   },
   {
-   "t": 5.68,
+   "t": 5.78,
    "type": "coup"
   },
   {
-   "t": 5.68,
+   "t": 5.78,
    "type": "fleches"
   },
   {
-   "t": 6.68,
+   "t": 6.78,
    "type": "coup"
   },
   {
-   "t": 7.68,
+   "t": 7.78,
    "type": "coup"
   },
   {
-   "t": 9.31,
+   "t": 9.29,
    "type": "position"
   },
   {
@@ -173,47 +173,47 @@
    "type": "sticker"
   },
   {
-   "t": 9.36,
+   "t": 9.76,
    "type": "coup"
   },
   {
-   "t": 9.36,
+   "t": 9.76,
    "type": "fleches"
   },
   {
-   "t": 11.8,
+   "t": 12.22,
    "type": "coup"
   },
   {
-   "t": 13.08,
+   "t": 13.56,
    "type": "coup"
   },
   {
-   "t": 14.66,
+   "t": 15.2,
    "type": "fleches"
   },
   {
-   "t": 17.38,
+   "t": 15.32,
    "type": "coup"
   },
   {
-   "t": 17.38,
+   "t": 16.32,
    "type": "coup"
   },
   {
-   "t": 17.38,
+   "t": 17.32,
    "type": "coup"
   },
   {
-   "t": 18.38,
+   "t": 18.32,
    "type": "coup"
   },
   {
-   "t": 19.96,
+   "t": 19.8,
    "type": "sticker"
   },
   {
-   "t": 26.45,
+   "t": 26.43,
    "type": "position"
   }
  ],
