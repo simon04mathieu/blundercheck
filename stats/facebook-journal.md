@@ -328,3 +328,5 @@
 {"reseau": "facebook", "id": "1650383133061916", "ok": true}
 ### 2026-12-05 09:01 publications/facebook/goring_reprise_1.json
 {"reseau": "facebook", "id": "29285204431090526", "ok": true}
+### 2026-12-05 12:02 publications/facebook/badge_dame_a4_1.json
+{"reseau": "facebook", "id": "1490723952990239", "ok": true}

@@ -189,3 +189,5 @@
 {"reseau": "instagram", "id": "18002565410825312"}
 ### 2026-12-04 18:02 publications/instagram/badge_hollandais_h6_1_fr.json
 {"reseau": "instagram", "id": "18114117845273704"}
+### 2026-12-05 12:02 publications/instagram/percee_b6_1_fr.json
+{"reseau": "instagram", "id": "17996658867098030"}
