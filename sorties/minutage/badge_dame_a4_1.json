@@ -1,0 +1,142 @@
+{
+ "nom": "badge_dame_a4_1",
+ "tempo": 1.0,
+ "duree_s": 18.76,
+ "hook": {
+  "texte": "He just blundered.|See why?",
+  "fin": 2.92
+ },
+ "question": {
+  "texte": "He just blundered.|See why?",
+  "t": 15.56
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "He just blundered."
+  },
+  {
+   "t": 1.66,
+   "texte": "See why?"
+  },
+  {
+   "t": 2.92,
+   "texte": "Knight to the edge!"
+  },
+  {
+   "t": 4.52,
+   "texte": "His queen has no safe square."
+  },
+  {
+   "t": 6.7,
+   "texte": "So she sells herself for a pawn."
+  },
+  {
+   "t": 9.18,
+   "texte": "Take her!"
+  },
+  {
+   "t": 10.42,
+   "texte": "He gets a knight back."
+  },
+  {
+   "t": 12.06,
+   "texte": "You keep the queen."
+  },
+  {
+   "t": 13.68,
+   "texte": "So when a knight comes out too fast: he just blundered."
+  },
+  {
+   "t": 17.62,
+   "texte": "See why?"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.7,
+   "coup": "Nc6",
+   "badge": null
+  },
+  {
+   "t": 4.52,
+   "coup": "Na4",
+   "badge": "brillant"
+  },
+  {
+   "t": 7.68,
+   "coup": "Qxd4",
+   "badge": null
+  },
+  {
+   "t": 10.42,
+   "coup": "Nxd4",
+   "badge": null
+  },
+  {
+   "t": 11.42,
+   "coup": "Nxd4",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.36,
+   "type": "sticker"
+  },
+  {
+   "t": 0.7,
+   "type": "coup"
+  },
+  {
+   "t": 0.7,
+   "type": "zoom"
+  },
+  {
+   "t": 2.92,
+   "type": "fleches"
+  },
+  {
+   "t": 4.52,
+   "type": "coup"
+  },
+  {
+   "t": 4.52,
+   "type": "fleches"
+  },
+  {
+   "t": 4.92,
+   "type": "fleches"
+  },
+  {
+   "t": 6.7,
+   "type": "sticker"
+  },
+  {
+   "t": 7.68,
+   "type": "coup"
+  },
+  {
+   "t": 10.42,
+   "type": "coup"
+  },
+  {
+   "t": 10.42,
+   "type": "sticker"
+  },
+  {
+   "t": 11.42,
+   "type": "coup"
+  },
+  {
+   "t": 16.63,
+   "type": "position"
+  }
+ ],
+ "musique": "fluffing_a_duck.mp3"
+}

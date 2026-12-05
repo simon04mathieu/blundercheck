@@ -1859,3 +1859,8 @@
     voix générée : 288 caractères
     Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
     OK /home/runner/work/blundercheck/blundercheck/sorties/canne_en_1.mp4 {"voix_brute_s": 28.2, "tempo": 1.0, "video_s": 28.2, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "investigations.mp3", "mots_transcrits": 57, "minutage": "10 phrases, 10 coups, 0 pauses"}
+## 2026-12-05 00:15 UTC · run 47452821321
+### commandes/perso_badge_dame_a4_1.json
+    voix générée : 228 caractères
+    Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+    OK /home/runner/work/blundercheck/blundercheck/sorties/badge_dame_a4_1.mp4 {"voix_brute_s": 18.3, "tempo": 1.0, "video_s": 18.4, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "fluffing_a_duck.mp3", "mots_transcrits": 46, "minutage": "10 phrases, 5 coups, 0 pauses"}
