@@ -1876,3 +1876,6 @@
 ### commandes/perso_percee_b6_1_fr.json
     voix générée : 279 caractères
     OK /home/runner/work/blundercheck/blundercheck/sorties/percee_b6_1_fr.mp4 {"voix_brute_s": 23.4, "tempo": 1.0, "video_s": 23.4, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "losing_your_marbles.mp3", "mots_transcrits": 52, "minutage": "10 phrases, 8 coups, 0 pauses"}
+### commandes/perso_sicilienne_saut_d5_1.json
+    voix générée : 211 caractères
+    OK /home/runner/work/blundercheck/blundercheck/sorties/sicilienne_saut_d5_1.mp4 {"voix_brute_s": 18.2, "tempo": 1.0, "video_s": 18.2, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "fluffing_a_duck.mp3", "mots_transcrits": 42, "minutage": "9 phrases, 8 coups, 0 pauses"}

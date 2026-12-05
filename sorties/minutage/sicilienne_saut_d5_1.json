@@ -1,0 +1,173 @@
+{
+ "nom": "sicilienne_saut_d5_1",
+ "tempo": 1.0,
+ "duree_s": 18.28,
+ "hook": {
+  "texte": "His queen steps in:|push, or jump?",
+  "fin": 3.4
+ },
+ "question": {
+  "texte": "His queen steps in:|push, or jump?",
+  "t": 15.08
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "His queen steps in push, or jump?"
+  },
+  {
+   "t": 3.4,
+   "texte": "Jump!"
+  },
+  {
+   "t": 4.74,
+   "texte": "She hides on b7."
+  },
+  {
+   "t": 6.24,
+   "texte": "Now give your queen!"
+  },
+  {
+   "t": 7.74,
+   "texte": "He takes."
+  },
+  {
+   "t": 8.8,
+   "texte": "And your knight checks king and queen!"
+  },
+  {
+   "t": 11.66,
+   "texte": "He runs, you collect."
+  },
+  {
+   "t": 13.54,
+   "texte": "A whole piece up."
+  },
+  {
+   "t": 15.16,
+   "texte": "So when his queen steps in push, or jump?"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.7,
+   "coup": "Qb6",
+   "badge": null
+  },
+  {
+   "t": 4.74,
+   "coup": "Nd5",
+   "badge": "brillant"
+  },
+  {
+   "t": 5.74,
+   "coup": "Qb7",
+   "badge": null
+  },
+  {
+   "t": 7.74,
+   "coup": "Qxa6",
+   "badge": "brillant"
+  },
+  {
+   "t": 8.74,
+   "coup": "Qxa6",
+   "badge": null
+  },
+  {
+   "t": 9.74,
+   "coup": "Nc7+",
+   "badge": "brillant"
+  },
+  {
+   "t": 11.82,
+   "coup": "Kd8",
+   "badge": null
+  },
+  {
+   "t": 12.82,
+   "coup": "Nxa6",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.7,
+   "type": "coup"
+  },
+  {
+   "t": 0.7,
+   "type": "zoom"
+  },
+  {
+   "t": 1.72,
+   "type": "fleches"
+  },
+  {
+   "t": 1.86,
+   "type": "fleches"
+  },
+  {
+   "t": 4.74,
+   "type": "coup"
+  },
+  {
+   "t": 4.74,
+   "type": "fleches"
+  },
+  {
+   "t": 5.74,
+   "type": "coup"
+  },
+  {
+   "t": 7.34,
+   "type": "fleches"
+  },
+  {
+   "t": 7.74,
+   "type": "coup"
+  },
+  {
+   "t": 8.74,
+   "type": "coup"
+  },
+  {
+   "t": 9.66,
+   "type": "sticker"
+  },
+  {
+   "t": 9.74,
+   "type": "coup"
+  },
+  {
+   "t": 9.74,
+   "type": "fleches"
+  },
+  {
+   "t": 11.8,
+   "type": "sticker"
+  },
+  {
+   "t": 11.82,
+   "type": "coup"
+  },
+  {
+   "t": 12.82,
+   "type": "coup"
+  },
+  {
+   "t": 13.76,
+   "type": "sticker"
+  },
+  {
+   "t": 17.15,
+   "type": "position"
+  }
+ ],
+ "musique": "fluffing_a_duck.mp3"
+}
