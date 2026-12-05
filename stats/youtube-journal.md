@@ -3260,3 +3260,6 @@
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "194"}
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "194"}
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "194"}
+{"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "194"}
+### 2026-12-05 18:01 publications/youtube/percee_b6_1.json
+{"id": "dtar9dRRJKw", "url": "https://www.youtube.com/shorts/dtar9dRRJKw", "statut": "public", "publier_le": null}
