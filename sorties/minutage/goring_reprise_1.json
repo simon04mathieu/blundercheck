@@ -1,0 +1,221 @@
+{
+ "nom": "goring_reprise_1",
+ "tempo": 1.0,
+ "duree_s": 27.5,
+ "hook": {
+  "texte": "He took your knight:|take back, or push?",
+  "fin": 3.42
+ },
+ "question": {
+  "texte": "He took your knight:|take back, or push?",
+  "t": 24.3
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "He took your knight take back, or push?"
+  },
+  {
+   "t": 3.42,
+   "texte": "Take back?"
+  },
+  {
+   "t": 4.68,
+   "texte": "Check!"
+  },
+  {
+   "t": 5.7,
+   "texte": "Your king runs and it's mate."
+  },
+  {
+   "t": 8.12,
+   "texte": "Push!"
+  },
+  {
+   "t": 9.36,
+   "texte": "Now your pawn eyes a rook."
+  },
+  {
+   "t": 11.68,
+   "texte": "He checks."
+  },
+  {
+   "t": 12.8,
+   "texte": "Block with your queen!"
+  },
+  {
+   "t": 14.66,
+   "texte": "Trade, then collect the bishop."
+  },
+  {
+   "t": 17.12,
+   "texte": "A pawn up."
+  },
+  {
+   "t": 18.58,
+   "texte": "Follow: I never take back a good trap."
+  },
+  {
+   "t": 22.02,
+   "texte": "So, he took your knight take back, or push?"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.7,
+   "coup": "Bxg8",
+   "badge": null
+  },
+  {
+   "t": 5.68,
+   "coup": "Kxg8",
+   "badge": "gaffe"
+  },
+  {
+   "t": 5.68,
+   "coup": "Qd5+",
+   "badge": null
+  },
+  {
+   "t": 6.68,
+   "coup": "Kf8",
+   "badge": null
+  },
+  {
+   "t": 7.68,
+   "coup": "Qf7#",
+   "badge": "mat"
+  },
+  {
+   "t": 9.36,
+   "coup": "cxb2",
+   "badge": "brillant"
+  },
+  {
+   "t": 11.8,
+   "coup": "Qf3+",
+   "badge": null
+  },
+  {
+   "t": 13.08,
+   "coup": "Qf6",
+   "badge": "brillant"
+  },
+  {
+   "t": 17.38,
+   "coup": "Bxb2",
+   "badge": null
+  },
+  {
+   "t": 17.38,
+   "coup": "Qxf3",
+   "badge": null
+  },
+  {
+   "t": 17.38,
+   "coup": "Nxf3",
+   "badge": null
+  },
+  {
+   "t": 18.38,
+   "coup": "Rxg8",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.7,
+   "type": "coup"
+  },
+  {
+   "t": 0.7,
+   "type": "zoom"
+  },
+  {
+   "t": 1.44,
+   "type": "fleches"
+  },
+  {
+   "t": 1.86,
+   "type": "fleches"
+  },
+  {
+   "t": 5.68,
+   "type": "coup"
+  },
+  {
+   "t": 5.68,
+   "type": "coup"
+  },
+  {
+   "t": 5.68,
+   "type": "fleches"
+  },
+  {
+   "t": 6.68,
+   "type": "coup"
+  },
+  {
+   "t": 7.68,
+   "type": "coup"
+  },
+  {
+   "t": 9.31,
+   "type": "position"
+  },
+  {
+   "t": 9.34,
+   "type": "sticker"
+  },
+  {
+   "t": 9.36,
+   "type": "coup"
+  },
+  {
+   "t": 9.36,
+   "type": "fleches"
+  },
+  {
+   "t": 11.8,
+   "type": "coup"
+  },
+  {
+   "t": 13.08,
+   "type": "coup"
+  },
+  {
+   "t": 14.66,
+   "type": "fleches"
+  },
+  {
+   "t": 17.38,
+   "type": "coup"
+  },
+  {
+   "t": 17.38,
+   "type": "coup"
+  },
+  {
+   "t": 17.38,
+   "type": "coup"
+  },
+  {
+   "t": 18.38,
+   "type": "coup"
+  },
+  {
+   "t": 19.96,
+   "type": "sticker"
+  },
+  {
+   "t": 26.45,
+   "type": "position"
+  }
+ ],
+ "musique": "investigations.mp3"
+}

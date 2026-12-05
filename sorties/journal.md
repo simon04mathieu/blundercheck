@@ -1867,3 +1867,6 @@
 ### commandes/perso_badge_dame_a4_1_fr.json
     voix générée : 261 caractères
     OK /home/runner/work/blundercheck/blundercheck/sorties/badge_dame_a4_1_fr.mp4 {"voix_brute_s": 18.7, "tempo": 1.0, "video_s": 18.8, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "got_him_from_behind.mp3", "mots_transcrits": 57, "minutage": "10 phrases, 5 coups, 0 pauses"}
+### commandes/perso_goring_reprise_1.json
+    voix générée : 283 caractères
+    OK /home/runner/work/blundercheck/blundercheck/sorties/goring_reprise_1.mp4 {"voix_brute_s": 24.9, "tempo": 1.0, "video_s": 24.9, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "investigations.mp3", "mots_transcrits": 55, "minutage": "12 phrases, 12 coups, 0 pauses"}
