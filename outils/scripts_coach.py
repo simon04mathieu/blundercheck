@@ -2456,3 +2456,29 @@ _P4 = {
 }
 PERSO.update({k: {"cote": c, "sous_titres": "phrase", "hook": h, "script": sc, "voix": _lu(sc)} for k, (c, h, sc) in _P4.items()})
 QUESTIONS.update({k: v[1] for k, v in _P4.items()})
+
+# 5/12 (Producteur) : file du 5/12. Göring (8.Bxg8 : 8…Kxg8?? 9.Qd5+ Kf8 10.Qf7# ; 8…cxb2! 9.Qf3+ Qf6 10.Bxb2 Qxf3 11.Nxf3 Rxg8, −1,5),
+# française échange (7…Nc6?? 8.Na4! Qxd4 9.Nxd4 Nxd4, +5,3), Rossolimo (9…Qb6?? 10.Nd5! Qb7 11.Qxa6!! Qxa6 12.Nc7+ Kd8 13.Nxa6, +4,9),
+# percée 3 contre 3 (1…Kg7?? 2.b6!! axb6 3.c6! bxc6 4.a6, +5,1 ; 2.a6? bxa6 −7,1) : python-chess + Stockfish 16 vérifiés.
+GOA = "fen:r1bq1knr/pppp2p1/2n4p/2b3N1/2B1P3/2p5/PP3PPP/RNBQK2R_w_KQ_-_0_8"
+GOB = "fen:r1bq1kBr/pppp2p1/2n4p/2b3N1/4P3/2p5/PP3PPP/RNBQK2R_b_KQ_-_0_8"
+DAA = "fen:rnb1kb1r/ppp2ppp/1q2pn2/8/3P4/2N2N2/PPPB1PPP/1R1QKB1R_b_Kkq_-_7_7"
+SDA = "fen:r2qk1nr/p3ppbp/b1pp2p1/8/Q2PP3/2N2N2/PP3PPP/R1B1K2R_b_KQkq_-_3_9"
+PCA = "fen:7k/ppp5/8/PPP5/8/8/8/6K1_b_-_-_0_1"
+PCB = "fen:8/ppp3k1/8/PPP5/8/8/8/6K1_w_-_-_1_2"
+_P5 = {
+"goring_reprise_1": ("noirs", "He took your knight:|take back, or push?",
+"""[p """ + GOA + """] [m Bxg8] [z d4e5 1.24 1.2] He took your knight: [f f8g8] take back, [f c3b2] or push? [h] Take back? [m Kxg8 gaffe] [m Qd5+] [x impact] [f d5g8] Check! Your king [m Kf8] runs, [m Qf7# mat] [x impact] and it's mate. [s tag f7 1.5 MATED] [p """ + GOB + """] Push! [m cxb2 brillant] [x impact] [f b2a1] Now your pawn eyes a rook. He [m Qf3+] checks. Block [m Qf6 brillant] with your queen! [f f6f3] Trade, [m Bxb2] [m Qxf3] [m Nxf3] then [m Rxg8] collect the bishop. [s tag g8 1.4 PAWN_UP] A pawn up. Follow: I never take back a good trap. So, he took your knight: [p """ + GOA + """] take back, or push?"""),
+"badge_dame_a4_1": ("blancs", "He just blundered.|See why?",
+"""[p """ + DAA + """] [m Nc6] [z d4e5 1.24 1.2] He just [s tag c6 1.4 BLUNDER_−5.3] blundered. See why? [h] [f c3a4] Knight to the edge! [m Na4 brillant] [x impact] [f a4b6] His queen [f d2a5 f1b5] has no safe square. [s tag b6 1.4 TRAPPED] So she sells herself [m Qxd4] for a pawn. Take her! [m Nxd4] [s tag d4 1.4 QUEEN_GONE] He gets [m Nxd4] a knight back. You keep the queen. So when a knight comes out too fast: [p """ + DAA + """] he just blundered. See why?"""),
+"sicilienne_saut_d5_1": ("blancs", "His queen steps in:|push, or jump?",
+"""[p """ + SDA + """] [m Qb6] [z d4e5 1.24 1.2] His queen steps in: [f e4e5] push, [f c3d5] or jump? [h] Jump! [m Nd5 brillant] [x impact] [f d5b6] She [m Qb7] hides on b7. Now [f a4a6] give your queen! [m Qxa6 brillant] [x impact] He [m Qxa6] takes. [s tag a6 1.2 QUEEN_GONE?] And your knight [m Nc7+ brillant] [x impact] [f c7e8 c7a6] checks: king and queen! [s tag c7 1.2 FORK] He [m Kd8] runs, you [m Nxa6] collect. [s tag a6 1.4 PIECE_UP] A whole piece up. So when his queen steps in: [p """ + SDA + """] push, or jump?"""),
+"percee_b6_1": ("blancs", "King's coming:|side pawn, or middle?",
+"""[p """ + PCA + """] [m Kg7] [z d6 1.24 1.2] King's coming: [f a5a6] side pawn, [f b5b6] or middle? [h] Side? [m a6 gaffe] He [m bxa6] takes, [s tag a6 1.4 BLOCKED] and you're stuck. [p """ + PCB + """] Middle! [m b6 brillant] [x impact] [f a7b6 c7b6] He [m axb6] takes. Now the other [m c6 brillant] [x impact] one, for free! He [m bxc6] takes again. The last pawn [m a6] [f a6a8] walks: [s tag a8 1.4 UNSTOPPABLE] too far for his king. Follow: three pawns, one genius, zero patience. So, king's coming: [p """ + PCA + """] side pawn, or middle?"""),
+"percee_b6_1_fr": ("blancs", "Le roi arrive :|pion du bord, ou du milieu ?",
+"""[p """ + PCA + """] [m Kg7] [z d6 1.24 1.2] Le roi arrive : [f a5a6] pion du bord, [f b5b6] ou du milieu ? [h] Le bord ? [m a6 gaffe] Il [m bxa6] prend, [s tag a6 1.4 BLOQUÉ] tu es bloqué. [p """ + PCB + """] Le milieu ! [m b6 brillant] [x impact] [f a7b6 c7b6] Il [m axb6] prend. Et l'autre, [m c6 brillant] [x impact] cadeau ! Il [m bxc6] reprend encore. Le dernier pion [m a6] [f a6a8] file : [s tag a8 1.4 INARRÊTABLE] son roi est trop loin. Abonne-toi : trois pions, zéro patience. Alors, le roi arrive : [p """ + PCA + """] pion du bord, ou du milieu ?"""),
+"badge_dame_a4_1_fr": ("blancs", "Il vient de gaffer.|Tu vois pourquoi ?",
+"""[p """ + DAA + """] [m Nc6] [z d4e5 1.24 1.2] Il vient [s tag c6 1.4 GAFFE_−5,3] de gaffer. Tu vois pourquoi ? [h] [f c3a4] Le cavalier au bord ! [m Na4 brillant] [x impact] [f a4b6] Sa dame [f d2a5 f1b5] n'a plus une case sûre. [s tag b6 1.4 PIÉGÉE] Alors elle se vend [m Qxd4] pour un pion. Prends-la ! [m Nxd4] [s tag d4 1.4 DAME_PERDUE] Il récupère [m Nxd4] un cavalier. Tu gardes la dame. Alors quand un cavalier sort trop vite : [p """ + DAA + """] il vient de gaffer. Tu vois pourquoi ?"""),
+}
+PERSO.update({k: {"cote": c, "sous_titres": "phrase", "hook": h, "script": sc, "voix": _lu(sc)} for k, (c, h, sc) in _P5.items()})
+QUESTIONS.update({k: v[1] for k, v in _P5.items()})
