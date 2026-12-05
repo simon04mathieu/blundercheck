@@ -1870,3 +1870,6 @@
 ### commandes/perso_goring_reprise_1.json
     voix générée : 283 caractères
     OK /home/runner/work/blundercheck/blundercheck/sorties/goring_reprise_1.mp4 {"voix_brute_s": 24.9, "tempo": 1.0, "video_s": 24.9, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "investigations.mp3", "mots_transcrits": 55, "minutage": "12 phrases, 12 coups, 0 pauses"}
+### commandes/perso_percee_b6_1.json
+    voix générée : 265 caractères
+    OK /home/runner/work/blundercheck/blundercheck/sorties/percee_b6_1.mp4 {"voix_brute_s": 23.8, "tempo": 1.0, "video_s": 23.8, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "got_him_from_behind.mp3", "mots_transcrits": 47, "minutage": "10 phrases, 8 coups, 0 pauses"}

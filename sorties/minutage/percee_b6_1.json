@@ -1,0 +1,173 @@
+{
+ "nom": "percee_b6_1",
+ "tempo": 1.0,
+ "duree_s": 23.86,
+ "hook": {
+  "texte": "King's coming:|side pawn, or middle?",
+  "fin": 3.14
+ },
+ "question": {
+  "texte": "King's coming:|side pawn, or middle?",
+  "t": 20.66
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "King's coming: side pawn or middle?"
+  },
+  {
+   "t": 3.14,
+   "texte": "Side?"
+  },
+  {
+   "t": 4.18,
+   "texte": "He takes, and you're stuck."
+  },
+  {
+   "t": 6.32,
+   "texte": "Middle!"
+  },
+  {
+   "t": 7.4,
+   "texte": "He takes."
+  },
+  {
+   "t": 8.48,
+   "texte": "Now the other one for free!"
+  },
+  {
+   "t": 10.7,
+   "texte": "He takes again."
+  },
+  {
+   "t": 12.1,
+   "texte": "The last pawn walks too far for his king."
+  },
+  {
+   "t": 15.72,
+   "texte": "Follow: three pawns one genius, zero patience."
+  },
+  {
+   "t": 20.66,
+   "texte": "So, king's coming side pawn, or middle?"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.7,
+   "coup": "Kg7",
+   "badge": null
+  },
+  {
+   "t": 4.18,
+   "coup": "a6",
+   "badge": "gaffe"
+  },
+  {
+   "t": 5.18,
+   "coup": "bxa6",
+   "badge": null
+  },
+  {
+   "t": 7.4,
+   "coup": "b6",
+   "badge": "brillant"
+  },
+  {
+   "t": 8.4,
+   "coup": "axb6",
+   "badge": null
+  },
+  {
+   "t": 9.4,
+   "coup": "c6",
+   "badge": "brillant"
+  },
+  {
+   "t": 10.82,
+   "coup": "bxc6",
+   "badge": null
+  },
+  {
+   "t": 12.84,
+   "coup": "a6",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.7,
+   "type": "coup"
+  },
+  {
+   "t": 0.7,
+   "type": "zoom"
+  },
+  {
+   "t": 1.1,
+   "type": "fleches"
+  },
+  {
+   "t": 1.76,
+   "type": "fleches"
+  },
+  {
+   "t": 4.18,
+   "type": "coup"
+  },
+  {
+   "t": 5.18,
+   "type": "coup"
+  },
+  {
+   "t": 5.5,
+   "type": "sticker"
+  },
+  {
+   "t": 7.09,
+   "type": "position"
+  },
+  {
+   "t": 7.4,
+   "type": "coup"
+  },
+  {
+   "t": 7.4,
+   "type": "fleches"
+  },
+  {
+   "t": 8.4,
+   "type": "coup"
+  },
+  {
+   "t": 9.4,
+   "type": "coup"
+  },
+  {
+   "t": 10.82,
+   "type": "coup"
+  },
+  {
+   "t": 12.84,
+   "type": "coup"
+  },
+  {
+   "t": 12.84,
+   "type": "fleches"
+  },
+  {
+   "t": 13.36,
+   "type": "sticker"
+  },
+  {
+   "t": 22.25,
+   "type": "position"
+  }
+ ],
+ "musique": "got_him_from_behind.mp3"
+}
