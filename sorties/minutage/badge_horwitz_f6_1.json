@@ -1,0 +1,159 @@
+{
+ "nom": "badge_horwitz_f6_1",
+ "tempo": 1.0,
+ "duree_s": 17.92,
+ "hook": {
+  "texte": "He just blundered.|See why?",
+  "fin": 2.9
+ },
+ "question": {
+  "texte": "He just blundered.|See why?",
+  "t": 14.72
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "He just blundered."
+  },
+  {
+   "t": 1.68,
+   "texte": "See why?"
+  },
+  {
+   "t": 2.9,
+   "texte": "Don't move your knight!"
+  },
+  {
+   "t": 4.44,
+   "texte": "Check on h5!"
+  },
+  {
+   "t": 6.08,
+   "texte": "He blocks."
+  },
+  {
+   "t": 7.42,
+   "texte": "Now your knight jumps in anyway!"
+  },
+  {
+   "t": 9.84,
+   "texte": "He takes it."
+  },
+  {
+   "t": 11.04,
+   "texte": "And the corner rook is yours."
+  },
+  {
+   "t": 13.34,
+   "texte": "So when a pawn kicks your knight: he just blundered."
+  },
+  {
+   "t": 17.1,
+   "texte": "See why?"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.7,
+   "coup": "f6",
+   "badge": null
+  },
+  {
+   "t": 4.44,
+   "coup": "Qh5+",
+   "badge": "brillant"
+  },
+  {
+   "t": 6.08,
+   "coup": "g6",
+   "badge": null
+  },
+  {
+   "t": 8.08,
+   "coup": "Nxg6",
+   "badge": "brillant"
+  },
+  {
+   "t": 9.84,
+   "coup": "hxg6",
+   "badge": null
+  },
+  {
+   "t": 11.32,
+   "coup": "Qxh8",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.34,
+   "type": "sticker"
+  },
+  {
+   "t": 0.7,
+   "type": "coup"
+  },
+  {
+   "t": 0.7,
+   "type": "zoom"
+  },
+  {
+   "t": 2.9,
+   "type": "fleches"
+  },
+  {
+   "t": 4.44,
+   "type": "coup"
+  },
+  {
+   "t": 4.44,
+   "type": "fleches"
+  },
+  {
+   "t": 6.08,
+   "type": "coup"
+  },
+  {
+   "t": 6.08,
+   "type": "fleches"
+  },
+  {
+   "t": 7.42,
+   "type": "fleches"
+  },
+  {
+   "t": 8.08,
+   "type": "coup"
+  },
+  {
+   "t": 9.84,
+   "type": "fleches"
+  },
+  {
+   "t": 9.84,
+   "type": "coup"
+  },
+  {
+   "t": 11.04,
+   "type": "fleches"
+  },
+  {
+   "t": 11.32,
+   "type": "coup"
+  },
+  {
+   "t": 11.32,
+   "type": "sticker"
+  },
+  {
+   "t": 15.57,
+   "type": "position"
+  }
+ ],
+ "musique": "sneaky_spelunking.mp3"
+}

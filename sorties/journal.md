@@ -1884,3 +1884,8 @@
     voix générée : 305 caractères
     Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
     OK /home/runner/work/blundercheck/blundercheck/sorties/goring_reprise_1.mp4 {"voix_brute_s": 26.6, "tempo": 1.0, "video_s": 26.7, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "investigations.mp3", "mots_transcrits": 60, "minutage": "12 phrases, 12 coups, 0 pauses"}
+## 2026-12-06 00:07 UTC · run 47585978691
+### commandes/perso_badge_horwitz_f6_1.json
+    voix générée : 213 caractères
+    Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+    OK /home/runner/work/blundercheck/blundercheck/sorties/badge_horwitz_f6_1.mp4 {"voix_brute_s": 17.8, "tempo": 1.0, "video_s": 17.9, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "sneaky_spelunking.mp3", "mots_transcrits": 41, "minutage": "10 phrases, 6 coups, 0 pauses"}
