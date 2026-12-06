@@ -3378,3 +3378,6 @@
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "198"}
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "198"}
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "198"}
+{"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "198"}
+### 2026-12-06 12:01 publications/youtube/badge_horwitz_f6_1.json
+{"id": "d6CcsSoAMc8", "url": "https://www.youtube.com/shorts/d6CcsSoAMc8", "statut": "public", "publier_le": null}
