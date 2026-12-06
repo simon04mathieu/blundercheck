@@ -2482,3 +2482,29 @@ _P5 = {
 }
 PERSO.update({k: {"cote": c, "sous_titres": "phrase", "hook": h, "script": sc, "voix": _lu(sc)} for k, (c, h, sc) in _P5.items()})
 QUESTIONS.update({k: v[1] for k, v in _P5.items()})
+
+# 6/12 (Producteur) : file du 6/12. Française Milner-Barry (7…Nxd4?? 8.Nxd4 Qxd4 9.Bb5+ Bd7 10.Bxd7+ Kxd7 11.Qxd4, +9 ; 7…Bd7! = 0),
+# Horwitz (5…f6?? 6.Qh5+ g6 7.Nxg6 hxg6 8.Qxh8, +8,5 à profondeur 18), Canal 1934 (10…O-O-O 11.axb4 Qxa1+ 12.Kd2 Qxh1 13.Qxc6+ bxc6 14.Ba6#),
+# Bernstein – Capablanca 1914 (29…Qb1+ 30.Qf1 Qxa2 = 0 ; 29…Qb2!! −8 ; 30.Qxb2 Rd1#) : python-chess + Stockfish 19 vérifiés.
+FRA = "fen:r1b1kbnr/pp3ppp/1qn1p3/3pP3/3p4/2PB1N2/PP3PPP/RNBQK2R_w_KQkq_-_0_7"
+FRB = "fen:r1b1kbnr/pp3ppp/1qn1p3/3pP3/3P4/3B1N2/PP3PPP/RNBQK2R_b_KQkq_-_0_7"
+HWA = "fen:rn1qk1nr/pbpp1ppp/1p1bp3/4N3/3P1B2/4P3/PPP2PPP/RN1QKB1R_b_KQkq_-_2_5"
+CNA = "fen:r3k1nr/pp1n1ppp/2p1p3/q7/1b1P1B2/P1N2Q1P/1PP1BPP1/R3K2R_b_KQkq_-_0_10"
+CPA = "fen:3r2k1/p4ppp/1q6/8/8/2r1P3/P3QPPP/2R3K1_w_-_-_0_29"
+CPB = "fen:3r2k1/p4ppp/1q6/8/8/2R1P3/P3QPPP/6K1_b_-_-_0_29"
+_P6 = {
+"francaise_pion_d4_1": ("noirs", "Free pawn:|take it, or develop?",
+"""[p """ + FRA + """] [m cxd4] [z d4e5 1.24 1.2] [f c6d4] Free pawn: [s tag d4 1.2 FREE_PAWN?] take it, [f c8d7] or develop? [h] Take it? [m Nxd4 gaffe] Take, [m Nxd4] take, [m Qxd4] [s tag d4 1.2 FREE?] free! [m Bb5+ brillant] [x impact] [f b5e8] Check! [f d1d4] And his queen sees yours. You [m Bd7] block, he [m Bxd7+] trades, [m Kxd7] and [m Qxd4] [x impact] [s tag d4 1.4 QUEEN_LOST] your queen is gone. [p """ + FRB + """] Develop first! [m Bd7 meilleur] [f d7b5] Now his bishop check is covered. My followers never grab too early. Join them. So, free pawn: [p """ + FRA + """] take it, or develop?"""),
+"badge_horwitz_f6_1": ("blancs", "He just blundered.|See why?",
+"""[p """ + HWA + """] [m f6] [z e5f6 1.24 1.2] He just [s tag f6 1.4 BLUNDER_−8.4] blundered. See why? [h] [f f6e5] Don't move your knight! [m Qh5+ brillant] [x impact] [f h5e8] Check on h5! [m g6] [f g6h5] He blocks. [f e5g6] Now your knight [m Nxg6 brillant] [x impact] jumps in anyway! [f g6h8] [m hxg6] He takes it. [f h5h8] And the [m Qxh8] [x impact] [s tag h8 1.4 ROOK_WON] corner rook is yours. So when a pawn kicks your knight: [p """ + HWA + """] he just blundered. See why?"""),
+"peruvienne_1934_1": ("blancs", "Free bishop:|take it, or leave it?",
+"""[p """ + CNA + """] [m O-O-O] [z c4d4 1.24 1.2] [f a3b4] Free bishop: [s tag b4 1.2 FREE_BISHOP?] take it, [f a5a1] or leave it? [h] Take it! [m axb4 brillant] [x impact] One rook [m Qxa1+] [s tag a1 1.2 ROOK_1] gone, with check. Step [m Kd2] up. He grabs [m Qxh1] [s tag h1 1.2 ROOK_2] the other one. Two rooks down... [f f3c6] now give your queen! [m Qxc6+ brillant] [x impact] [f b7c6] He has to take. [m bxc6] [f e2a6] Bishop: [m Ba6# mat] [x impact] checkmate! [s tag c8 1.5 CHECKMATE] Subscribe, it's cheaper than two rooks. So, free bishop: [p """ + CNA + """] take it, or leave it?"""),
+"capablanca_db2_1": ("noirs", "Weak back rank:|check, or sneak in?",
+"""[p """ + CPA + """] [m Rxc3] [z c3d4 1.24 1.2] Weak back rank: [f b6b1] check, [f b6b2] or sneak in? [h] Check? [m Qb1+] He [m Qf1] blocks, you [m Qxa2] win a pawn. [s tag a2 1.2 ONLY_EQUAL] That's all. [p """ + CPB + """] Sneak in! [m Qb2 brillant] [x impact] No check, [f b2c3 b2e2] but she hits rook and queen. [f e2b2] He takes her? [m Qxb2] [f d8d1] Rook down: [m Rd1# mat] [x impact] checkmate! [s tag d1 1.5 CHECKMATE] Capablanca played this in 1914. So, weak back rank: [p """ + CPA + """] check, or sneak in?"""),
+"peruvienne_1934_1_fr": ("blancs", "Fou gratuit :|tu prends, ou tu laisses ?",
+"""[p """ + CNA + """] [m O-O-O] [z c4d4 1.24 1.2] [f a3b4] Fou gratuit : [s tag b4 1.2 GRATUIT_?] tu prends, [f a5a1] ou tu laisses ? [h] Prends ! [m axb4 brillant] [x impact] Une tour [m Qxa1+] [s tag a1 1.2 TOUR_1] tombe, avec échec. Monte [m Kd2] ton roi. Il mange [m Qxh1] [s tag h1 1.2 TOUR_2] l'autre. Deux tours de moins... [f f3c6] maintenant donne ta dame ! [m Qxc6+ brillant] [x impact] [f b7c6] Il doit prendre. [m bxc6] [f e2a6] Le fou : [m Ba6# mat] [x impact] échec et mat ! [s tag c8 1.5 ÉCHEC_ET_MAT] Abonne-toi, ça coûte moins cher que deux tours. Alors, fou gratuit : [p """ + CNA + """] tu prends, ou tu laisses ?"""),
+"badge_horwitz_f6_1_fr": ("blancs", "Il vient de gaffer.|Tu vois pourquoi ?",
+"""[p """ + HWA + """] [m f6] [z e5f6 1.24 1.2] Il vient [s tag f6 1.4 GAFFE_−8,4] de gaffer. Tu vois pourquoi ? [h] [f f6e5] Ne bouge pas ton cavalier ! [m Qh5+ brillant] [x impact] [f h5e8] Échec en h5 ! [m g6] [f g6h5] Il bloque. [f e5g6] Ton cavalier [m Nxg6 brillant] [x impact] saute quand même ! [f g6h8] [m hxg6] Il le prend. [f h5h8] Et la tour [m Qxh8] [x impact] [s tag h8 1.4 TOUR_GAGNÉE] du coin est à toi. Alors quand un pion chasse ton cavalier : [p """ + HWA + """] il vient de gaffer. Tu vois pourquoi ?"""),
+}
+PERSO.update({k: {"cote": c, "sous_titres": "phrase", "hook": h, "script": sc, "voix": _lu(sc)} for k, (c, h, sc) in _P6.items()})
+QUESTIONS.update({k: v[1] for k, v in _P6.items()})
