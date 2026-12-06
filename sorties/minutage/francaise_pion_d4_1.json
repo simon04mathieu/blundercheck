@@ -1,0 +1,203 @@
+{
+ "nom": "francaise_pion_d4_1",
+ "tempo": 1.0,
+ "duree_s": 24.0,
+ "hook": {
+  "texte": "Free pawn:|take it, or develop?",
+  "fin": 3.32
+ },
+ "question": {
+  "texte": "Free pawn:|take it, or develop?",
+  "t": 20.8
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "Free pawn: take it or develop?"
+  },
+  {
+   "t": 3.32,
+   "texte": "Take it?"
+  },
+  {
+   "t": 4.74,
+   "texte": "Take, take, free!"
+  },
+  {
+   "t": 6.48,
+   "texte": "Check!"
+  },
+  {
+   "t": 7.34,
+   "texte": "And his queen sees yours."
+  },
+  {
+   "t": 9.5,
+   "texte": "You block, he trades and your queen is gone."
+  },
+  {
+   "t": 13.12,
+   "texte": "Develop first!"
+  },
+  {
+   "t": 14.68,
+   "texte": "Now his bishop check is covered."
+  },
+  {
+   "t": 17.06,
+   "texte": "My followers never grab too early."
+  },
+  {
+   "t": 19.46,
+   "texte": "Join them."
+  },
+  {
+   "t": 20.92,
+   "texte": "So, free pawn take it, or develop?"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.7,
+   "coup": "cxd4",
+   "badge": null
+  },
+  {
+   "t": 4.74,
+   "coup": "Nxd4",
+   "badge": "gaffe"
+  },
+  {
+   "t": 5.74,
+   "coup": "Nxd4",
+   "badge": null
+  },
+  {
+   "t": 6.74,
+   "coup": "Qxd4",
+   "badge": null
+  },
+  {
+   "t": 7.74,
+   "coup": "Bb5+",
+   "badge": "brillant"
+  },
+  {
+   "t": 9.7,
+   "coup": "Bd7",
+   "badge": null
+  },
+  {
+   "t": 10.7,
+   "coup": "Bxd7+",
+   "badge": null
+  },
+  {
+   "t": 11.7,
+   "coup": "Kxd7",
+   "badge": null
+  },
+  {
+   "t": 12.7,
+   "coup": "Qxd4",
+   "badge": null
+  },
+  {
+   "t": 14.68,
+   "coup": "Bd7",
+   "badge": "meilleur"
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.0,
+   "type": "fleches"
+  },
+  {
+   "t": 0.7,
+   "type": "coup"
+  },
+  {
+   "t": 0.7,
+   "type": "zoom"
+  },
+  {
+   "t": 1.4,
+   "type": "sticker"
+  },
+  {
+   "t": 1.82,
+   "type": "fleches"
+  },
+  {
+   "t": 4.74,
+   "type": "coup"
+  },
+  {
+   "t": 5.74,
+   "type": "coup"
+  },
+  {
+   "t": 6.74,
+   "type": "coup"
+  },
+  {
+   "t": 6.74,
+   "type": "sticker"
+  },
+  {
+   "t": 7.74,
+   "type": "coup"
+  },
+  {
+   "t": 7.74,
+   "type": "fleches"
+  },
+  {
+   "t": 8.6,
+   "type": "fleches"
+  },
+  {
+   "t": 9.7,
+   "type": "coup"
+  },
+  {
+   "t": 10.7,
+   "type": "coup"
+  },
+  {
+   "t": 11.7,
+   "type": "coup"
+  },
+  {
+   "t": 12.7,
+   "type": "coup"
+  },
+  {
+   "t": 12.7,
+   "type": "sticker"
+  },
+  {
+   "t": 14.51,
+   "type": "position"
+  },
+  {
+   "t": 14.68,
+   "type": "coup"
+  },
+  {
+   "t": 14.68,
+   "type": "fleches"
+  },
+  {
+   "t": 22.67,
+   "type": "position"
+  }
+ ],
+ "musique": "got_him_from_behind.mp3"
+}

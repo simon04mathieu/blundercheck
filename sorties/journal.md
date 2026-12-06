@@ -1895,3 +1895,6 @@
 ### commandes/perso_capablanca_db2_1.json
     voix générée : 238 caractères
     OK /home/runner/work/blundercheck/blundercheck/sorties/capablanca_db2_1.mp4 {"voix_brute_s": 23.3, "tempo": 1.0, "video_s": 23.3, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "chicago.mp3", "mots_transcrits": 45, "minutage": "10 phrases, 7 coups, 0 pauses"}
+### commandes/perso_francaise_pion_d4_1.json
+    voix générée : 267 caractères
+    OK /home/runner/work/blundercheck/blundercheck/sorties/francaise_pion_d4_1.mp4 {"voix_brute_s": 23.8, "tempo": 1.0, "video_s": 23.9, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "got_him_from_behind.mp3", "mots_transcrits": 49, "minutage": "11 phrases, 10 coups, 0 pauses"}
