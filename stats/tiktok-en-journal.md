@@ -3092,3 +3092,12 @@ Reference&#32;&#35;15&#46;d4f8da17&#46;1795791095&#46;12e17fb6
 {"compte": "BlunderCheck • Chess", "utilisateur": "blundercheck.ches", "abonnes": 87, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
 {"compte": "BlunderCheck • Chess", "utilisateur": "blundercheck.ches", "abonnes": 87, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
 {"compte": "BlunderCheck • Chess", "utilisateur": "blundercheck.ches", "abonnes": 87, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
+{"compte": "BlunderCheck • Chess", "utilisateur": "blundercheck.ches", "abonnes": 87, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
+### 2026-12-06 00:15 publications/tiktok-en/badge_horwitz_f6_1.json
+{"publish_id": "v_inbox_file~v2.7715977926847531030", "mode": "brouillon", "vie_privee": null, "legende": "He just blundered. Can you see why? 👇 5...f6?? 6.Qh5+ g6 7.Nxg6! hxg6 8.Qxh8 One new trap every day.\n\nWrite your move in the comments, then follow for tomorrow's.\n\n#chess #chesstactics #chesstraps #chesspuzzle #chesstok #chessgame"}
+### 2026-12-06 00:15 publications/tiktok-en/capablanca_db2_1.json
+{"publish_id": "v_inbox_file~v2.7715977707842045974", "mode": "brouillon", "vie_privee": null, "legende": "Weak back rank: check, or sneak in? 👇 29...Qb2!! and White resigns. (Bernstein – Capablanca, Moscow 1914) One new trap every day.\n\nOnly real players find this. Found it? Follow.\n\n#chess #chesstactics #chesstraps #chesspuzzle #chesstok #chessgame"}
+### 2026-12-06 00:15 publications/tiktok-en/francaise_pion_d4_1.json
+{"publish_id": "v_inbox_file~v2.7715977803514005526", "mode": "brouillon", "vie_privee": null, "legende": "Free pawn: take it, or develop? 👇 7...Nxd4?? 8.Nxd4 Qxd4 9.Bb5+! wins the queen. 7...Bd7! (French Defence) One new trap every day.\n\nFound it? Follow, a new puzzle drops every day.\n\n#chess #chesstactics #chesstraps #chesspuzzle #chesstok #chessgame"}
+### 2026-12-06 00:15 publications/tiktok-en/peruvienne_1934_1.json
+{"publish_id": "v_inbox_file~v2.7715977803514054678", "mode": "brouillon", "vie_privee": null, "legende": "Free bishop: take it, or leave it? 👇 11.axb4!! Qxa1+ 12.Kd2 Qxh1 13.Qxc6+!! bxc6 14.Ba6# (Peruvian Immortal, 1934) One new trap every day.\n\nToo easy? Follow and try tomorrow's.\n\n#chess #chesstactics #chesstraps #chesspuzzle #chesstok #chessgame"}
