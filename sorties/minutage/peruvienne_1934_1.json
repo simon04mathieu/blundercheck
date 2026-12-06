@@ -1,0 +1,185 @@
+{
+ "nom": "peruvienne_1934_1",
+ "tempo": 1.0,
+ "duree_s": 23.32,
+ "hook": {
+  "texte": "Free bishop:|take it, or leave it?",
+  "fin": 2.64
+ },
+ "question": {
+  "texte": "Free bishop:|take it, or leave it?",
+  "t": 20.12
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "Free bishop: take it or leave it?"
+  },
+  {
+   "t": 2.64,
+   "texte": "Take it!"
+  },
+  {
+   "t": 4.3,
+   "texte": "One rook gone with check."
+  },
+  {
+   "t": 6.32,
+   "texte": "Step up."
+  },
+  {
+   "t": 7.62,
+   "texte": "He grabs the other one."
+  },
+  {
+   "t": 9.92,
+   "texte": "Two rooks down..."
+  },
+  {
+   "t": 10.9,
+   "texte": "now give your queen!"
+  },
+  {
+   "t": 12.48,
+   "texte": "He has to take."
+  },
+  {
+   "t": 14.18,
+   "texte": "Bishop: checkmate!"
+  },
+  {
+   "t": 16.2,
+   "texte": "Subscribe, it's cheaper than two rooks."
+  },
+  {
+   "t": 19.3,
+   "texte": "So, free bishop take it, or leave it?"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.7,
+   "coup": "O-O-O",
+   "badge": null
+  },
+  {
+   "t": 4.3,
+   "coup": "axb4",
+   "badge": "brillant"
+  },
+  {
+   "t": 5.32,
+   "coup": "Qxa1+",
+   "badge": null
+  },
+  {
+   "t": 7.28,
+   "coup": "Kd2",
+   "badge": null
+  },
+  {
+   "t": 8.56,
+   "coup": "Qxh1",
+   "badge": null
+  },
+  {
+   "t": 12.48,
+   "coup": "Qxc6+",
+   "badge": "brillant"
+  },
+  {
+   "t": 14.18,
+   "coup": "bxc6",
+   "badge": null
+  },
+  {
+   "t": 15.34,
+   "coup": "Ba6#",
+   "badge": "mat"
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.0,
+   "type": "fleches"
+  },
+  {
+   "t": 0.64,
+   "type": "sticker"
+  },
+  {
+   "t": 0.7,
+   "type": "coup"
+  },
+  {
+   "t": 0.7,
+   "type": "zoom"
+  },
+  {
+   "t": 1.8,
+   "type": "fleches"
+  },
+  {
+   "t": 4.3,
+   "type": "coup"
+  },
+  {
+   "t": 5.32,
+   "type": "coup"
+  },
+  {
+   "t": 5.32,
+   "type": "sticker"
+  },
+  {
+   "t": 7.28,
+   "type": "coup"
+  },
+  {
+   "t": 8.56,
+   "type": "coup"
+  },
+  {
+   "t": 8.56,
+   "type": "sticker"
+  },
+  {
+   "t": 10.9,
+   "type": "fleches"
+  },
+  {
+   "t": 12.48,
+   "type": "coup"
+  },
+  {
+   "t": 12.48,
+   "type": "fleches"
+  },
+  {
+   "t": 14.18,
+   "type": "coup"
+  },
+  {
+   "t": 14.18,
+   "type": "fleches"
+  },
+  {
+   "t": 15.34,
+   "type": "coup"
+  },
+  {
+   "t": 16.2,
+   "type": "sticker"
+  },
+  {
+   "t": 21.27,
+   "type": "position"
+  }
+ ],
+ "musique": "chicago.mp3"
+}
