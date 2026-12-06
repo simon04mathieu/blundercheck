@@ -1892,3 +1892,6 @@
 ### commandes/perso_badge_horwitz_f6_1_fr.json
     voix générée : 247 caractères
     OK /home/runner/work/blundercheck/blundercheck/sorties/badge_horwitz_f6_1_fr.mp4 {"voix_brute_s": 18.2, "tempo": 1.0, "video_s": 18.3, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "fluffing_a_duck.mp3", "mots_transcrits": 53, "minutage": "10 phrases, 6 coups, 0 pauses"}
+### commandes/perso_capablanca_db2_1.json
+    voix générée : 238 caractères
+    OK /home/runner/work/blundercheck/blundercheck/sorties/capablanca_db2_1.mp4 {"voix_brute_s": 23.3, "tempo": 1.0, "video_s": 23.3, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "chicago.mp3", "mots_transcrits": 45, "minutage": "10 phrases, 7 coups, 0 pauses"}

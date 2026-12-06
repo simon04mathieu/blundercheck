@@ -1,0 +1,168 @@
+{
+ "nom": "capablanca_db2_1",
+ "tempo": 1.0,
+ "duree_s": 23.48,
+ "hook": {
+  "texte": "Weak back rank:|check, or sneak in?",
+  "fin": 3.48
+ },
+ "question": {
+  "texte": "Weak back rank:|check, or sneak in?",
+  "t": 20.28
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "Weak back rank check, or sneak in?"
+  },
+  {
+   "t": 3.48,
+   "texte": "Check?"
+  },
+  {
+   "t": 4.92,
+   "texte": "He blocks, you win a pawn."
+  },
+  {
+   "t": 6.84,
+   "texte": "That's all."
+  },
+  {
+   "t": 8.2,
+   "texte": "Sneak in!"
+  },
+  {
+   "t": 9.7,
+   "texte": "No check, but she hits rook and queen."
+  },
+  {
+   "t": 12.94,
+   "texte": "He takes her?"
+  },
+  {
+   "t": 14.22,
+   "texte": "Rook down: checkmate!"
+  },
+  {
+   "t": 16.76,
+   "texte": "Capablanca played this in 1914."
+  },
+  {
+   "t": 20.08,
+   "texte": "So, weak back rank check, or sneak in?"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.7,
+   "coup": "Rxc3",
+   "badge": null
+  },
+  {
+   "t": 4.92,
+   "coup": "Qb1+",
+   "badge": null
+  },
+  {
+   "t": 5.92,
+   "coup": "Qf1",
+   "badge": null
+  },
+  {
+   "t": 6.92,
+   "coup": "Qxa2",
+   "badge": null
+  },
+  {
+   "t": 9.7,
+   "coup": "Qb2",
+   "badge": "brillant"
+  },
+  {
+   "t": 14.22,
+   "coup": "Qxb2",
+   "badge": null
+  },
+  {
+   "t": 15.32,
+   "coup": "Rd1#",
+   "badge": "mat"
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.7,
+   "type": "coup"
+  },
+  {
+   "t": 0.7,
+   "type": "zoom"
+  },
+  {
+   "t": 1.5,
+   "type": "fleches"
+  },
+  {
+   "t": 1.88,
+   "type": "fleches"
+  },
+  {
+   "t": 4.92,
+   "type": "coup"
+  },
+  {
+   "t": 5.92,
+   "type": "coup"
+  },
+  {
+   "t": 6.92,
+   "type": "coup"
+  },
+  {
+   "t": 7.82,
+   "type": "sticker"
+  },
+  {
+   "t": 9.13,
+   "type": "position"
+  },
+  {
+   "t": 9.7,
+   "type": "coup"
+  },
+  {
+   "t": 10.56,
+   "type": "fleches"
+  },
+  {
+   "t": 12.94,
+   "type": "fleches"
+  },
+  {
+   "t": 14.22,
+   "type": "coup"
+  },
+  {
+   "t": 14.22,
+   "type": "fleches"
+  },
+  {
+   "t": 15.32,
+   "type": "coup"
+  },
+  {
+   "t": 16.76,
+   "type": "sticker"
+  },
+  {
+   "t": 21.69,
+   "type": "position"
+  }
+ ],
+ "musique": "chicago.mp3"
+}
