@@ -1,0 +1,159 @@
+{
+ "nom": "badge_horwitz_f6_1_fr",
+ "tempo": 1.0,
+ "duree_s": 18.52,
+ "hook": {
+  "texte": "Il vient de gaffer.|Tu vois pourquoi ?",
+  "fin": 3.34
+ },
+ "question": {
+  "texte": "Il vient de gaffer.|Tu vois pourquoi ?",
+  "t": 15.32
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "Il vient de gaffer."
+  },
+  {
+   "t": 1.2,
+   "texte": "Tu vois pourquoi ?"
+  },
+  {
+   "t": 3.34,
+   "texte": "Ne bouge pas ton cavalier !"
+  },
+  {
+   "t": 5.66,
+   "texte": "Échec en h5 !"
+  },
+  {
+   "t": 7.28,
+   "texte": "Il bloque."
+  },
+  {
+   "t": 8.68,
+   "texte": "Ton cavalier saute quand même !"
+  },
+  {
+   "t": 10.22,
+   "texte": "Il le prend."
+  },
+  {
+   "t": 11.26,
+   "texte": "Et la tour du coin est à toi."
+  },
+  {
+   "t": 13.82,
+   "texte": "Alors quand un pion chasse ton cavalier : il vient de gaffer."
+  },
+  {
+   "t": 17.38,
+   "texte": "Tu vois pourquoi ?"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.7,
+   "coup": "f6",
+   "badge": null
+  },
+  {
+   "t": 5.66,
+   "coup": "Qh5+",
+   "badge": "brillant"
+  },
+  {
+   "t": 7.28,
+   "coup": "g6",
+   "badge": null
+  },
+  {
+   "t": 9.24,
+   "coup": "Nxg6",
+   "badge": "brillant"
+  },
+  {
+   "t": 10.24,
+   "coup": "hxg6",
+   "badge": null
+  },
+  {
+   "t": 11.76,
+   "coup": "Qxh8",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.42,
+   "type": "sticker"
+  },
+  {
+   "t": 0.7,
+   "type": "coup"
+  },
+  {
+   "t": 0.7,
+   "type": "zoom"
+  },
+  {
+   "t": 3.34,
+   "type": "fleches"
+  },
+  {
+   "t": 5.66,
+   "type": "coup"
+  },
+  {
+   "t": 5.66,
+   "type": "fleches"
+  },
+  {
+   "t": 7.28,
+   "type": "coup"
+  },
+  {
+   "t": 7.28,
+   "type": "fleches"
+  },
+  {
+   "t": 8.68,
+   "type": "fleches"
+  },
+  {
+   "t": 9.24,
+   "type": "coup"
+  },
+  {
+   "t": 10.24,
+   "type": "fleches"
+  },
+  {
+   "t": 10.24,
+   "type": "coup"
+  },
+  {
+   "t": 11.28,
+   "type": "fleches"
+  },
+  {
+   "t": 11.76,
+   "type": "coup"
+  },
+  {
+   "t": 11.76,
+   "type": "sticker"
+  },
+  {
+   "t": 16.17,
+   "type": "position"
+  }
+ ],
+ "musique": "fluffing_a_duck.mp3"
+}

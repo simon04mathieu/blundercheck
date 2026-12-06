@@ -1889,3 +1889,6 @@
     voix générée : 213 caractères
     Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
     OK /home/runner/work/blundercheck/blundercheck/sorties/badge_horwitz_f6_1.mp4 {"voix_brute_s": 17.8, "tempo": 1.0, "video_s": 17.9, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "sneaky_spelunking.mp3", "mots_transcrits": 41, "minutage": "10 phrases, 6 coups, 0 pauses"}
+### commandes/perso_badge_horwitz_f6_1_fr.json
+    voix générée : 247 caractères
+    OK /home/runner/work/blundercheck/blundercheck/sorties/badge_horwitz_f6_1_fr.mp4 {"voix_brute_s": 18.2, "tempo": 1.0, "video_s": 18.3, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "fluffing_a_duck.mp3", "mots_transcrits": 53, "minutage": "10 phrases, 6 coups, 0 pauses"}
