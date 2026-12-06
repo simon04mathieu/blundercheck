@@ -3108,3 +3108,4 @@ http.client.IncompleteRead: IncompleteRead(263 bytes read)
 ### 2026-12-06 00:15 publications/tiktok/peruvienne_1934_1_fr.json
 {"publish_id": "v_inbox_file~v2.7715977693078210582", "mode": "brouillon", "vie_privee": null, "legende": "Fou gratuit : tu prends, ou tu laisses ? 👇 11.axb4 !! puis 13.Dxc6+ !! 14.Fa6# (l'Immortelle péruvienne, 1934) Un piège d'échecs par jour.\n\nÉcris ton coup en commentaire, puis abonne-toi pour celui de demain.\n\n#echecs #chess #echecsfr #chesstok #puzzle"}
 {"compte": "BlunderCheck", "utilisateur": "blundercheckapp", "abonnes": 22, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
+{"compte": "BlunderCheck", "utilisateur": "blundercheckapp", "abonnes": 22, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
