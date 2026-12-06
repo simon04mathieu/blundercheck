@@ -1,0 +1,36 @@
+{
+ "titre": "He just blundered. Can you see why? ♟️ #chess #shorts",
+ "description": "He just blundered. Can you see why? 👇 5...f6?? 6.Qh5+ g6 7.Nxg6! hxg6 8.Qxh8\n\n#chess #shorts",
+ "tags": [
+  "chess",
+  "chess traps",
+  "chess openings",
+  "chess tactics"
+ ],
+ "envoyer_apres": "2026-12-06T13:00:00+01:00",
+ "fichier": "sorties/badge_horwitz_f6_1.mp4",
+ "concept": "badge_horwitz_f6",
+ "format": "TACTIQUE",
+ "langue": "en",
+ "duree": 17.9,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "tactique",
+  "langue": "en",
+  "duree_s": 18,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "badge_horwitz_f6",
+  "niveau": "1200",
+  "hook": "plan_large+coup_0.7s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 32,
+  "look": "corail",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}

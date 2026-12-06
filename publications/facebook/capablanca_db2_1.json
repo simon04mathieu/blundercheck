@@ -1,0 +1,29 @@
+{
+ "legende": "Weak back rank: check, or sneak in? 👇 29...Qb2!! and White resigns. (Bernstein – Capablanca, Moscow 1914)\n\n#chess #chesstactics #chesstraps",
+ "envoyer_apres": "2026-12-06T19:00:00+01:00",
+ "fichier": "sorties/capablanca_db2_1.mp4",
+ "concept": "capablanca_db2",
+ "format": "TACTIQUE",
+ "langue": "en",
+ "duree": 23.3,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "histoire et tactique",
+  "langue": "en",
+  "duree_s": 23,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "capablanca_db2",
+  "niveau": "1900",
+  "hook": "plan_large+coup_0.7s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 15,
+  "look": "emeraude",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}

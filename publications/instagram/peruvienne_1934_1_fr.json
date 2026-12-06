@@ -1,0 +1,29 @@
+{
+ "legende": "Fou gratuit : tu prends, ou tu laisses ? 👇 11.axb4 !! puis 13.Dxc6+ !! 14.Fa6# (l'Immortelle péruvienne, 1934) Un piège d'échecs par jour.\n\n#echecs #chess #echecsfr",
+ "envoyer_apres": "2026-12-06T13:00:00+01:00",
+ "fichier": "sorties/peruvienne_1934_1_fr.mp4",
+ "concept": "peruvienne_1934",
+ "format": "TACTIQUE",
+ "langue": "fr",
+ "duree": 25.0,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "histoire et sacrifice",
+  "langue": "fr",
+  "duree_s": 25,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "peruvienne_1934",
+  "niveau": "1600",
+  "hook": "plan_large+coup_0.7s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 28,
+  "look": "ardoise",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "oui",
+  "reel": "oui"
+ }
+}

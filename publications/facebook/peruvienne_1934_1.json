@@ -1,0 +1,29 @@
+{
+ "legende": "Free bishop: take it, or leave it? 👇 11.axb4!! Qxa1+ 12.Kd2 Qxh1 13.Qxc6+!! bxc6 14.Ba6# (Peruvian Immortal, 1934) Find your own blunders, free: https://blundercheck.app/try?src=facebook-en\n\n#chess #chesstactics #chesstraps",
+ "envoyer_apres": "2026-12-06T16:00:00+01:00",
+ "fichier": "sorties/peruvienne_1934_1.mp4",
+ "concept": "peruvienne_1934",
+ "format": "TACTIQUE",
+ "langue": "en",
+ "duree": 23.2,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "histoire et sacrifice",
+  "langue": "en",
+  "duree_s": 23,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "legende",
+  "fin": "boucle",
+  "motif": "peruvienne_1934",
+  "niveau": "1600",
+  "hook": "plan_large+coup_0.7s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 28,
+  "look": "ardoise",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "oui",
+  "reel": "oui"
+ }
+}

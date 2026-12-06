@@ -1,0 +1,36 @@
+{
+ "titre": "Free pawn: take it, or develop? ♟️ #chess #shorts",
+ "description": "Free pawn: take it, or develop? 👇 7...Nxd4?? 8.Nxd4 Qxd4 9.Bb5+! wins the queen. 7...Bd7! (French Defence)\n\n#chess #shorts",
+ "tags": [
+  "chess",
+  "chess traps",
+  "chess openings",
+  "chess tactics"
+ ],
+ "envoyer_apres": "2026-12-06T10:00:00+01:00",
+ "fichier": "sorties/francaise_pion_d4_1.mp4",
+ "concept": "francaise_pion_d4",
+ "format": "TACTIQUE",
+ "langue": "en",
+ "duree": 23.9,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "piège d'ouverture",
+  "langue": "en",
+  "duree_s": 24,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "francaise_pion_d4",
+  "niveau": "1000",
+  "hook": "plan_large+coup_0.7s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 31,
+  "look": "bois",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "oui",
+  "reel": "oui"
+ }
+}
