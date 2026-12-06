@@ -315,3 +315,5 @@ jeton Instagram EN renouvelé (valable 60 jours)
 {"reseau": "instagram-en", "id": "18130087346301048"}
 ### 2026-12-06 12:03 publications/instagram-en/badge_horwitz_f6_1.json
 {"reseau": "instagram-en", "id": "18138934172502617"}
+### 2026-12-06 15:02 publications/instagram-en/peruvienne_1934_1.json
+{"reseau": "instagram-en", "id": "18116180408627262"}

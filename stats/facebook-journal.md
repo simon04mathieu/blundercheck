@@ -338,3 +338,5 @@
 {"reseau": "facebook", "id": "3049571655408563", "ok": true}
 ### 2026-12-06 12:02 publications/facebook/badge_horwitz_f6_1.json
 {"reseau": "facebook", "id": "1705120184382385", "ok": true}
+### 2026-12-06 15:01 publications/facebook/peruvienne_1934_1.json
+{"reseau": "facebook", "id": "905313185964291", "ok": true}
