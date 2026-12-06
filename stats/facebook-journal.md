@@ -334,3 +334,5 @@
 {"reseau": "facebook", "id": "1550819140433005", "ok": true}
 ### 2026-12-05 18:02 publications/facebook/percee_b6_1.json
 {"reseau": "facebook", "id": "1567740375113665", "ok": true}
+### 2026-12-06 09:01 publications/facebook/francaise_pion_d4_1.json
+{"reseau": "facebook", "id": "3049571655408563", "ok": true}

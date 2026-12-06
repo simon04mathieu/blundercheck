@@ -351,3 +351,5 @@ jeton Threads renouvelé (valable 59 jours)
 ### 2026-12-05 18:02 publications/threads/percee_b6_1.json
 jeton Threads renouvelé (valable 60 jours)
 {"reseau": "threads", "id": "18112982609360321"}
+### 2026-12-06 09:02 publications/threads/francaise_pion_d4_1.json
+{"reseau": "threads", "id": "17920490772469001"}
