@@ -3398,3 +3398,6 @@
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "199"}
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "199"}
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "199"}
+{"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "199"}
+### 2026-12-06 15:01 publications/youtube/peruvienne_1934_1.json
+{"id": "kvvvQzM1ae8", "url": "https://www.youtube.com/shorts/kvvvQzM1ae8", "statut": "public", "publier_le": null}
