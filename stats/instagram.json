@@ -1,8 +1,40 @@
 {
- "releve": "2026-12-05T22:51:49Z",
+ "releve": "2026-12-06T22:57:26Z",
  "compte": "blundercheckapp",
  "abonnes": 7,
  "publications": [
+  {
+   "id": "18118282136152673",
+   "caption": "Il vient de gaffer. Tu vois pourquoi ? 👇 5...f6?? 6.Dh5+ g6 7.Cxg6 ! hxg6 8.Dxh8",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "REELS",
+   "permalink": "https://www.instagram.com/reel/Dgncz0xBy3G/",
+   "timestamp": "2026-12-06T18:01:57+0000",
+   "insights": {
+    "views": 143,
+    "reach": 112,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0
+   }
+  },
+  {
+   "id": "17959036356316278",
+   "caption": "Fou gratuit : tu prends, ou tu laisses ? 👇 11.axb4 !! puis 13.Dxc6+ !! 14.Fa6# (",
+   "comments_count": 0,
+   "like_count": 2,
+   "media_product_type": "REELS",
+   "permalink": "https://www.instagram.com/reel/DgmznejhiNC/",
+   "timestamp": "2026-12-06T12:02:01+0000",
+   "insights": {
+    "views": 131,
+    "reach": 107,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 2
+   }
+  },
   {
    "id": "18142127050640344",
    "caption": "Il vient de gaffer. Tu vois pourquoi ? 👇 7...Cc6?? 8.Ca4 ! enferme la dame. (déf",
@@ -28,8 +60,8 @@
    "permalink": "https://www.instagram.com/reel/DgkO4uNtN3z/",
    "timestamp": "2026-12-05T12:02:37+0000",
    "insights": {
-    "views": 164,
-    "reach": 122,
+    "views": 166,
+    "reach": 123,
     "shares": 0,
     "saved": 0,
     "total_interactions": 1
@@ -449,38 +481,6 @@
     "shares": 0,
     "saved": 1,
     "total_interactions": 10
-   }
-  },
-  {
-   "id": "17945188035100493",
-   "caption": "Dame ou cavalier ? 👇 Seul 1.d8=C+ ! gagne : échec et attaque de la dame. 1.d8=D ",
-   "comments_count": 0,
-   "like_count": 0,
-   "media_product_type": "REELS",
-   "permalink": "https://www.instagram.com/reel/DgA2CIXEZWZ/",
-   "timestamp": "2026-11-21T18:11:59+0000",
-   "insights": {
-    "views": 174,
-    "reach": 116,
-    "shares": 0,
-    "saved": 0,
-    "total_interactions": 0
-   }
-  },
-  {
-   "id": "17901630951398768",
-   "caption": "Tu prends sa tour ? 👇 Seul 1.Fe3+ ! gagne : son roi s'écarte, la tour tombe et l",
-   "comments_count": 0,
-   "like_count": 12,
-   "media_product_type": "REELS",
-   "permalink": "https://www.instagram.com/reel/DgAxMKaGfUs/",
-   "timestamp": "2026-11-21T17:29:40+0000",
-   "insights": {
-    "views": 2370,
-    "reach": 1506,
-    "shares": 0,
-    "saved": 0,
-    "total_interactions": 12
    }
   }
  ],

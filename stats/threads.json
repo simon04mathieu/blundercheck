@@ -1,8 +1,68 @@
 {
- "releve": "2026-12-05T22:54:11Z",
+ "releve": "2026-12-06T22:58:57Z",
  "compte": "blundercheckapp",
  "abonnes": 2,
  "publications": [
+  {
+   "id": "17909268750606779",
+   "media_type": "VIDEO",
+   "permalink": "https://www.threads.com/@blundercheckapp/post/Dgnc5zvBZ2W",
+   "text": "Weak back rank: check, or sneak in? 👇 29...Qb2!! and White resigns. (Bernstein –",
+   "timestamp": "2026-12-06T18:02:44+0000",
+   "insights": {
+    "views": 3,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18111071912347278",
+   "media_type": "VIDEO",
+   "permalink": "https://www.threads.com/@blundercheckapp/post/DgnIOa5iDSp",
+   "text": "Free bishop: take it, or leave it? 👇 11.axb4!! Qxa1+ 12.Kd2 Qxh1 13.Qxc6+!! bxc6",
+   "timestamp": "2026-12-06T15:02:02+0000",
+   "insights": {
+    "views": 1,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18120059345034628",
+   "media_type": "VIDEO",
+   "permalink": "https://www.threads.com/@blundercheckapp/post/DgmzthGhean",
+   "text": "He just blundered. Can you see why? 👇 5...f6?? 6.Qh5+ g6 7.Nxg6! hxg6 8.Qxh8\n\nWr",
+   "timestamp": "2026-12-06T12:02:48+0000",
+   "insights": {
+    "views": 0,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "17920490772469001",
+   "media_type": "VIDEO",
+   "permalink": "https://www.threads.com/@blundercheckapp/post/DgmfCYEyF7k",
+   "text": "Free pawn: take it, or develop? 👇 7...Nxd4?? 8.Nxd4 Qxd4 9.Bb5+! wins the queen.",
+   "timestamp": "2026-12-06T09:02:08+0000",
+   "insights": {
+    "views": 1,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
   {
    "id": "18112982609360321",
    "media_type": "VIDEO",
@@ -10,7 +70,7 @@
    "text": "King's coming: side pawn, or middle pawn? 👇 2.b6!! axb6 3.c6! and the a-pawn que",
    "timestamp": "2026-12-05T18:02:43+0000",
    "insights": {
-    "views": 5,
+    "views": 6,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
@@ -55,7 +115,7 @@
    "text": "He took your knight: take back, or push? 👇 8...Kxg8?? 9.Qd5+ and mate. 8...cxb2!",
    "timestamp": "2026-12-05T09:01:58+0000",
    "insights": {
-    "views": 2,
+    "views": 3,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
@@ -235,7 +295,7 @@
    "text": "A free rook! Take it, or not? 👇 1.Qe8# is mate. 1.Qxb2?? Rd1# (composed position",
    "timestamp": "2026-12-02T09:01:52+0000",
    "insights": {
-    "views": 1,
+    "views": 2,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
@@ -386,66 +446,6 @@
    "timestamp": "2026-11-29T15:01:52+0000",
    "insights": {
     "views": 2,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
-  },
-  {
-   "id": "18139375777641651",
-   "media_type": "VIDEO",
-   "permalink": "https://www.threads.com/@blundercheckapp/post/DgUyIFlBEpQ",
-   "text": "He moved his rook. Can you punish it? 👇 1.Ne5+! forks king and rook (Stockfish, ",
-   "timestamp": "2026-11-29T12:02:37+0000",
-   "insights": {
-    "views": 0,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
-  },
-  {
-   "id": "17951130153359319",
-   "media_type": "VIDEO",
-   "permalink": "https://www.threads.com/@blundercheckapp/post/DgUddCVzH5E",
-   "text": "Their queen hangs twice. Which piece takes it? 👇 1.Bxb4+! wins. 1.Qxb4+?? is onl",
-   "timestamp": "2026-11-29T09:02:00+0000",
-   "insights": {
-    "views": 2,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
-  },
-  {
-   "id": "17917868700475747",
-   "media_type": "VIDEO",
-   "permalink": "https://www.threads.com/@blundercheckapp/post/DgS2g14gBN9",
-   "text": "Three checks, all wrong. Did you find the real move? 👇 1.Be1!! pins the queen (S",
-   "timestamp": "2026-11-28T18:02:27+0000",
-   "insights": {
-    "views": 0,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
-  },
-  {
-   "id": "18452863849132341",
-   "media_type": "VIDEO",
-   "permalink": "https://www.threads.com/@blundercheckapp/post/DgSh2W6gnBX",
-   "text": "Free rook on g3. Take it, or not? 👇 1.Qc6+! mates in two. 1.Qxg3?? f1=Q loses (c",
-   "timestamp": "2026-11-28T15:01:52+0000",
-   "insights": {
-    "views": 4,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
