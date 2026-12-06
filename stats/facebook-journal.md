@@ -340,3 +340,5 @@
 {"reseau": "facebook", "id": "1705120184382385", "ok": true}
 ### 2026-12-06 15:01 publications/facebook/peruvienne_1934_1.json
 {"reseau": "facebook", "id": "905313185964291", "ok": true}
+### 2026-12-06 18:02 publications/facebook/capablanca_db2_1.json
+{"reseau": "facebook", "id": "1861620518200523", "ok": true}

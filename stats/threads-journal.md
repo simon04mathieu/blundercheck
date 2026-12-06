@@ -357,3 +357,5 @@ jeton Threads renouvelé (valable 60 jours)
 {"reseau": "threads", "id": "18120059345034628"}
 ### 2026-12-06 15:02 publications/threads/peruvienne_1934_1.json
 {"reseau": "threads", "id": "18111071912347278"}
+### 2026-12-06 18:02 publications/threads/capablanca_db2_1.json
+{"reseau": "threads", "id": "17909268750606779"}
