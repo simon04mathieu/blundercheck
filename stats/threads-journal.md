@@ -353,3 +353,5 @@ jeton Threads renouvelé (valable 60 jours)
 {"reseau": "threads", "id": "18112982609360321"}
 ### 2026-12-06 09:02 publications/threads/francaise_pion_d4_1.json
 {"reseau": "threads", "id": "17920490772469001"}
+### 2026-12-06 12:02 publications/threads/badge_horwitz_f6_1.json
+{"reseau": "threads", "id": "18120059345034628"}

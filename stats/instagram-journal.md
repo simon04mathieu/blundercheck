@@ -193,3 +193,5 @@
 {"reseau": "instagram", "id": "17996658867098030"}
 ### 2026-12-05 18:02 publications/instagram/badge_dame_a4_1_fr.json
 {"reseau": "instagram", "id": "18142127050640344"}
+### 2026-12-06 12:02 publications/instagram/peruvienne_1934_1_fr.json
+{"reseau": "instagram", "id": "17959036356316278"}

@@ -336,3 +336,5 @@
 {"reseau": "facebook", "id": "1567740375113665", "ok": true}
 ### 2026-12-06 09:01 publications/facebook/francaise_pion_d4_1.json
 {"reseau": "facebook", "id": "3049571655408563", "ok": true}
+### 2026-12-06 12:02 publications/facebook/badge_horwitz_f6_1.json
+{"reseau": "facebook", "id": "1705120184382385", "ok": true}
