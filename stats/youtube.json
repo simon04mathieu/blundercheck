@@ -1,5 +1,5 @@
 {
- "date": "2026-12-06T11:31:19.193962+00:00",
+ "date": "2026-12-06T11:41:18.407697+00:00",
  "chaine": {
   "id": "UCOeNkeulS5bvT5MQ9ZjhqmA",
   "nom": "BlunderCheck",
@@ -12,7 +12,7 @@
    "publiee": "2026-12-06T09:01:46Z",
    "statut": "public",
    "duree": "PT24S",
-   "vues": 900,
+   "vues": 906,
    "jaime": 8,
    "commentaires": 0
   },
@@ -21,7 +21,7 @@
    "publiee": "2026-12-05T18:01:44Z",
    "statut": "public",
    "duree": "PT24S",
-   "vues": 3258,
+   "vues": 3289,
    "jaime": 19,
    "commentaires": 0
   },
@@ -30,7 +30,7 @@
    "publiee": "2026-12-05T15:01:41Z",
    "statut": "public",
    "duree": "PT19S",
-   "vues": 1540,
+   "vues": 1781,
    "jaime": 12,
    "commentaires": 0
   },
@@ -39,7 +39,7 @@
    "publiee": "2026-12-05T12:01:31Z",
    "statut": "public",
    "duree": "PT19S",
-   "vues": 18924,
+   "vues": 19015,
    "jaime": 77,
    "commentaires": 2
   },
@@ -75,7 +75,7 @@
    "publiee": "2026-12-04T12:01:44Z",
    "statut": "public",
    "duree": "PT18S",
-   "vues": 3563,
+   "vues": 3580,
    "jaime": 20,
    "commentaires": 1
   },
@@ -552,7 +552,7 @@
    "publiee": "2026-11-21T16:44:25Z",
    "statut": "public",
    "duree": "PT14S",
-   "vues": 32139,
+   "vues": 32141,
    "jaime": 32,
    "commentaires": 3
   },
