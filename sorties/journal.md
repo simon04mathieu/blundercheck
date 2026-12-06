@@ -1901,3 +1901,6 @@
 ### commandes/perso_peruvienne_1934_1.json
     voix générée : 256 caractères
     OK /home/runner/work/blundercheck/blundercheck/sorties/peruvienne_1934_1.mp4 {"voix_brute_s": 23.1, "tempo": 1.0, "video_s": 23.2, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "chicago.mp3", "mots_transcrits": 48, "minutage": "11 phrases, 8 coups, 0 pauses"}
+### commandes/perso_peruvienne_1934_1_fr.json
+    voix générée : 297 caractères
+    OK /home/runner/work/blundercheck/blundercheck/sorties/peruvienne_1934_1_fr.mp4 {"voix_brute_s": 25.0, "tempo": 1.0, "video_s": 25.0, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "corny_candy.mp3", "mots_transcrits": 55, "minutage": "11 phrases, 8 coups, 0 pauses"}

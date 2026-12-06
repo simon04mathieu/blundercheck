@@ -1,0 +1,185 @@
+{
+ "nom": "peruvienne_1934_1_fr",
+ "tempo": 1.0,
+ "duree_s": 25.24,
+ "hook": {
+  "texte": "Fou gratuit :|tu prends, ou tu laisses ?",
+  "fin": 4.02
+ },
+ "question": {
+  "texte": "Fou gratuit :|tu prends, ou tu laisses ?",
+  "t": 22.04
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "Fou gratuit  tu prends, ou tu laisses ?"
+  },
+  {
+   "t": 4.02,
+   "texte": "Prends !"
+  },
+  {
+   "t": 4.68,
+   "texte": "Une tour tombe avec échec."
+  },
+  {
+   "t": 7.4,
+   "texte": "Monte ton roi."
+  },
+  {
+   "t": 8.82,
+   "texte": "Il mange l'autre."
+  },
+  {
+   "t": 10.52,
+   "texte": "Deux tours de moins..."
+  },
+  {
+   "t": 11.72,
+   "texte": "maintenant donne ta dame !"
+  },
+  {
+   "t": 14.02,
+   "texte": "Il doit prendre."
+  },
+  {
+   "t": 15.82,
+   "texte": "Le fou  échec et mat !"
+  },
+  {
+   "t": 18.63,
+   "texte": "Abonne-toi, ça coûte moins cher que deux tours."
+  },
+  {
+   "t": 21.6,
+   "texte": "Alors, fou gratuit  tu prends, ou tu laisses ?"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.7,
+   "coup": "O-O-O",
+   "badge": null
+  },
+  {
+   "t": 4.68,
+   "coup": "axb4",
+   "badge": "brillant"
+  },
+  {
+   "t": 5.68,
+   "coup": "Qxa1+",
+   "badge": null
+  },
+  {
+   "t": 7.9,
+   "coup": "Kd2",
+   "badge": null
+  },
+  {
+   "t": 9.24,
+   "coup": "Qxh1",
+   "badge": null
+  },
+  {
+   "t": 14.02,
+   "coup": "Qxc6+",
+   "badge": "brillant"
+  },
+  {
+   "t": 15.82,
+   "coup": "bxc6",
+   "badge": null
+  },
+  {
+   "t": 16.94,
+   "coup": "Ba6#",
+   "badge": "mat"
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.0,
+   "type": "fleches"
+  },
+  {
+   "t": 0.7,
+   "type": "coup"
+  },
+  {
+   "t": 0.7,
+   "type": "zoom"
+  },
+  {
+   "t": 1.24,
+   "type": "sticker"
+  },
+  {
+   "t": 1.62,
+   "type": "fleches"
+  },
+  {
+   "t": 4.68,
+   "type": "coup"
+  },
+  {
+   "t": 5.68,
+   "type": "coup"
+  },
+  {
+   "t": 5.68,
+   "type": "sticker"
+  },
+  {
+   "t": 7.9,
+   "type": "coup"
+  },
+  {
+   "t": 9.24,
+   "type": "coup"
+  },
+  {
+   "t": 9.24,
+   "type": "sticker"
+  },
+  {
+   "t": 11.72,
+   "type": "fleches"
+  },
+  {
+   "t": 14.02,
+   "type": "coup"
+  },
+  {
+   "t": 14.02,
+   "type": "fleches"
+  },
+  {
+   "t": 15.82,
+   "type": "coup"
+  },
+  {
+   "t": 15.82,
+   "type": "fleches"
+  },
+  {
+   "t": 16.94,
+   "type": "coup"
+  },
+  {
+   "t": 18.63,
+   "type": "sticker"
+  },
+  {
+   "t": 23.61,
+   "type": "position"
+  }
+ ],
+ "musique": "corny_candy.mp3"
+}
