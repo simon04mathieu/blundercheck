@@ -3357,3 +3357,6 @@
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "197"}
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "197"}
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "197"}
+{"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "197"}
+### 2026-12-06 09:01 publications/youtube/francaise_pion_d4_1.json
+{"id": "2J6liilZMrQ", "url": "https://www.youtube.com/shorts/2J6liilZMrQ", "statut": "public", "publier_le": null}
