@@ -3419,3 +3419,6 @@
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "199"}
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "199"}
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "198"}
+{"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "198"}
+### 2026-12-06 18:01 publications/youtube/capablanca_db2_1.json
+{"id": "porasHrmL74", "url": "https://www.youtube.com/shorts/porasHrmL74", "statut": "public", "publier_le": null}
