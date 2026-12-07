@@ -2685,3 +2685,12 @@ _V9 = {
 }
 PERSO.update({k: {"cote": c, "sous_titres": "phrase", "hook": h, "script": sc, "voix": _lu(sc)} for k, (c, h, sc) in _V9.items()})
 QUESTIONS.update({k: v[1] for k, v in _V9.items()})
+
+# 7/12 17 h 20 (Claude) : Englund court v2, retour Studio sur v1 (Qg1+ à 4,08 s au lieu de ~3 s, trou de 3,6 s) :
+# on supprime « His knight attacks » (le cavalier est déjà à l'écran), boucle « So when your | queen's attacked. »
+_V10 = {
+"test_englund_court_v2": ("noirs", "Queen's attacked:|run, or check?",
+"""[p """ + EN_C + """] [m Nb5 gaffe] [z d4e5 1.24 1.2] [f b5d4] Queen's attacked. [s tag d4 1.2 QUEEN_ATTACKED] Run? [h] No: [m Qg1+ brillant] check! [f g1h1] The rook [m Rxg1] must take. [f f2h1] And the knight [m Nf2# mat] [x impact] mates. [s tag h1 1.5 SMOTHERED_MATE] So when [p """ + EN_C + """] your"""),
+}
+PERSO.update({k: {"cote": c, "sous_titres": "phrase", "hook": h, "script": sc, "voix": _lu(sc)} for k, (c, h, sc) in _V10.items()})
+QUESTIONS.update({k: v[1] for k, v in _V10.items()})
