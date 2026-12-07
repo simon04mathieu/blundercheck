@@ -1,0 +1,147 @@
+{
+ "nom": "opera_dame_b8_1",
+ "tempo": 1.0,
+ "duree_s": 22.46,
+ "hook": {
+  "texte": "Trade queens,|or sacrifice yours?",
+  "fin": 3.14
+ },
+ "question": {
+  "texte": "Trade queens,|or sacrifice yours?",
+  "t": 19.26
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "Trade queens, or sacrifice yours?"
+  },
+  {
+   "t": 3.14,
+   "texte": "Trade?"
+  },
+  {
+   "t": 4.24,
+   "texte": "He takes back and the win is gone."
+  },
+  {
+   "t": 6.8,
+   "texte": "Sacrifice!"
+  },
+  {
+   "t": 7.94,
+   "texte": "Queen to b8 check!"
+  },
+  {
+   "t": 10.06,
+   "texte": "He has to take."
+  },
+  {
+   "t": 11.6,
+   "texte": "Rook to d8 checkmate!"
+  },
+  {
+   "t": 14.02,
+   "texte": "Subscribe: Morphy did it at the opera, I do it on my couch."
+  },
+  {
+   "t": 19.38,
+   "texte": "So, trade queens or sacrifice yours?"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.7,
+   "coup": "Nxd7",
+   "badge": null
+  },
+  {
+   "t": 4.24,
+   "coup": "Qxe6+",
+   "badge": null
+  },
+  {
+   "t": 5.24,
+   "coup": "fxe6",
+   "badge": null
+  },
+  {
+   "t": 7.94,
+   "coup": "Qb8+",
+   "badge": "brillant"
+  },
+  {
+   "t": 11.6,
+   "coup": "Nxb8",
+   "badge": null
+  },
+  {
+   "t": 12.8,
+   "coup": "Rd8#",
+   "badge": "mat"
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.0,
+   "type": "fleches"
+  },
+  {
+   "t": 0.66,
+   "type": "fleches"
+  },
+  {
+   "t": 0.7,
+   "type": "coup"
+  },
+  {
+   "t": 0.7,
+   "type": "zoom"
+  },
+  {
+   "t": 4.24,
+   "type": "coup"
+  },
+  {
+   "t": 5.24,
+   "type": "coup"
+  },
+  {
+   "t": 5.54,
+   "type": "sticker"
+  },
+  {
+   "t": 7.39,
+   "type": "position"
+  },
+  {
+   "t": 7.94,
+   "type": "coup"
+  },
+  {
+   "t": 11.6,
+   "type": "coup"
+  },
+  {
+   "t": 11.6,
+   "type": "fleches"
+  },
+  {
+   "t": 12.8,
+   "type": "coup"
+  },
+  {
+   "t": 12.8,
+   "type": "sticker"
+  },
+  {
+   "t": 20.75,
+   "type": "position"
+  }
+ ],
+ "musique": "fluffing_a_duck.mp3"
+}

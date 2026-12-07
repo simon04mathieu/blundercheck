@@ -1912,3 +1912,6 @@
 ### commandes/perso_francaise_burn_e4_1_fr.json
     voix générée : 220 caractères
     OK /home/runner/work/blundercheck/blundercheck/sorties/francaise_burn_e4_1_fr.mp4 {"voix_brute_s": 17.8, "tempo": 1.0, "video_s": 17.9, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "sneaky_spelunking.mp3", "mots_transcrits": 42, "minutage": "7 phrases, 5 coups, 0 pauses"}
+### commandes/perso_opera_dame_b8_1.json
+    voix générée : 244 caractères
+    OK /home/runner/work/blundercheck/blundercheck/sorties/opera_dame_b8_1.mp4 {"voix_brute_s": 22.4, "tempo": 1.0, "video_s": 22.4, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "fluffing_a_duck.mp3", "mots_transcrits": 48, "minutage": "9 phrases, 6 coups, 0 pauses"}
