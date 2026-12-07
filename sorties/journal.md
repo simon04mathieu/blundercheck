@@ -1976,3 +1976,8 @@
 ### commandes/perso_test_vienne_stanley_v3.json
     voix générée : 184 caractères
     OK /home/runner/work/blundercheck/blundercheck/sorties/test_vienne_stanley_v3.mp4 {"voix_brute_s": 14.3, "tempo": 1.0, "video_s": 14.4, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "zoobeedoo.mp3", "mots_transcrits": 34, "minutage": "6 phrases, 6 coups, 0 pauses"}
+## 2026-12-07 15:16 UTC · run 47851572833
+### commandes/perso_test_passant_decouverte_v3.json
+    voix générée : 249 caractères
+    Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+    OK /home/runner/work/blundercheck/blundercheck/sorties/test_passant_decouverte_v3.mp4 {"voix_brute_s": 20.8, "tempo": 1.0, "video_s": 20.8, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "investigations.mp3", "mots_transcrits": 43, "minutage": "7 phrases, 6 coups, 0 pauses"}
