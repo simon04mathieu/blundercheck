@@ -365,3 +365,5 @@ jeton Threads renouvelé (valable 60 jours)
 {"reseau": "threads", "id": "18353252896249532"}
 ### 2026-12-07 15:02 publications/threads/siberien_badge_h3_1.json
 {"reseau": "threads", "id": "18136717406491654"}
+### 2026-12-07 18:02 publications/threads/opera_dame_b8_1.json
+{"reseau": "threads", "id": "18219643954362817"}

@@ -199,3 +199,5 @@
 {"reseau": "instagram", "id": "18118282136152673"}
 ### 2026-12-07 12:01 publications/instagram/sans_pat_b6_1_fr.json
 {"reseau": "instagram", "id": "18149492719603351"}
+### 2026-12-07 18:01 publications/instagram/francaise_burn_e4_1_fr.json
+{"reseau": "instagram", "id": "18190515118371227"}

@@ -348,3 +348,5 @@
 {"reseau": "facebook", "id": "1127350480299503", "ok": true}
 ### 2026-12-07 15:01 publications/facebook/siberien_badge_h3_1.json
 {"reseau": "facebook", "id": "2663424160768212", "ok": true}
+### 2026-12-07 18:02 publications/facebook/opera_dame_b8_1.json
+{"reseau": "facebook", "id": "1878286953163619", "ok": true}
