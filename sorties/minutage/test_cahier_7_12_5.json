@@ -1,0 +1,183 @@
+{
+ "nom": "test_cahier_7_12_5",
+ "tempo": 1.0,
+ "duree_s": 18.34,
+ "hook": {
+  "texte": "Free pawn:|take it, or develop?",
+  "fin": 3.18
+ },
+ "question": {
+  "texte": "Free pawn:|take it, or develop?",
+  "t": 15.14
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "Free pawn take it or develop?"
+  },
+  {
+   "t": 3.18,
+   "texte": "Take it?"
+  },
+  {
+   "t": 4.36,
+   "texte": "Take, take free!"
+  },
+  {
+   "t": 6.18,
+   "texte": "Check!"
+  },
+  {
+   "t": 7.04,
+   "texte": "And his queen sees yours."
+  },
+  {
+   "t": 9.34,
+   "texte": "You block he trades and your queen is gone."
+  },
+  {
+   "t": 13.06,
+   "texte": "Develop first!"
+  },
+  {
+   "t": 14.72,
+   "texte": "Now his bishop check is covered."
+  },
+  {
+   "t": 16.88,
+   "texte": "Before you grab that..."
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "cxd4",
+   "badge": null
+  },
+  {
+   "t": 4.36,
+   "coup": "Nxd4",
+   "badge": "gaffe"
+  },
+  {
+   "t": 5.36,
+   "coup": "Nxd4",
+   "badge": null
+  },
+  {
+   "t": 6.36,
+   "coup": "Qxd4",
+   "badge": null
+  },
+  {
+   "t": 7.36,
+   "coup": "Bb5+",
+   "badge": "brillant"
+  },
+  {
+   "t": 9.56,
+   "coup": "Bd7",
+   "badge": null
+  },
+  {
+   "t": 10.56,
+   "coup": "Bxd7+",
+   "badge": null
+  },
+  {
+   "t": 11.56,
+   "coup": "Kxd7",
+   "badge": null
+  },
+  {
+   "t": 12.56,
+   "coup": "Qxd4",
+   "badge": null
+  },
+  {
+   "t": 14.72,
+   "coup": "Bd7",
+   "badge": "meilleur"
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.0,
+   "type": "fleches"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 1.28,
+   "type": "sticker"
+  },
+  {
+   "t": 1.72,
+   "type": "fleches"
+  },
+  {
+   "t": 4.36,
+   "type": "coup"
+  },
+  {
+   "t": 5.36,
+   "type": "coup"
+  },
+  {
+   "t": 6.36,
+   "type": "coup"
+  },
+  {
+   "t": 7.36,
+   "type": "coup"
+  },
+  {
+   "t": 9.56,
+   "type": "coup"
+  },
+  {
+   "t": 10.56,
+   "type": "coup"
+  },
+  {
+   "t": 11.56,
+   "type": "coup"
+  },
+  {
+   "t": 12.56,
+   "type": "coup"
+  },
+  {
+   "t": 12.56,
+   "type": "sticker"
+  },
+  {
+   "t": 14.33,
+   "type": "position"
+  },
+  {
+   "t": 14.72,
+   "type": "coup"
+  },
+  {
+   "t": 14.72,
+   "type": "fleches"
+  },
+  {
+   "t": 17.65,
+   "type": "position"
+  }
+ ],
+ "musique": "zoobeedoo.mp3"
+}
