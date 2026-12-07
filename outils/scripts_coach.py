@@ -2643,3 +2643,18 @@ _V6 = {
 }
 PERSO.update({k: {"cote": c, "sous_titres": "phrase", "hook": h, "script": sc, "voix": _lu(sc)} for k, (c, h, sc) in _V6.items()})
 QUESTIONS.update({k: v[1] for k, v in _V6.items()})
+
+# 7/12 soir, v7 (Claude, Master Prompt verrouillé de Studio, marketing/master-prompt-scripts-7-12.md) : Vienne et Krause
+# corrigés -- dialogue après le mat raccourci à ≤ 3 s (plus de "temps mort de fin"), et pour Krause la flèche qui comble le
+# trou du milieu déplacée sur un mot PLUS TARD dans l'explication (plus au même instant que le coup, qui ne comblait rien).
+# Petrov (Script 3 du Master Prompt) mis en réserve : voir marketing/master-prompt-scripts-7-12.md, faille non corrigible
+# sans fabriquer un coup d'ouverture qui n'a probablement pas eu lieu dans la vraie partie.
+_V7 = {
+"test_vienne_stanley_v3": ("blancs", "Free rook.|Take it?",
+"""[p """ + STANLEY_V + """] [f g7h8] A rook in the corner has no defender. Free rook—take it? [h] [m Qxh8 gaffe] He does, and walks straight into a trap. [m Qg4+ brillant] [z g4 1.2 1.2] Queen checks! [m Ke1] The king runs, [m Nxc2+ brillant] [f c2e1 c2a1] the knight forks, [m Kf1] and [m Qd1# mat] [x impact] [z d1 1.2 1.2] checkmate. [p """ + STANLEY_V + """] Free rook, look twice..."""),
+
+"test_krause_bxf6_v3": ("blancs", "Free knight?|Think again.",
+"""[p """ + KRAUSE_V + """] [f g5f6] White's bishop sees a free knight. Should he grab it? [h] [m Bxf6 gaffe] He takes—and walks into check! [m Bxf2+ brillant] [z f2 1.2 1.2] The king can't [f !e1f2 b6f2] capture: the queen covers it. [m Kd2] He steps up, [m Qe3# mat] [x impact] [z e3 1.2 1.2] checkmate. [p """ + KRAUSE_V + """] Free knight? Think twice..."""),
+}
+PERSO.update({k: {"cote": c, "sous_titres": "phrase", "hook": h, "script": sc, "voix": _lu(sc)} for k, (c, h, sc) in _V7.items()})
+QUESTIONS.update({k: v[1] for k, v in _V7.items()})
