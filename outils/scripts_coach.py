@@ -2549,6 +2549,16 @@ _TEST_7_12 = {
 PERSO.update({k: {"cote": c, "sous_titres": "phrase", "hook": h, "script": sc, "voix": _lu(sc)} for k, (c, h, sc) in _TEST_7_12.items()})
 QUESTIONS.update({k: v[1] for k, v in _TEST_7_12.items()})
 
+# 7/12 après-midi, v3 (Claude, test demandé par Simon, script d'exécution seconde par seconde collé par Simon) : EXACTEMENT le
+# même script que test_cahier_7_12_1 (même position déjà vérifiée, même texte, même coups), pour isoler à elle seule les 2
+# nouvelles règles de rendu du §4 : glissement de pièce 0,25 s pile (au lieu de 0,28 s) et sous-titres resserrés à 2-3 mots
+# max par bloc (au lieu de 2 à 5 mots). Comparaison directe avec test_cahier_7_12_1 : seuls ces 2 réglages changent.
+_TEST_7_12_V3 = {
+"test_cahier_7_12_3": _TEST_7_12["test_cahier_7_12_1"],
+}
+PERSO.update({"test_cahier_7_12_3": PERSO["test_cahier_7_12_1"]})
+QUESTIONS.update({"test_cahier_7_12_3": QUESTIONS["test_cahier_7_12_1"]})
+
 # 7/12 après-midi, v2 (Claude, test demandé par Simon, cahier des charges technique Studio plus précis) : même position déjà vérifiée
 # et déjà publiée que francaise_pion_d4_1 (française échange, Milner-Barry ; python-chess + Stockfish déjà confirmés), avec :
 # flèche ROUGE (nouveau : préfixe "!" devant la paire de cases, voir outils/coach.py) sur la case du piège (c6d4, le pion gratuit

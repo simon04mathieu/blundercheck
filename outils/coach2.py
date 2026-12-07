@@ -126,13 +126,14 @@ def construire(nom, mots):
             actions = [(_nouv(a_),) + a_[1:] for a_ in actions]
             retard = decal[-1]
             if retard > 0.3: duree_plus = retard - 0.3
-    # sous-titres : groupes de 2 à 5 mots, coupés sur la ponctuation
+    # sous-titres : groupes de 2 à 3 mots max, coupés sur la ponctuation (cahier des charges Studio du 7/12,
+    # §4 « règles anti-bug » : « 2-3 mots max/bloc » ; avant le 7/12 c'était 2 à 5 mots, moins lisible au rythme voulu)
     caps = []; cur = []; t0 = None
     for t, (s, e) in zip(toks, times):
         if not cur: t0 = s
         cur.append(t["w"])
         w = t["w"]; fin_phrase = w[-1] in ".!?…"; virgule = w[-1] in ",:;"
-        if fin_phrase or (virgule and len(cur) >= 3) or len(cur) >= 6:
+        if fin_phrase or (virgule and len(cur) >= 2) or len(cur) >= 3:
             caps.append((t0, e, " ".join(cur))); cur = []
     if cur:
         caps.append((t0, times[-1][1], " ".join(cur)))
