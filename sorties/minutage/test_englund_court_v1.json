@@ -1,0 +1,113 @@
+{
+ "nom": "test_englund_court_v1",
+ "tempo": 1.0,
+ "duree_s": 9.86,
+ "hook": {
+  "texte": "His knight attacks|your queen.",
+  "fin": 3.18
+ },
+ "question": {
+  "texte": "His knight attacks|your queen.",
+  "t": 6.66
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "His knight attacks your queen."
+  },
+  {
+   "t": 2.16,
+   "texte": "Run?"
+  },
+  {
+   "t": 3.18,
+   "texte": "No: check!"
+  },
+  {
+   "t": 5.0,
+   "texte": "Rook takes."
+  },
+  {
+   "t": 6.06,
+   "texte": "Now the knight mates."
+  },
+  {
+   "t": 7.92,
+   "texte": "So when your queen's attacked and..."
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "Nb5",
+   "badge": "gaffe"
+  },
+  {
+   "t": 4.08,
+   "coup": "Qg1+",
+   "badge": "brillant"
+  },
+  {
+   "t": 5.3,
+   "coup": "Rxg1",
+   "badge": null
+  },
+  {
+   "t": 6.83,
+   "coup": "Nf2#",
+   "badge": "mat"
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.46,
+   "type": "fleches"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 2.16,
+   "type": "sticker"
+  },
+  {
+   "t": 4.08,
+   "type": "coup"
+  },
+  {
+   "t": 5.0,
+   "type": "fleches"
+  },
+  {
+   "t": 5.3,
+   "type": "coup"
+  },
+  {
+   "t": 6.06,
+   "type": "fleches"
+  },
+  {
+   "t": 6.83,
+   "type": "coup"
+  },
+  {
+   "t": 7.92,
+   "type": "sticker"
+  },
+  {
+   "t": 9.17,
+   "type": "position"
+  }
+ ],
+ "musique": "kitty_down_the_stairs.mp3"
+}
