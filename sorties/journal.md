@@ -2074,3 +2074,6 @@
 ### commandes/perso_test_petrov_court_v2.json
     voix générée : 109 caractères
     OK /home/runner/work/blundercheck/blundercheck/sorties/test_petrov_court_v2.mp4 {"voix_brute_s": 9.5, "tempo": 1.0, "video_s": 9.6, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "baby_animals_playing.mp3", "mots_transcrits": 20, "minutage": "4 phrases, 4 coups, 0 pauses"}
+### commandes/perso_test_russe_court_v2.json
+    voix générée : 121 caractères
+    OK /home/runner/work/blundercheck/blundercheck/sorties/test_russe_court_v2.mp4 {"voix_brute_s": 9.9, "tempo": 1.0, "video_s": 10.0, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "zoobeedoo.mp3", "mots_transcrits": 24, "minutage": "4 phrases, 4 coups, 0 pauses"}
