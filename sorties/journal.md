@@ -2006,3 +2006,8 @@
     voix générée : 97 caractères
     Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
     OK /home/runner/work/blundercheck/blundercheck/sorties/test_englund_court_v4.mp4 {"voix_brute_s": 10.0, "tempo": 1.0, "video_s": 10.0, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "corny_candy.mp3", "mots_transcrits": 18, "minutage": "6 phrases, 4 coups, 0 pauses"}
+## 2026-12-07 17:35 UTC · run 47880413889
+### commandes/perso_test_fishing_pole_v1.json
+    voix générée : 164 caractères
+    Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+    OK /home/runner/work/blundercheck/blundercheck/sorties/test_fishing_pole_v1.mp4 {"voix_brute_s": 13.5, "tempo": 1.0, "video_s": 13.6, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "investigations.mp3", "mots_transcrits": 32, "minutage": "5 phrases, 8 coups, 0 pauses"}

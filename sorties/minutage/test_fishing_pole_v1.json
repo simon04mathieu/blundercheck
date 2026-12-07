@@ -1,0 +1,157 @@
+{
+ "nom": "test_fishing_pole_v1",
+ "tempo": 1.0,
+ "duree_s": 13.72,
+ "hook": {
+  "texte": "Free knight:|take it?",
+  "fin": 2.12
+ },
+ "question": {
+  "texte": "Free knight:|take it?",
+  "t": 10.52
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "Free knight on the edge."
+  },
+  {
+   "t": 2.12,
+   "texte": "He takes it and opens the door."
+  },
+  {
+   "t": 4.68,
+   "texte": "Knight runs the queen swings in, a pawn pushes, another lands."
+  },
+  {
+   "t": 10.32,
+   "texte": "Then the queen mates."
+  },
+  {
+   "t": 12.22,
+   "texte": "So before you grab a"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "hxg4",
+   "badge": "gaffe"
+  },
+  {
+   "t": 2.94,
+   "coup": "hxg4",
+   "badge": "brillant"
+  },
+  {
+   "t": 4.68,
+   "coup": "Ne1",
+   "badge": null
+  },
+  {
+   "t": 6.58,
+   "coup": "Qh4",
+   "badge": null
+  },
+  {
+   "t": 7.88,
+   "coup": "f3",
+   "badge": null
+  },
+  {
+   "t": 9.12,
+   "coup": "g3",
+   "badge": "brillant"
+  },
+  {
+   "t": 10.32,
+   "coup": "d4",
+   "badge": null
+  },
+  {
+   "t": 11.12,
+   "coup": "Qh1#",
+   "badge": "mat"
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.0,
+   "type": "fleches"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 2.12,
+   "type": "sticker"
+  },
+  {
+   "t": 2.94,
+   "type": "coup"
+  },
+  {
+   "t": 4.68,
+   "type": "coup"
+  },
+  {
+   "t": 5.96,
+   "type": "fleches"
+  },
+  {
+   "t": 5.96,
+   "type": "zoom"
+  },
+  {
+   "t": 6.58,
+   "type": "coup"
+  },
+  {
+   "t": 7.88,
+   "type": "coup"
+  },
+  {
+   "t": 8.8,
+   "type": "fleches"
+  },
+  {
+   "t": 9.12,
+   "type": "coup"
+  },
+  {
+   "t": 10.32,
+   "type": "sticker"
+  },
+  {
+   "t": 10.32,
+   "type": "coup"
+  },
+  {
+   "t": 10.62,
+   "type": "fleches"
+  },
+  {
+   "t": 11.12,
+   "type": "coup"
+  },
+  {
+   "t": 12.46,
+   "type": "sticker"
+  },
+  {
+   "t": 13.43,
+   "type": "position"
+  }
+ ],
+ "musique": "investigations.mp3"
+}
