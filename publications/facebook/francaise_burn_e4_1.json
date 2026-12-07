@@ -1,0 +1,29 @@
+{
+ "legende": "Take on e4: knight, or pawn? 👇 4...Nxe4?? 5.Bxd8 wins the queen. 4...dxe4! (French Defence)\n\n#chess #chesstactics #chesstraps",
+ "envoyer_apres": "2026-12-07T10:00:00+01:00",
+ "fichier": "sorties/francaise_burn_e4_1.mp4",
+ "concept": "francaise_burn_e4",
+ "format": "TACTIQUE",
+ "langue": "en",
+ "duree": 22.0,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "piège d'ouverture",
+  "langue": "en",
+  "duree_s": 22,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "francaise_burn_e4",
+  "niveau": "1000",
+  "hook": "plan_large+coup_0.7s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 32,
+  "look": "bois",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "oui",
+  "reel": "oui"
+ }
+}

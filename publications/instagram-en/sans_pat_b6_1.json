@@ -1,0 +1,29 @@
+{
+ "legende": "One slip is stalemate: which move wins? 👇 Qc7? Kc7? Both stalemate. Qb7# wins. One new trap every day.\n\n#chess #chesstactics #chesstraps",
+ "envoyer_apres": "2026-12-07T13:00:00+01:00",
+ "fichier": "sorties/sans_pat_b6_1.mp4",
+ "concept": "sans_pat_b6",
+ "format": "TACTIQUE",
+ "langue": "en",
+ "duree": 18.7,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "finale",
+  "langue": "en",
+  "duree_s": 19,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "sans_pat_b6",
+  "niveau": "1000",
+  "hook": "plan_large+coup_0.7s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 3,
+  "look": "ardoise",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}

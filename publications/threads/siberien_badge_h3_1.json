@@ -1,0 +1,29 @@
+{
+ "legende": "He just blundered. See why? 👇 9.h3?? Nd4!! 10.Nxd4 Qh2# (10.hxg4 Nxe2+ wins the queen). Siberian Trap, Smith–Morra Gambit. Find your own blunders, free: https://blundercheck.app/try?src=threads-en\n\n#chess #chesstactics #chesstraps",
+ "envoyer_apres": "2026-12-07T16:00:00+01:00",
+ "fichier": "sorties/siberien_badge_h3_1.mp4",
+ "concept": "siberien_badge_h3",
+ "format": "TACTIQUE",
+ "langue": "en",
+ "duree": 17.8,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "piège d'ouverture",
+  "langue": "en",
+  "duree_s": 18,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "legende",
+  "fin": "boucle",
+  "motif": "siberien_badge_h3",
+  "niveau": "1600",
+  "hook": "plan_large+coup_0.7s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 29,
+  "look": "corail",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}

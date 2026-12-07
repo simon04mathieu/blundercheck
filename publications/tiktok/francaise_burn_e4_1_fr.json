@@ -1,0 +1,33 @@
+{
+ "legende": "Prends en e4 : cavalier, ou pion ? 👇 4...Cxe4 ?? 5.Fxd8 gagne la dame. 4...dxe4 ! (défense française) Un piège d'échecs par jour. #echecs #chess #echecsfr",
+ "envoyer_apres": "2026-12-07T00:00:00+01:00",
+ "heure_conseillee": "2026-12-07T19:00:00+01:00",
+ "repere": "19 h · francaise_burn_e4_1_fr · 18.4 s",
+ "ia": true,
+ "marque": true,
+ "fichier": "sorties/francaise_burn_e4_1_fr.mp4",
+ "concept": "francaise_burn_e4",
+ "format": "TACTIQUE",
+ "langue": "fr",
+ "duree": 18.4,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "piège d'ouverture",
+  "langue": "fr",
+  "duree_s": 18,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "francaise_burn_e4",
+  "niveau": "1000",
+  "hook": "plan_large+coup_0.7s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 32,
+  "look": "bois",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}

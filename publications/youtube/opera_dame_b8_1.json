@@ -1,0 +1,36 @@
+{
+ "titre": "Trade queens, or sacrifice yours? ♟️ #chess #shorts",
+ "description": "Trade queens, or sacrifice yours? 👇 16.Qb8+!! Nxb8 17.Rd8# (Morphy vs the Duke of Brunswick and Count Isouard, Paris, 1858)\n\n#chess #shorts",
+ "tags": [
+  "chess",
+  "chess traps",
+  "chess openings",
+  "chess tactics"
+ ],
+ "envoyer_apres": "2026-12-07T19:00:00+01:00",
+ "fichier": "sorties/opera_dame_b8_1.mp4",
+ "concept": "opera_dame_b8",
+ "format": "TACTIQUE",
+ "langue": "en",
+ "duree": 22.5,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "histoire et sacrifice",
+  "langue": "en",
+  "duree_s": 22,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "opera_dame_b8",
+  "niveau": "1900",
+  "hook": "plan_large+coup_0.7s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 21,
+  "look": "emeraude",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "oui",
+  "reel": "oui"
+ }
+}

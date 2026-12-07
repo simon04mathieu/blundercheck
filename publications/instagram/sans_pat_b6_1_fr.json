@@ -1,0 +1,29 @@
+{
+ "legende": "Une erreur et c'est pat : quel coup gagne ? 👇 Dc7 ? Rc7 ? Pat. Db7# gagne. Un piège d'échecs par jour.\n\n#echecs #chess #echecsfr",
+ "envoyer_apres": "2026-12-07T13:00:00+01:00",
+ "fichier": "sorties/sans_pat_b6_1_fr.mp4",
+ "concept": "sans_pat_b6",
+ "format": "TACTIQUE",
+ "langue": "fr",
+ "duree": 17.6,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "finale",
+  "langue": "fr",
+  "duree_s": 18,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "sans_pat_b6",
+  "niveau": "1000",
+  "hook": "plan_large+coup_0.7s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 3,
+  "look": "ardoise",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "oui",
+  "reel": "oui"
+ }
+}
