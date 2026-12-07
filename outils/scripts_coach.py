@@ -2694,3 +2694,12 @@ _V10 = {
 }
 PERSO.update({k: {"cote": c, "sous_titres": "phrase", "hook": h, "script": sc, "voix": _lu(sc)} for k, (c, h, sc) in _V10.items()})
 QUESTIONS.update({k: v[1] for k, v in _V10.items()})
+
+# 7/12 17 h 30 (Claude) : Englund court v3. v2 = 8,2 s (sous le plancher de 9 s ; Qg1+ bien à 3,02 s, mat à 5,96 s) -> on rallonge APRÈS Qg1+
+# (« jumps in: mate. ») pour que le mat tombe vers 6,3 s et la fin vers 9,2 s (dernier coup ≤ 3,2 s avant la fin).
+_V11 = {
+"test_englund_court_v3": ("noirs", "Queen's attacked:|run, or check?",
+"""[p """ + EN_C + """] [m Nb5 gaffe] [z d4e5 1.24 1.2] [f b5d4] Queen's attacked. [s tag d4 1.2 QUEEN_ATTACKED] Run? [h] No: [m Qg1+ brillant] check! [f g1h1] The rook [m Rxg1] must take. [f f2h1] And the knight jumps [m Nf2# mat] [x impact] in: mate. [s tag h1 1.5 SMOTHERED_MATE] So when [p """ + EN_C + """] your"""),
+}
+PERSO.update({k: {"cote": c, "sous_titres": "phrase", "hook": h, "script": sc, "voix": _lu(sc)} for k, (c, h, sc) in _V11.items()})
+QUESTIONS.update({k: v[1] for k, v in _V11.items()})

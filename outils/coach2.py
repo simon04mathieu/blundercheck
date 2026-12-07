@@ -104,7 +104,8 @@ def construire(nom, mots):
     # 1/12 (Simon) : « la tour part hyper vite, on a pas le temps de voir » (mat du couloir, riposte à 0,3 s du coup précédent)
     # -> deux coups consécutifs sont toujours espacés d'au moins ECART_COUPS s ; ce qui est collé au coup (flèche, autocollant,
     # bruitage) le suit, et la fin de la vidéo est repoussée du retard accumulé.
-    ECART_COUPS = 1.0; duree_plus = 0.0
+    # 7/12 soir (Simon : « tu tranches, pas de contresens » ; Studio : 0,8 s entre coups) : 1,0 -> 0,8 s ; le glissement dure 0,25 s, la pièce reste lisible.
+    ECART_COUPS = 0.8; duree_plus = 0.0
     idx = [i for i, a_ in enumerate(actions) if a_[1] == "coup"]
     if len(idx) > 1:
         orig = [actions[i][0] for i in idx]

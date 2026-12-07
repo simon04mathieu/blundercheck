@@ -370,7 +370,7 @@ def run(spec, out_video, out_wav, tempo=1.0):
                           "-pix_fmt", "yuv420p", out_video], stdin=subprocess.PIPE)
     ai = 0; anim = None; pending = None
     SLIDE = spec.get("slide", 0.25)  # 7/12 (cahier des charges Studio §4) : glissement de pièce toujours 0,25 s (avant : 0,28 s)
-    first = None; fade = 0.35 if spec.get("boucle") else 0
+    first = None; fade = 0  # 7/12 (Simon, Studio : « hard cut, 0 fondu ») : plus de fondu de raccord ; le retour à l'image 1 se fait par le [p] final du script (coupe nette)
     def badge_fx(at, badge):
         if badge and badge in fxmap: events.append((at, fxmap[badge]))
     for f in range(nfr):
