@@ -197,3 +197,5 @@
 {"reseau": "instagram", "id": "17959036356316278"}
 ### 2026-12-06 18:02 publications/instagram/badge_horwitz_f6_1_fr.json
 {"reseau": "instagram", "id": "18118282136152673"}
+### 2026-12-07 12:01 publications/instagram/sans_pat_b6_1_fr.json
+{"reseau": "instagram", "id": "18149492719603351"}

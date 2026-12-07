@@ -344,3 +344,5 @@
 {"reseau": "facebook", "id": "1861620518200523", "ok": true}
 ### 2026-12-07 09:01 publications/facebook/francaise_burn_e4_1.json
 {"reseau": "facebook", "id": "29843050215291476", "ok": true}
+### 2026-12-07 12:02 publications/facebook/sans_pat_b6_1.json
+{"reseau": "facebook", "id": "1127350480299503", "ok": true}
