@@ -2609,3 +2609,37 @@ _TEST_7_12_V5 = {
 PERSO.update({k: {"cote": c, "sous_titres": "phrase", "hook": h, "script": sc, "voix": _lu(sc)} for k, (c, h, sc) in _TEST_7_12_V5.items()})
 QUESTIONS.update({k: v[1] for k, v in _TEST_7_12_V5.items()})
 
+
+# 7/12 après-midi, v6 (Claude, corrections détaillées de Studio sur les 5 scripts "précision" envoyés sans vidéo) : 4 des 5
+# scripts corrigés et rendus (ordre de publication conseillé par Studio) ; le 5e (Marshall, sacrifice grec) laissé en réserve
+# sur conseil de Studio lui-même ("le moins percutant du lot", finit sur une menace plutôt qu'un mat net).
+# Corrections communes aux 4 : durée totale resserrée (reset du plateau dès la fin du dernier coup, pas de temps mort) ;
+# boucle OUVERTE (plus de question fermée répétée) ; évite de nommer les cases à l'oral (gardé seulement quand le mot sert
+# la phrase, ex. "en passant" est le nom du coup, pas une case).
+# Script 3 (Petrov) : Studio proposait de faire jouer O-O?? en direct à 0:00.5 puis Ng3+ à 0:03.0. Vérifié : la position de
+# départ (roi en h1, tour en f1) ne vient PAS d'un petit roque standard (qui donnerait Kg1/Rf1, pas Kh1/Rf1) -- on ignore
+# d'où vient exactement cette position dans la partie Lichess réelle (réserve n° 16), donc JOUER un "O-O??" inventé
+# afficherait un coup qui n'a probablement pas eu lieu tel quel dans la vraie partie (principe Q : jamais un coup inventé).
+# À la place : on garde le mécanisme de pause "trouve le coup" déjà présent dans le script original (compte à rebours),
+# qui donne le même temps de recherche au spectateur sans fabriquer d'historique.
+
+STANLEY_V = STANLEY
+KRAUSE_V = KRAUSE
+PASSANT_V = PASSANT
+PETROV_V = "fen:rnb1k2r/ppp2ppp/5q2/2bpN3/4nP2/3B4/PPPP2PP/RNBQ1R1K_b_kq_-_2_7"
+
+_V6 = {
+"test_vienne_stanley_v2": ("blancs", "Free rook.|Take it?",
+"""[p """ + STANLEY_V + """] [f g7h8] A rook in the corner has no defender. Free rook—take it? [h] [m Qxh8 gaffe] He does, and walks straight into a trap. [m Qg4+ brillant] [z g4 1.2 1.2] Queen checks! [m Ke1] The king runs, [m Nxc2+ brillant] [f c2e1 c2a1] the knight forks, [m Kf1] and [m Qd1# mat] [x impact] [z d1 1.2 1.2] the queen delivers checkmate. When a rook looks this [p """ + STANLEY_V + """] free..."""),
+
+"test_krause_bxf6_v2": ("blancs", "Free knight?|Think again.",
+"""[p """ + KRAUSE_V + """] [f g5f6] White's bishop sees a free knight. Should he grab it? [h] [m Bxf6 gaffe] He takes—and walks into check! [m Bxf2+ brillant] [z f2 1.2 1.2] [f !e1f2 b6f2] The king can't capture because the queen covers it. [m Kd2] He steps up, [m Qe3# mat] [x impact] [z e3 1.2 1.2] and the queen slides in for checkmate. So before you grab a [p """ + KRAUSE_V + """] free knight..."""),
+
+"test_petrov_mat3_v2": ("noirs", "King in the corner.|Mate in 3!",
+"""[p """ + PETROV_V + """] [s tag h1 1.4 SAFE?] White tucks his king into the corner. [h] Looks safe? Black has mate in three. Can you find it? [q 2 Find_it?] [m Ng3+ brillant] [z g3 1.2 1.2] The knight jumps in, check! [m hxg3] The pawn must take: [f c5g1] the bishop blocks the escape. [m Qh6+ brillant] The queen slides over, check again. [m Qh5] White can only block, [m Qxh5# mat] [x impact] [z h5 1.2 1.2] and she takes for checkmate. Next time a king [p """ + PETROV_V + """] tucks..."""),
+
+"test_passant_decouverte_v2": ("blancs", "King in check.|Watch this.",
+"""[p """ + PASSANT_V + """] [s tag f7 1.0 CHECK] Black's king is in check. The corner looks safe. [h] [m Kg8 gaffe] He flees there— [m Qb3+ brillant] [z b3 1.2 1.2] the queen cuts across the long diagonal. [m d5] Only one shield left: the pawn jumps two squares. [m exd6+ brillant] [z d6 1.2 1.2] Then the magic move: en passant, check is back! [m Be6] The last defender falls: [m Qxe6# mat] [x impact] [z e6 1.2 1.2] checkmate. That's why when [p """ + PASSANT_V + """] Black's..."""),
+}
+PERSO.update({k: {"cote": c, "sous_titres": "phrase", "hook": h, "script": sc, "voix": _lu(sc)} for k, (c, h, sc) in _V6.items()})
+QUESTIONS.update({k: v[1] for k, v in _V6.items()})
