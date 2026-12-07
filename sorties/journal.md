@@ -1962,3 +1962,6 @@
 ### commandes/perso_test_passant_decouverte_v2.json
     voix générée : 266 caractères
     OK /home/runner/work/blundercheck/blundercheck/sorties/test_passant_decouverte_v2.mp4 {"voix_brute_s": 21.6, "tempo": 1.0, "video_s": 21.6, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "investigations.mp3", "mots_transcrits": 46, "minutage": "7 phrases, 6 coups, 0 pauses"}
+### commandes/perso_test_petrov_mat3_v2.json
+    voix générée : 282 caractères
+    OK /home/runner/work/blundercheck/blundercheck/sorties/test_petrov_mat3_v2.mp4 {"voix_brute_s": 21.4, "tempo": 1.0, "video_s": 23.5, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "kitty_down_the_stairs.mp3", "mots_transcrits": 52, "minutage": "9 phrases, 5 coups, 1 pauses"}

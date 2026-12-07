@@ -1,0 +1,132 @@
+{
+ "nom": "test_petrov_mat3_v2",
+ "tempo": 1.0,
+ "duree_s": 23.56,
+ "hook": {
+  "texte": "King in the corner.|Mate in 3!",
+  "fin": 2.64
+ },
+ "question": {
+  "texte": "King in the corner.|Mate in 3!",
+  "t": 20.36
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "White tucks his king into the corner."
+  },
+  {
+   "t": 2.64,
+   "texte": "Looks safe?"
+  },
+  {
+   "t": 3.94,
+   "texte": "Black has mate in three."
+  },
+  {
+   "t": 5.9,
+   "texte": "Can you find it?"
+  },
+  {
+   "t": 9.32,
+   "texte": "The knight jumps in, check!"
+  },
+  {
+   "t": 11.74,
+   "texte": "The pawn must take: the bishop blocks the escape."
+  },
+  {
+   "t": 15.4,
+   "texte": "The queen slides over, check again."
+  },
+  {
+   "t": 18.4,
+   "texte": "White can only block, and she takes for checkmate."
+  },
+  {
+   "t": 22.0,
+   "texte": "Next time a king tucks..."
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "Ng3+",
+   "badge": "brillant"
+  },
+  {
+   "t": 11.74,
+   "coup": "hxg3",
+   "badge": null
+  },
+  {
+   "t": 15.4,
+   "coup": "Qh6+",
+   "badge": "brillant"
+  },
+  {
+   "t": 18.4,
+   "coup": "Qh5",
+   "badge": null
+  },
+  {
+   "t": 19.84,
+   "coup": "Qxh5#",
+   "badge": "mat"
+  }
+ ],
+ "pauses": [
+  {
+   "t": 7.3,
+   "duree": 2.0,
+   "texte": "Find it?"
+  }
+ ],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.0,
+   "type": "sticker"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 11.74,
+   "type": "coup"
+  },
+  {
+   "t": 13.16,
+   "type": "fleches"
+  },
+  {
+   "t": 15.4,
+   "type": "coup"
+  },
+  {
+   "t": 18.4,
+   "type": "coup"
+  },
+  {
+   "t": 19.84,
+   "type": "coup"
+  },
+  {
+   "t": 19.84,
+   "type": "zoom"
+  },
+  {
+   "t": 22.81,
+   "type": "position"
+  }
+ ],
+ "musique": "kitty_down_the_stairs.mp3"
+}
