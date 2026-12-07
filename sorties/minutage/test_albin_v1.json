@@ -1,0 +1,139 @@
+{
+ "nom": "test_albin_v1",
+ "tempo": 1.0,
+ "duree_s": 12.18,
+ "hook": {
+  "texte": "Bishop attacked:|retreat, or check?",
+  "fin": 3.44
+ },
+ "question": {
+  "texte": "Bishop attacked:|retreat, or check?",
+  "t": 8.98
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "His pawn attacks your bishop."
+  },
+  {
+   "t": 2.36,
+   "texte": "Run?"
+  },
+  {
+   "t": 3.44,
+   "texte": "No: check!"
+  },
+  {
+   "t": 5.18,
+   "texte": "He takes the bishop, the queen takes back with check, he blocks and the queen mates."
+  },
+  {
+   "t": 10.86,
+   "texte": "So watch out when"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "h3",
+   "badge": "gaffe"
+  },
+  {
+   "t": 4.34,
+   "coup": "Bh4+",
+   "badge": "brillant"
+  },
+  {
+   "t": 5.32,
+   "coup": "Nxh4",
+   "badge": null
+  },
+  {
+   "t": 6.76,
+   "coup": "Qxh4+",
+   "badge": null
+  },
+  {
+   "t": 8.48,
+   "coup": "g3",
+   "badge": null
+  },
+  {
+   "t": 9.64,
+   "coup": "Qxg3#",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.0,
+   "type": "fleches"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 2.36,
+   "type": "sticker"
+  },
+  {
+   "t": 3.44,
+   "type": "fleches"
+  },
+  {
+   "t": 3.44,
+   "type": "zoom"
+  },
+  {
+   "t": 4.34,
+   "type": "coup"
+  },
+  {
+   "t": 5.32,
+   "type": "coup"
+  },
+  {
+   "t": 6.76,
+   "type": "coup"
+  },
+  {
+   "t": 8.34,
+   "type": "fleches"
+  },
+  {
+   "t": 8.34,
+   "type": "zoom"
+  },
+  {
+   "t": 8.48,
+   "type": "coup"
+  },
+  {
+   "t": 9.4,
+   "type": "fleches"
+  },
+  {
+   "t": 9.64,
+   "type": "coup"
+  },
+  {
+   "t": 10.86,
+   "type": "sticker"
+  },
+  {
+   "t": 11.57,
+   "type": "position"
+  }
+ ],
+ "musique": "kitty_down_the_stairs.mp3"
+}
