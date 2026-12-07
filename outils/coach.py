@@ -370,6 +370,7 @@ def run(spec, out_video, out_wav, tempo=1.0):
                           "-pix_fmt", "yuv420p", out_video], stdin=subprocess.PIPE)
     ai = 0; anim = None; pending = None
     SLIDE = spec.get("slide", 0.25)  # 7/12 (cahier des charges Studio §4) : glissement de pièce toujours 0,25 s (avant : 0,28 s)
+    shake_t0 = -9.0
     first = None; fade = 0  # 7/12 (Simon, Studio : « hard cut, 0 fondu ») : plus de fondu de raccord ; le retour à l'image 1 se fait par le [p] final du script (coupe nette)
     def badge_fx(at, badge):
         if badge and badge in fxmap: events.append((at, fxmap[badge]))
@@ -405,6 +406,7 @@ def run(spec, out_video, out_wav, tempo=1.0):
                     rouge = a.startswith("!")
                     if rouge: a = a[1:]
                     arrows.append((chess.parse_square(a), chess.parse_square(c), (230, 57, 70) if rouge else (255, 170, 30)))
+                if data: events.append((t, "whoosh_soft"))  # 7/12 (Studio) : souffle discret sur chaque apparition de flèche
             elif typ == "position":
                 if data and data[0].startswith("fen:"):
                     b = chess.Board(data[0][4:].replace("_", " ")); rest = data[1:]
@@ -414,7 +416,7 @@ def run(spec, out_video, out_wav, tempo=1.0):
                 last = [b.peek().from_square, b.peek().to_square] if b.move_stack else None
                 icons = []; arrows = []; stickers = []; events.append((t, "rewind"))
             elif typ == "zoom":
-                sq, fz, d = data; zooms.append((t, sq, float(fz), float(d) * k))
+                sq, fz, d = data; zooms.append((t, sq, float(fz), float(d) * k)); events.append((t, "whoosh_soft"))  # 7/12 (Studio) : souffle discret (-18 dB) sur chaque zoom
             elif typ == "sticker":
                 stickers.append((t, t + float(data[2]) * k, data[0], data[1], data[3] if len(data) > 3 else ""))
             elif typ == "tampon":
@@ -440,6 +442,7 @@ def run(spec, out_video, out_wav, tempo=1.0):
                 events.append((at, "check" if b.is_check() and not b.is_checkmate() else ("capture" if cap else "move")))
                 if badge:
                     icons = [(mv.to_square, badge)]; badge_fx(at, badge)
+                    if badge in ("brillant", "mat"): shake_t0 = at  # 7/12 (Studio) : micro-secousse + flash léger sur !! et mat
                     if badge in ("mat", "gaffe") and len(zooms) < spec.get("max_zooms", 3) and not any(abs(z0 - at) < 2.2 for z0, *_ in zooms):  # 7/12 (Simon) : au moins 2-3 zooms, plus si la vidéo est longue -> plafond dynamique (coach2) et écart 2,2 s (avant : 3 au plus, à 4 s)  # 29/10 (Simon) : 2-3 zooms au bon moment (gaffe, mat), jamais à moins de 4 s d'intervalle
                         fz, dz = (1.18, 1.1) if badge == "gaffe" else (1.22, 1.8)  # règle 12 : zoom au payoff (et sur la gaffe, pour le rythme) ;
                         # plafonné à 1.18/1.22 le 7/12 (version unifiée du cahier des charges Studio, marketing/cahier-des-charges-shorts-7-12.md :
@@ -480,6 +483,11 @@ def run(spec, out_video, out_wav, tempo=1.0):
             txt = next((c2 for a, z2, c2 in caps if a <= t < z2 + 0.15), "")
             if txt: sous_titre(frame, txt)
         if first is None: first = frame.copy()
+        if 0 <= t - shake_t0 < 0.15:   # micro-secousse 4 px décroissante + flash blanc 15 % (0,15 s) sur !! et mat
+            k_ = 1 - (t - shake_t0) / 0.15
+            dx_ = int(round(4 * k_ * (1 if int((t - shake_t0) * FPS) % 2 == 0 else -1))); dy_ = int(round(3 * k_ * (-1 if int((t - shake_t0) * FPS) % 2 == 0 else 1)))
+            fr_ = Image.new("RGB", frame.size, (255, 255, 255))
+            frame = Image.blend(frame.convert("RGB").transform(frame.size, Image.AFFINE, (1, 0, -dx_, 0, 1, -dy_)), fr_, 0.15 * k_)
         if fade and t > dur - fade:  # raccord de boucle : on revient sur l'image 1
             frame = Image.blend(frame, first, ease((t - (dur - fade)) / fade))
         p.stdin.write(frame.convert("RGB").tobytes())

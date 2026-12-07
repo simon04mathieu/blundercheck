@@ -2703,3 +2703,8 @@ _V11 = {
 }
 PERSO.update({k: {"cote": c, "sous_titres": "phrase", "hook": h, "script": sc, "voix": _lu(sc)} for k, (c, h, sc) in _V11.items()})
 QUESTIONS.update({k: v[1] for k, v in _V11.items()})
+
+# 7/12 18 h 20 (Claude) : Englund court v4 = même texte que v3 ; sert à valider les nouveaux réglages moteur (2-3 zooms minimum, whoosh sur flèches/zooms, micro-secousse + flash sur !! et mat).
+_V12 = {"test_englund_court_v4": _V11["test_englund_court_v3"]}
+PERSO.update({k: {"cote": c, "sous_titres": "phrase", "hook": h, "script": sc, "voix": _lu(sc)} for k, (c, h, sc) in _V12.items()})
+QUESTIONS.update({k: v[1] for k, v in _V12.items()})

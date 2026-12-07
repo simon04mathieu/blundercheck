@@ -106,7 +106,7 @@ def riser(d=0.6):
     t = t_(d); s = bp(noise(d), 500, 7000) * (t / d) ** 2
     return norm(s, 0.35)
 
-FX = {"move": lambda: piece(), "capture": capture, "check": check, "whoosh": lambda: whoosh(),
+FX = {"whoosh_soft": lambda: whoosh(0.3, True, 0.13), "move": lambda: piece(), "capture": capture, "check": check, "whoosh": lambda: whoosh(),
       "impact": impact, "explosion": explosion, "ding": lambda: ding(), "chime": lambda: ding((1047, 1319, 1568), 0.45),
       "sparkle": lambda: ding((2093, 2637, 3136), 0.3, 0.7), "bwomp": bwomp, "tick": lambda: tick(),
       "tick_hi": lambda: tick(True), "heart": heartbeat, "rewind": rewind, "riser": riser,
