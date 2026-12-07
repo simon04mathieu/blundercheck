@@ -1,0 +1,105 @@
+{
+ "nom": "test_russe_court_v1",
+ "tempo": 1.0,
+ "duree_s": 8.54,
+ "hook": {
+  "texte": "Quiet pawn move:|what does it threaten?",
+  "fin": 3.4
+ },
+ "question": {
+  "texte": "Quiet pawn move:|what does it threaten?",
+  "t": 5.34
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "He pushes a pawn, and the diagonal opens."
+  },
+  {
+   "t": 3.4,
+   "texte": "Check, and a fork."
+  },
+  {
+   "t": 5.48,
+   "texte": "The queen takes the knight."
+  },
+  {
+   "t": 7.3,
+   "texte": "So watch out when"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "c5",
+   "badge": "gaffe"
+  },
+  {
+   "t": 3.4,
+   "coup": "Qa4+",
+   "badge": "brillant"
+  },
+  {
+   "t": 5.48,
+   "coup": "Nc6",
+   "badge": null
+  },
+  {
+   "t": 6.28,
+   "coup": "Qxe4+",
+   "badge": "brillant"
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.0,
+   "type": "fleches"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 3.4,
+   "type": "sticker"
+  },
+  {
+   "t": 3.4,
+   "type": "coup"
+  },
+  {
+   "t": 3.66,
+   "type": "fleches"
+  },
+  {
+   "t": 3.66,
+   "type": "zoom"
+  },
+  {
+   "t": 5.48,
+   "type": "coup"
+  },
+  {
+   "t": 6.28,
+   "type": "coup"
+  },
+  {
+   "t": 7.32,
+   "type": "sticker"
+  },
+  {
+   "t": 7.95,
+   "type": "position"
+  }
+ ],
+ "musique": "investigations.mp3"
+}
