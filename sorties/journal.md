@@ -2065,3 +2065,6 @@
 ### commandes/perso_test_dragon_dame_court_v2.json
     voix générée : 112 caractères
     OK /home/runner/work/blundercheck/blundercheck/sorties/test_dragon_dame_court_v2.mp4 {"voix_brute_s": 8.7, "tempo": 1.0, "video_s": 8.8, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "baby_animals_playing.mp3", "mots_transcrits": 22, "minutage": "4 phrases, 4 coups, 0 pauses"}
+### commandes/perso_test_dragon_ng4_v2.json
+    voix générée : 148 caractères
+    OK /home/runner/work/blundercheck/blundercheck/sorties/test_dragon_ng4_v2.mp4 {"voix_brute_s": 13.3, "tempo": 1.0, "video_s": 13.3, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "sneaky_spelunking.mp3", "mots_transcrits": 28, "minutage": "7 phrases, 6 coups, 0 pauses"}

@@ -1,0 +1,135 @@
+{
+ "nom": "test_dragon_ng4_v2",
+ "tempo": 1.0,
+ "duree_s": 13.32,
+ "hook": {
+  "texte": "Knight out:|take, or check?",
+  "fin": 4.64
+ },
+ "question": {
+  "texte": "Knight out:|take, or check?",
+  "t": 10.12
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "He jumps the knight out."
+  },
+  {
+   "t": 1.86,
+   "texte": "Looks safe?"
+  },
+  {
+   "t": 3.38,
+   "texte": "Not quite."
+  },
+  {
+   "t": 4.64,
+   "texte": "Check!"
+  },
+  {
+   "t": 6.04,
+   "texte": "He blocks."
+  },
+  {
+   "t": 7.34,
+   "texte": "The queen grabs the knight he takes the bishop, and I take back."
+  },
+  {
+   "t": 12.02,
+   "texte": "Think twice when"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "Ng4",
+   "badge": "gaffe"
+  },
+  {
+   "t": 4.64,
+   "coup": "Bb5+",
+   "badge": "brillant"
+  },
+  {
+   "t": 6.04,
+   "coup": "Bd7",
+   "badge": null
+  },
+  {
+   "t": 7.76,
+   "coup": "Qxg4",
+   "badge": null
+  },
+  {
+   "t": 9.08,
+   "coup": "Bxb5",
+   "badge": null
+  },
+  {
+   "t": 10.3,
+   "coup": "Ndxb5",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.0,
+   "type": "fleches"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 1.86,
+   "type": "sticker"
+  },
+  {
+   "t": 4.64,
+   "type": "coup"
+  },
+  {
+   "t": 6.04,
+   "type": "coup"
+  },
+  {
+   "t": 7.34,
+   "type": "fleches"
+  },
+  {
+   "t": 7.34,
+   "type": "zoom"
+  },
+  {
+   "t": 7.76,
+   "type": "coup"
+  },
+  {
+   "t": 9.08,
+   "type": "coup"
+  },
+  {
+   "t": 10.3,
+   "type": "coup"
+  },
+  {
+   "t": 12.02,
+   "type": "sticker"
+  },
+  {
+   "t": 12.57,
+   "type": "position"
+  }
+ ],
+ "musique": "sneaky_spelunking.mp3"
+}
