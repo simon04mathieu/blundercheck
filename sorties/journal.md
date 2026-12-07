@@ -2029,3 +2029,8 @@
       File "/home/runner/work/blundercheck/blundercheck/outils/chess/__init__.py", line 3207, in parse_san
         raise IllegalMoveError(f"illegal san: {san!r} in {self.fen()}")
     chess.IllegalMoveError: illegal san: 'Nxc2+' in r1b1k1nQ/pppp1p2/8/2bNp2p/2BnP1q1/7N/PPPP2PP/R1BK3R w q - 1 10
+## 2026-12-07 17:49 UTC · run 47882411563
+### commandes/perso_test_vienne_v4.json
+    voix réutilisée (0 crédit)
+    Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+    OK /home/runner/work/blundercheck/blundercheck/sorties/test_vienne_v4.mp4 {"voix_brute_s": 12.7, "tempo": 1.0, "video_s": 12.8, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "fluffing_a_duck.mp3", "mots_transcrits": 31, "minutage": "6 phrases, 6 coups, 0 pauses"}
