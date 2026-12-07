@@ -1,0 +1,127 @@
+{
+ "nom": "test_dragon_ng4_v1",
+ "tempo": 1.0,
+ "duree_s": 10.84,
+ "hook": {
+  "texte": "Knight out:|take, or check?",
+  "fin": 1.54
+ },
+ "question": {
+  "texte": "Knight out:|take, or check?",
+  "t": 7.64
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "He jumps the knight out."
+  },
+  {
+   "t": 1.54,
+   "texte": "Check!"
+  },
+  {
+   "t": 2.76,
+   "texte": "He blocks."
+  },
+  {
+   "t": 3.92,
+   "texte": "The queen grabs the knight he takes the bishop, and I take back."
+  },
+  {
+   "t": 8.46,
+   "texte": "So when a knight goes hunting and"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "Ng4",
+   "badge": "gaffe"
+  },
+  {
+   "t": 1.54,
+   "coup": "Bb5+",
+   "badge": "brillant"
+  },
+  {
+   "t": 2.76,
+   "coup": "Bd7",
+   "badge": null
+  },
+  {
+   "t": 4.36,
+   "coup": "Qxg4",
+   "badge": null
+  },
+  {
+   "t": 5.76,
+   "coup": "Bxb5",
+   "badge": null
+  },
+  {
+   "t": 6.96,
+   "coup": "Ndxb5",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.0,
+   "type": "fleches"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 1.54,
+   "type": "sticker"
+  },
+  {
+   "t": 1.54,
+   "type": "coup"
+  },
+  {
+   "t": 2.76,
+   "type": "coup"
+  },
+  {
+   "t": 3.92,
+   "type": "fleches"
+  },
+  {
+   "t": 3.92,
+   "type": "zoom"
+  },
+  {
+   "t": 4.36,
+   "type": "coup"
+  },
+  {
+   "t": 5.76,
+   "type": "coup"
+  },
+  {
+   "t": 6.96,
+   "type": "coup"
+  },
+  {
+   "t": 8.46,
+   "type": "sticker"
+  },
+  {
+   "t": 9.65,
+   "type": "position"
+  }
+ ],
+ "musique": "investigations.mp3"
+}
