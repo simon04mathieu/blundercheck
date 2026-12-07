@@ -1,0 +1,139 @@
+{
+ "nom": "test_cahier_7_12_3",
+ "tempo": 1.0,
+ "duree_s": 18.22,
+ "hook": {
+  "texte": "He just castled.|Free piece?",
+  "fin": 2.86
+ },
+ "question": {
+  "texte": "He just castled.|Free piece?",
+  "t": 15.02
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "He just castled."
+  },
+  {
+   "t": 1.88,
+   "texte": "Free piece?"
+  },
+  {
+   "t": 2.86,
+   "texte": "Knight takes!"
+  },
+  {
+   "t": 4.7,
+   "texte": "That knight was hiding a bishop."
+  },
+  {
+   "t": 7.04,
+   "texte": "He takes back."
+  },
+  {
+   "t": 8.68,
+   "texte": "Bishop takes bishop."
+  },
+  {
+   "t": 10.48,
+   "texte": "He grabs it."
+  },
+  {
+   "t": 11.92,
+   "texte": "The queen takes it: a piece up!"
+  },
+  {
+   "t": 14.8,
+   "texte": "So when a knight blocks a bishop: would you have seen it?"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "O-O",
+   "badge": "gaffe"
+  },
+  {
+   "t": 2.86,
+   "coup": "Nxd5",
+   "badge": "brillant"
+  },
+  {
+   "t": 7.04,
+   "coup": "Qxd5",
+   "badge": null
+  },
+  {
+   "t": 8.68,
+   "coup": "Bxg5",
+   "badge": null
+  },
+  {
+   "t": 10.48,
+   "coup": "Nxg5",
+   "badge": null
+  },
+  {
+   "t": 11.92,
+   "coup": "Qxg5",
+   "badge": "brillant"
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.34,
+   "type": "sticker"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 2.86,
+   "type": "coup"
+  },
+  {
+   "t": 4.7,
+   "type": "fleches"
+  },
+  {
+   "t": 4.7,
+   "type": "sticker"
+  },
+  {
+   "t": 7.04,
+   "type": "coup"
+  },
+  {
+   "t": 8.68,
+   "type": "coup"
+  },
+  {
+   "t": 10.48,
+   "type": "coup"
+  },
+  {
+   "t": 11.92,
+   "type": "coup"
+  },
+  {
+   "t": 12.26,
+   "type": "sticker"
+  },
+  {
+   "t": 17.05,
+   "type": "position"
+  }
+ ],
+ "musique": "sneaky_spelunking.mp3"
+}
