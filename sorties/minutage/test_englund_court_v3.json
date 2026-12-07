@@ -1,0 +1,113 @@
+{
+ "nom": "test_englund_court_v3",
+ "tempo": 1.0,
+ "duree_s": 9.48,
+ "hook": {
+  "texte": "Queen's attacked:|run, or check?",
+  "fin": 2.6
+ },
+ "question": {
+  "texte": "Queen's attacked:|run, or check?",
+  "t": 6.28
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "Queen's attacked."
+  },
+  {
+   "t": 1.48,
+   "texte": "Run?"
+  },
+  {
+   "t": 2.6,
+   "texte": "No: check!"
+  },
+  {
+   "t": 4.12,
+   "texte": "The rook must take."
+  },
+  {
+   "t": 5.8,
+   "texte": "And the knight jumps in mate."
+  },
+  {
+   "t": 8.42,
+   "texte": "So when your"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "Nb5",
+   "badge": "gaffe"
+  },
+  {
+   "t": 3.26,
+   "coup": "Qg1+",
+   "badge": "brillant"
+  },
+  {
+   "t": 4.4,
+   "coup": "Rxg1",
+   "badge": null
+  },
+  {
+   "t": 6.58,
+   "coup": "Nf2#",
+   "badge": "mat"
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.0,
+   "type": "fleches"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 1.48,
+   "type": "sticker"
+  },
+  {
+   "t": 3.26,
+   "type": "coup"
+  },
+  {
+   "t": 4.12,
+   "type": "fleches"
+  },
+  {
+   "t": 4.4,
+   "type": "coup"
+  },
+  {
+   "t": 5.8,
+   "type": "fleches"
+  },
+  {
+   "t": 6.58,
+   "type": "coup"
+  },
+  {
+   "t": 8.42,
+   "type": "sticker"
+  },
+  {
+   "t": 8.79,
+   "type": "position"
+  }
+ ],
+ "musique": "losing_your_marbles.mp3"
+}
