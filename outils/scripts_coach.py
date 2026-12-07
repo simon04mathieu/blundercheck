@@ -2708,3 +2708,18 @@ QUESTIONS.update({k: v[1] for k, v in _V11.items()})
 _V12 = {"test_englund_court_v4": _V11["test_englund_court_v3"]}
 PERSO.update({k: {"cote": c, "sous_titres": "phrase", "hook": h, "script": sc, "voix": _lu(sc)} for k, (c, h, sc) in _V12.items()})
 QUESTIONS.update({k: v[1] for k, v in _V12.items()})
+
+# 7/12 18 h 40 (Claude, Simon : « fais les 3 en ajustant avec tous les mark up ») : batch 1, scripts 3, 9 et A de marketing/scripts-precision-7-12.md
+# avec les corrections de Studio (début/fin de boucle), le Master Prompt (gaffe à 0,5 s, solution ~3 s, zéro case dite, zéro CTA, fin ≤ 3,2 s après le dernier coup)
+# et les règles du 7/12 soir (flèche ~0,6 s avant le coup). Lignes vérifiées python-chess.
+MORRA_C = "fen:r1bqkbnr/pp1p1ppp/2n1p3/1N6/4PB2/8/PP3PPP/R2QKBNR_b_KQkq_-_3_6"
+_V13 = {
+"test_vienne_v4": ("blancs", "Free rook:|take it?",
+"""[p """ + STANLEY + """] [m Qxh8 gaffe] [z g7h8 1.24 1.2] [f g7h8] Rook in the corner has [f h4g4] no defender. [s tag h8 1.2 FREE_ROOK] [h] [m Qg4+ brillant] Queen checks! The king must run. The [f d4c2] knight jumps [m Nxc2+ brillant] in and [f c2e1 c2a1] forks. He [m Kf1] steps aside, [f g4d1] and the queen [m Qd1# mat] [x impact] mates. [s tag d1 1.5 CHECKMATE] So before you grab [p """ + STANLEY + """] that"""),
+"test_fishing_pole_v1": ("blancs", "Free knight:|take it?",
+"""[p """ + FPB + """] [m hxg4 gaffe] [z g4 1.24 1.2] [f h5g4] Free knight on the edge. [s tag g4 1.2 FREE_KNIGHT] [h] He takes it, and [m hxg4 brillant] opens the door. [m Ne1] Knight runs, the [f d8h4] queen swings [m Qh4] in, a pawn [m f3] pushes, [f g4g3] another [m g3 brillant] [x impact] lands. [s tag h2 1.2 NO_WAY_OUT] [m d4] Then the [f h4h1] queen [m Qh1# mat] [x impact] mates. [s tag h1 1.5 CHECKMATE] So before you grab [p """ + FPB + """] a"""),
+"test_smith_morra_court_v1": ("noirs", "Kick the knight,|or hold the center?",
+"""[p """ + MORRA_C + """] [m a6 gaffe] [z b5c7 1.24 1.2] [f a6b5] You kick the knight away. [s tag c7 1.2 HOLE_ON_C7] Huge mistake. [h] [f b5c7] [m Nc7+ brillant] Check, [f c7e8 c7a8] and a fork. The queen must [m Qxc7] take. The [f f4c7] bishop [m Bxc7 brillant] [x impact] takes her. [s tag c7 1.5 QUEEN_WON] That's what happens [p """ + MORRA_C + """] when"""),
+}
+PERSO.update({k: {"cote": c, "sous_titres": "phrase", "hook": h, "script": sc, "voix": _lu(sc)} for k, (c, h, sc) in _V13.items()})
+QUESTIONS.update({k: v[1] for k, v in _V13.items()})
