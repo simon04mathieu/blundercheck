@@ -3516,3 +3516,6 @@
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "198"}
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "198"}
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "198"}
+{"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "198"}
+### 2026-12-07 09:01 publications/youtube/francaise_burn_e4_1.json
+{"id": "ntYLwptvdFQ", "url": "https://www.youtube.com/shorts/ntYLwptvdFQ", "statut": "public", "publier_le": null}
