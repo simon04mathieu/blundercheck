@@ -1,0 +1,138 @@
+{
+ "nom": "francaise_burn_e4_1",
+ "tempo": 1.0,
+ "duree_s": 22.0,
+ "hook": {
+  "texte": "Take on e4:|knight, or pawn?",
+  "fin": 3.26
+ },
+ "question": {
+  "texte": "Take on e4:|knight, or pawn?",
+  "t": 18.8
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "Take on e4 knight, or pawn?"
+  },
+  {
+   "t": 3.26,
+   "texte": "Knight?"
+  },
+  {
+   "t": 4.18,
+   "texte": "It was pinned!"
+  },
+  {
+   "t": 5.7,
+   "texte": "The bishop takes your queen your king takes back a queen for a bishop."
+  },
+  {
+   "t": 10.72,
+   "texte": "Pawn takes!"
+  },
+  {
+   "t": 11.92,
+   "texte": "Next, your bishop breaks the pin."
+  },
+  {
+   "t": 14.72,
+   "texte": "Subscribe: the one free thing here that isn't a trap."
+  },
+  {
+   "t": 18.92,
+   "texte": "So, take on e4 knight, or pawn?"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.7,
+   "coup": "Bg5",
+   "badge": null
+  },
+  {
+   "t": 4.18,
+   "coup": "Nxe4",
+   "badge": "gaffe"
+  },
+  {
+   "t": 6.04,
+   "coup": "Bxd8",
+   "badge": null
+  },
+  {
+   "t": 7.6,
+   "coup": "Kxd8",
+   "badge": null
+  },
+  {
+   "t": 11.92,
+   "coup": "dxe4",
+   "badge": "meilleur"
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.0,
+   "type": "fleches"
+  },
+  {
+   "t": 0.7,
+   "type": "coup"
+  },
+  {
+   "t": 0.7,
+   "type": "zoom"
+  },
+  {
+   "t": 1.48,
+   "type": "fleches"
+  },
+  {
+   "t": 4.18,
+   "type": "coup"
+  },
+  {
+   "t": 4.18,
+   "type": "fleches"
+  },
+  {
+   "t": 4.18,
+   "type": "sticker"
+  },
+  {
+   "t": 6.04,
+   "type": "coup"
+  },
+  {
+   "t": 7.6,
+   "type": "coup"
+  },
+  {
+   "t": 8.8,
+   "type": "sticker"
+  },
+  {
+   "t": 10.67,
+   "type": "position"
+  },
+  {
+   "t": 11.92,
+   "type": "coup"
+  },
+  {
+   "t": 11.92,
+   "type": "fleches"
+  },
+  {
+   "t": 20.51,
+   "type": "position"
+  }
+ ],
+ "musique": "losing_your_marbles.mp3"
+}

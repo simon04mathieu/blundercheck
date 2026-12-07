@@ -1904,3 +1904,8 @@
 ### commandes/perso_peruvienne_1934_1_fr.json
     voix générée : 297 caractères
     OK /home/runner/work/blundercheck/blundercheck/sorties/peruvienne_1934_1_fr.mp4 {"voix_brute_s": 25.0, "tempo": 1.0, "video_s": 25.0, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "corny_candy.mp3", "mots_transcrits": 55, "minutage": "11 phrases, 8 coups, 0 pauses"}
+## 2026-12-07 00:04 UTC · run 47719840677
+### commandes/perso_francaise_burn_e4_1.json
+    voix générée : 257 caractères
+    Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+    OK /home/runner/work/blundercheck/blundercheck/sorties/francaise_burn_e4_1.mp4 {"voix_brute_s": 21.9, "tempo": 1.0, "video_s": 22.0, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "losing_your_marbles.mp3", "mots_transcrits": 49, "minutage": "8 phrases, 5 coups, 0 pauses"}
