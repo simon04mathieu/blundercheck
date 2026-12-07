@@ -1959,3 +1959,6 @@
     voix générée : 224 caractères
     Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
     OK /home/runner/work/blundercheck/blundercheck/sorties/test_krause_bxf6_v2.mp4 {"voix_brute_s": 15.8, "tempo": 1.0, "video_s": 15.8, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "zoobeedoo.mp3", "mots_transcrits": 42, "minutage": "6 phrases, 4 coups, 0 pauses"}
+### commandes/perso_test_passant_decouverte_v2.json
+    voix générée : 266 caractères
+    OK /home/runner/work/blundercheck/blundercheck/sorties/test_passant_decouverte_v2.mp4 {"voix_brute_s": 21.6, "tempo": 1.0, "video_s": 21.6, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "investigations.mp3", "mots_transcrits": 46, "minutage": "7 phrases, 6 coups, 0 pauses"}
