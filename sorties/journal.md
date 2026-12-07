@@ -1991,3 +1991,8 @@
     voix générée : 118 caractères
     Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
     OK /home/runner/work/blundercheck/blundercheck/sorties/test_englund_court_v1.mp4 {"voix_brute_s": 9.8, "tempo": 1.0, "video_s": 9.8, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "kitty_down_the_stairs.mp3", "mots_transcrits": 20, "minutage": "6 phrases, 4 coups, 0 pauses"}
+## 2026-12-07 16:23 UTC · run 47865608956
+### commandes/perso_test_englund_court_v2.json
+    voix générée : 88 caractères
+    Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+    OK /home/runner/work/blundercheck/blundercheck/sorties/test_englund_court_v2.mp4 {"voix_brute_s": 7.9, "tempo": 1.0, "video_s": 8.0, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "got_him_from_behind.mp3", "mots_transcrits": 16, "minutage": "6 phrases, 4 coups, 0 pauses"}

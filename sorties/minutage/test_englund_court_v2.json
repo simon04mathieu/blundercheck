@@ -1,0 +1,113 @@
+{
+ "nom": "test_englund_court_v2",
+ "tempo": 1.0,
+ "duree_s": 8.2,
+ "hook": {
+  "texte": "Queen's attacked:|run, or check?",
+  "fin": 2.54
+ },
+ "question": {
+  "texte": "Queen's attacked:|run, or check?",
+  "t": 5.0
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "Queen's attacked."
+  },
+  {
+   "t": 1.52,
+   "texte": "Run?"
+  },
+  {
+   "t": 2.54,
+   "texte": "No: check!"
+  },
+  {
+   "t": 3.94,
+   "texte": "The rook must take."
+  },
+  {
+   "t": 5.36,
+   "texte": "And the knight mates."
+  },
+  {
+   "t": 7.14,
+   "texte": "So when your"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "Nb5",
+   "badge": "gaffe"
+  },
+  {
+   "t": 3.02,
+   "coup": "Qg1+",
+   "badge": "brillant"
+  },
+  {
+   "t": 4.22,
+   "coup": "Rxg1",
+   "badge": null
+  },
+  {
+   "t": 5.96,
+   "coup": "Nf2#",
+   "badge": "mat"
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.0,
+   "type": "fleches"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 1.52,
+   "type": "sticker"
+  },
+  {
+   "t": 3.02,
+   "type": "coup"
+  },
+  {
+   "t": 3.94,
+   "type": "fleches"
+  },
+  {
+   "t": 4.22,
+   "type": "coup"
+  },
+  {
+   "t": 5.36,
+   "type": "fleches"
+  },
+  {
+   "t": 5.96,
+   "type": "coup"
+  },
+  {
+   "t": 7.14,
+   "type": "sticker"
+  },
+  {
+   "t": 7.45,
+   "type": "position"
+  }
+ ],
+ "musique": "got_him_from_behind.mp3"
+}
