@@ -2675,3 +2675,13 @@ _V8 = {
 }
 PERSO.update({k: {"cote": c, "sous_titres": "phrase", "hook": h, "script": sc, "voix": _lu(sc)} for k, (c, h, sc) in _V8.items()})
 QUESTIONS.update({k: v[1] for k, v in _V8.items()})
+
+# 7/12 16 h 30 (Claude, feu vert de Simon : « fais-en 1 pour commencer ») : Englund en format COURT (script 5 de
+# marketing/scripts-precision-7-12.md). Nb5?? à 0,5 s, Qg1+ ~3,0 s, mat étouffé ~6 s, fin ~9 s, boucle ouverte.
+EN_C = "fen:r1b1k2r/ppp2ppp/3p4/2b5/3qPPn1/2NB4/PPP3PP/R1BQ1R1K_w_kq_-_3_11"
+_V9 = {
+"test_englund_court_v1": ("noirs", "His knight attacks|your queen.",
+"""[p """ + EN_C + """] [m Nb5 gaffe] [z d4e5 1.24 1.2] His knight [f b5d4] attacks your queen. [s tag d4 1.2 QUEEN_ATTACKED] Run? [h] No: [m Qg1+ brillant] check! [f g1h1] Rook [m Rxg1] takes. [f f2h1] Now the knight [m Nf2# mat] [x impact] mates. [s tag h1 1.5 SMOTHERED_MATE] So when your queen's attacked, [p """ + EN_C + """] and..."""),
+}
+PERSO.update({k: {"cote": c, "sous_titres": "phrase", "hook": h, "script": sc, "voix": _lu(sc)} for k, (c, h, sc) in _V9.items()})
+QUESTIONS.update({k: v[1] for k, v in _V9.items()})
