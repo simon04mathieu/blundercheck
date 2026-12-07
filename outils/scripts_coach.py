@@ -2508,3 +2508,29 @@ _P6 = {
 }
 PERSO.update({k: {"cote": c, "sous_titres": "phrase", "hook": h, "script": sc, "voix": _lu(sc)} for k, (c, h, sc) in _P6.items()})
 QUESTIONS.update({k: v[1] for k, v in _P6.items()})
+
+# 7/12 (Producteur) : file du 7/12. Française 4.Bg5 (4…Nxe4?? 5.Bxd8 Kxd8 +5,5 ; 4…dxe4 +0,4), pat roi + dame (Qc7 et Kc7 pat, Qb7#),
+# piège sibérien (9.h3?? −2,8 ; 9…Nd4! 10.Nxd4?? Qh2#), Opéra Morphy 1858 (16.Qxe6+ fxe6 −1,2 ; 16.Qb8+!! Nxb8 17.Rd8#) : python-chess + Stockfish 18 vérifiés.
+BRA0 = "fen:rnbqkb1r/ppp2ppp/4pn2/3p4/3PP3/2N5/PPP2PPP/R1BQKBNR_w_KQkq_-_2_4"
+BRB = "fen:rnbqkb1r/ppp2ppp/4pn2/3p2B1/3PP3/2N5/PPP2PPP/R2QKBNR_b_KQkq_-_3_4"
+PTA0 = "fen:8/k7/1QK5/8/8/8/8/8_b_-_-_0_1"
+PTA = "fen:k7/8/1QK5/8/8/8/8/8_w_-_-_1_2"
+SBA = "fen:r1b1kb1r/ppqp1ppp/2n1p3/8/2B1P1n1/2N2N2/PP2QPPP/R1B2RK1_w_kq_-_6_9"
+OPA0 = "fen:4kb1r/p2B1ppp/4qn2/4p1B1/4P3/1Q6/PPP2PPP/2KR4_b_k_-_0_15"
+OPA = "fen:4kb1r/p2n1ppp/4q3/4p1B1/4P3/1Q6/PPP2PPP/2KR4_w_k_-_0_16"
+_P7 = {
+"francaise_burn_e4_1": ("noirs", "Take on e4:|knight, or pawn?",
+"""[p """ + BRA0 + """] [m Bg5] [z e4f6 1.24 1.2] [f f6e4] Take on e4: knight, [f d5e4] or pawn? [h] Knight? [m Nxe4 gaffe] [f g5d8] [s tag f6 1.2 PINNED] It was pinned! The bishop [m Bxd8] [x impact] takes your queen, your king [m Kxd8] takes back: [s tag d8 1.4 QUEEN_LOST] a queen for a bishop. [p """ + BRB + """] Pawn takes! [m dxe4 meilleur] [f f8e7] Next, your bishop breaks the pin. Subscribe: the one free thing here that isn't a trap. So, take on e4: [p """ + BRA0 + """] knight, or pawn?"""),
+"sans_pat_b6_1": ("blancs", "One slip is stalemate:|which move wins?",
+"""[p """ + PTA0 + """] [m Ka8] [z b7 1.24 1.2] [f b6c7] One slip is stalemate: [f c6c7] which move wins? [h] Queen to c7? [m Qc7 gaffe] [s tag a8 1.2 STALEMATE] Stalemate. [p """ + PTA + """] King up? [m Kc7 gaffe] [s tag a8 1.2 STALEMATE_TOO] Stalemate too. [p """ + PTA + """] [f b6b7] Queen to b7: [m Qb7# mat] [x impact] [s tag b7 1.5 CHECKMATE] checkmate! Before you move, look at his squares. So, one slip is stalemate: [p """ + PTA0 + """] which move wins?"""),
+"siberien_badge_h3_1": ("noirs", "He just blundered.|See why?",
+"""[p """ + SBA + """] [m h3] [z g4h3 1.24 1.2] He just [s tag h3 1.4 BLUNDER_−2.8] blundered. See why? [h] [f h3g4] He kicks your knight. Don't retreat! [m Nd4 brillant] [x impact] [f d4e2] Knight to d4 hits his queen. He grabs [m Nxd4] the knight... [f c7h2] queen to h2: [m Qh2# mat] [x impact] [s tag h2 1.5 CHECKMATE] checkmate! So when a pawn kicks your knight: [p """ + SBA + """] he just blundered. See why?"""),
+"opera_dame_b8_1": ("blancs", "Trade queens,|or sacrifice yours?",
+"""[p """ + OPA0 + """] [m Nxd7] [z c7d6 1.24 1.2] [f b3e6] Trade queens, [f b3b8] or sacrifice yours? [h] Trade? [m Qxe6+] He takes [m fxe6] back, [s tag e6 1.2 WIN_GONE] and the win is gone. [p """ + OPA + """] Sacrifice! [m Qb8+ brillant] [x impact] Queen to b8: check! He has to take. [m Nxb8] [f d1d8] Rook to d8: [m Rd8# mat] [x impact] [s tag d8 1.5 CHECKMATE] checkmate! Subscribe: Morphy did it at the opera, I do it on my couch. So, trade queens, [p """ + OPA0 + """] or sacrifice yours?"""),
+"sans_pat_b6_1_fr": ("blancs", "Une erreur et c'est pat :|quel coup gagne ?",
+"""[p """ + PTA0 + """] [m Ka8] [z b7 1.24 1.2] [f b6c7] Une erreur et c'est pat : [f c6c7] quel coup gagne ? [h] Dame en c7 ? [m Qc7 gaffe] [s tag a8 1.2 PAT] Pat. [p """ + PTA + """] Le roi avance ? [m Kc7 gaffe] [s tag a8 1.2 PAT_AUSSI] Pat aussi. [p """ + PTA + """] [f b6b7] Dame en b7 : [m Qb7# mat] [x impact] [s tag b7 1.5 ÉCHEC_ET_MAT] échec et mat ! Abonne-toi : c'est gratuit, et ce n'est pas un pat. Alors, une erreur et c'est pat : [p """ + PTA0 + """] quel coup gagne ?"""),
+"francaise_burn_e4_1_fr": ("noirs", "Prends en e4 :|cavalier, ou pion ?",
+"""[p """ + BRA0 + """] [m Bg5] [z e4f6 1.24 1.2] [f f6e4] Prends en e4 : cavalier, [f d5e4] ou pion ? [h] Le cavalier ? [m Nxe4 gaffe] [f g5d8] [s tag f6 1.2 CLOUÉ] Il était cloué ! Le fou [m Bxd8] [x impact] prend ta dame, ton roi [m Kxd8] reprend : [s tag d8 1.4 DAME_PERDUE] une dame pour un fou. [p """ + BRB + """] Le pion prend ! [m dxe4 meilleur] [f f8e7] Ensuite, ton fou casse le clouage. Alors, prends en e4 : [p """ + BRA0 + """] cavalier, ou pion ?"""),
+}
+PERSO.update({k: {"cote": c, "sous_titres": "phrase", "hook": h, "script": sc, "voix": _lu(sc)} for k, (c, h, sc) in _P7.items()})
+QUESTIONS.update({k: v[1] for k, v in _P7.items()})
