@@ -2658,3 +2658,12 @@ _V7 = {
 }
 PERSO.update({k: {"cote": c, "sous_titres": "phrase", "hook": h, "script": sc, "voix": _lu(sc)} for k, (c, h, sc) in _V7.items()})
 QUESTIONS.update({k: v[1] for k, v in _V7.items()})
+
+# 7/12 soir, v7 bis (Claude) : prise en passant resserrée (21,6 s réels -> trop long, Master Prompt veut 12,5-16,5 s max) ;
+# narration raccourcie, mêmes coups, même position, même sticker CHECK au départ.
+_V7B = {
+"test_passant_decouverte_v3": ("blancs", "King in check.|Watch this.",
+"""[p """ + PASSANT_V + """] [s tag f7 1.0 CHECK] Black's king is in check. The corner looks safe. [h] [m Kg8 gaffe] He flees there— [m Qb3+ brillant] [z b3 1.2 1.2] the queen cuts the long diagonal. [m d5] One shield left: a pawn jumps two squares. [m exd6+ brillant] [z d6 1.2 1.2] Then the magic move: en passant, check is back! [m Be6] The last shield falls— [m Qxe6# mat] [x impact] [z e6 1.2 1.2] checkmate. [p """ + PASSANT_V + """] Black's king, in check..."""),
+}
+PERSO.update({k: {"cote": c, "sous_titres": "phrase", "hook": h, "script": sc, "voix": _lu(sc)} for k, (c, h, sc) in _V7B.items()})
+QUESTIONS.update({k: v[1] for k, v in _V7B.items()})
