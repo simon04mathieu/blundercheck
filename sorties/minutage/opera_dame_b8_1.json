@@ -20,11 +20,11 @@
    "texte": "Trade?"
   },
   {
-   "t": 4.24,
+   "t": 4.22,
    "texte": "He takes back and the win is gone."
   },
   {
-   "t": 6.8,
+   "t": 6.84,
    "texte": "Sacrifice!"
   },
   {
@@ -40,11 +40,11 @@
    "texte": "Rook to d8 checkmate!"
   },
   {
-   "t": 14.02,
+   "t": 14.04,
    "texte": "Subscribe: Morphy did it at the opera, I do it on my couch."
   },
   {
-   "t": 19.38,
+   "t": 19.5,
    "texte": "So, trade queens or sacrifice yours?"
   }
  ],
@@ -55,12 +55,12 @@
    "badge": null
   },
   {
-   "t": 4.24,
+   "t": 4.22,
    "coup": "Qxe6+",
    "badge": null
   },
   {
-   "t": 5.24,
+   "t": 5.22,
    "coup": "fxe6",
    "badge": null
   },
@@ -91,7 +91,7 @@
    "type": "fleches"
   },
   {
-   "t": 0.66,
+   "t": 0.64,
    "type": "fleches"
   },
   {
@@ -103,11 +103,11 @@
    "type": "zoom"
   },
   {
-   "t": 4.24,
+   "t": 4.22,
    "type": "coup"
   },
   {
-   "t": 5.24,
+   "t": 5.22,
    "type": "coup"
   },
   {
@@ -115,12 +115,16 @@
    "type": "sticker"
   },
   {
-   "t": 7.39,
+   "t": 7.41,
    "type": "position"
   },
   {
    "t": 7.94,
    "type": "coup"
+  },
+  {
+   "t": 9.12,
+   "type": "fleches"
   },
   {
    "t": 11.6,
@@ -139,7 +143,7 @@
    "type": "sticker"
   },
   {
-   "t": 20.75,
+   "t": 20.73,
    "type": "position"
   }
  ],
