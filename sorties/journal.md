@@ -1918,3 +1918,6 @@
 ### commandes/perso_sans_pat_b6_1.json
     voix générée : 193 caractères
     OK /home/runner/work/blundercheck/blundercheck/sorties/sans_pat_b6_1.mp4 {"voix_brute_s": 18.6, "tempo": 1.0, "video_s": 18.7, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "corny_candy.mp3", "mots_transcrits": 34, "minutage": "8 phrases, 4 coups, 0 pauses"}
+### commandes/perso_sans_pat_b6_1_fr.json
+    voix générée : 219 caractères
+    OK /home/runner/work/blundercheck/blundercheck/sorties/sans_pat_b6_1_fr.mp4 {"voix_brute_s": 17.4, "tempo": 1.0, "video_s": 17.4, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "losing_your_marbles.mp3", "mots_transcrits": 46, "minutage": "8 phrases, 4 coups, 0 pauses"}

@@ -1,0 +1,133 @@
+{
+ "nom": "sans_pat_b6_1_fr",
+ "tempo": 1.0,
+ "duree_s": 17.64,
+ "hook": {
+  "texte": "Une erreur et c'est pat :|quel coup gagne ?",
+  "fin": 3.06
+ },
+ "question": {
+  "texte": "Une erreur et c'est pat :|quel coup gagne ?",
+  "t": 14.44
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "Une erreur et c'est pat  quel coup gagne ?"
+  },
+  {
+   "t": 3.06,
+   "texte": "Dame en c7 ?"
+  },
+  {
+   "t": 4.52,
+   "texte": "Pat."
+  },
+  {
+   "t": 5.08,
+   "texte": "Le roi avance ?"
+  },
+  {
+   "t": 6.44,
+   "texte": "Pat aussi."
+  },
+  {
+   "t": 7.44,
+   "texte": "Dame en b7  échec et mat !"
+  },
+  {
+   "t": 10.1,
+   "texte": "Abonne-toi : c'est gratuit et ce n'est pas un pat."
+  },
+  {
+   "t": 14.12,
+   "texte": "Alors, une erreur et c'est pat : quel coup gagne ?"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.7,
+   "coup": "Ka8",
+   "badge": null
+  },
+  {
+   "t": 4.52,
+   "coup": "Qc7",
+   "badge": "gaffe"
+  },
+  {
+   "t": 6.44,
+   "coup": "Kc7",
+   "badge": "gaffe"
+  },
+  {
+   "t": 8.92,
+   "coup": "Qb7#",
+   "badge": "mat"
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.0,
+   "type": "fleches"
+  },
+  {
+   "t": 0.7,
+   "type": "coup"
+  },
+  {
+   "t": 0.7,
+   "type": "zoom"
+  },
+  {
+   "t": 1.8,
+   "type": "fleches"
+  },
+  {
+   "t": 4.52,
+   "type": "coup"
+  },
+  {
+   "t": 4.52,
+   "type": "sticker"
+  },
+  {
+   "t": 5.03,
+   "type": "position"
+  },
+  {
+   "t": 6.44,
+   "type": "coup"
+  },
+  {
+   "t": 6.44,
+   "type": "sticker"
+  },
+  {
+   "t": 7.39,
+   "type": "position"
+  },
+  {
+   "t": 7.44,
+   "type": "fleches"
+  },
+  {
+   "t": 8.92,
+   "type": "coup"
+  },
+  {
+   "t": 8.92,
+   "type": "sticker"
+  },
+  {
+   "t": 16.49,
+   "type": "position"
+  }
+ ],
+ "musique": "losing_your_marbles.mp3"
+}
