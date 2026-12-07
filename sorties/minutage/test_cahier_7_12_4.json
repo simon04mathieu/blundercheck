@@ -1,0 +1,123 @@
+{
+ "nom": "test_cahier_7_12_4",
+ "tempo": 1.0,
+ "duree_s": 15.5,
+ "hook": {
+  "texte": "He just castled|and lost a piece.",
+  "fin": 2.98
+ },
+ "question": {
+  "texte": "He just castled|and lost a piece.",
+  "t": 12.3
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "He just castled and lost a piece."
+  },
+  {
+   "t": 2.98,
+   "texte": "Knight takes!"
+  },
+  {
+   "t": 4.24,
+   "texte": "That knight was hiding a bishop."
+  },
+  {
+   "t": 6.28,
+   "texte": "If he takes back, the bishops trade, and the queen cleans up a full piece up!"
+  },
+  {
+   "t": 12.08,
+   "texte": "So when a knight blocks a bishop, and..."
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "O-O",
+   "badge": "gaffe"
+  },
+  {
+   "t": 2.98,
+   "coup": "Nxd5",
+   "badge": "brillant"
+  },
+  {
+   "t": 6.4,
+   "coup": "Qxd5",
+   "badge": null
+  },
+  {
+   "t": 7.78,
+   "coup": "Bxg5",
+   "badge": null
+  },
+  {
+   "t": 8.94,
+   "coup": "Nxg5",
+   "badge": null
+  },
+  {
+   "t": 9.94,
+   "coup": "Qxg5",
+   "badge": "brillant"
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.34,
+   "type": "sticker"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 2.98,
+   "type": "coup"
+  },
+  {
+   "t": 4.24,
+   "type": "fleches"
+  },
+  {
+   "t": 4.24,
+   "type": "sticker"
+  },
+  {
+   "t": 6.4,
+   "type": "coup"
+  },
+  {
+   "t": 7.78,
+   "type": "coup"
+  },
+  {
+   "t": 8.94,
+   "type": "coup"
+  },
+  {
+   "t": 9.94,
+   "type": "coup"
+  },
+  {
+   "t": 11.36,
+   "type": "sticker"
+  },
+  {
+   "t": 14.25,
+   "type": "position"
+  }
+ ],
+ "musique": "sneaky_spelunking.mp3"
+}
