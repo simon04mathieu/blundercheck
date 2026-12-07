@@ -440,7 +440,7 @@ def run(spec, out_video, out_wav, tempo=1.0):
                 events.append((at, "check" if b.is_check() and not b.is_checkmate() else ("capture" if cap else "move")))
                 if badge:
                     icons = [(mv.to_square, badge)]; badge_fx(at, badge)
-                    if badge in ("mat", "gaffe") and len(zooms) < 3 and not any(abs(z0 - at) < 4 for z0, *_ in zooms):  # 29/10 (Simon) : 2-3 zooms au bon moment (gaffe, mat), jamais à moins de 4 s d'intervalle
+                    if badge in ("mat", "gaffe") and len(zooms) < spec.get("max_zooms", 3) and not any(abs(z0 - at) < 2.2 for z0, *_ in zooms):  # 7/12 (Simon) : au moins 2-3 zooms, plus si la vidéo est longue -> plafond dynamique (coach2) et écart 2,2 s (avant : 3 au plus, à 4 s)  # 29/10 (Simon) : 2-3 zooms au bon moment (gaffe, mat), jamais à moins de 4 s d'intervalle
                         fz, dz = (1.18, 1.1) if badge == "gaffe" else (1.22, 1.8)  # règle 12 : zoom au payoff (et sur la gaffe, pour le rythme) ;
                         # plafonné à 1.18/1.22 le 7/12 (version unifiée du cahier des charges Studio, marketing/cahier-des-charges-shorts-7-12.md :
                         # "zooms dynamiques 115-122 % maximum") — c'était 1.35/1.5 avant le 7/12, puis 1.28/1.3 en milieu d'après-midi ;

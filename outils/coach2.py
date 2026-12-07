@@ -77,7 +77,7 @@ def construire(nom, mots):
                 actions.append((s, "sticker", tuple(mk[1:])))
             elif typ == "z":   # zoom : case(s) facteur durée ; 29/10 : 3 au plus, à 4 s d'intervalle au moins
                 zs = [a_[0] for a_ in actions if a_[1] == "zoom"]
-                if len(zs) < 3 and all(abs(s - z_) >= 4 for z_ in zs):
+                if len(zs) < 8 and all(abs(s - z_) >= 2.2 for z_ in zs):   # 7/12 (Simon) : plus de zooms ; écart 2,2 s au lieu de 4 s
                     actions.append((s, "zoom", (mk[1], float(mk[2]), float(mk[3]))))
             elif typ == "x":   # bruitage
                 actions.append((s, "son", mk[1]))
@@ -140,7 +140,24 @@ def construire(nom, mots):
         caps.append((t0, times[-1][1], " ".join(cur)))
     caps = [(a, b, re.sub(r"[,:]$", "", c)) for a, b, c in caps]
     duree = times[-1][1] + 0.3 + duree_plus
-    spec = {"duree": duree, "captions": caps, "actions": actions, "noirs": cote == "noirs"}
+    # 7/12 17 h 31 (Simon : « au moins 2-3 zooms en tout, voire plus si la vidéo est longue ») : cible = 2 (≤ 11 s), 3 (≤ 16,5 s),
+    # puis +1 tous les ~5 s ; les zooms manquants sont posés sur les flèches du script (case de départ + d'arrivée), à 2,2 s au
+    # moins d'un autre zoom, facteur 1,18, 1,0 s. Les zooms automatiques de badge gaffe/mat (coach.py) comptent comme zooms.
+    cible_z = 2 if duree <= 11 else 3 + int(max(0.0, duree - 16.5) // 5 + (1 if duree > 16.5 else 0))
+    zt = [a_[0] for a_ in actions if a_[1] == "zoom"]
+    for a_ in actions:
+        if a_[1] == "coup" and a_[2][1] in ("gaffe", "mat") and all(abs(a_[0] + 0.25 - z_) >= 2.2 for z_ in zt):
+            zt.append(a_[0] + 0.25)
+    if len(zt) < cible_z:
+        fin_z = duree - 1.2
+        for a_ in sorted((a_ for a_ in actions if a_[1] == "fleches"), key=lambda a_: a_[0]):
+            if len(zt) >= cible_z: break
+            if a_[0] > fin_z or any(abs(a_[0] - z_) < 2.2 for z_ in zt): continue
+            f_, t_ = a_[2][0]
+            sq_ = f_.lstrip("!") + t_
+            actions.append((a_[0], "zoom", (sq_, 1.18, 1.0))); zt.append(a_[0])
+    max_z = max(cible_z + 1, len(zt))
+    spec = {"duree": duree, "captions": caps, "actions": actions, "noirs": cote == "noirs", "max_zooms": max_z}
     if not opts and nom in HOOKS:  # coach : bandeau jusqu'à la fin de la première phrase
         fin = next((e for t, (s, e) in zip(toks, times) if t["w"][-1] in ".!?…"), 2.0)
         spec["hook"] = (HOOKS[nom], fin)
