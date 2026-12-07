@@ -1965,3 +1965,6 @@
 ### commandes/perso_test_petrov_mat3_v2.json
     voix générée : 282 caractères
     OK /home/runner/work/blundercheck/blundercheck/sorties/test_petrov_mat3_v2.mp4 {"voix_brute_s": 21.4, "tempo": 1.0, "video_s": 23.5, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "kitty_down_the_stairs.mp3", "mots_transcrits": 52, "minutage": "9 phrases, 5 coups, 1 pauses"}
+### commandes/perso_test_vienne_stanley_v2.json
+    voix générée : 209 caractères
+    OK /home/runner/work/blundercheck/blundercheck/sorties/test_vienne_stanley_v2.mp4 {"voix_brute_s": 15.3, "tempo": 1.0, "video_s": 15.3, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "investigations.mp3", "mots_transcrits": 39, "minutage": "6 phrases, 6 coups, 0 pauses"}
