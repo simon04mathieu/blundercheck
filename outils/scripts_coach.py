@@ -2559,6 +2559,24 @@ _TEST_7_12_V3 = {
 PERSO.update({"test_cahier_7_12_3": PERSO["test_cahier_7_12_1"]})
 QUESTIONS.update({"test_cahier_7_12_3": QUESTIONS["test_cahier_7_12_1"]})
 
+# 7/12 après-midi, v4 (Claude, corrections demandées par Studio sur test_cahier_7_12_3, collées par Simon) : MÊMES coups,
+# même position déjà vérifiée (TEST_POS, decouverte_cavalier_1), texte corrigé selon 3 retours précis de Studio :
+# 1) hook plus direct ("Free piece?" -> "...and lost a piece.", suscite un mystère immédiat sur le COMMENT au lieu d'annoncer
+#    juste un "coup gratuit" qui prêtait à confusion avec le roque lui-même) ;
+# 2) la série de 4 reprises ("He takes back. Bishop takes bishop. He grabs it. The queen takes it...") condensée en une seule
+#    phrase fluide ("If he takes back, the bishops trade, and the queen cleans up...") pour accélérer le rythme perçu ;
+# 3) boucle rendue invisible : fin ouverte ("...and...") qui s'enchaîne directement avec "He just castled" du début, au lieu
+#    d'une question fermée ("would you have seen it?") qui marquait une coupure nette.
+# Non repris : la cadence exacte "toutes les 0,8 s" suggérée par Studio pour les reprises demanderait de descendre sous
+# l'écart minimum de 1 s entre deux coups (ECART_COUPS, outils/coach2.py) que Simon a lui-même fixé le 1/12 ("la tour part
+# hyper vite, on n'a pas le temps de voir") : on ne touche pas à ce réglage global sans le lui demander d'abord.
+_TEST_7_12_V4 = {
+"test_cahier_7_12_4": ("noirs", "He just castled|and lost a piece.",
+"""[p """ + TEST_POS + """] [m O-O gaffe] [z d5g5 1.24 1.2] He just [s tag g1 1.4 BLUNDER_-4.1] castled, and lost a piece. [h] [m Nxd5 brillant] [x impact] Knight takes! [f e7g5] [s tag g5 1.2 HIDDEN] That knight was hiding a bishop. If [m Qxd5] he takes back, the bishops [m Bxg5] trade, and the queen [m Nxg5] cleans [m Qxg5 brillant] [x impact] up: a full piece [s tag g5 1.6 +1_PIECE] up! So when a knight blocks a bishop, [p """ + TEST_POS + """] and..."""),
+}
+PERSO.update({k: {"cote": c, "sous_titres": "phrase", "hook": h, "script": sc, "voix": _lu(sc)} for k, (c, h, sc) in _TEST_7_12_V4.items()})
+QUESTIONS.update({k: v[1] for k, v in _TEST_7_12_V4.items()})
+
 # 7/12 après-midi, v2 (Claude, test demandé par Simon, cahier des charges technique Studio plus précis) : même position déjà vérifiée
 # et déjà publiée que francaise_pion_d4_1 (française échange, Milner-Barry ; python-chess + Stockfish déjà confirmés), avec :
 # flèche ROUGE (nouveau : préfixe "!" devant la paire de cases, voir outils/coach.py) sur la case du piège (c6d4, le pion gratuit
