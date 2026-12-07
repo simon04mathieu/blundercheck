@@ -1,0 +1,125 @@
+{
+ "nom": "siberien_badge_h3_1",
+ "tempo": 1.0,
+ "duree_s": 17.84,
+ "hook": {
+  "texte": "He just blundered.|See why?",
+  "fin": 3.08
+ },
+ "question": {
+  "texte": "He just blundered.|See why?",
+  "t": 14.64
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "He just blundered."
+  },
+  {
+   "t": 1.72,
+   "texte": "See why?"
+  },
+  {
+   "t": 3.08,
+   "texte": "He kicks your knight."
+  },
+  {
+   "t": 4.74,
+   "texte": "Don't retreat!"
+  },
+  {
+   "t": 5.94,
+   "texte": "Knight to d4 hits his queen."
+  },
+  {
+   "t": 8.5,
+   "texte": "He grabs the knight..."
+  },
+  {
+   "t": 10.06,
+   "texte": "queen to h2 checkmate!"
+  },
+  {
+   "t": 13.18,
+   "texte": "So when a pawn kicks your knight: he just blundered."
+  },
+  {
+   "t": 16.98,
+   "texte": "See why?"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.7,
+   "coup": "h3",
+   "badge": null
+  },
+  {
+   "t": 5.94,
+   "coup": "Nd4",
+   "badge": "brillant"
+  },
+  {
+   "t": 8.84,
+   "coup": "Nxd4",
+   "badge": null
+  },
+  {
+   "t": 11.78,
+   "coup": "Qh2#",
+   "badge": "mat"
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.44,
+   "type": "sticker"
+  },
+  {
+   "t": 0.7,
+   "type": "coup"
+  },
+  {
+   "t": 0.7,
+   "type": "zoom"
+  },
+  {
+   "t": 3.08,
+   "type": "fleches"
+  },
+  {
+   "t": 5.94,
+   "type": "coup"
+  },
+  {
+   "t": 5.94,
+   "type": "fleches"
+  },
+  {
+   "t": 8.84,
+   "type": "coup"
+  },
+  {
+   "t": 10.06,
+   "type": "fleches"
+  },
+  {
+   "t": 11.78,
+   "type": "coup"
+  },
+  {
+   "t": 11.78,
+   "type": "sticker"
+  },
+  {
+   "t": 15.33,
+   "type": "position"
+  }
+ ],
+ "musique": "zoobeedoo.mp3"
+}
