@@ -1,0 +1,113 @@
+{
+ "nom": "test_englund_court_v4",
+ "tempo": 1.0,
+ "duree_s": 10.28,
+ "hook": {
+  "texte": "Queen's attacked:|run, or check?",
+  "fin": 2.68
+ },
+ "question": {
+  "texte": "Queen's attacked:|run, or check?",
+  "t": 7.08
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "Queen's attacked."
+  },
+  {
+   "t": 1.64,
+   "texte": "Run?"
+  },
+  {
+   "t": 2.68,
+   "texte": "No: check!"
+  },
+  {
+   "t": 4.4,
+   "texte": "The rook must take."
+  },
+  {
+   "t": 5.94,
+   "texte": "And the knight jumps in mate."
+  },
+  {
+   "t": 9.1,
+   "texte": "So when your"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "Nb5",
+   "badge": "gaffe"
+  },
+  {
+   "t": 3.44,
+   "coup": "Qg1+",
+   "badge": "brillant"
+  },
+  {
+   "t": 4.76,
+   "coup": "Rxg1",
+   "badge": null
+  },
+  {
+   "t": 6.94,
+   "coup": "Nf2#",
+   "badge": "mat"
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.0,
+   "type": "fleches"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 1.64,
+   "type": "sticker"
+  },
+  {
+   "t": 3.44,
+   "type": "coup"
+  },
+  {
+   "t": 4.4,
+   "type": "fleches"
+  },
+  {
+   "t": 4.76,
+   "type": "coup"
+  },
+  {
+   "t": 5.94,
+   "type": "fleches"
+  },
+  {
+   "t": 6.94,
+   "type": "coup"
+  },
+  {
+   "t": 9.1,
+   "type": "sticker"
+  },
+  {
+   "t": 9.59,
+   "type": "position"
+  }
+ ],
+ "musique": "corny_candy.mp3"
+}
