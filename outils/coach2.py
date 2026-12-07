@@ -69,7 +69,8 @@ def construire(nom, mots):
             if typ == "m":
                 actions.append((s, "coup", (mk[1], mk[2] if len(mk) > 2 else None)))
             elif typ == "f":
-                actions.append((s, "fleches", [(x[:2], x[2:]) for x in mk[1:]]))
+                # "!" devant une paire de cases = flèche rouge (le mauvais coup / la case piège, cahier des charges Studio du 7/12) ; voir outils/coach.py.
+                actions.append((s, "fleches", [(("!" + x[1:3] if x[0] == "!" else x[:2]), x[3:] if x[0] == "!" else x[2:]) for x in mk[1:]]))
             elif typ == "p":  # une position posée sur le premier mot vaut dès l'image 1
                 actions.append((0.0 if not actions else s - 0.05, "position", mk[1:]))  # 4/12 : la 1re position vaut toujours dès 0 s (voix FR démarrée à 1,0 s → « illegal san »)
             elif typ == "s":   # autocollant : genre case durée [texte]

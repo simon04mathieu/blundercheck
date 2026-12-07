@@ -208,7 +208,9 @@ def plateau(b, last, anim, icons, arrows, stickers, t, s):
             n = int(s * g); spr = sprite(pt, c, s) if n == s else sprite(pt, c, s).resize((n, n), Image.LANCZOS)
             off = (s - n) // 2
             im.alpha_composite(spr, (int(ax + (bx2 - ax) * e) + off, int(ay + (by2 - ay) * e) + off))
-    for a, bb in arrows: fleche(im, a, bb, s)
+    for a_ in arrows:
+        a, bb, col = (a_[0], a_[1], a_[2]) if len(a_) > 2 else (a_[0], a_[1], (255, 170, 30))
+        fleche(im, a, bb, s, col)
     for q, kind in icons: icone(im, q, kind, s)
     for t0, t1, kind, sq, lab in stickers:
         if t0 <= t < t1:
@@ -396,7 +398,13 @@ def run(spec, out_video, out_wav, tempo=1.0):
                 anim = {"movers": movers, "hide": hide, "t0": t}; pending = (mv, badge, cap)
                 icons = []; arrows = []
             elif typ == "fleches":
-                arrows = [(chess.parse_square(a), chess.parse_square(c)) for a, c in data]
+                # 7/12 (Claude, cahier des charges Studio) : préfixe "!" sur une paire de cases = flèche rouge (#E63946, le mauvais coup/la case piège) ;
+                # sans préfixe = orange habituel (#FF7A00, le coup ou la menace). Rétrocompatible : les scripts déjà écrits (sans "!") sont inchangés.
+                arrows = []
+                for a, c in data:
+                    rouge = a.startswith("!")
+                    if rouge: a = a[1:]
+                    arrows.append((chess.parse_square(a), chess.parse_square(c), (230, 57, 70) if rouge else (255, 170, 30)))
             elif typ == "position":
                 if data and data[0].startswith("fen:"):
                     b = chess.Board(data[0][4:].replace("_", " ")); rest = data[1:]
@@ -433,7 +441,9 @@ def run(spec, out_video, out_wav, tempo=1.0):
                 if badge:
                     icons = [(mv.to_square, badge)]; badge_fx(at, badge)
                     if badge in ("mat", "gaffe") and len(zooms) < 3 and not any(abs(z0 - at) < 4 for z0, *_ in zooms):  # 29/10 (Simon) : 2-3 zooms au bon moment (gaffe, mat), jamais à moins de 4 s d'intervalle
-                        fz, dz = (1.35, 1.1) if badge == "gaffe" else (1.5, 1.8)  # règle 12 : zoom au payoff (et sur la gaffe, pour le rythme)
+                        fz, dz = (1.28, 1.1) if badge == "gaffe" else (1.3, 1.8)  # règle 12 : zoom au payoff (et sur la gaffe, pour le rythme) ;
+                        # plafonné à 1.28/1.3 le 7/12 (cahier des charges Studio : "au-delà de 130 %, on perd les repères des coordonnées
+                        # et des pièces qui attaquent à distance") — c'était 1.35/1.5 ; à rebasculer si Simon juge que c'était mieux avant.
                         zsq = chess.square_name(mv.to_square)
                         if badge == "mat" and b.king(b.turn) is not None:   # 2/12 : au mat, le zoom cadre la pièce qui mate ET le roi maté (le roi ne sort jamais du cadre)
                             ks = b.king(b.turn)

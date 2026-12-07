@@ -2548,3 +2548,18 @@ _TEST_7_12 = {
 }
 PERSO.update({k: {"cote": c, "sous_titres": "phrase", "hook": h, "script": sc, "voix": _lu(sc)} for k, (c, h, sc) in _TEST_7_12.items()})
 QUESTIONS.update({k: v[1] for k, v in _TEST_7_12.items()})
+
+# 7/12 après-midi, v2 (Claude, test demandé par Simon, cahier des charges technique Studio plus précis) : même position déjà vérifiée
+# et déjà publiée que francaise_pion_d4_1 (française échange, Milner-Barry ; python-chess + Stockfish déjà confirmés), avec :
+# flèche ROUGE (nouveau : préfixe "!" devant la paire de cases, voir outils/coach.py) sur la case du piège (c6d4, le pion gratuit
+# qui ne l'est pas), flèche orange sur le coup sûr (développer), zoom explicite à 1.22 (plafond du cahier des charges : jamais plus
+# de 1.30), et retrait de la phrase "My followers never grab too early. Join them." (CTA déguisé) pour une boucle plus nette.
+FRA2 = "fen:r1b1kbnr/pp3ppp/1qn1p3/3pP3/3p4/2PB1N2/PP3PPP/RNBQK2R_w_KQkq_-_0_7"
+FRB2 = "fen:r1b1kbnr/pp3ppp/1qn1p3/3pP3/3P4/3B1N2/PP3PPP/RNBQK2R_b_KQkq_-_0_7"
+_TEST_7_12_V2 = {
+"test_cahier_7_12_2": ("noirs", "Free pawn:|take it, or develop?",
+"""[p """ + FRA2 + """] [m cxd4] [z d4e5 1.22 1.2] [f !c6d4] Free pawn: [s tag d4 1.2 FREE_PAWN?] take it, [f c8d7] or develop? [h] Take it? [m Nxd4 gaffe] Take, [m Nxd4] take, [m Qxd4] free! [m Bb5+ brillant] [x impact] Check! And his queen sees yours. You [m Bd7] block, he [m Bxd7+] trades, [m Kxd7] and [m Qxd4] [x impact] [s tag d4 1.4 QUEEN_LOST] your queen is gone. [p """ + FRB2 + """] Develop first! [m Bd7 meilleur] [f d7b5] Now his bishop check is covered. So, free pawn: [p """ + FRA2 + """] take it, or develop?"""),
+}
+PERSO.update({k: {"cote": c, "sous_titres": "phrase", "hook": h, "script": sc, "voix": _lu(sc)} for k, (c, h, sc) in _TEST_7_12_V2.items()})
+QUESTIONS.update({k: v[1] for k, v in _TEST_7_12_V2.items()})
+
