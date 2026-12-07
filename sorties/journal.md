@@ -2062,3 +2062,6 @@
     voix générée : 144 caractères
     Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
     OK /home/runner/work/blundercheck/blundercheck/sorties/test_albin_v2.mp4 {"voix_brute_s": 11.4, "tempo": 1.0, "video_s": 11.5, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "got_him_from_behind.mp3", "mots_transcrits": 28, "minutage": "5 phrases, 6 coups, 0 pauses"}
+### commandes/perso_test_dragon_dame_court_v2.json
+    voix générée : 112 caractères
+    OK /home/runner/work/blundercheck/blundercheck/sorties/test_dragon_dame_court_v2.mp4 {"voix_brute_s": 8.7, "tempo": 1.0, "video_s": 8.8, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "baby_animals_playing.mp3", "mots_transcrits": 22, "minutage": "4 phrases, 4 coups, 0 pauses"}
