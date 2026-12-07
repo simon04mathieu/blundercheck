@@ -1,0 +1,93 @@
+{
+ "nom": "test_hollandaise_court_v1",
+ "tempo": 1.0,
+ "duree_s": 10.76,
+ "hook": {
+  "texte": "Rook attacked:|run, or sacrifice?",
+  "fin": 3.32
+ },
+ "question": {
+  "texte": "Rook attacked:|run, or sacrifice?",
+  "t": 7.56
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "He moves the rook, and loses everything."
+  },
+  {
+   "t": 3.32,
+   "texte": "The queen sacrifices the rook takes and the bishop mates."
+  },
+  {
+   "t": 8.44,
+   "texte": "So when a rook runs and"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "Rh6",
+   "badge": "gaffe"
+  },
+  {
+   "t": 3.8,
+   "coup": "Qxh5+",
+   "badge": "brillant"
+  },
+  {
+   "t": 5.5,
+   "coup": "Rxh5",
+   "badge": null
+  },
+  {
+   "t": 6.84,
+   "coup": "Bg6#",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.0,
+   "type": "fleches"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 3.32,
+   "type": "sticker"
+  },
+  {
+   "t": 3.8,
+   "type": "coup"
+  },
+  {
+   "t": 5.5,
+   "type": "coup"
+  },
+  {
+   "t": 6.84,
+   "type": "coup"
+  },
+  {
+   "t": 8.44,
+   "type": "sticker"
+  },
+  {
+   "t": 9.57,
+   "type": "position"
+  }
+ ],
+ "musique": "kitty_down_the_stairs.mp3"
+}
