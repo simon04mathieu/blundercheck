@@ -1,5 +1,5 @@
 {
- "date": "2026-12-07T21:01:17.050240+00:00",
+ "date": "2026-12-07T21:11:19.549911+00:00",
  "chaine": {
   "id": "UCOeNkeulS5bvT5MQ9ZjhqmA",
   "nom": "BlunderCheck",
@@ -12,8 +12,8 @@
    "publiee": "2026-12-07T18:01:46Z",
    "statut": "public",
    "duree": "PT23S",
-   "vues": 741,
-   "jaime": 11,
+   "vues": 778,
+   "jaime": 13,
    "commentaires": 0
   },
   "QfTHpJeh8yA": {
@@ -30,7 +30,7 @@
    "publiee": "2026-12-07T12:01:32Z",
    "statut": "public",
    "duree": "PT19S",
-   "vues": 1335,
+   "vues": 1337,
    "jaime": 14,
    "commentaires": 2
   },
@@ -57,7 +57,7 @@
    "publiee": "2026-12-06T15:01:43Z",
    "statut": "public",
    "duree": "PT24S",
-   "vues": 1428,
+   "vues": 1426,
    "jaime": 22,
    "commentaires": 0
   },
@@ -75,7 +75,7 @@
    "publiee": "2026-12-06T09:01:46Z",
    "statut": "public",
    "duree": "PT24S",
-   "vues": 2619,
+   "vues": 2621,
    "jaime": 13,
    "commentaires": 0
   },
@@ -93,7 +93,7 @@
    "publiee": "2026-12-05T15:01:41Z",
    "statut": "public",
    "duree": "PT19S",
-   "vues": 2476,
+   "vues": 2468,
    "jaime": 15,
    "commentaires": 1
   },
@@ -102,7 +102,7 @@
    "publiee": "2026-12-05T12:01:31Z",
    "statut": "public",
    "duree": "PT19S",
-   "vues": 24403,
+   "vues": 24393,
    "jaime": 80,
    "commentaires": 2
   },
@@ -111,7 +111,7 @@
    "publiee": "2026-12-05T09:01:40Z",
    "statut": "public",
    "duree": "PT27S",
-   "vues": 3008,
+   "vues": 2992,
    "jaime": 10,
    "commentaires": 1
   },
@@ -138,7 +138,7 @@
    "publiee": "2026-12-04T12:01:44Z",
    "statut": "public",
    "duree": "PT18S",
-   "vues": 4362,
+   "vues": 4343,
    "jaime": 21,
    "commentaires": 1
   },
@@ -228,7 +228,7 @@
    "publiee": "2026-12-01T18:01:39Z",
    "statut": "public",
    "duree": "PT24S",
-   "vues": 21386,
+   "vues": 21385,
    "jaime": 74,
    "commentaires": 2
   },
@@ -1533,7 +1533,7 @@
    "publiee": "2026-10-26T14:46:54Z",
    "statut": "public",
    "duree": "PT23S",
-   "vues": 984,
+   "vues": 985,
    "jaime": 7,
    "commentaires": 1
   },
