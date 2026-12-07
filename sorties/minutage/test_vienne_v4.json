@@ -1,0 +1,133 @@
+{
+ "nom": "test_vienne_v4",
+ "tempo": 1.0,
+ "duree_s": 12.86,
+ "hook": {
+  "texte": "Free rook:|take it?",
+  "fin": 2.56
+ },
+ "question": {
+  "texte": "Free rook:|take it?",
+  "t": 9.66
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "Rook in the corner has no defender."
+  },
+  {
+   "t": 2.56,
+   "texte": "Queen checks!"
+  },
+  {
+   "t": 4.16,
+   "texte": "The king must run."
+  },
+  {
+   "t": 5.94,
+   "texte": "The knight jumps in and forks."
+  },
+  {
+   "t": 8.2,
+   "texte": "He steps aside and the queen mates."
+  },
+  {
+   "t": 11.22,
+   "texte": "So before you grab that"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "Qxh8",
+   "badge": "gaffe"
+  },
+  {
+   "t": 2.56,
+   "coup": "Qg4+",
+   "badge": "brillant"
+  },
+  {
+   "t": 6.6,
+   "coup": "Nxc2+",
+   "badge": "brillant"
+  },
+  {
+   "t": 8.34,
+   "coup": "Kf1",
+   "badge": null
+  },
+  {
+   "t": 9.8,
+   "coup": "Qd1#",
+   "badge": "mat"
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.0,
+   "type": "fleches"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 1.0,
+   "type": "fleches"
+  },
+  {
+   "t": 2.56,
+   "type": "sticker"
+  },
+  {
+   "t": 2.56,
+   "type": "coup"
+  },
+  {
+   "t": 6.04,
+   "type": "fleches"
+  },
+  {
+   "t": 6.04,
+   "type": "zoom"
+  },
+  {
+   "t": 6.6,
+   "type": "coup"
+  },
+  {
+   "t": 6.96,
+   "type": "fleches"
+  },
+  {
+   "t": 8.34,
+   "type": "coup"
+  },
+  {
+   "t": 9.32,
+   "type": "fleches"
+  },
+  {
+   "t": 9.8,
+   "type": "coup"
+  },
+  {
+   "t": 11.22,
+   "type": "sticker"
+  },
+  {
+   "t": 12.23,
+   "type": "position"
+  }
+ ]
+}

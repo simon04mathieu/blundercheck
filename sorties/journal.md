@@ -2014,3 +2014,18 @@
 ### commandes/perso_test_smith_morra_court_v1.json
     voix générée : 126 caractères
     OK /home/runner/work/blundercheck/blundercheck/sorties/test_smith_morra_court_v1.mp4 {"voix_brute_s": 9.8, "tempo": 1.0, "video_s": 9.8, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "sneaky_spelunking.mp3", "mots_transcrits": 23, "minutage": "6 phrases, 4 coups, 0 pauses"}
+### commandes/perso_test_vienne_v4.json
+ÉCHEC :
+    voix générée : 160 caractères
+    Traceback (most recent call last):
+      File "/home/runner/work/blundercheck/blundercheck/outils/fabrique.py", line 250, in <module>
+        res = {"echantillons": lambda c: (echantillons(c), {}), "perso": video_voix, "coach": video_voix, "boucle": boucle, "gaffe": gaffe, "test_voix": test_voix,
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      File "/home/runner/work/blundercheck/blundercheck/outils/fabrique.py", line 155, in video_voix
+        coach.run(spec, muet, fx, tempo)
+      File "/home/runner/work/blundercheck/blundercheck/outils/coach.py", line 389, in run
+        mv = b.parse_san(san)
+             ^^^^^^^^^^^^^^^^
+      File "/home/runner/work/blundercheck/blundercheck/outils/chess/__init__.py", line 3207, in parse_san
+        raise IllegalMoveError(f"illegal san: {san!r} in {self.fen()}")
+    chess.IllegalMoveError: illegal san: 'Nxc2+' in r1b1k1nQ/pppp1p2/8/2bNp2p/2BnP1q1/7N/PPPP2PP/R1BK3R w q - 1 10
