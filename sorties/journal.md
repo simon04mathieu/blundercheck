@@ -1973,3 +1973,6 @@
     voix générée : 181 caractères
     Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
     OK /home/runner/work/blundercheck/blundercheck/sorties/test_krause_bxf6_v3.mp4 {"voix_brute_s": 14.4, "tempo": 1.0, "video_s": 14.4, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "investigations.mp3", "mots_transcrits": 32, "minutage": "7 phrases, 4 coups, 0 pauses"}
+### commandes/perso_test_vienne_stanley_v3.json
+    voix générée : 184 caractères
+    OK /home/runner/work/blundercheck/blundercheck/sorties/test_vienne_stanley_v3.mp4 {"voix_brute_s": 14.3, "tempo": 1.0, "video_s": 14.4, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "zoobeedoo.mp3", "mots_transcrits": 34, "minutage": "6 phrases, 6 coups, 0 pauses"}

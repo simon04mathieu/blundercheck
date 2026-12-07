@@ -1,0 +1,119 @@
+{
+ "nom": "test_vienne_stanley_v3",
+ "tempo": 1.0,
+ "duree_s": 14.8,
+ "hook": {
+  "texte": "Free rook.|Take it?",
+  "fin": 4.48
+ },
+ "question": {
+  "texte": "Free rook.|Take it?",
+  "t": 11.6
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "A rook in the corner has no defender."
+  },
+  {
+   "t": 2.54,
+   "texte": "Free rook—take it?"
+  },
+  {
+   "t": 4.48,
+   "texte": "He does and walks straight into a trap."
+  },
+  {
+   "t": 7.42,
+   "texte": "Queen checks!"
+  },
+  {
+   "t": 9.06,
+   "texte": "The king runs the knight forks and checkmate."
+  },
+  {
+   "t": 12.58,
+   "texte": "Free rook look twice..."
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "Qxh8",
+   "badge": "gaffe"
+  },
+  {
+   "t": 7.42,
+   "coup": "Qg4+",
+   "badge": "brillant"
+  },
+  {
+   "t": 9.06,
+   "coup": "Ke1",
+   "badge": null
+  },
+  {
+   "t": 10.12,
+   "coup": "Nxc2+",
+   "badge": "brillant"
+  },
+  {
+   "t": 11.12,
+   "coup": "Kf1",
+   "badge": null
+  },
+  {
+   "t": 12.12,
+   "coup": "Qd1#",
+   "badge": "mat"
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.0,
+   "type": "fleches"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 7.42,
+   "type": "coup"
+  },
+  {
+   "t": 7.42,
+   "type": "zoom"
+  },
+  {
+   "t": 9.06,
+   "type": "coup"
+  },
+  {
+   "t": 10.12,
+   "type": "coup"
+  },
+  {
+   "t": 10.12,
+   "type": "fleches"
+  },
+  {
+   "t": 11.12,
+   "type": "coup"
+  },
+  {
+   "t": 12.12,
+   "type": "coup"
+  },
+  {
+   "t": 13.37,
+   "type": "position"
+  }
+ ],
+ "musique": "zoobeedoo.mp3"
+}
