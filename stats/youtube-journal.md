@@ -3580,3 +3580,4 @@
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "200"}
 ### 2026-12-07 18:01 publications/youtube/opera_dame_b8_1.json
 {"id": "pbMjohfrnSA", "url": "https://www.youtube.com/shorts/pbMjohfrnSA", "statut": "public", "publier_le": null}
+{"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "200"}
