@@ -1,0 +1,93 @@
+{
+ "nom": "test_hollandaise_court_v2",
+ "tempo": 1.0,
+ "duree_s": 9.26,
+ "hook": {
+  "texte": "Rook attacked:|run, or sacrifice?",
+  "fin": 3.06
+ },
+ "question": {
+  "texte": "Rook attacked:|run, or sacrifice?",
+  "t": 6.06
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "He moves the rook, and loses it all."
+  },
+  {
+   "t": 3.06,
+   "texte": "The queen sacrifices the rook takes and the bishop mates."
+  },
+  {
+   "t": 7.76,
+   "texte": "Be careful when"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "Rh6",
+   "badge": "gaffe"
+  },
+  {
+   "t": 3.16,
+   "coup": "Qxh5+",
+   "badge": "brillant"
+  },
+  {
+   "t": 5.14,
+   "coup": "Rxh5",
+   "badge": null
+  },
+  {
+   "t": 6.44,
+   "coup": "Bg6#",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.0,
+   "type": "fleches"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 3.06,
+   "type": "sticker"
+  },
+  {
+   "t": 3.16,
+   "type": "coup"
+  },
+  {
+   "t": 5.14,
+   "type": "coup"
+  },
+  {
+   "t": 6.44,
+   "type": "coup"
+  },
+  {
+   "t": 7.76,
+   "type": "sticker"
+  },
+  {
+   "t": 8.59,
+   "type": "position"
+  }
+ ],
+ "musique": "zoobeedoo.mp3"
+}

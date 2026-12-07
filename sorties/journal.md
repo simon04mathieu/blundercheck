@@ -2068,3 +2068,6 @@
 ### commandes/perso_test_dragon_ng4_v2.json
     voix générée : 148 caractères
     OK /home/runner/work/blundercheck/blundercheck/sorties/test_dragon_ng4_v2.mp4 {"voix_brute_s": 13.3, "tempo": 1.0, "video_s": 13.3, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "sneaky_spelunking.mp3", "mots_transcrits": 28, "minutage": "7 phrases, 6 coups, 0 pauses"}
+### commandes/perso_test_hollandaise_court_v2.json
+    voix générée : 112 caractères
+    OK /home/runner/work/blundercheck/blundercheck/sorties/test_hollandaise_court_v2.mp4 {"voix_brute_s": 9.1, "tempo": 1.0, "video_s": 9.2, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "zoobeedoo.mp3", "mots_transcrits": 21, "minutage": "3 phrases, 4 coups, 0 pauses"}
