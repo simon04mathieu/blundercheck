@@ -53,6 +53,49 @@ def aligner(toks, mots):
         last = times[i][1]
     return times
 
+# ---- 7/12 soir (Studio, validé par Simon) : garde-fou de cadrage des zooms automatiques posés sur une flèche ----
+# La case d'arrivée de la flèche ET le roi adverse doivent rester ENTIÈREMENT dans le cadre. Flèche de plus de 4 cases : zoom 1,10,
+# ou centre à mi-chemin entre la pièce qui bouge et le roi. Si aucun cadrage ne convient, on ne pose pas de zoom (le moteur n'en force aucun).
+def _plateau_a(actions, t):
+    """Rejoue positions et coups du script jusqu'à l'instant t ; None si le rejeu échoue."""
+    b = chess.Board()
+    try:
+        for a_ in sorted(actions, key=lambda x: x[0]):
+            if a_[0] > t + 1e-9: break
+            if a_[1] == "position":
+                d = a_[2]
+                if d and d[0].startswith("fen:"): b = chess.Board(d[0][4:].replace("_", " ")); rest = d[1:]
+                else: b = chess.Board(); rest = d
+                for s_ in rest: b.push_san(s_)
+            elif a_[1] == "coup":
+                b.push_san(a_[2][0])
+    except Exception:
+        return None
+    return b
+
+def _cadre_ok(sq_str, fz, must):
+    """Le zoom (centre = milieu des cases de sq_str, facteur fz) garde-t-il toutes les cases de `must` entièrement visibles ?"""
+    pts = [chess.parse_square(sq_str[k:k + 2]) for k in range(0, len(sq_str), 2)]
+    cx = sum(chess.square_file(q) + 0.5 for q in pts) / len(pts); cy = sum(chess.square_rank(q) + 0.5 for q in pts) / len(pts)
+    w = 8.0 / fz
+    x0 = min(max(cx - w / 2, 0.0), 8.0 - w); y0 = min(max(cy - w / 2, 0.0), 8.0 - w)
+    e = 1e-6
+    return all(x0 - e <= chess.square_file(q) and chess.square_file(q) + 1 <= x0 + w + e and
+               y0 - e <= chess.square_rank(q) and chess.square_rank(q) + 1 <= y0 + w + e for q in must)
+
+def cadrage_sur_fleche(actions, t, a, c):
+    """(cases-centre, facteur) du zoom automatique sur la flèche a->c à l'instant t, ou None si rien ne garde le cadre sûr."""
+    qa, qc = chess.parse_square(a), chess.parse_square(c)
+    longue = max(abs(chess.square_file(qa) - chess.square_file(qc)), abs(chess.square_rank(qa) - chess.square_rank(qc))) > 4
+    b = _plateau_a(actions, t); roi = None
+    if b is not None:
+        pc = b.piece_at(qa); roi = b.king(not (pc.color if pc else b.turn))
+    if roi is None:
+        return (a + c, 1.10) if longue else (a + c, 1.18)   # rejeu impossible : on ne peut pas vérifier le roi, on reste prudent
+    rk = chess.square_name(roi); must = [qc, roi]
+    cands = ([] if longue else [(a + c, 1.18)]) + [(a + rk, 1.18), (a + c + rk, 1.18), (a + c, 1.10), (a + rk, 1.10)]
+    return next(((sq, fz) for sq, fz in cands if _cadre_ok(sq, fz, must)), None)
+
 def construire(nom, mots):
     """Scripts coach (SCRIPTS) ou PERSO (dict avec cote, script, hook)."""
     opts = {}
@@ -154,8 +197,9 @@ def construire(nom, mots):
             if len(zt) >= cible_z: break
             if a_[0] > fin_z or any(abs(a_[0] - z_) < 2.2 for z_ in zt): continue
             f_, t_ = a_[2][0]
-            sq_ = f_.lstrip("!") + t_
-            actions.append((a_[0], "zoom", (sq_, 1.18, 1.0))); zt.append(a_[0])
+            cad = cadrage_sur_fleche(actions, a_[0], f_.lstrip("!"), t_)   # 7/12 soir : garde-fou de cadrage (roi adverse + case cible visibles)
+            if cad is None: continue
+            actions.append((a_[0], "zoom", (cad[0], cad[1], 1.0))); zt.append(a_[0])
     max_z = max(cible_z + 1, len(zt))
     spec = {"duree": duree, "captions": caps, "actions": actions, "noirs": cote == "noirs", "max_zooms": max_z}
     if not opts and nom in HOOKS:  # coach : bandeau jusqu'à la fin de la première phrase

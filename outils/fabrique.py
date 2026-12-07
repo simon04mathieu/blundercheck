@@ -48,6 +48,35 @@ def voix_defaut():
     f = os.path.join(HERE, "voix.json")
     return json.load(open(f)) if os.path.exists(f) else {}
 
+def couper_silences(wav, mots, garde=0.15, tete=0.08):
+    """7/12 soir (Studio, validé par Simon) : coupe les silences de plus de 0,15 s dans la voix (gain de nervosité).
+    Chaque trou entre deux mots est ramené à 0,15 s (0,075 s gardés de chaque côté, marge contre l'imprécision des horodatages) ;
+    le silence d'attaque est ramené à 0,08 s. Les horodatages des mots sont décalés en conséquence, le wav réécrit (fondus de 8 ms).
+    Désactivable par commande : \"silences\": false. Renvoie (mots décalés, durée du wav)."""
+    import numpy as np
+    from scipy.io import wavfile
+    sr, x = wavfile.read(wav)
+    mots = sorted(mots)
+    coupes = []
+    if mots and mots[0][0] > tete + 0.05: coupes.append((0.0, mots[0][0] - tete))
+    for (a0, b0, _), (a1, b1, _) in zip(mots, mots[1:]):
+        if a1 - b0 > garde + 0.03: coupes.append((b0 + garde / 2, a1 - garde / 2))
+    if not coupes: return mots, len(x) / sr
+    morceaux = []; prev = 0; fn_ = int(0.008 * sr)
+    for c0, c1 in coupes:
+        i0, i1 = int(c0 * sr), int(c1 * sr)
+        seg = x[prev:i0].astype(np.float32)
+        if len(seg) > 2 * fn_ and prev > 0: seg[:fn_] *= np.linspace(0, 1, fn_)
+        if len(seg) > 2 * fn_: seg[-fn_:] *= np.linspace(1, 0, fn_)
+        morceaux.append(seg); prev = i1
+    seg = x[prev:].astype(np.float32)
+    if len(seg) > 2 * fn_: seg[:fn_] *= np.linspace(0, 1, fn_)
+    morceaux.append(seg)
+    y = np.concatenate(morceaux).astype(x.dtype)
+    wavfile.write(wav, sr, y)
+    def sh(t): return t - sum(c1 - c0 for c0, c1 in coupes if c1 <= t + 1e-9)
+    return [(sh(a), sh(b), w) for a, b, w in mots], len(y) / sr
+
 def transcrire(audio, langue="fr"):
     from faster_whisper import WhisperModel
     import numpy as np
@@ -134,6 +163,9 @@ def video_voix(cmd):
         d0 = duree(brut)
         sh("ffmpeg", "-y", "-loglevel", "error", "-i", brut, "-ac", "1", "-ar", "48000", wav)
         mots = transcrire(wav, langue)
+        if cmd.get("silences", True):  # 7/12 soir (Simon/Studio) : silences > 0,15 s coupés dans la voix
+            n0 = len(mots); d_av = d0; mots, d0 = couper_silences(wav, mots)
+            print(f"silences coupés : voix {d_av:.2f} s -> {d0:.2f} s", flush=True)
     spec = coach2.construire(nom, mots)
     if spec.get("pauses"):  # silences « trouve le coup » insérés dans la voix
         import numpy as np

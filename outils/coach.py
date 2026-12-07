@@ -112,14 +112,23 @@ ICON = {"livre": ("≡", (150, 110, 70)), "bizarre": ("!?", (60, 160, 190)), "er
         "gaffe": ("??", (214, 48, 49)), "mat": ("#", (55, 55, 60)), "meilleur": ("★", (110, 175, 70)),
         "bon": ("!", (60, 130, 215)), "brillant": ("!!", (30, 175, 120))}  # règle 11 : ! bleu, !! vert
 
+ICON_AGE = 9.0  # âge (s) du badge affiché, mis à jour à chaque image par run()
+
+def pop(age, dur=0.25):
+    """7/12 soir (Studio, validé par Simon) : rebond léger des badges (départ à 55 %, petit dépassement, retour à 100 %)."""
+    if age >= dur: return 1.0
+    u = max(0.0, age / dur)
+    return max(0.3, 1 - (1 - u) ** 3 * 0.45 + 0.14 * math.sin(u * math.pi) * (1 - u) * 2)
+
 def icone(im, sq, kind, s):
-    lab, col = ICON[kind]; k = s / 135
+    lab, col = ICON[kind]; k = s / 135; pp = pop(ICON_AGE)  # le centre du badge reste fixe, seule sa taille rebondit
     d = ImageDraw.Draw(im)
-    x, y = bxy(sq, s); r = 32 * k; cx, cy = x + s - 10 * k, y + 10 * k
-    cx = min(cx, 8 * s - r - 2); cy = max(cy, r + 2)
-    d.ellipse([cx - r + 2 * k, cy - r + 5 * k, cx + r + 2 * k, cy + r + 5 * k], fill=(0, 0, 0, 90))
-    d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=col, outline=(255, 255, 255), width=max(2, int(4 * k)))
-    f = font(F_BLACK, int((36 if len(lab) < 2 else 30) * k))
+    x, y = bxy(sq, s); r0 = 32 * k; cx, cy = x + s - 10 * k, y + 10 * k
+    cx = min(cx, 8 * s - r0 - 2); cy = max(cy, r0 + 2)
+    r = r0 * pp; k2 = k * pp
+    d.ellipse([cx - r + 2 * k2, cy - r + 5 * k2, cx + r + 2 * k2, cy + r + 5 * k2], fill=(0, 0, 0, 90))
+    d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=col, outline=(255, 255, 255), width=max(2, int(4 * k2)))
+    f = font(F_BLACK, max(8, int((36 if len(lab) < 2 else 30) * k2)))
     bb = d.textbbox((0, 0), lab, font=f)
     d.text((cx - (bb[0] + bb[2]) / 2, cy - (bb[1] + bb[3]) / 2), lab, font=f, fill=(255, 255, 255))
 
@@ -174,7 +183,7 @@ def couronne(im, sq, age, s):
 def etiquette(im, sq, texte, age, s, col=(245, 239, 225), fg=(22, 46, 36)):
     x, y = bxy(sq, s); k = s / 135; e = min(1, age / 0.15)
     if e <= 0: return
-    f = font(F_BLACK, int(40 * k * (0.7 + 0.3 * e)))
+    f = font(F_BLACK, int(40 * k * (0.7 + 0.3 * e) * (1 + 0.10 * math.sin(e * math.pi))))  # 7/12 : léger rebond
     d = ImageDraw.Draw(im); tw = d.textlength(texte, font=f)
     cx = min(max(x + s / 2, tw / 2 + 24 * k), 8 * s - tw / 2 - 24 * k)
     top = y - 30 * k if y > 40 * k else y + s - 26 * k
@@ -186,8 +195,11 @@ def plateau(b, last, anim, icons, arrows, stickers, t, s):
     """Image du plateau seul (8 s × 8 s), coins arrondis."""
     im = damier(s).copy()
     lay = Image.new("RGBA", im.size, (0, 0, 0, 0)); ld = ImageDraw.Draw(lay)
+    # 7/12 soir (Studio, validé par Simon) : cases de départ et d'arrivée surlignées ; jaune doux (couleur du look) pour un coup normal,
+    # rouge-orangé pour la gaffe et le mat (badge « ?? » ou « # » sur le coup qui vient d'être joué)
+    hl_ = (232, 84, 48) if any(k_ in ("gaffe", "mat") for _, k_ in icons) else SURL
     for q in (last or []):
-        x, y = bxy(q, s); ld.rectangle([x, y, x + s - 1, y + s - 1], fill=SURL + (120,))
+        x, y = bxy(q, s); ld.rectangle([x, y, x + s - 1, y + s - 1], fill=hl_ + (135 if hl_ is not SURL else 120,))
     im.alpha_composite(lay)
     if b.is_check():
         x, y = bxy(b.king(b.turn), s)
@@ -370,7 +382,7 @@ def run(spec, out_video, out_wav, tempo=1.0):
                           "-pix_fmt", "yuv420p", out_video], stdin=subprocess.PIPE)
     ai = 0; anim = None; pending = None
     SLIDE = spec.get("slide", 0.25)  # 7/12 (cahier des charges Studio §4) : glissement de pièce toujours 0,25 s (avant : 0,28 s)
-    shake_t0 = -9.0
+    shake_t0 = -9.0; icon_t0 = -9.0
     first = None; fade = 0  # 7/12 (Simon, Studio : « hard cut, 0 fondu ») : plus de fondu de raccord ; le retour à l'image 1 se fait par le [p] final du script (coupe nette)
     def badge_fx(at, badge):
         if badge and badge in fxmap: events.append((at, fxmap[badge]))
@@ -382,7 +394,7 @@ def run(spec, out_video, out_wav, tempo=1.0):
                 mv0, badge0, cap0 = pending
                 b.push(mv0); last = [mv0.from_square, mv0.to_square]
                 events.append((t, "capture" if cap0 else "move"))
-                if badge0: icons = [(mv0.to_square, badge0)]
+                if badge0: icons = [(mv0.to_square, badge0)]; icon_t0 = t
                 anim = None
             if typ == "coup":
                 san, badge = data
@@ -427,6 +439,7 @@ def run(spec, out_video, out_wav, tempo=1.0):
             elif typ == "son":
                 events.append((t, data))
         zf = zoom_factor(t, zooms)
+        globals()['ICON_AGE'] = t - icon_t0
         if teaser and t < teaser_end:  # image 1 : la fin de l'histoire
             frame = image(teaser[0], teaser[1], None, teaser[2], (), (), t, (1.0, None))
             bandeau_hook(frame, hook[0])
@@ -441,7 +454,7 @@ def run(spec, out_video, out_wav, tempo=1.0):
                 at = anim["t0"] + SLIDE
                 events.append((at, "check" if b.is_check() and not b.is_checkmate() else ("capture" if cap else "move")))
                 if badge:
-                    icons = [(mv.to_square, badge)]; badge_fx(at, badge)
+                    icons = [(mv.to_square, badge)]; badge_fx(at, badge); icon_t0 = at
                     if badge in ("brillant", "mat"): shake_t0 = at  # 7/12 (Studio) : micro-secousse + flash léger sur !! et mat
                     if badge in ("mat", "gaffe") and len(zooms) < spec.get("max_zooms", 3) and not any(abs(z0 - at) < 2.2 for z0, *_ in zooms):  # 7/12 (Simon) : au moins 2-3 zooms, plus si la vidéo est longue -> plafond dynamique (coach2) et écart 2,2 s (avant : 3 au plus, à 4 s)  # 29/10 (Simon) : 2-3 zooms au bon moment (gaffe, mat), jamais à moins de 4 s d'intervalle
                         fz, dz = (1.18, 1.1) if badge == "gaffe" else (1.22, 1.8)  # règle 12 : zoom au payoff (et sur la gaffe, pour le rythme) ;
@@ -483,9 +496,9 @@ def run(spec, out_video, out_wav, tempo=1.0):
             txt = next((c2 for a, z2, c2 in caps if a <= t < z2 + 0.15), "")
             if txt: sous_titre(frame, txt)
         if first is None: first = frame.copy()
-        if 0 <= t - shake_t0 < 0.15:   # micro-secousse 4 px décroissante + flash blanc 15 % (0,15 s) sur !! et mat
+        if 0 <= t - shake_t0 < 0.15:   # micro-secousse 3 px décroissante + flash blanc 15 % (0,15 s) sur !! et mat
             k_ = 1 - (t - shake_t0) / 0.15
-            dx_ = int(round(4 * k_ * (1 if int((t - shake_t0) * FPS) % 2 == 0 else -1))); dy_ = int(round(3 * k_ * (-1 if int((t - shake_t0) * FPS) % 2 == 0 else 1)))
+            dx_ = int(round(3 * k_ * (1 if int((t - shake_t0) * FPS) % 2 == 0 else -1))); dy_ = int(round(2 * k_ * (-1 if int((t - shake_t0) * FPS) % 2 == 0 else 1)))
             fr_ = Image.new("RGB", frame.size, (255, 255, 255))
             frame = Image.blend(frame.convert("RGB").transform(frame.size, Image.AFFINE, (1, 0, -dx_, 0, 1, -dy_)), fr_, 0.15 * k_)
         if fade and t > dur - fade:  # raccord de boucle : on revient sur l'image 1
