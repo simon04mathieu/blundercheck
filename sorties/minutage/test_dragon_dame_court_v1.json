@@ -1,0 +1,97 @@
+{
+ "nom": "test_dragon_dame_court_v1",
+ "tempo": 1.0,
+ "duree_s": 10.36,
+ "hook": {
+  "texte": "His queen wandered:|can you trap her?",
+  "fin": 2.62
+ },
+ "question": {
+  "texte": "His queen wandered:|can you trap her?",
+  "t": 7.16
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "His queen wandered far from home."
+  },
+  {
+   "t": 2.62,
+   "texte": "One bishop move traps her."
+  },
+  {
+   "t": 4.96,
+   "texte": "She takes a knight, and you take her."
+  },
+  {
+   "t": 7.88,
+   "texte": "So when a queen wanders and"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "d5",
+   "badge": "gaffe"
+  },
+  {
+   "t": 3.14,
+   "coup": "Bc5",
+   "badge": "brillant"
+  },
+  {
+   "t": 5.04,
+   "coup": "Qxc3+",
+   "badge": null
+  },
+  {
+   "t": 6.6,
+   "coup": "bxc3",
+   "badge": "brillant"
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.0,
+   "type": "fleches"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 2.62,
+   "type": "sticker"
+  },
+  {
+   "t": 3.14,
+   "type": "coup"
+  },
+  {
+   "t": 4.96,
+   "type": "sticker"
+  },
+  {
+   "t": 5.04,
+   "type": "coup"
+  },
+  {
+   "t": 6.6,
+   "type": "coup"
+  },
+  {
+   "t": 9.55,
+   "type": "position"
+  }
+ ],
+ "musique": "baby_animals_playing.mp3"
+}
