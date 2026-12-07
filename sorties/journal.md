@@ -2011,3 +2011,6 @@
     voix générée : 164 caractères
     Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
     OK /home/runner/work/blundercheck/blundercheck/sorties/test_fishing_pole_v1.mp4 {"voix_brute_s": 13.5, "tempo": 1.0, "video_s": 13.6, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "investigations.mp3", "mots_transcrits": 32, "minutage": "5 phrases, 8 coups, 0 pauses"}
+### commandes/perso_test_smith_morra_court_v1.json
+    voix générée : 126 caractères
+    OK /home/runner/work/blundercheck/blundercheck/sorties/test_smith_morra_court_v1.mp4 {"voix_brute_s": 9.8, "tempo": 1.0, "video_s": 9.8, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "sneaky_spelunking.mp3", "mots_transcrits": 23, "minutage": "6 phrases, 4 coups, 0 pauses"}

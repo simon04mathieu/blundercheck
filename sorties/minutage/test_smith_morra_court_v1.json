@@ -1,0 +1,121 @@
+{
+ "nom": "test_smith_morra_court_v1",
+ "tempo": 1.0,
+ "duree_s": 10.04,
+ "hook": {
+  "texte": "Kick the knight,|or hold the center?",
+  "fin": 3.18
+ },
+ "question": {
+  "texte": "Kick the knight,|or hold the center?",
+  "t": 6.84
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "You kick the knight away."
+  },
+  {
+   "t": 1.74,
+   "texte": "Huge mistake."
+  },
+  {
+   "t": 3.18,
+   "texte": "Check, and a fork."
+  },
+  {
+   "t": 5.18,
+   "texte": "The queen must take."
+  },
+  {
+   "t": 6.8,
+   "texte": "The bishop takes her."
+  },
+  {
+   "t": 8.44,
+   "texte": "That's what happens when"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "a6",
+   "badge": "gaffe"
+  },
+  {
+   "t": 3.18,
+   "coup": "Nc7+",
+   "badge": "brillant"
+  },
+  {
+   "t": 5.82,
+   "coup": "Qxc7",
+   "badge": null
+  },
+  {
+   "t": 7.22,
+   "coup": "Bxc7",
+   "badge": "brillant"
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.0,
+   "type": "fleches"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 1.74,
+   "type": "sticker"
+  },
+  {
+   "t": 3.18,
+   "type": "fleches"
+  },
+  {
+   "t": 3.18,
+   "type": "coup"
+  },
+  {
+   "t": 3.18,
+   "type": "zoom"
+  },
+  {
+   "t": 3.54,
+   "type": "fleches"
+  },
+  {
+   "t": 5.82,
+   "type": "coup"
+  },
+  {
+   "t": 7.0,
+   "type": "fleches"
+  },
+  {
+   "t": 7.22,
+   "type": "coup"
+  },
+  {
+   "t": 8.44,
+   "type": "sticker"
+  },
+  {
+   "t": 9.17,
+   "type": "position"
+  }
+ ],
+ "musique": "sneaky_spelunking.mp3"
+}
