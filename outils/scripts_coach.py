@@ -2746,3 +2746,22 @@ _V14 = {
 }
 PERSO.update({k: {"cote": c, "sous_titres": "phrase", "hook": h, "script": sc, "voix": _lu(sc)} for k, (c, h, sc) in _V14.items()})
 QUESTIONS.update({k: v[1] for k, v in _V14.items()})
+
+# 7/12 20 h (Claude) : v2 des 6 scripts dont le minutage mesuré sortait des repères (Bb5+ à 1,5 s, Bh4+ à 4,3 s, fin > 3,2 s, Russe 8,5 s) ;
+# boucles resserrées (« Watch out when / he … ») pour que le dernier coup tombe ≤ 3,2 s avant la fin.
+_V15 = {
+"test_dragon_ng4_v2": ("blancs", "Knight out:|take, or check?",
+"""[p """ + DRA + """] [m Ng4 gaffe] [z g4 1.24 1.2] [f f1b5] He jumps the knight out. [s tag g4 1.2 KNIGHT_OUT] Looks safe? Not quite. [h] [m Bb5+ brillant] Check! [m Bd7] He blocks. [f d1g4] The queen [m Qxg4] grabs the knight, [m Bxb5] he takes the bishop, [m Ndxb5] and I take back. [s tag b5 1.5 +3_PIECE] Think twice [p """ + DRA + """] when"""),
+"test_hollandaise_court_v2": ("blancs", "Rook attacked:|run, or sacrifice?",
+"""[p """ + HOA + """] [m Rh6 gaffe] [z h6h5 1.24 1.2] [f d1h5] He moves the rook, and loses it all. [s tag h6 1.2 ROOK_MOVED] [h] The [m Qxh5+ brillant] [x impact] queen sacrifices, the rook [m Rxh5] takes, and the bishop [m Bg6#] [x impact] mates. [s tag g6 1.5 CHECKMATE] Be careful [p """ + HOA + """] when"""),
+"test_russe_court_v2": ("blancs", "Quiet pawn move:|what does it threaten?",
+"""[p """ + RUSSE_C + """] [m c5 gaffe] [z c5a4 1.24 1.2] [f a4e8] He pushes a pawn, and the long diagonal opens. [s tag e8 1.2 OPEN_DIAGONAL] [h] [m Qa4+ brillant] Check, [f a4e4] and a fork. [m Nc6] The queen turns and takes the [m Qxe4+ brillant] [x impact] knight. [s tag e4 1.5 +1_PIECE] So watch out [p """ + RUSSE_C + """] when"""),
+"test_albin_v2": ("noirs", "Bishop attacked:|retreat, or check?",
+"""[p """ + ALB0 + """] [m h3 gaffe] [z h3g4 1.24 1.2] [f h3g4] Pawn hits your bishop. [s tag g4 1.2 BISHOP_ATTACKED] Run? [h] [f e7h4] No: [m Bh4+ brillant] check! He [m Nxh4] takes the bishop, the queen [m Qxh4+] takes back with check, [f h4g3] he [m g3] blocks the check, and the [f h4g3] queen [m Qxg3#] [x impact] mates. [s tag g3 1.5 CHECKMATE] So when [p """ + ALB0 + """] a"""),
+"test_dragon_dame_court_v2": ("blancs", "His queen wandered:|can you trap her?",
+"""[p """ + DRAGON_Q + """] [m d5 gaffe] [z b4 1.24 1.2] [f e3c5] His queen wanders far from home. [s tag b4 1.2 QUEEN_OUT] [h] One bishop [m Bc5 brillant] move traps her. [s tag b4 1.5 TRAPPED] She [m Qxc3+] takes a knight, and you take [m bxc3 brillant] [x impact] her. Watch out [p """ + DRAGON_Q + """] when"""),
+"test_petrov_court_v2": ("blancs", "Knight attacked:|run, or block?",
+"""[p """ + PRB + """] [m Nf6 gaffe] [z e4f6 1.24 1.2] [f e5c6] He runs, and the trap springs. [s tag e8 1.2 TRAP] [h] [m Nc6+ brillant] [x impact] Discovered check, and it hits the queen. [m Qe7] She runs, [m Nxe7] and she's gone. [s tag e7 1.5 QUEEN_LOST] Beware [p """ + PRB + """] when"""),
+}
+PERSO.update({k: {"cote": c, "sous_titres": "phrase", "hook": h, "script": sc, "voix": _lu(sc)} for k, (c, h, sc) in _V15.items()})
+QUESTIONS.update({k: v[1] for k, v in _V15.items()})
