@@ -1954,3 +1954,8 @@
     voix générée : 209 caractères
     Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
     OK /home/runner/work/blundercheck/blundercheck/sorties/test_cahier_7_12_5.mp4 {"voix_brute_s": 18.2, "tempo": 1.0, "video_s": 18.3, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "zoobeedoo.mp3", "mots_transcrits": 38, "minutage": "9 phrases, 10 coups, 0 pauses"}
+## 2026-12-07 15:09 UTC · run 47849416719
+### commandes/perso_test_krause_bxf6_v2.json
+    voix générée : 224 caractères
+    Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+    OK /home/runner/work/blundercheck/blundercheck/sorties/test_krause_bxf6_v2.mp4 {"voix_brute_s": 15.8, "tempo": 1.0, "video_s": 15.8, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "zoobeedoo.mp3", "mots_transcrits": 42, "minutage": "6 phrases, 4 coups, 0 pauses"}
