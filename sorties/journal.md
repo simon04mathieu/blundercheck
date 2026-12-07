@@ -1934,3 +1934,8 @@
     voix générée : 214 caractères
     Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
     OK /home/runner/work/blundercheck/blundercheck/sorties/test_cahier_7_12_1.mp4 {"voix_brute_s": 17.0, "tempo": 1.0, "video_s": 17.0, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "fluffing_a_duck.mp3", "mots_transcrits": 41, "minutage": "9 phrases, 6 coups, 0 pauses"}
+## 2026-12-07 14:12 UTC · run 47837555388
+### commandes/perso_test_cahier_7_12_2.json
+    voix générée : 221 caractères
+    Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+    OK /home/runner/work/blundercheck/blundercheck/sorties/test_cahier_7_12_2.mp4 {"voix_brute_s": 20.0, "tempo": 1.0, "video_s": 20.0, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "kitty_down_the_stairs.mp3", "mots_transcrits": 41, "minutage": "9 phrases, 10 coups, 0 pauses"}
