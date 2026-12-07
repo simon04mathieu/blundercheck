@@ -2534,3 +2534,17 @@ _P7 = {
 }
 PERSO.update({k: {"cote": c, "sous_titres": "phrase", "hook": h, "script": sc, "voix": _lu(sc)} for k, (c, h, sc) in _P7.items()})
 QUESTIONS.update({k: v[1] for k, v in _P7.items()})
+
+# 7/12 après-midi (Claude, test demandé par Simon) : cahier des charges collé par Simon (réponse Studio) appliqué à une position
+# déjà vérifiée et déjà publiée (decouverte_cavalier_1, réserve n° 11, Écossaise, 4 parties Lichess, ~1401 Elo : 10.O-O?? (−4,1)
+# Nxd5 11.Qxd5 Bxg5 12.Nxg5 Qxg5 ; aucune ligne rejouée, aucun coup inventé). Ajouts du cahier des charges : badge BLUNDER chiffré
+# dès le coup fautif, badge sur la pièce qui dévoile l'attaque, badge du gain matériel final, durée visée ≤ 18 s, AUCUN CTA parlé
+# (ni Follow ni Subscribe) nulle part dans le script — pour isoler cette variable-là, contrairement à francaise_burn_e4_1 et
+# opera_dame_b8_1 (file du 7/12, 22 s, CTA juste avant la boucle : exactement ce que Studio vient de pointer comme cause de la chute).
+TEST_POS = "fen:r1bqk2r/pp2bppp/3p1n2/3Bp1B1/4P3/5N2/PPP2PPP/R2QK2R_w_KQkq_-_1_10"
+_TEST_7_12 = {
+"test_cahier_7_12_1": ("noirs", "He just castled.|Free piece?",
+"""[p """ + TEST_POS + """] [m O-O gaffe] [z d5g5 1.24 1.2] He just [s tag g1 1.4 BLUNDER_-4.1] castled. Free piece? [h] [m Nxd5 brillant] [x impact] Knight takes! [f e7g5] [s tag g5 1.2 HIDDEN] That knight was hiding a bishop. [m Qxd5] He takes back. [m Bxg5] Bishop takes bishop. [m Nxg5] He grabs it. [m Qxg5 brillant] [x impact] The queen [s tag g5 1.6 +1_PIECE] takes it: a piece up! So when a knight blocks a bishop: [p """ + TEST_POS + """] would you have seen it?"""),
+}
+PERSO.update({k: {"cote": c, "sous_titres": "phrase", "hook": h, "script": sc, "voix": _lu(sc)} for k, (c, h, sc) in _TEST_7_12.items()})
+QUESTIONS.update({k: v[1] for k, v in _TEST_7_12.items()})
