@@ -1,0 +1,127 @@
+{
+ "nom": "test_passant_decouverte_v4",
+ "tempo": 1.0,
+ "duree_s": 17.28,
+ "hook": {
+  "texte": "King in check.|Watch this.",
+  "fin": 3.74
+ },
+ "question": {
+  "texte": "King in check.|Watch this.",
+  "t": 14.08
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "Black's king is in check."
+  },
+  {
+   "t": 1.96,
+   "texte": "The corner looks safe."
+  },
+  {
+   "t": 3.74,
+   "texte": "He flees— the queen cuts across."
+  },
+  {
+   "t": 6.9,
+   "texte": "One shield a pawn leaps."
+  },
+  {
+   "t": 9.5,
+   "texte": "En passant—check is back!"
+  },
+  {
+   "t": 12.06,
+   "texte": "The last shield falls— checkmate."
+  },
+  {
+   "t": 15.58,
+   "texte": "Black's king in check..."
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "Kg8",
+   "badge": "gaffe"
+  },
+  {
+   "t": 4.8,
+   "coup": "Qb3+",
+   "badge": "brillant"
+  },
+  {
+   "t": 6.9,
+   "coup": "d5",
+   "badge": null
+  },
+  {
+   "t": 9.5,
+   "coup": "exd6+",
+   "badge": "brillant"
+  },
+  {
+   "t": 12.06,
+   "coup": "Be6",
+   "badge": null
+  },
+  {
+   "t": 14.04,
+   "coup": "Qxe6#",
+   "badge": "mat"
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.0,
+   "type": "sticker"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 4.8,
+   "type": "coup"
+  },
+  {
+   "t": 4.8,
+   "type": "zoom"
+  },
+  {
+   "t": 6.9,
+   "type": "coup"
+  },
+  {
+   "t": 9.5,
+   "type": "coup"
+  },
+  {
+   "t": 9.5,
+   "type": "zoom"
+  },
+  {
+   "t": 12.06,
+   "type": "coup"
+  },
+  {
+   "t": 14.04,
+   "type": "coup"
+  },
+  {
+   "t": 14.04,
+   "type": "zoom"
+  },
+  {
+   "t": 15.53,
+   "type": "position"
+  }
+ ],
+ "musique": "baby_animals_playing.mp3"
+}
