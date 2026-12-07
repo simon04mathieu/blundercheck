@@ -1,0 +1,97 @@
+{
+ "nom": "test_petrov_court_v1",
+ "tempo": 1.0,
+ "duree_s": 9.8,
+ "hook": {
+  "texte": "Knight attacked:|run, or block?",
+  "fin": 2.82
+ },
+ "question": {
+  "texte": "Knight attacked:|run, or block?",
+  "t": 6.6
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "He runs and the trap springs."
+  },
+  {
+   "t": 2.82,
+   "texte": "Discovered check and it hits the queen."
+  },
+  {
+   "t": 5.68,
+   "texte": "She runs and she's gone."
+  },
+  {
+   "t": 8.2,
+   "texte": "That's what happens when"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "Nf6",
+   "badge": "gaffe"
+  },
+  {
+   "t": 2.82,
+   "coup": "Nc6+",
+   "badge": "brillant"
+  },
+  {
+   "t": 5.68,
+   "coup": "Qe7",
+   "badge": null
+  },
+  {
+   "t": 6.48,
+   "coup": "Nxe7",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.0,
+   "type": "fleches"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 2.82,
+   "type": "sticker"
+  },
+  {
+   "t": 2.82,
+   "type": "coup"
+  },
+  {
+   "t": 5.68,
+   "type": "coup"
+  },
+  {
+   "t": 6.48,
+   "type": "coup"
+  },
+  {
+   "t": 8.48,
+   "type": "sticker"
+  },
+  {
+   "t": 9.37,
+   "type": "position"
+  }
+ ],
+ "musique": "fluffing_a_duck.mp3"
+}
