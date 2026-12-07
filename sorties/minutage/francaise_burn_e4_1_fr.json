@@ -1,0 +1,134 @@
+{
+ "nom": "francaise_burn_e4_1_fr",
+ "tempo": 1.0,
+ "duree_s": 18.42,
+ "hook": {
+  "texte": "Prends en e4 :|cavalier, ou pion ?",
+  "fin": 2.86
+ },
+ "question": {
+  "texte": "Prends en e4 :|cavalier, ou pion ?",
+  "t": 15.22
+ },
+ "phrases": [
+  {
+   "t": 0.12,
+   "texte": "Prends en e4  cavalier, ou pion ?"
+  },
+  {
+   "t": 2.86,
+   "texte": "Le cavalier ?"
+  },
+  {
+   "t": 4.26,
+   "texte": "Il était cloué !"
+  },
+  {
+   "t": 6.06,
+   "texte": "Le fou prend ta dame ton roi reprend  une dame pour un fou."
+  },
+  {
+   "t": 11.08,
+   "texte": "Le pion prend !"
+  },
+  {
+   "t": 12.58,
+   "texte": "Ensuite, ton fou casse le clouage."
+  },
+  {
+   "t": 15.1,
+   "texte": "Alors, prends en e4  cavalier, ou pion ?"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.7,
+   "coup": "Bg5",
+   "badge": null
+  },
+  {
+   "t": 4.26,
+   "coup": "Nxe4",
+   "badge": "gaffe"
+  },
+  {
+   "t": 6.5,
+   "coup": "Bxd8",
+   "badge": null
+  },
+  {
+   "t": 7.98,
+   "coup": "Kxd8",
+   "badge": null
+  },
+  {
+   "t": 12.58,
+   "coup": "dxe4",
+   "badge": "meilleur"
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.12,
+   "type": "fleches"
+  },
+  {
+   "t": 0.7,
+   "type": "coup"
+  },
+  {
+   "t": 0.7,
+   "type": "zoom"
+  },
+  {
+   "t": 1.64,
+   "type": "fleches"
+  },
+  {
+   "t": 4.26,
+   "type": "coup"
+  },
+  {
+   "t": 4.26,
+   "type": "fleches"
+  },
+  {
+   "t": 4.26,
+   "type": "sticker"
+  },
+  {
+   "t": 6.5,
+   "type": "coup"
+  },
+  {
+   "t": 7.98,
+   "type": "coup"
+  },
+  {
+   "t": 8.8,
+   "type": "sticker"
+  },
+  {
+   "t": 11.03,
+   "type": "position"
+  },
+  {
+   "t": 12.58,
+   "type": "coup"
+  },
+  {
+   "t": 12.58,
+   "type": "fleches"
+  },
+  {
+   "t": 16.33,
+   "type": "position"
+  }
+ ],
+ "musique": "sneaky_spelunking.mp3"
+}

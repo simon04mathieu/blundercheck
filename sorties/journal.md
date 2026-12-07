@@ -1909,3 +1909,6 @@
     voix générée : 257 caractères
     Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
     OK /home/runner/work/blundercheck/blundercheck/sorties/francaise_burn_e4_1.mp4 {"voix_brute_s": 21.9, "tempo": 1.0, "video_s": 22.0, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "losing_your_marbles.mp3", "mots_transcrits": 49, "minutage": "8 phrases, 5 coups, 0 pauses"}
+### commandes/perso_francaise_burn_e4_1_fr.json
+    voix générée : 220 caractères
+    OK /home/runner/work/blundercheck/blundercheck/sorties/francaise_burn_e4_1_fr.mp4 {"voix_brute_s": 17.8, "tempo": 1.0, "video_s": 17.9, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "sneaky_spelunking.mp3", "mots_transcrits": 42, "minutage": "7 phrases, 5 coups, 0 pauses"}
