@@ -3260,3 +3260,4 @@ http.client.IncompleteRead: IncompleteRead(263 bytes read)
 ### 2026-12-07 00:18 publications/tiktok/sans_pat_b6_1_fr.json
 {"publish_id": "v_inbox_file~v2.7716348988156594198", "mode": "brouillon", "vie_privee": null, "legende": "Une erreur et c'est pat : quel coup gagne ? 👇 Dc7 ? Rc7 ? Pat. Db7# gagne. Un piège d'échecs par jour.\n\nRaté ? Abonne-toi, tu auras le prochain.\n\n#echecs #chess #echecsfr #chesstok #puzzle"}
 {"compte": "BlunderCheck", "utilisateur": "blundercheckapp", "abonnes": 22, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
+{"compte": "BlunderCheck", "utilisateur": "blundercheckapp", "abonnes": 22, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
