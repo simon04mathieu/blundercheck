@@ -2715,7 +2715,7 @@ QUESTIONS.update({k: v[1] for k, v in _V12.items()})
 MORRA_C = "fen:r1bqkbnr/pp1p1ppp/2n1p3/1N6/4PB2/8/PP3PPP/R2QKBNR_b_KQkq_-_3_6"
 _V13 = {
 "test_vienne_v4": ("blancs", "Free rook:|take it?",
-"""[p """ + STANLEY + """] [m Qxh8 gaffe] [z g7h8 1.24 1.2] [f g7h8] Rook in the corner has [f h4g4] no defender. [s tag h8 1.2 FREE_ROOK] [h] [m Qg4+ brillant] Queen checks! The king must run. The [f d4c2] knight jumps [m Nxc2+ brillant] in and [f c2e1 c2a1] forks. He [m Kf1] steps aside, [f g4d1] and the queen [m Qd1# mat] [x impact] mates. [s tag d1 1.5 CHECKMATE] So before you grab [p """ + STANLEY + """] that"""),
+"""[p """ + STANLEY + """] [m Qxh8 gaffe] [z g7h8 1.24 1.2] [f g7h8] Rook in the corner has [f h4g4] no defender. [s tag h8 1.2 FREE_ROOK] [h] [m Qg4+ brillant] Queen checks! The king must [m Ke1] run. The [f d4c2] knight jumps [m Nxc2+ brillant] in and [f c2e1 c2a1] forks. He [m Kf1] steps aside, [f g4d1] and the queen [m Qd1# mat] [x impact] mates. [s tag d1 1.5 CHECKMATE] So before you grab [p """ + STANLEY + """] that"""),
 "test_fishing_pole_v1": ("blancs", "Free knight:|take it?",
 """[p """ + FPB + """] [m hxg4 gaffe] [z g4 1.24 1.2] [f h5g4] Free knight on the edge. [s tag g4 1.2 FREE_KNIGHT] [h] He takes it, and [m hxg4 brillant] opens the door. [m Ne1] Knight runs, the [f d8h4] queen swings [m Qh4] in, a pawn [m f3] pushes, [f g4g3] another [m g3 brillant] [x impact] lands. [s tag h2 1.2 NO_WAY_OUT] [m d4] Then the [f h4h1] queen [m Qh1# mat] [x impact] mates. [s tag h1 1.5 CHECKMATE] So before you grab [p """ + FPB + """] a"""),
 "test_smith_morra_court_v1": ("noirs", "Kick the knight,|or hold the center?",
