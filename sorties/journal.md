@@ -2045,3 +2045,6 @@
 ### commandes/perso_test_dragon_ng4_v1.json
     voix générée : 143 caractères
     OK /home/runner/work/blundercheck/blundercheck/sorties/test_dragon_ng4_v1.mp4 {"voix_brute_s": 10.6, "tempo": 1.0, "video_s": 10.6, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "investigations.mp3", "mots_transcrits": 28, "minutage": "5 phrases, 6 coups, 0 pauses"}
+### commandes/perso_test_ecossaise_v1.json
+    voix générée : 145 caractères
+    OK /home/runner/work/blundercheck/blundercheck/sorties/test_ecossaise_v1.mp4 {"voix_brute_s": 12.1, "tempo": 1.0, "video_s": 12.1, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "losing_your_marbles.mp3", "mots_transcrits": 27, "minutage": "5 phrases, 6 coups, 0 pauses"}

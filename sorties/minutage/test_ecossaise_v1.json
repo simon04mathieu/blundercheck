@@ -1,0 +1,127 @@
+{
+ "nom": "test_ecossaise_v1",
+ "tempo": 1.0,
+ "duree_s": 12.16,
+ "hook": {
+  "texte": "He just castled|and lost a piece.",
+  "fin": 2.9
+ },
+ "question": {
+  "texte": "He just castled|and lost a piece.",
+  "t": 8.96
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "He just castled and lost a piece."
+  },
+  {
+   "t": 2.9,
+   "texte": "Knight takes!"
+  },
+  {
+   "t": 3.56,
+   "texte": "A hidden bishop."
+  },
+  {
+   "t": 5.98,
+   "texte": "He takes back bishops trade the queen cleans up."
+  },
+  {
+   "t": 10.22,
+   "texte": "So when a knight blocks and"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "O-O",
+   "badge": "gaffe"
+  },
+  {
+   "t": 2.9,
+   "coup": "Nxd5",
+   "badge": "brillant"
+  },
+  {
+   "t": 3.7,
+   "coup": "Qxd5",
+   "badge": null
+  },
+  {
+   "t": 6.66,
+   "coup": "Bxg5",
+   "badge": null
+  },
+  {
+   "t": 8.18,
+   "coup": "Nxg5",
+   "badge": null
+  },
+  {
+   "t": 8.98,
+   "coup": "Qxg5",
+   "badge": "brillant"
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.0,
+   "type": "fleches"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 0.92,
+   "type": "sticker"
+  },
+  {
+   "t": 2.9,
+   "type": "fleches"
+  },
+  {
+   "t": 2.9,
+   "type": "coup"
+  },
+  {
+   "t": 2.9,
+   "type": "zoom"
+  },
+  {
+   "t": 3.7,
+   "type": "coup"
+  },
+  {
+   "t": 6.66,
+   "type": "coup"
+  },
+  {
+   "t": 8.18,
+   "type": "coup"
+  },
+  {
+   "t": 8.98,
+   "type": "coup"
+  },
+  {
+   "t": 10.26,
+   "type": "sticker"
+  },
+  {
+   "t": 11.25,
+   "type": "position"
+  }
+ ],
+ "musique": "losing_your_marbles.mp3"
+}
