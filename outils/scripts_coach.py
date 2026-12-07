@@ -2591,3 +2591,21 @@ _TEST_7_12_V2 = {
 PERSO.update({k: {"cote": c, "sous_titres": "phrase", "hook": h, "script": sc, "voix": _lu(sc)} for k, (c, h, sc) in _TEST_7_12_V2.items()})
 QUESTIONS.update({k: v[1] for k, v in _TEST_7_12_V2.items()})
 
+# 7/12 après-midi, v5 (Claude, corrections demandées par Studio sur test_cahier_7_12_2, collées par Simon) : MÊMES coups,
+# même position, même hook, même flèche rouge/orange, même cadence de punition (jugée "excellente" par Studio) ; seule la
+# fin est corrigée, pour 2 raisons précises :
+# 1) la fin était 1 s trop lente (3,4 s pour dire "So, free pawn: take it, or develop?") : le spectateur a le temps de
+#    comprendre que c'est fini et de swiper avant la boucle -> raccourci, la vidéo passe de 20,0 s à ~18,5 s visées ;
+# 2) la phrase de fin répétait mot pour mot la phrase de début ("free pawn: take it, or develop?" des 2 côtés), ce qui fait
+#    "bégayer" l'audio au rebouclage -> remplacée par une phrase OUVERTE ("Before you grab that...") qui se complète à
+#    l'oreille avec "Free pawn: take it, or develop?" du tout début, sans jamais répéter les mêmes mots.
+# Orientation du plateau (Studio demandait à vérifier "Noirs en bas") : déjà correcte, rien à changer -- "cote":"noirs" met
+# coach.FLIP = True, et bxy()/xy() (outils/coach.py) retournent les pièces ET les flèches dans le même repère retourné,
+# donc la flèche rouge c6-d4 tombe bien sur le mauvais coup du spectateur qui joue les Noirs.
+_TEST_7_12_V5 = {
+"test_cahier_7_12_5": ("noirs", "Free pawn:|take it, or develop?",
+"""[p """ + FRA2 + """] [m cxd4] [z d4e5 1.22 1.2] [f !c6d4] Free pawn: [s tag d4 1.2 FREE_PAWN?] take it, [f c8d7] or develop? [h] Take it? [m Nxd4 gaffe] Take, [m Nxd4] take, [m Qxd4] free! [m Bb5+ brillant] [x impact] Check! And his queen sees yours. You [m Bd7] block, he [m Bxd7+] trades, [m Kxd7] and [m Qxd4] [x impact] [s tag d4 1.4 QUEEN_LOST] your queen is gone. [p """ + FRB2 + """] Develop first! [m Bd7 meilleur] [f d7b5] Now his bishop check is covered. Before you grab [p """ + FRA2 + """] that..."""),
+}
+PERSO.update({k: {"cote": c, "sous_titres": "phrase", "hook": h, "script": sc, "voix": _lu(sc)} for k, (c, h, sc) in _TEST_7_12_V5.items()})
+QUESTIONS.update({k: v[1] for k, v in _TEST_7_12_V5.items()})
+
