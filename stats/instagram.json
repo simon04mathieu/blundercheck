@@ -1,8 +1,40 @@
 {
- "releve": "2026-12-06T22:57:26Z",
+ "releve": "2026-12-08T05:26:51Z",
  "compte": "blundercheckapp",
  "abonnes": 7,
  "publications": [
+  {
+   "id": "18190515118371227",
+   "caption": "Prends en e4 : cavalier, ou pion ? 👇 4...Cxe4 ?? 5.Fxd8 gagne la dame. 4...dxe4 ",
+   "comments_count": 0,
+   "like_count": 1,
+   "media_product_type": "REELS",
+   "permalink": "https://www.instagram.com/reel/DgqBl7dh8Hy/",
+   "timestamp": "2026-12-07T18:01:52+0000",
+   "insights": {
+    "views": 181,
+    "reach": 125,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 1
+   }
+  },
+  {
+   "id": "18149492719603351",
+   "caption": "Une erreur et c'est pat : quel coup gagne ? 👇 Dc7 ? Rc7 ? Pat. Db7# gagne. Un pi",
+   "comments_count": 0,
+   "like_count": 1,
+   "media_product_type": "REELS",
+   "permalink": "https://www.instagram.com/reel/DgpYYaxtaju/",
+   "timestamp": "2026-12-07T12:01:45+0000",
+   "insights": {
+    "views": 135,
+    "reach": 115,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 1
+   }
+  },
   {
    "id": "18118282136152673",
    "caption": "Il vient de gaffer. Tu vois pourquoi ? 👇 5...f6?? 6.Dh5+ g6 7.Cxg6 ! hxg6 8.Dxh8",
@@ -12,8 +44,8 @@
    "permalink": "https://www.instagram.com/reel/Dgncz0xBy3G/",
    "timestamp": "2026-12-06T18:01:57+0000",
    "insights": {
-    "views": 143,
-    "reach": 112,
+    "views": 144,
+    "reach": 114,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0
@@ -449,38 +481,6 @@
     "shares": 0,
     "saved": 0,
     "total_interactions": 2
-   }
-  },
-  {
-   "id": "18163720753501556",
-   "caption": "Lequel prend ? 👇 Seul 1.cxd6 ! gagne : le pion e file en dame. 1.exd6 a5 n'est q",
-   "comments_count": 0,
-   "like_count": 0,
-   "media_product_type": "REELS",
-   "permalink": "https://www.instagram.com/reel/DgDZqcjD3SO/",
-   "timestamp": "2026-11-22T18:01:48+0000",
-   "insights": {
-    "views": 166,
-    "reach": 110,
-    "shares": 0,
-    "saved": 0,
-    "total_interactions": 0
-   }
-  },
-  {
-   "id": "18127442675024264",
-   "caption": "Tu la prends ? 👇 1.Dg7# est mat. 1.Dxe6 ? Dxe6 perd la dame contre une tour (Sto",
-   "comments_count": 0,
-   "like_count": 9,
-   "media_product_type": "REELS",
-   "permalink": "https://www.instagram.com/reel/DgCwd6aCWs1/",
-   "timestamp": "2026-11-22T12:01:50+0000",
-   "insights": {
-    "views": 2245,
-    "reach": 1436,
-    "shares": 0,
-    "saved": 1,
-    "total_interactions": 10
    }
   }
  ],
