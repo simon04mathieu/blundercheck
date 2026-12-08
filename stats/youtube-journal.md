@@ -3713,3 +3713,6 @@
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "202"}
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "202"}
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "202"}
+{"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "202"}
+### 2026-12-08 15:01 publications/youtube/italienne_fourchette_b5_1.json
+{"id": "1MJ1qJZKKvs", "url": "https://www.youtube.com/shorts/1MJ1qJZKKvs", "statut": "public", "publier_le": null}
