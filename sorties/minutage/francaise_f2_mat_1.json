@@ -1,14 +1,14 @@
 {
  "nom": "francaise_f2_mat_1",
  "tempo": 1.0,
- "duree_s": 8.27,
+ "duree_s": 9.59,
  "hook": {
   "texte": "Two pieces attacked:|run, or strike?",
-  "fin": 1.66
+  "fin": 2.48
  },
  "question": {
   "texte": "Two pieces attacked:|run, or strike?",
-  "t": 5.07
+  "t": 6.39
  },
  "phrases": [
   {
@@ -16,24 +16,24 @@
    "texte": "Two of yours are attacked."
   },
   {
-   "t": 1.23,
-   "texte": "Run?"
+   "t": 1.13,
+   "texte": "Run, or strike back?"
   },
   {
-   "t": 1.66,
-   "texte": "No: check!"
+   "t": 2.48,
+   "texte": "Strike: check!"
   },
   {
-   "t": 2.46,
+   "t": 3.44,
    "texte": "His king has only one square to go."
   },
   {
-   "t": 4.47,
+   "t": 5.45,
    "texte": "And your queen slides right next to him mate."
   },
   {
-   "t": 6.99,
-   "texte": "Remember this whenever"
+   "t": 8.05,
+   "texte": "Remember this trick whenever"
   }
  ],
  "coups": [
@@ -43,17 +43,17 @@
    "badge": "gaffe"
   },
   {
-   "t": 2.07,
+   "t": 3.03,
    "coup": "Bf2+",
    "badge": "brillant"
   },
   {
-   "t": 3.1,
+   "t": 4.04,
    "coup": "Kd2",
    "badge": null
   },
   {
-   "t": 5.81,
+   "t": 6.85,
    "coup": "Qe3#",
    "badge": "mat"
   }
@@ -65,7 +65,7 @@
    "type": "position"
   },
   {
-   "t": 0.0,
+   "t": 0.48,
    "type": "fleches"
   },
   {
@@ -77,35 +77,35 @@
    "type": "zoom"
   },
   {
-   "t": 2.07,
+   "t": 3.03,
    "type": "fleches"
   },
   {
-   "t": 2.07,
+   "t": 3.03,
    "type": "coup"
   },
   {
-   "t": 3.1,
+   "t": 4.04,
    "type": "coup"
   },
   {
-   "t": 4.47,
+   "t": 5.45,
    "type": "sticker"
   },
   {
-   "t": 4.73,
+   "t": 5.75,
    "type": "fleches"
   },
   {
-   "t": 5.81,
+   "t": 6.85,
    "type": "coup"
   },
   {
-   "t": 6.99,
+   "t": 8.05,
    "type": "sticker"
   },
   {
-   "t": 7.7,
+   "t": 9.02,
    "type": "position"
   }
  ],
