@@ -350,3 +350,5 @@
 {"reseau": "facebook", "id": "2663424160768212", "ok": true}
 ### 2026-12-07 18:02 publications/facebook/opera_dame_b8_1.json
 {"reseau": "facebook", "id": "1878286953163619", "ok": true}
+### 2026-12-08 09:01 publications/facebook/francaise_f2_mat_1.json
+{"reseau": "facebook", "id": "2231406917760041", "ok": true}
