@@ -3414,3 +3414,4 @@ Reference&#32;&#35;15&#46;d4f8da17&#46;1795791095&#46;12e17fb6
 ### 2026-12-08 00:27 publications/tiktok-en/moderne_badge_a6_1.json
 {"publish_id": "v_inbox_file~v2.7716722418571741206", "mode": "brouillon", "vie_privee": null, "legende": "He just blundered: take, or avoid? 👇 7...Ba6?? 8.Bxa6 Nxa6 9.Qa4+ wins the knight (Modern Defence) One new trap every day.\n\nGot it in 3 seconds? Follow and prove it tomorrow.\n\n#chess #chesstactics #chesstraps #chesspuzzle #chesstok #chessgame"}
 {"compte": "BlunderCheck • Chess", "utilisateur": "blundercheck.ches", "abonnes": 91, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
+{"compte": "BlunderCheck • Chess", "utilisateur": "blundercheck.ches", "abonnes": 91, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}

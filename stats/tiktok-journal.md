@@ -3412,3 +3412,4 @@ http.client.IncompleteRead: IncompleteRead(263 bytes read)
 ### 2026-12-08 00:26 publications/tiktok/moderne_badge_a6_1_fr.json
 {"publish_id": "v_inbox_file~v2.7716722176446990358", "mode": "brouillon", "vie_privee": null, "legende": "Il vient de gaffer : tu prends, ou tu évites ? 👇 7...Fa6 ?? 8.Fxa6 Cxa6 9.Da4+ gagne le cavalier (défense moderne) Un piège d'échecs par jour.\n\nÉcris ton coup en commentaire, puis abonne-toi pour celui de demain.\n\n#echecs #chess #echecsfr #chesstok #puzzle"}
 {"compte": "BlunderCheck", "utilisateur": "blundercheckapp", "abonnes": 22, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
+{"compte": "BlunderCheck", "utilisateur": "blundercheckapp", "abonnes": 22, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
