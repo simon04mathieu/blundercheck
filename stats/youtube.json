@@ -1,5 +1,5 @@
 {
- "date": "2026-12-08T18:01:21.950222+00:00",
+ "date": "2026-12-08T18:11:19.078760+00:00",
  "chaine": {
   "id": "UCOeNkeulS5bvT5MQ9ZjhqmA",
   "nom": "BlunderCheck",
@@ -7,12 +7,21 @@
   "uploads": "UUOeNkeulS5bvT5MQ9ZjhqmA"
  },
  "videos": {
+  "gEcvMS4jMu8": {
+   "titre": "Queen attacked: retreat, or sacrifice? ♟️ #chess #shorts",
+   "publiee": "2026-12-08T18:01:38Z",
+   "statut": "public",
+   "duree": "PT13S",
+   "vues": 3,
+   "jaime": 0,
+   "commentaires": 0
+  },
   "1MJ1qJZKKvs": {
    "titre": "Bishop attacked: retreat, or trade? ♟️ #chess #shorts",
    "publiee": "2026-12-08T15:01:48Z",
    "statut": "public",
    "duree": "PT14S",
-   "vues": 904,
+   "vues": 924,
    "jaime": 13,
    "commentaires": 0
   },
@@ -30,7 +39,7 @@
    "publiee": "2026-12-08T09:01:51Z",
    "statut": "public",
    "duree": "PT10S",
-   "vues": 1200,
+   "vues": 1185,
    "jaime": 5,
    "commentaires": 0
   },
@@ -48,7 +57,7 @@
    "publiee": "2026-12-07T15:01:39Z",
    "statut": "public",
    "duree": "PT18S",
-   "vues": 2215,
+   "vues": 2092,
    "jaime": 23,
    "commentaires": 0
   },
@@ -57,7 +66,7 @@
    "publiee": "2026-12-07T12:01:32Z",
    "statut": "public",
    "duree": "PT19S",
-   "vues": 2619,
+   "vues": 2666,
    "jaime": 18,
    "commentaires": 5
   },
@@ -75,7 +84,7 @@
    "publiee": "2026-12-06T18:01:37Z",
    "statut": "public",
    "duree": "PT24S",
-   "vues": 4169,
+   "vues": 4170,
    "jaime": 31,
    "commentaires": 2
   },
@@ -93,7 +102,7 @@
    "publiee": "2026-12-06T12:01:40Z",
    "statut": "public",
    "duree": "PT18S",
-   "vues": 7280,
+   "vues": 7281,
    "jaime": 17,
    "commentaires": 0
   },
@@ -102,7 +111,7 @@
    "publiee": "2026-12-06T09:01:46Z",
    "statut": "public",
    "duree": "PT24S",
-   "vues": 3077,
+   "vues": 3069,
    "jaime": 15,
    "commentaires": 0
   },
@@ -111,7 +120,7 @@
    "publiee": "2026-12-05T18:01:44Z",
    "statut": "public",
    "duree": "PT24S",
-   "vues": 5292,
+   "vues": 5299,
    "jaime": 33,
    "commentaires": 0
   },
@@ -129,7 +138,7 @@
    "publiee": "2026-12-05T12:01:31Z",
    "statut": "public",
    "duree": "PT19S",
-   "vues": 24484,
+   "vues": 24483,
    "jaime": 80,
    "commentaires": 2
   },
@@ -138,7 +147,7 @@
    "publiee": "2026-12-05T09:01:40Z",
    "statut": "public",
    "duree": "PT27S",
-   "vues": 3215,
+   "vues": 3188,
    "jaime": 10,
    "commentaires": 1
   },
@@ -147,7 +156,7 @@
    "publiee": "2026-12-04T18:01:38Z",
    "statut": "public",
    "duree": "PT24S",
-   "vues": 1731,
+   "vues": 1729,
    "jaime": 11,
    "commentaires": 0
   },
@@ -156,7 +165,7 @@
    "publiee": "2026-12-04T15:01:55Z",
    "statut": "public",
    "duree": "PT18S",
-   "vues": 2127,
+   "vues": 2128,
    "jaime": 17,
    "commentaires": 1
   },
@@ -1119,7 +1128,7 @@
    "publiee": "2026-11-07T20:24:14Z",
    "statut": "public",
    "duree": "PT39S",
-   "vues": 5157,
+   "vues": 5155,
    "jaime": 44,
    "commentaires": 6
   },
@@ -1686,7 +1695,7 @@
    "publiee": "2026-10-22T16:32:29Z",
    "statut": "public",
    "duree": "PT44S",
-   "vues": 1005,
+   "vues": 1004,
    "jaime": 13,
    "commentaires": 0
   },
@@ -1796,15 +1805,6 @@
    "duree": "PT52S",
    "vues": 4,
    "jaime": 0,
-   "commentaires": 0
-  },
-  "P_vpHLM1_1A": {
-   "titre": "Le coup du berger : mat en 4 coups… et la parade #Shorts",
-   "publiee": "2026-10-21T15:32:06Z",
-   "statut": "public",
-   "duree": "PT51S",
-   "vues": 14,
-   "jaime": 1,
    "commentaires": 0
   }
  }
