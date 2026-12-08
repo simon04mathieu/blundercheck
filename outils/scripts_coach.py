@@ -2765,3 +2765,28 @@ _V15 = {
 }
 PERSO.update({k: {"cote": c, "sous_titres": "phrase", "hook": h, "script": sc, "voix": _lu(sc)} for k, (c, h, sc) in _V15.items()})
 QUESTIONS.update({k: v[1] for k, v in _V15.items()})
+
+# 8/12 (Producteur) : file du 8/12 (marketing/concepts.md). Vraies parties Lichess ; python-chess + Stockfish 19 vérifiés cette nuit :
+# française 8.Na4?? Bf2+ 9.Kd2 Qe3# ; moderne 7…Ba6?? (+7,6) 8.Bxa6 Nxa6 9.Qa4+ Qd7 10.Qxa6 (+6,9) ;
+# italienne 10.Na4?? (−6,5) Nxf3+ 11.Qxf3 Bxe3 12.Qxe3 b5 13.Nc3 bxc4 (−6,0) ; grec 11…Nf6?? 12.Bxh7+ Nxh7 13.Qxf7+ Kh8 14.Ng6#.
+# Règles du 7/12 : gaffe 1er coup, aucun CTA parlé, aucune case dite, boucle ouverte, flèches ~0,6 s avant le coup.
+F8A = "fen:rnb1k2r/pp1n1ppp/1q2p3/2bpP3/5P2/2N5/PPP1N1PP/R1BQKB1R_w_KQkq_-_2_8"
+M8A = "fen:rnbqk2r/p1p1npbp/1p2p1p1/3p4/3P1P2/2PBPN2/PP4PP/RNBQ1RK1_b_kq_-_0_7"
+I8A = "fen:r1bq1rk1/1pp2pp1/p2p1n1p/2b1p3/2BnP3/2NPBN1P/PPP2PP1/R2QR1K1_w_-_-_2_10"
+G8A = "fen:r1bqr1k1/pppn1ppp/3b4/3pN2Q/3P1P2/2PB4/P1P3PP/R1B2RK1_b_-_-_2_11"
+_P8 = {
+"francaise_f2_mat_1": ("noirs", "Two pieces attacked:|run, or strike?",
+"""[p """ + F8A + """] [m Na4 gaffe] [z c4d4 1.24 1.2] [f !a4b6 !a4c5] Two of yours are attacked. Run? [h] No: [f c5f2] [m Bf2+ brillant] [x impact] check! His king has [m Kd2] only one square to go. [s tag d2 1.2 ONE_SQUARE] And your [f b6e3] queen slides right [m Qe3# mat] [x impact] next to him: mate. [s tag e3 1.5 CHECKMATE] Remember this [p """ + F8A + """] whenever"""),
+"moderne_badge_a6_1": ("blancs", "He just blundered:|take, or avoid?",
+"""[p """ + M8A + """] [m Ba6 gaffe] [z b5c5 1.24 1.2] He just [s tag a6 1.4 BLUNDER_−7.5] blundered. [f d3a6] Take, or avoid? [h] Take [m Bxa6 bon] it! His knight [m Nxa6] takes back, [s tag a6 1.2 LOOSE_KNIGHT] all alone on the edge. Now your [f d1a4] queen gives [m Qa4+ brillant] [x impact] check, [f a4e8 a4a6] and sees that knight too. [s tag a4 1.2 FORK] He [m Qd7] blocks the check, [f a4a6] you grab the [m Qxa6] [x impact] knight: [s tag a6 1.5 +1_PIECE] a whole piece. So check every trade, [p """ + M8A + """] because"""),
+"italienne_fourchette_b5_1": ("noirs", "Bishop attacked:|retreat, or trade?",
+"""[p """ + I8A + """] [m Na4 gaffe] [z b5c5 1.24 1.2] [f !a4c5] He attacks your bishop. Retreat? [h] No, [f d4f3] trade! [m Nxf3+ brillant] [x impact] Knight takes, with check. He [m Qxf3] takes back. Bishop [m Bxe3] takes, queen [m Qxe3] takes. Now [f b7b5] push the little [m b5 brillant] [x impact] pawn: [f b5a4 b5c4] two pieces [s tag b5 1.2 FORK] forked. He can only [m Nc3] save one, [f b5c4] and you take [m bxc4] [x impact] the other. [s tag c4 1.5 BISHOP_WON] So watch out [p """ + I8A + """] when"""),
+"grec_mat_g6_1": ("blancs", "Queen attacked:|retreat, or sacrifice?",
+"""[p """ + G8A + """] [m Nf6 gaffe] [z f6h5 1.24 1.2] [f !f6h5] His knight attacks your queen. Retreat? [h] No! [f d3h7] Give the [m Bxh7+ brillant] [x impact] bishop, with check. His knight [m Nxh7] leaves its post to grab it. Now the [f h5f7] queen storms [m Qxf7+] in, check! He hides [m Kh8] in the corner, [s tag h8 1.2 TRAPPED] [f e5g6] and your knight [m Ng6# mat] [x impact] finishes: mate. [s tag g6 1.5 CHECKMATE] So never relax [p """ + G8A + """] when"""),
+"francaise_f2_mat_1_fr": ("noirs", "Deux pièces attaquées :|fuir, ou frapper ?",
+"""[p """ + F8A + """] [m Na4 gaffe] [z c4d4 1.24 1.2] [f !a4b6 !a4c5] Deux de tes pièces sont attaquées. Fuir ? [h] Non : [f c5f2] [m Bf2+ brillant] [x impact] échec ! Son roi n'a [m Kd2] qu'une seule case. [s tag d2 1.2 UNE_SEULE_CASE] Et ta [f b6e3] dame se colle [m Qe3# mat] [x impact] à lui : échec et mat. [s tag e3 1.5 ÉCHEC_ET_MAT] Alors méfie-toi [p """ + F8A + """] quand"""),
+"moderne_badge_a6_1_fr": ("blancs", "Il vient de gaffer :|tu prends, ou tu évites ?",
+"""[p """ + M8A + """] [m Ba6 gaffe] [z b5c5 1.24 1.2] Il vient [s tag a6 1.4 GAFFE_−7,5] de gaffer. [f d3a6] Tu prends, ou tu évites ? [h] Prends [m Bxa6 bon] ! Son cavalier [m Nxa6] reprend, [s tag a6 1.2 CAVALIER_SEUL] tout seul au bord. Ta [f d1a4] dame fait [m Qa4+ brillant] [x impact] échec, [f a4e8 a4a6] et vise aussi ce cavalier. [s tag a4 1.2 FOURCHETTE] Il [m Qd7] pare l'échec, [f a4a6] tu prends le [m Qxa6] [x impact] cavalier : [s tag a6 1.5 +1_PIÈCE] une pièce entière. Vérifie chaque échange, [p """ + M8A + """] car"""),
+}
+PERSO.update({k: {"cote": c, "sous_titres": "phrase", "hook": h, "script": sc, "voix": _lu(sc)} for k, (c, h, sc) in _P8.items()})
+QUESTIONS.update({k: v[1] for k, v in _P8.items()})
