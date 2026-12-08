@@ -352,3 +352,5 @@
 {"reseau": "facebook", "id": "1878286953163619", "ok": true}
 ### 2026-12-08 09:01 publications/facebook/francaise_f2_mat_1.json
 {"reseau": "facebook", "id": "2231406917760041", "ok": true}
+### 2026-12-08 12:02 publications/facebook/moderne_badge_a6_1.json
+{"reseau": "facebook", "id": "2166150820772895", "ok": true}

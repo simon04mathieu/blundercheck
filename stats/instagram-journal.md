@@ -201,3 +201,5 @@
 {"reseau": "instagram", "id": "18149492719603351"}
 ### 2026-12-07 18:01 publications/instagram/francaise_burn_e4_1_fr.json
 {"reseau": "instagram", "id": "18190515118371227"}
+### 2026-12-08 12:02 publications/instagram/francaise_f2_mat_1_fr.json
+{"reseau": "instagram", "id": "18151488973594154"}

@@ -369,3 +369,5 @@ jeton Threads renouvelé (valable 60 jours)
 {"reseau": "threads", "id": "18219643954362817"}
 ### 2026-12-08 09:02 publications/threads/francaise_f2_mat_1.json
 {"reseau": "threads", "id": "17902556634397357"}
+### 2026-12-08 12:02 publications/threads/moderne_badge_a6_1.json
+{"reseau": "threads", "id": "17959573110344886"}
