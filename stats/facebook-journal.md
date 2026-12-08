@@ -354,3 +354,5 @@
 {"reseau": "facebook", "id": "2231406917760041", "ok": true}
 ### 2026-12-08 12:02 publications/facebook/moderne_badge_a6_1.json
 {"reseau": "facebook", "id": "2166150820772895", "ok": true}
+### 2026-12-08 15:01 publications/facebook/italienne_fourchette_b5_1.json
+{"reseau": "facebook", "id": "2086047832081688", "ok": true}
