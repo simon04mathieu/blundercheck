@@ -2077,3 +2077,8 @@
 ### commandes/perso_test_russe_court_v2.json
     voix générée : 121 caractères
     OK /home/runner/work/blundercheck/blundercheck/sorties/test_russe_court_v2.mp4 {"voix_brute_s": 9.9, "tempo": 1.0, "video_s": 10.0, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "zoobeedoo.mp3", "mots_transcrits": 24, "minutage": "4 phrases, 4 coups, 0 pauses"}
+## 2026-12-08 00:05 UTC · run 47950183046
+### commandes/perso_francaise_f2_mat_1.json
+    Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+    silences coupés : voix 11.84 s -> 8.35 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/francaise_f2_mat_1.mp4 {"voix_brute_s": 8.3, "tempo": 1.0, "video_s": 8.4, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "got_him_from_behind.mp3", "mots_transcrits": 28, "minutage": "6 phrases, 4 coups, 0 pauses"}

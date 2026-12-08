@@ -1,0 +1,113 @@
+{
+ "nom": "francaise_f2_mat_1",
+ "tempo": 1.0,
+ "duree_s": 8.27,
+ "hook": {
+  "texte": "Two pieces attacked:|run, or strike?",
+  "fin": 1.66
+ },
+ "question": {
+  "texte": "Two pieces attacked:|run, or strike?",
+  "t": 5.07
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "Two of yours are attacked."
+  },
+  {
+   "t": 1.23,
+   "texte": "Run?"
+  },
+  {
+   "t": 1.66,
+   "texte": "No: check!"
+  },
+  {
+   "t": 2.46,
+   "texte": "His king has only one square to go."
+  },
+  {
+   "t": 4.47,
+   "texte": "And your queen slides right next to him mate."
+  },
+  {
+   "t": 6.99,
+   "texte": "Remember this whenever"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "Na4",
+   "badge": "gaffe"
+  },
+  {
+   "t": 2.07,
+   "coup": "Bf2+",
+   "badge": "brillant"
+  },
+  {
+   "t": 3.1,
+   "coup": "Kd2",
+   "badge": null
+  },
+  {
+   "t": 5.81,
+   "coup": "Qe3#",
+   "badge": "mat"
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.0,
+   "type": "fleches"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 2.07,
+   "type": "fleches"
+  },
+  {
+   "t": 2.07,
+   "type": "coup"
+  },
+  {
+   "t": 3.1,
+   "type": "coup"
+  },
+  {
+   "t": 4.47,
+   "type": "sticker"
+  },
+  {
+   "t": 4.73,
+   "type": "fleches"
+  },
+  {
+   "t": 5.81,
+   "type": "coup"
+  },
+  {
+   "t": 6.99,
+   "type": "sticker"
+  },
+  {
+   "t": 7.7,
+   "type": "position"
+  }
+ ],
+ "musique": "got_him_from_behind.mp3"
+}
