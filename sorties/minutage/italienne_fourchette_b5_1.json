@@ -1,0 +1,177 @@
+{
+ "nom": "italienne_fourchette_b5_1",
+ "tempo": 1.0,
+ "duree_s": 12.96,
+ "hook": {
+  "texte": "Bishop attacked:|retreat, or trade?",
+  "fin": 1.78
+ },
+ "question": {
+  "texte": "Bishop attacked:|retreat, or trade?",
+  "t": 9.76
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "He attacks your bishop."
+  },
+  {
+   "t": 1.19,
+   "texte": "Retreat?"
+  },
+  {
+   "t": 1.78,
+   "texte": "No, trade!"
+  },
+  {
+   "t": 2.51,
+   "texte": "Knight takes with check."
+  },
+  {
+   "t": 4.08,
+   "texte": "He takes back."
+  },
+  {
+   "t": 4.91,
+   "texte": "Bishop takes queen takes."
+  },
+  {
+   "t": 6.51,
+   "texte": "Now push the little pawn two pieces forked."
+  },
+  {
+   "t": 9.21,
+   "texte": "He can only save one and you take the other."
+  },
+  {
+   "t": 11.66,
+   "texte": "So watch out when"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "Na4",
+   "badge": "gaffe"
+  },
+  {
+   "t": 2.51,
+   "coup": "Nxf3+",
+   "badge": "brillant"
+  },
+  {
+   "t": 4.18,
+   "coup": "Qxf3",
+   "badge": null
+  },
+  {
+   "t": 5.17,
+   "coup": "Bxe3",
+   "badge": null
+  },
+  {
+   "t": 6.0,
+   "coup": "Qxe3",
+   "badge": null
+  },
+  {
+   "t": 7.43,
+   "coup": "b5",
+   "badge": "brillant"
+  },
+  {
+   "t": 9.67,
+   "coup": "Nc3",
+   "badge": null
+  },
+  {
+   "t": 11.11,
+   "coup": "bxc4",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.0,
+   "type": "fleches"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 2.04,
+   "type": "fleches"
+  },
+  {
+   "t": 2.51,
+   "type": "coup"
+  },
+  {
+   "t": 4.18,
+   "type": "coup"
+  },
+  {
+   "t": 5.17,
+   "type": "coup"
+  },
+  {
+   "t": 6.0,
+   "type": "coup"
+  },
+  {
+   "t": 6.75,
+   "type": "fleches"
+  },
+  {
+   "t": 6.75,
+   "type": "zoom"
+  },
+  {
+   "t": 7.43,
+   "type": "coup"
+  },
+  {
+   "t": 7.9,
+   "type": "fleches"
+  },
+  {
+   "t": 8.42,
+   "type": "sticker"
+  },
+  {
+   "t": 9.67,
+   "type": "coup"
+  },
+  {
+   "t": 10.31,
+   "type": "fleches"
+  },
+  {
+   "t": 10.31,
+   "type": "zoom"
+  },
+  {
+   "t": 11.11,
+   "type": "coup"
+  },
+  {
+   "t": 11.66,
+   "type": "sticker"
+  },
+  {
+   "t": 12.33,
+   "type": "position"
+  }
+ ],
+ "musique": "baby_animals_playing.mp3"
+}
