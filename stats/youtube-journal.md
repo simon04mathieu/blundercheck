@@ -3697,3 +3697,4 @@
 ### 2026-12-08 12:01 publications/youtube/moderne_badge_a6_1.json
 {"id": "1HXU_McecDc", "url": "https://www.youtube.com/shorts/1HXU_McecDc", "statut": "public", "publier_le": null}
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "201"}
+{"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "201"}
