@@ -1,0 +1,155 @@
+{
+ "nom": "moderne_badge_a6_1_fr",
+ "tempo": 1.0,
+ "duree_s": 14.18,
+ "hook": {
+  "texte": "Il vient de gaffer :|tu prends, ou tu évites ?",
+  "fin": 2.85
+ },
+ "question": {
+  "texte": "Il vient de gaffer :|tu prends, ou tu évites ?",
+  "t": 10.98
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "Il vient de gaffer."
+  },
+  {
+   "t": 0.97,
+   "texte": "Tu prends ou tu évites ?"
+  },
+  {
+   "t": 2.85,
+   "texte": "Prends !"
+  },
+  {
+   "t": 3.83,
+   "texte": "Son cavalier reprend tout seul au bord."
+  },
+  {
+   "t": 5.84,
+   "texte": "Ta dame fait échec, et vise aussi ce cavalier."
+  },
+  {
+   "t": 8.68,
+   "texte": "Il pare l'échec tu prends le cavalier  une pièce entière."
+  },
+  {
+   "t": 11.93,
+   "texte": "Vérifie chaque échange car"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "Ba6",
+   "badge": "gaffe"
+  },
+  {
+   "t": 3.81,
+   "coup": "Bxa6",
+   "badge": "bon"
+  },
+  {
+   "t": 4.61,
+   "coup": "Nxa6",
+   "badge": null
+  },
+  {
+   "t": 6.44,
+   "coup": "Qa4+",
+   "badge": "brillant"
+  },
+  {
+   "t": 8.82,
+   "coup": "Qd7",
+   "badge": null
+  },
+  {
+   "t": 10.13,
+   "coup": "Qxa6",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.38,
+   "type": "sticker"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 0.97,
+   "type": "fleches"
+  },
+  {
+   "t": 3.81,
+   "type": "coup"
+  },
+  {
+   "t": 4.61,
+   "type": "coup"
+  },
+  {
+   "t": 5.15,
+   "type": "sticker"
+  },
+  {
+   "t": 6.1,
+   "type": "fleches"
+  },
+  {
+   "t": 6.44,
+   "type": "coup"
+  },
+  {
+   "t": 7.21,
+   "type": "fleches"
+  },
+  {
+   "t": 7.21,
+   "type": "zoom"
+  },
+  {
+   "t": 8.68,
+   "type": "sticker"
+  },
+  {
+   "t": 8.82,
+   "type": "coup"
+  },
+  {
+   "t": 9.67,
+   "type": "fleches"
+  },
+  {
+   "t": 9.67,
+   "type": "zoom"
+  },
+  {
+   "t": 10.13,
+   "type": "coup"
+  },
+  {
+   "t": 10.78,
+   "type": "sticker"
+  },
+  {
+   "t": 13.41,
+   "type": "position"
+  }
+ ],
+ "musique": "sneaky_spelunking.mp3"
+}

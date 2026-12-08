@@ -2098,3 +2098,7 @@
     voix générée : 230 caractères
     silences coupés : voix 19.28 s -> 13.57 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/moderne_badge_a6_1.mp4 {"voix_brute_s": 13.6, "tempo": 1.0, "video_s": 13.6, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "corny_candy.mp3", "mots_transcrits": 43, "minutage": "7 phrases, 6 coups, 0 pauses"}
+### commandes/perso_moderne_badge_a6_1_fr.json
+    voix générée : 230 caractères
+    silences coupés : voix 16.16 s -> 13.90 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/moderne_badge_a6_1_fr.mp4 {"voix_brute_s": 13.9, "tempo": 1.0, "video_s": 13.9, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "sneaky_spelunking.mp3", "mots_transcrits": 45, "minutage": "7 phrases, 6 coups, 0 pauses"}
