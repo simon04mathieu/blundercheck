@@ -1,14 +1,14 @@
 {
  "nom": "italienne_fourchette_b5_1",
  "tempo": 1.0,
- "duree_s": 12.96,
+ "duree_s": 12.94,
  "hook": {
   "texte": "Bishop attacked:|retreat, or trade?",
   "fin": 1.78
  },
  "question": {
   "texte": "Bishop attacked:|retreat, or trade?",
-  "t": 9.76
+  "t": 9.74
  },
  "phrases": [
   {
@@ -36,15 +36,15 @@
    "texte": "Bishop takes queen takes."
   },
   {
-   "t": 6.51,
+   "t": 6.49,
    "texte": "Now push the little pawn two pieces forked."
   },
   {
-   "t": 9.21,
+   "t": 9.19,
    "texte": "He can only save one and you take the other."
   },
   {
-   "t": 11.66,
+   "t": 11.64,
    "texte": "So watch out when"
   }
  ],
@@ -65,27 +65,27 @@
    "badge": null
   },
   {
-   "t": 5.17,
+   "t": 5.15,
    "coup": "Bxe3",
    "badge": null
   },
   {
-   "t": 6.0,
+   "t": 5.98,
    "coup": "Qxe3",
    "badge": null
   },
   {
-   "t": 7.43,
+   "t": 7.41,
    "coup": "b5",
    "badge": "brillant"
   },
   {
-   "t": 9.67,
+   "t": 9.65,
    "coup": "Nc3",
    "badge": null
   },
   {
-   "t": 11.11,
+   "t": 11.09,
    "coup": "bxc4",
    "badge": null
   }
@@ -97,16 +97,16 @@
    "type": "position"
   },
   {
-   "t": 0.48,
-   "type": "fleches"
-  },
-  {
    "t": 0.5,
    "type": "coup"
   },
   {
    "t": 0.5,
    "type": "zoom"
+  },
+  {
+   "t": 1.19,
+   "type": "fleches"
   },
   {
    "t": 2.04,
@@ -121,55 +121,55 @@
    "type": "coup"
   },
   {
-   "t": 5.17,
+   "t": 5.15,
    "type": "coup"
   },
   {
-   "t": 6.0,
+   "t": 5.98,
    "type": "coup"
   },
   {
-   "t": 6.75,
+   "t": 6.73,
    "type": "fleches"
   },
   {
-   "t": 6.75,
+   "t": 6.73,
    "type": "zoom"
   },
   {
-   "t": 7.43,
+   "t": 7.41,
    "type": "coup"
   },
   {
-   "t": 7.9,
+   "t": 7.88,
    "type": "fleches"
   },
   {
-   "t": 8.42,
+   "t": 8.4,
    "type": "sticker"
   },
   {
-   "t": 9.67,
+   "t": 9.65,
    "type": "coup"
   },
   {
-   "t": 10.31,
+   "t": 10.29,
    "type": "fleches"
   },
   {
-   "t": 10.31,
+   "t": 10.29,
    "type": "zoom"
   },
   {
-   "t": 11.11,
+   "t": 11.09,
    "type": "coup"
   },
   {
-   "t": 11.66,
+   "t": 11.64,
    "type": "sticker"
   },
   {
-   "t": 12.33,
+   "t": 12.31,
    "type": "position"
   }
  ],
