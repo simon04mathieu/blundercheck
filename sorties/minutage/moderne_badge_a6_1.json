@@ -1,0 +1,155 @@
+{
+ "nom": "moderne_badge_a6_1",
+ "tempo": 1.0,
+ "duree_s": 13.69,
+ "hook": {
+  "texte": "He just blundered:|take, or avoid?",
+  "fin": 2.5
+ },
+ "question": {
+  "texte": "He just blundered:|take, or avoid?",
+  "t": 10.49
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "He just blundered."
+  },
+  {
+   "t": 1.19,
+   "texte": "Take, or avoid?"
+  },
+  {
+   "t": 2.5,
+   "texte": "Take it!"
+  },
+  {
+   "t": 3.15,
+   "texte": "His knight takes back, all alone on the edge."
+  },
+  {
+   "t": 5.67,
+   "texte": "Now your queen gives check and sees that knight too."
+  },
+  {
+   "t": 8.8,
+   "texte": "He blocks the check, you grab the knight a whole piece."
+  },
+  {
+   "t": 11.65,
+   "texte": "So check every trade, because"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "Ba6",
+   "badge": "gaffe"
+  },
+  {
+   "t": 2.8,
+   "coup": "Bxa6",
+   "badge": "bon"
+  },
+  {
+   "t": 3.6,
+   "coup": "Nxa6",
+   "badge": null
+  },
+  {
+   "t": 6.71,
+   "coup": "Qa4+",
+   "badge": "brillant"
+  },
+  {
+   "t": 8.96,
+   "coup": "Qd7",
+   "badge": null
+  },
+  {
+   "t": 10.41,
+   "coup": "Qxa6",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.42,
+   "type": "sticker"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 1.19,
+   "type": "fleches"
+  },
+  {
+   "t": 2.8,
+   "type": "coup"
+  },
+  {
+   "t": 3.6,
+   "type": "coup"
+  },
+  {
+   "t": 4.45,
+   "type": "sticker"
+  },
+  {
+   "t": 6.08,
+   "type": "fleches"
+  },
+  {
+   "t": 6.71,
+   "type": "coup"
+  },
+  {
+   "t": 7.01,
+   "type": "fleches"
+  },
+  {
+   "t": 7.01,
+   "type": "zoom"
+  },
+  {
+   "t": 8.8,
+   "type": "sticker"
+  },
+  {
+   "t": 8.96,
+   "type": "coup"
+  },
+  {
+   "t": 9.87,
+   "type": "fleches"
+  },
+  {
+   "t": 9.87,
+   "type": "zoom"
+  },
+  {
+   "t": 10.41,
+   "type": "coup"
+  },
+  {
+   "t": 10.86,
+   "type": "sticker"
+  },
+  {
+   "t": 12.84,
+   "type": "position"
+  }
+ ],
+ "musique": "corny_candy.mp3"
+}
