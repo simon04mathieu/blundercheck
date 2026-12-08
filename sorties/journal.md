@@ -2115,3 +2115,7 @@
     voix réutilisée (0 crédit)
     silences coupés : voix 17.92 s -> 12.10 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/grec_mat_g6_1.mp4 {"voix_brute_s": 12.1, "tempo": 1.0, "video_s": 12.1, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "investigations.mp3", "mots_transcrits": 40, "minutage": "8 phrases, 6 coups, 0 pauses"}
+### commandes/perso_italienne_fourchette_b5_1.json
+    voix réutilisée (0 crédit)
+    silences coupés : voix 18.88 s -> 12.94 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/italienne_fourchette_b5_1.mp4 {"voix_brute_s": 12.9, "tempo": 1.0, "video_s": 13.0, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "baby_animals_playing.mp3", "mots_transcrits": 40, "minutage": "9 phrases, 8 coups, 0 pauses"}
