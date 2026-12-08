@@ -1,0 +1,147 @@
+{
+ "nom": "grec_mat_g6_1",
+ "tempo": 1.0,
+ "duree_s": 12.38,
+ "hook": {
+  "texte": "Queen attacked:|retreat, or sacrifice?",
+  "fin": 2.16
+ },
+ "question": {
+  "texte": "Queen attacked:|retreat, or sacrifice?",
+  "t": 9.18
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "His knight attacks your queen."
+  },
+  {
+   "t": 1.61,
+   "texte": "Retreat?"
+  },
+  {
+   "t": 2.16,
+   "texte": "No!"
+  },
+  {
+   "t": 2.75,
+   "texte": "Give the bishop with check."
+  },
+  {
+   "t": 4.12,
+   "texte": "His knight leaves its post to grab it."
+  },
+  {
+   "t": 6.23,
+   "texte": "Now the queen storms in check!"
+  },
+  {
+   "t": 8.07,
+   "texte": "He hides in the corner and your knight finishes: mate."
+  },
+  {
+   "t": 10.52,
+   "texte": "So never relax when"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "Nf6",
+   "badge": "gaffe"
+  },
+  {
+   "t": 3.05,
+   "coup": "Bxh7+",
+   "badge": "brillant"
+  },
+  {
+   "t": 4.56,
+   "coup": "Nxh7",
+   "badge": null
+  },
+  {
+   "t": 7.19,
+   "coup": "Qxf7+",
+   "badge": null
+  },
+  {
+   "t": 8.49,
+   "coup": "Kh8",
+   "badge": null
+  },
+  {
+   "t": 9.66,
+   "coup": "Ng6#",
+   "badge": "mat"
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.0,
+   "type": "fleches"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 2.75,
+   "type": "fleches"
+  },
+  {
+   "t": 2.75,
+   "type": "zoom"
+  },
+  {
+   "t": 3.05,
+   "type": "coup"
+  },
+  {
+   "t": 4.56,
+   "type": "coup"
+  },
+  {
+   "t": 6.59,
+   "type": "fleches"
+  },
+  {
+   "t": 7.19,
+   "type": "coup"
+  },
+  {
+   "t": 8.49,
+   "type": "coup"
+  },
+  {
+   "t": 9.2,
+   "type": "sticker"
+  },
+  {
+   "t": 9.2,
+   "type": "fleches"
+  },
+  {
+   "t": 9.66,
+   "type": "coup"
+  },
+  {
+   "t": 10.52,
+   "type": "sticker"
+  },
+  {
+   "t": 11.55,
+   "type": "position"
+  }
+ ],
+ "musique": "investigations.mp3"
+}
