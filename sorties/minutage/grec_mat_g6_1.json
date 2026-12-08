@@ -1,14 +1,14 @@
 {
  "nom": "grec_mat_g6_1",
  "tempo": 1.0,
- "duree_s": 12.38,
+ "duree_s": 12.39,
  "hook": {
   "texte": "Queen attacked:|retreat, or sacrifice?",
-  "fin": 2.16
+  "fin": 2.12
  },
  "question": {
   "texte": "Queen attacked:|retreat, or sacrifice?",
-  "t": 9.18
+  "t": 9.19
  },
  "phrases": [
   {
@@ -16,31 +16,31 @@
    "texte": "His knight attacks your queen."
   },
   {
-   "t": 1.61,
+   "t": 1.59,
    "texte": "Retreat?"
   },
   {
-   "t": 2.16,
+   "t": 2.12,
    "texte": "No!"
   },
   {
-   "t": 2.75,
+   "t": 2.71,
    "texte": "Give the bishop with check."
   },
   {
-   "t": 4.12,
+   "t": 4.08,
    "texte": "His knight leaves its post to grab it."
   },
   {
-   "t": 6.23,
+   "t": 6.17,
    "texte": "Now the queen storms in check!"
   },
   {
-   "t": 8.07,
+   "t": 7.99,
    "texte": "He hides in the corner and your knight finishes: mate."
   },
   {
-   "t": 10.52,
+   "t": 10.69,
    "texte": "So never relax when"
   }
  ],
@@ -51,27 +51,27 @@
    "badge": "gaffe"
   },
   {
-   "t": 3.05,
+   "t": 3.01,
    "coup": "Bxh7+",
    "badge": "brillant"
   },
   {
-   "t": 4.56,
+   "t": 4.52,
    "coup": "Nxh7",
    "badge": null
   },
   {
-   "t": 7.19,
+   "t": 7.13,
    "coup": "Qxf7+",
    "badge": null
   },
   {
-   "t": 8.49,
+   "t": 8.41,
    "coup": "Kh8",
    "badge": null
   },
   {
-   "t": 9.66,
+   "t": 9.79,
    "coup": "Ng6#",
    "badge": "mat"
   }
@@ -83,10 +83,6 @@
    "type": "position"
   },
   {
-   "t": 0.48,
-   "type": "fleches"
-  },
-  {
    "t": 0.5,
    "type": "coup"
   },
@@ -95,51 +91,55 @@
    "type": "zoom"
   },
   {
-   "t": 2.75,
+   "t": 1.59,
    "type": "fleches"
   },
   {
-   "t": 2.75,
+   "t": 2.71,
+   "type": "fleches"
+  },
+  {
+   "t": 2.71,
    "type": "zoom"
   },
   {
-   "t": 3.05,
+   "t": 3.01,
    "type": "coup"
   },
   {
-   "t": 4.56,
+   "t": 4.52,
    "type": "coup"
   },
   {
-   "t": 6.59,
+   "t": 6.51,
    "type": "fleches"
   },
   {
-   "t": 7.19,
+   "t": 7.13,
    "type": "coup"
   },
   {
-   "t": 8.49,
+   "t": 8.41,
    "type": "coup"
   },
   {
-   "t": 9.2,
+   "t": 8.97,
    "type": "sticker"
   },
   {
-   "t": 9.2,
+   "t": 8.97,
    "type": "fleches"
   },
   {
-   "t": 9.66,
+   "t": 9.79,
    "type": "coup"
   },
   {
-   "t": 10.52,
+   "t": 10.69,
    "type": "sticker"
   },
   {
-   "t": 11.55,
+   "t": 11.7,
    "type": "position"
   }
  ],

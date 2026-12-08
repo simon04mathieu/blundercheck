@@ -2132,3 +2132,7 @@
     voix réutilisée (0 crédit)
     silences coupés : voix 11.84 s -> 9.90 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/francaise_f2_mat_1_fr.mp4 {"voix_brute_s": 9.9, "tempo": 1.0, "video_s": 9.9, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "baby_animals_playing.mp3", "mots_transcrits": 33, "minutage": "6 phrases, 4 coups, 0 pauses"}
+### commandes/perso_grec_mat_g6_1.json
+    voix réutilisée (0 crédit)
+    silences coupés : voix 17.92 s -> 12.25 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/grec_mat_g6_1.mp4 {"voix_brute_s": 12.3, "tempo": 1.0, "video_s": 12.3, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "investigations.mp3", "mots_transcrits": 40, "minutage": "8 phrases, 6 coups, 0 pauses"}
