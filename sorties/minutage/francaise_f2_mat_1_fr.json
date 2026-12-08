@@ -1,0 +1,113 @@
+{
+ "nom": "francaise_f2_mat_1_fr",
+ "tempo": 1.0,
+ "duree_s": 10.16,
+ "hook": {
+  "texte": "Deux pièces attaquées :|fuir, ou frapper ?",
+  "fin": 2.47
+ },
+ "question": {
+  "texte": "Deux pièces attaquées :|fuir, ou frapper ?",
+  "t": 6.96
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "Deux de tes pièces sont attaquées."
+  },
+  {
+   "t": 1.53,
+   "texte": "Fuir ?"
+  },
+  {
+   "t": 2.47,
+   "texte": "Non  échec !"
+  },
+  {
+   "t": 4.29,
+   "texte": "Son roi n'a qu'une seule case."
+  },
+  {
+   "t": 5.86,
+   "texte": "Et ta dame se colle à lui  échec et mat."
+  },
+  {
+   "t": 8.28,
+   "texte": "Alors méfie-toi quand"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "Na4",
+   "badge": "gaffe"
+  },
+  {
+   "t": 3.33,
+   "coup": "Bf2+",
+   "badge": "brillant"
+  },
+  {
+   "t": 5.05,
+   "coup": "Kd2",
+   "badge": null
+  },
+  {
+   "t": 6.92,
+   "coup": "Qe3#",
+   "badge": "mat"
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.0,
+   "type": "fleches"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 3.33,
+   "type": "fleches"
+  },
+  {
+   "t": 3.33,
+   "type": "coup"
+  },
+  {
+   "t": 5.05,
+   "type": "coup"
+  },
+  {
+   "t": 5.86,
+   "type": "sticker"
+  },
+  {
+   "t": 6.22,
+   "type": "fleches"
+  },
+  {
+   "t": 6.92,
+   "type": "coup"
+  },
+  {
+   "t": 8.28,
+   "type": "sticker"
+  },
+  {
+   "t": 9.49,
+   "type": "position"
+  }
+ ],
+ "musique": "baby_animals_playing.mp3"
+}
