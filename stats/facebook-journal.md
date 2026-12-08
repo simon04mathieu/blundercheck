@@ -356,3 +356,5 @@
 {"reseau": "facebook", "id": "2166150820772895", "ok": true}
 ### 2026-12-08 15:01 publications/facebook/italienne_fourchette_b5_1.json
 {"reseau": "facebook", "id": "2086047832081688", "ok": true}
+### 2026-12-08 18:02 publications/facebook/grec_mat_g6_1.json
+{"reseau": "facebook", "id": "2232927040969733", "ok": true}

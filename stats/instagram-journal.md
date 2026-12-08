@@ -203,3 +203,5 @@
 {"reseau": "instagram", "id": "18190515118371227"}
 ### 2026-12-08 12:02 publications/instagram/francaise_f2_mat_1_fr.json
 {"reseau": "instagram", "id": "18151488973594154"}
+### 2026-12-08 18:02 publications/instagram/moderne_badge_a6_1_fr.json
+{"reseau": "instagram", "id": "18107026796536620"}
