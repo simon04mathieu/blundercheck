@@ -1,0 +1,36 @@
+{
+ "titre": "Two pieces attacked: run, or strike? ♟️ #chess #shorts",
+ "description": "Two pieces attacked: run, or strike? 👇 8.Na4?? Bf2+! 9.Kd2 Qe3# (French Defence)\n\n#chess #shorts",
+ "tags": [
+  "chess",
+  "chess traps",
+  "chess openings",
+  "chess tactics"
+ ],
+ "envoyer_apres": "2026-12-08T10:00:00+01:00",
+ "fichier": "sorties/francaise_f2_mat_1.mp4",
+ "concept": "francaise_f2_mat",
+ "format": "TACTIQUE",
+ "langue": "en",
+ "duree": 9.7,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "mat d'ouverture",
+  "langue": "en",
+  "duree_s": 9,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "francaise_f2_mat",
+  "niveau": "1000-1500",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 30,
+  "look": "bois",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}

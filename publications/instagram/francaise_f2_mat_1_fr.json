@@ -1,0 +1,29 @@
+{
+ "legende": "Deux pièces attaquées : fuir, ou frapper ? 👇 8.Ca4 ?? Ff2+ ! 9.Rd2 De3# (défense française) Un piège d'échecs par jour.\n\n#echecs #chess #echecsfr",
+ "envoyer_apres": "2026-12-08T13:00:00+01:00",
+ "fichier": "sorties/francaise_f2_mat_1_fr.mp4",
+ "concept": "francaise_f2_mat",
+ "format": "TACTIQUE",
+ "langue": "fr",
+ "duree": 10.2,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "mat d'ouverture",
+  "langue": "fr",
+  "duree_s": 10,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "francaise_f2_mat",
+  "niveau": "1000-1500",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 30,
+  "look": "bois",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}

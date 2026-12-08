@@ -1,0 +1,29 @@
+{
+ "legende": "He just blundered: take, or avoid? 👇 7...Ba6?? 8.Bxa6 Nxa6 9.Qa4+ wins the knight (Modern Defence) One new trap every day.\n\n#chess #chesstactics #chesstraps",
+ "envoyer_apres": "2026-12-08T13:00:00+01:00",
+ "fichier": "sorties/moderne_badge_a6_1.mp4",
+ "concept": "moderne_badge_a6",
+ "format": "TACTIQUE",
+ "langue": "en",
+ "duree": 13.7,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "piège d'ouverture",
+  "langue": "en",
+  "duree_s": 13,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "moderne_badge_a6",
+  "niveau": "1200-1500",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 32,
+  "look": "corail",
+  "fx": "badge+fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}

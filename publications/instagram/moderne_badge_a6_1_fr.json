@@ -1,0 +1,29 @@
+{
+ "legende": "Il vient de gaffer : tu prends, ou tu évites ? 👇 7...Fa6 ?? 8.Fxa6 Cxa6 9.Da4+ gagne le cavalier (défense moderne) Un piège d'échecs par jour.\n\n#echecs #chess #echecsfr",
+ "envoyer_apres": "2026-12-08T19:00:00+01:00",
+ "fichier": "sorties/moderne_badge_a6_1_fr.mp4",
+ "concept": "moderne_badge_a6",
+ "format": "TACTIQUE",
+ "langue": "fr",
+ "duree": 13.5,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "piège d'ouverture",
+  "langue": "fr",
+  "duree_s": 13,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "moderne_badge_a6",
+  "niveau": "1200-1500",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 32,
+  "look": "corail",
+  "fx": "badge+fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}

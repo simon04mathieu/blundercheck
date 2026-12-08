@@ -1,0 +1,36 @@
+{
+ "titre": "Bishop attacked: retreat, or trade? ♟️ #chess #shorts",
+ "description": "Bishop attacked: retreat, or trade? 👇 10.Na4?? Nxf3+ 11.Qxf3 Bxe3 12.Qxe3 b5! forks bishop and knight (Italian Game) Find your own blunders, free: https://blundercheck.app/try?src=youtube-en\n\n#chess #shorts",
+ "tags": [
+  "chess",
+  "chess traps",
+  "chess openings",
+  "chess tactics"
+ ],
+ "envoyer_apres": "2026-12-08T16:00:00+01:00",
+ "fichier": "sorties/italienne_fourchette_b5_1.mp4",
+ "concept": "italienne_fourchette_b5",
+ "format": "TACTIQUE",
+ "langue": "en",
+ "duree": 12.9,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "fourchette de pion",
+  "langue": "en",
+  "duree_s": 12,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "oui",
+  "fin": "boucle",
+  "motif": "italienne_fourchette_b5",
+  "niveau": "1200-1500",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 32,
+  "look": "emeraude",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}

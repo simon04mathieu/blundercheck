@@ -1,0 +1,36 @@
+{
+ "titre": "Queen attacked: retreat, or sacrifice? ♟️ #chess #shorts",
+ "description": "Queen attacked: retreat, or sacrifice? 👇 11...Nf6?? 12.Bxh7+!! Nxh7 13.Qxf7+ Kh8 14.Ng6# (12...Kh8 13.Nxf7#)\n\n#chess #shorts",
+ "tags": [
+  "chess",
+  "chess traps",
+  "chess openings",
+  "chess tactics"
+ ],
+ "envoyer_apres": "2026-12-08T19:00:00+01:00",
+ "fichier": "sorties/grec_mat_g6_1.mp4",
+ "concept": "grec_mat_g6",
+ "format": "TACTIQUE",
+ "langue": "en",
+ "duree": 12.4,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "sacrifice et mat",
+  "langue": "en",
+  "duree_s": 12,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "grec_mat_g6",
+  "niveau": "1800-2000",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 28,
+  "look": "ardoise",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}
