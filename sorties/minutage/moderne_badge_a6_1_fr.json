@@ -1,14 +1,14 @@
 {
  "nom": "moderne_badge_a6_1_fr",
  "tempo": 1.0,
- "duree_s": 14.18,
+ "duree_s": 13.47,
  "hook": {
   "texte": "Il vient de gaffer :|tu prends, ou tu évites ?",
-  "fin": 2.85
+  "fin": 2.75
  },
  "question": {
   "texte": "Il vient de gaffer :|tu prends, ou tu évites ?",
-  "t": 10.98
+  "t": 10.27
  },
  "phrases": [
   {
@@ -16,27 +16,27 @@
    "texte": "Il vient de gaffer."
   },
   {
-   "t": 0.97,
+   "t": 0.99,
    "texte": "Tu prends ou tu évites ?"
   },
   {
-   "t": 2.85,
+   "t": 2.75,
    "texte": "Prends !"
   },
   {
-   "t": 3.83,
+   "t": 4.01,
    "texte": "Son cavalier reprend tout seul au bord."
   },
   {
-   "t": 5.84,
+   "t": 6.15,
    "texte": "Ta dame fait échec, et vise aussi ce cavalier."
   },
   {
-   "t": 8.68,
-   "texte": "Il pare l'échec tu prends le cavalier  une pièce entière."
+   "t": 9.02,
+   "texte": "Il pare l'échec tu prends le cavalier."
   },
   {
-   "t": 11.93,
+   "t": 11.2,
    "texte": "Vérifie chaque échange car"
   }
  ],
@@ -47,27 +47,27 @@
    "badge": "gaffe"
   },
   {
-   "t": 3.81,
+   "t": 3.95,
    "coup": "Bxa6",
    "badge": "bon"
   },
   {
-   "t": 4.61,
+   "t": 4.75,
    "coup": "Nxa6",
    "badge": null
   },
   {
-   "t": 6.44,
+   "t": 6.79,
    "coup": "Qa4+",
    "badge": "brillant"
   },
   {
-   "t": 8.82,
+   "t": 9.26,
    "coup": "Qd7",
    "badge": null
   },
   {
-   "t": 10.13,
+   "t": 10.51,
    "coup": "Qxa6",
    "badge": null
   }
@@ -91,63 +91,63 @@
    "type": "zoom"
   },
   {
-   "t": 0.97,
+   "t": 0.99,
    "type": "fleches"
   },
   {
-   "t": 3.81,
+   "t": 3.95,
    "type": "coup"
   },
   {
-   "t": 4.61,
+   "t": 4.75,
    "type": "coup"
   },
   {
-   "t": 5.15,
+   "t": 5.36,
    "type": "sticker"
   },
   {
-   "t": 6.1,
+   "t": 6.41,
    "type": "fleches"
   },
   {
-   "t": 6.44,
+   "t": 6.79,
    "type": "coup"
   },
   {
-   "t": 7.21,
+   "t": 7.25,
    "type": "fleches"
   },
   {
-   "t": 7.21,
+   "t": 7.25,
    "type": "zoom"
   },
   {
-   "t": 8.68,
+   "t": 9.02,
    "type": "sticker"
   },
   {
-   "t": 8.82,
+   "t": 9.26,
    "type": "coup"
   },
   {
-   "t": 9.67,
+   "t": 10.11,
    "type": "fleches"
   },
   {
-   "t": 9.67,
+   "t": 10.11,
    "type": "zoom"
   },
   {
-   "t": 10.13,
+   "t": 10.51,
    "type": "coup"
   },
   {
-   "t": 10.78,
+   "t": 11.2,
    "type": "sticker"
   },
   {
-   "t": 13.41,
+   "t": 12.7,
    "type": "position"
   }
  ],

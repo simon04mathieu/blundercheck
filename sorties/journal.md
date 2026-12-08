@@ -2119,3 +2119,7 @@
     voix réutilisée (0 crédit)
     silences coupés : voix 18.88 s -> 12.94 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/italienne_fourchette_b5_1.mp4 {"voix_brute_s": 12.9, "tempo": 1.0, "video_s": 13.0, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "baby_animals_playing.mp3", "mots_transcrits": 40, "minutage": "9 phrases, 8 coups, 0 pauses"}
+### commandes/perso_moderne_badge_a6_1_fr.json
+    voix générée : 210 caractères
+    silences coupés : voix 15.84 s -> 13.19 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/moderne_badge_a6_1_fr.mp4 {"voix_brute_s": 13.2, "tempo": 1.0, "video_s": 13.2, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "sneaky_spelunking.mp3", "mots_transcrits": 43, "minutage": "7 phrases, 6 coups, 0 pauses"}
