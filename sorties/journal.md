@@ -2107,3 +2107,7 @@
     Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
     silences coupés : voix 14.08 s -> 9.63 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/francaise_f2_mat_1.mp4 {"voix_brute_s": 9.6, "tempo": 1.0, "video_s": 9.7, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "got_him_from_behind.mp3", "mots_transcrits": 32, "minutage": "6 phrases, 4 coups, 0 pauses"}
+### commandes/perso_francaise_f2_mat_1_fr.json
+    voix réutilisée (0 crédit)
+    silences coupés : voix 11.84 s -> 9.88 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/francaise_f2_mat_1_fr.mp4 {"voix_brute_s": 9.9, "tempo": 1.0, "video_s": 9.9, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "baby_animals_playing.mp3", "mots_transcrits": 33, "minutage": "6 phrases, 4 coups, 0 pauses"}
