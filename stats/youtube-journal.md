@@ -3673,3 +3673,6 @@
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "201"}
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "201"}
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "201"}
+{"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "201"}
+### 2026-12-08 09:01 publications/youtube/francaise_f2_mat_1.json
+{"id": "IMskeoPsSi8", "url": "https://www.youtube.com/shorts/IMskeoPsSi8", "statut": "public", "publier_le": null}
