@@ -1,0 +1,36 @@
+{
+ "titre": "Knight check: fork the queen, or sacrifice? ♟️ #chess #shorts",
+ "description": "Knight check: fork the queen, or sacrifice? 👇 10.Kh1?? Ng3+!! 11.hxg3 Qh6+ 12.Qh5 Qxh5# (10...Nf2+? lets the rook take)\n\n#chess #shorts",
+ "tags": [
+  "chess",
+  "chess traps",
+  "chess openings",
+  "chess tactics"
+ ],
+ "envoyer_apres": "2026-12-09T19:00:00+01:00",
+ "fichier": "sorties/deux_cavaliers_mat_h5_1.mp4",
+ "concept": "deux_cavaliers_mat_h5",
+ "format": "TACTIQUE",
+ "langue": "en",
+ "duree": 12.0,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "sacrifice et mat",
+  "langue": "en",
+  "duree_s": 12,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "deux_cavaliers_mat_h5",
+  "niveau": "1600-1700",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 28,
+  "look": "ardoise",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}

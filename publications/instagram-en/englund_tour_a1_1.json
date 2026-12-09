@@ -1,0 +1,29 @@
+{
+ "legende": "Rook in the corner: grab it, or check first? 👇 8.Nd5?? Bb4+! 9.Nxb4 Qc3+ 10.Qd2 Qxa1+ (then 11.Qd1 Qc3+ 12.Qd2 Qxc7 wins the bishop too) Find your own blunders, free: https://blundercheck.app/try?src=instagram-en One new trap every day.\n\n#chess #chesstactics #chesstraps",
+ "envoyer_apres": "2026-12-09T16:00:00+01:00",
+ "fichier": "sorties/englund_tour_a1_1.mp4",
+ "concept": "englund_tour_a1",
+ "format": "TACTIQUE",
+ "langue": "en",
+ "duree": 13.0,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "échec intermédiaire",
+  "langue": "en",
+  "duree_s": 13,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "oui",
+  "fin": "boucle",
+  "motif": "englund_tour_a1",
+  "niveau": "1700-1800",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 26,
+  "look": "emeraude",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}

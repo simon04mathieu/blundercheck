@@ -1,0 +1,36 @@
+{
+ "titre": "He just blundered: push, or jump? ♟️ #chess #shorts",
+ "description": "He just blundered: push, or jump? 👇 11...Nh5?? 12.Nd5! Nf4 13.Nc7+ Qxc7 14.Qxc7 (Sicilian Najdorf)\n\n#chess #shorts",
+ "tags": [
+  "chess",
+  "chess traps",
+  "chess openings",
+  "chess tactics"
+ ],
+ "envoyer_apres": "2026-12-09T13:00:00+01:00",
+ "fichier": "sorties/najdorf_badge_d5_1.mp4",
+ "concept": "najdorf_badge_d5",
+ "format": "TACTIQUE",
+ "langue": "en",
+ "duree": 12.1,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "piège d'ouverture",
+  "langue": "en",
+  "duree_s": 12,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "najdorf_badge_d5",
+  "niveau": "1800-2000",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 25,
+  "look": "corail",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}

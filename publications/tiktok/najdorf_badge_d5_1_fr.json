@@ -1,0 +1,33 @@
+{
+ "legende": "Il vient de gaffer : tu pousses, ou tu sautes ? 👇 11...Ch5 ?? 12.Cd5 ! Cf4 13.Cc7+ Dxc7 14.Dxc7 (sicilienne Najdorf) Un piège d'échecs par jour. #echecs #chess #echecsfr",
+ "envoyer_apres": "2026-12-09T00:00:00+01:00",
+ "heure_conseillee": "2026-12-09T19:00:00+01:00",
+ "repere": "19 h · najdorf_badge_d5_1_fr · 12.5 s",
+ "ia": true,
+ "marque": true,
+ "fichier": "sorties/najdorf_badge_d5_1_fr.mp4",
+ "concept": "najdorf_badge_d5",
+ "format": "TACTIQUE",
+ "langue": "fr",
+ "duree": 12.5,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "piège d'ouverture",
+  "langue": "fr",
+  "duree_s": 12,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "najdorf_badge_d5",
+  "niveau": "1800-2000",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 25,
+  "look": "corail",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}
