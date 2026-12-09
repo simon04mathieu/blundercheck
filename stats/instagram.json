@@ -1,8 +1,40 @@
 {
- "releve": "2026-12-08T05:26:51Z",
+ "releve": "2026-12-09T02:08:04Z",
  "compte": "blundercheckapp",
  "abonnes": 7,
  "publications": [
+  {
+   "id": "18107026796536620",
+   "caption": "Il vient de gaffer : tu prends, ou tu évites ? 👇 7...Fa6 ?? 8.Fxa6 Cxa6 9.Da4+ g",
+   "comments_count": 0,
+   "like_count": 1,
+   "media_product_type": "REELS",
+   "permalink": "https://www.instagram.com/reel/DgsmZcdgJLi/",
+   "timestamp": "2026-12-08T18:01:59+0000",
+   "insights": {
+    "views": 203,
+    "reach": 126,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 1
+   }
+  },
+  {
+   "id": "18151488973594154",
+   "caption": "Deux pièces attaquées : fuir, ou frapper ? 👇 8.Ca4 ?? Ff2+ ! 9.Rd2 De3# (défense",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "REELS",
+   "permalink": "https://www.instagram.com/reel/Dgr9MLzRQL4/",
+   "timestamp": "2026-12-08T12:01:55+0000",
+   "insights": {
+    "views": 204,
+    "reach": 124,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0
+   }
+  },
   {
    "id": "18190515118371227",
    "caption": "Prends en e4 : cavalier, ou pion ? 👇 4...Cxe4 ?? 5.Fxd8 gagne la dame. 4...dxe4 ",
@@ -348,8 +380,8 @@
    "permalink": "https://www.instagram.com/reel/DgPocMZJpbb/",
    "timestamp": "2026-11-27T12:01:48+0000",
    "insights": {
-    "views": 1920,
-    "reach": 1194,
+    "views": 1921,
+    "reach": 1195,
     "shares": 0,
     "saved": 0,
     "total_interactions": 10
@@ -446,38 +478,6 @@
    "insights": {
     "views": 220,
     "reach": 124,
-    "shares": 0,
-    "saved": 0,
-    "total_interactions": 2
-   }
-  },
-  {
-   "id": "17956859046090955",
-   "caption": "Quel coup te sauve ? 👇 1.Th2+ ! Rxh2 et les Blancs n'ont plus de coup : pat. Tou",
-   "comments_count": 0,
-   "like_count": 0,
-   "media_product_type": "REELS",
-   "permalink": "https://www.instagram.com/reel/DgF-cy9iCWS/",
-   "timestamp": "2026-11-23T18:01:43+0000",
-   "insights": {
-    "views": 189,
-    "reach": 116,
-    "shares": 0,
-    "saved": 0,
-    "total_interactions": 0
-   }
-  },
-  {
-   "id": "18102384806429330",
-   "caption": "Pousser ou prendre ? 👇 Seul 1.e6 ! gagne : son roi est coincé et le tien prend l",
-   "comments_count": 0,
-   "like_count": 2,
-   "media_product_type": "REELS",
-   "permalink": "https://www.instagram.com/reel/DgFVRAUgi9n/",
-   "timestamp": "2026-11-23T12:01:48+0000",
-   "insights": {
-    "views": 192,
-    "reach": 125,
     "shares": 0,
     "saved": 0,
     "total_interactions": 2
