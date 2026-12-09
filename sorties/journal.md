@@ -2153,3 +2153,7 @@
     voix générée : 168 caractères
     silences coupés : voix 14.96 s -> 9.96 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/indienne_mat_f1_1.mp4 {"voix_brute_s": 10.0, "tempo": 1.0, "video_s": 10.0, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "corny_candy.mp3", "mots_transcrits": 32, "minutage": "7 phrases, 4 coups, 0 pauses"}
+### commandes/perso_indienne_mat_f1_1_fr.json
+    voix générée : 176 caractères
+    silences coupés : voix 13.92 s -> 12.64 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/indienne_mat_f1_1_fr.mp4 {"voix_brute_s": 12.6, "tempo": 1.0, "video_s": 12.7, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "corny_candy.mp3", "mots_transcrits": 44, "minutage": "7 phrases, 4 coups, 0 pauses"}

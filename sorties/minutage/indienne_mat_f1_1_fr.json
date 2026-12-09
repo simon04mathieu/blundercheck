@@ -1,0 +1,121 @@
+{
+ "nom": "indienne_mat_f1_1_fr",
+ "tempo": 1.0,
+ "duree_s": 13.14,
+ "hook": {
+  "texte": "Tu prends le fou,|ou le pion ?",
+  "fin": 2.75
+ },
+ "question": {
+  "texte": "Tu prends le fou,|ou le pion ?",
+  "t": 9.94
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "Il prend ton fou."
+  },
+  {
+   "t": 0.99,
+   "texte": "Tu prends le sien ?"
+  },
+  {
+   "t": 2.75,
+   "texte": "Non !"
+  },
+  {
+   "t": 3.49,
+   "texte": "Prends le pion avec échec !"
+  },
+  {
+   "t": 5.59,
+   "texte": "Son roi n'a qu'une seule case."
+  },
+  {
+   "t": 7.14,
+   "texte": "Et ta dame glisse, croque le dernier gardien  mat."
+  },
+  {
+   "t": 11.66,
+   "texte": "Pas de panique quand"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "axb4",
+   "badge": "gaffe"
+  },
+  {
+   "t": 3.85,
+   "coup": "Qxf2+",
+   "badge": "brillant"
+  },
+  {
+   "t": 6.32,
+   "coup": "Kd1",
+   "badge": null
+  },
+  {
+   "t": 8.29,
+   "coup": "Qxf1#",
+   "badge": "mat"
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 0.99,
+   "type": "fleches"
+  },
+  {
+   "t": 3.49,
+   "type": "fleches"
+  },
+  {
+   "t": 3.49,
+   "type": "zoom"
+  },
+  {
+   "t": 3.85,
+   "type": "coup"
+  },
+  {
+   "t": 6.32,
+   "type": "coup"
+  },
+  {
+   "t": 7.14,
+   "type": "sticker"
+  },
+  {
+   "t": 7.38,
+   "type": "fleches"
+  },
+  {
+   "t": 8.29,
+   "type": "coup"
+  },
+  {
+   "t": 11.66,
+   "type": "sticker"
+  },
+  {
+   "t": 12.49,
+   "type": "position"
+  }
+ ],
+ "musique": "corny_candy.mp3"
+}
