@@ -1,0 +1,117 @@
+{
+ "nom": "indienne_mat_f1_1",
+ "tempo": 1.0,
+ "duree_s": 10.06,
+ "hook": {
+  "texte": "Take the bishop,|or the pawn?",
+  "fin": 1.8
+ },
+ "question": {
+  "texte": "Take the bishop,|or the pawn?",
+  "t": 6.86
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "He takes your bishop."
+  },
+  {
+   "t": 1.05,
+   "texte": "Grab his?"
+  },
+  {
+   "t": 1.8,
+   "texte": "No!"
+  },
+  {
+   "t": 2.39,
+   "texte": "Take the pawn with check!"
+  },
+  {
+   "t": 3.86,
+   "texte": "His king has just one square."
+  },
+  {
+   "t": 5.45,
+   "texte": "Now your queen slides over takes the last guard: mate."
+  },
+  {
+   "t": 8.68,
+   "texte": "So don't panic when"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "axb4",
+   "badge": "gaffe"
+  },
+  {
+   "t": 2.67,
+   "coup": "Qxf2+",
+   "badge": "brillant"
+  },
+  {
+   "t": 4.48,
+   "coup": "Kd1",
+   "badge": null
+  },
+  {
+   "t": 7.04,
+   "coup": "Qxf1#",
+   "badge": "mat"
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 1.05,
+   "type": "fleches"
+  },
+  {
+   "t": 2.39,
+   "type": "fleches"
+  },
+  {
+   "t": 2.67,
+   "type": "coup"
+  },
+  {
+   "t": 4.48,
+   "type": "coup"
+  },
+  {
+   "t": 5.45,
+   "type": "sticker"
+  },
+  {
+   "t": 5.85,
+   "type": "fleches"
+  },
+  {
+   "t": 7.04,
+   "type": "coup"
+  },
+  {
+   "t": 8.68,
+   "type": "sticker"
+  },
+  {
+   "t": 9.41,
+   "type": "position"
+  }
+ ],
+ "musique": "corny_candy.mp3"
+}

@@ -2149,3 +2149,7 @@
     voix générée : 217 caractères
     silences coupés : voix 18.48 s -> 12.90 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/englund_tour_a1_1.mp4 {"voix_brute_s": 12.9, "tempo": 1.0, "video_s": 12.9, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "losing_your_marbles.mp3", "mots_transcrits": 41, "minutage": "9 phrases, 6 coups, 0 pauses"}
+### commandes/perso_indienne_mat_f1_1.json
+    voix générée : 168 caractères
+    silences coupés : voix 14.96 s -> 9.96 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/indienne_mat_f1_1.mp4 {"voix_brute_s": 10.0, "tempo": 1.0, "video_s": 10.0, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "corny_candy.mp3", "mots_transcrits": 32, "minutage": "7 phrases, 4 coups, 0 pauses"}
