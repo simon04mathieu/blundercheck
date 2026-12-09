@@ -1,5 +1,5 @@
 {
- "date": "2026-12-09T12:01:22.566929+00:00",
+ "date": "2026-12-09T12:11:20.641231+00:00",
  "chaine": {
   "id": "UCOeNkeulS5bvT5MQ9ZjhqmA",
   "nom": "BlunderCheck",
@@ -7,6 +7,15 @@
   "uploads": "UUOeNkeulS5bvT5MQ9ZjhqmA"
  },
  "videos": {
+  "Mx_hrl3rGi0": {
+   "titre": "He just blundered: push, or jump? ♟️ #chess #shorts",
+   "publiee": "2026-12-09T12:01:38Z",
+   "statut": "public",
+   "duree": "PT13S",
+   "vues": 5,
+   "jaime": 0,
+   "commentaires": 0
+  },
   "5OoRRahh7OY": {
    "titre": "Take the bishop, or the pawn? ♟️ #chess #shorts",
    "publiee": "2026-12-09T09:01:49Z",
@@ -21,8 +30,8 @@
    "publiee": "2026-12-08T18:01:38Z",
    "statut": "public",
    "duree": "PT13S",
-   "vues": 11560,
-   "jaime": 82,
+   "vues": 11685,
+   "jaime": 81,
    "commentaires": 0
   },
   "1MJ1qJZKKvs": {
@@ -30,7 +39,7 @@
    "publiee": "2026-12-08T15:01:48Z",
    "statut": "public",
    "duree": "PT14S",
-   "vues": 4072,
+   "vues": 4110,
    "jaime": 25,
    "commentaires": 0
   },
@@ -48,7 +57,7 @@
    "publiee": "2026-12-08T09:01:51Z",
    "statut": "public",
    "duree": "PT10S",
-   "vues": 2425,
+   "vues": 2466,
    "jaime": 8,
    "commentaires": 0
   },
@@ -1795,15 +1804,6 @@
    "statut": "public",
    "duree": "PT53S",
    "vues": 1,
-   "jaime": 1,
-   "commentaires": 0
-  },
-  "xFzd1nN-67M": {
-   "titre": "Piège d'échecs : ce pion f6 lui a tout coûté (défense Damiano) #Shorts",
-   "publiee": "2026-10-21T17:30:40Z",
-   "statut": "public",
-   "duree": "PT51S",
-   "vues": 3,
    "jaime": 1,
    "commentaires": 0
   }
