@@ -1,0 +1,163 @@
+{
+ "nom": "najdorf_badge_d5_1",
+ "tempo": 1.0,
+ "duree_s": 13.23,
+ "hook": {
+  "texte": "He just blundered:|push, or jump?",
+  "fin": 2.56
+ },
+ "question": {
+  "texte": "He just blundered:|push, or jump?",
+  "t": 10.03
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "He just blundered."
+  },
+  {
+   "t": 1.15,
+   "texte": "Push, or jump?"
+  },
+  {
+   "t": 2.56,
+   "texte": "Jump!"
+  },
+  {
+   "t": 3.07,
+   "texte": "Right into the middle."
+  },
+  {
+   "t": 4.06,
+   "texte": "He attacks it."
+  },
+  {
+   "t": 4.97,
+   "texte": "Ignore him check!"
+  },
+  {
+   "t": 6.17,
+   "texte": "King and rook forked."
+  },
+  {
+   "t": 7.86,
+   "texte": "Only his queen can take and your queen takes her."
+  },
+  {
+   "t": 10.41,
+   "texte": "Now look twice because"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "Nh5",
+   "badge": "gaffe"
+  },
+  {
+   "t": 3.07,
+   "coup": "Nd5",
+   "badge": "brillant"
+  },
+  {
+   "t": 4.24,
+   "coup": "Nf4",
+   "badge": null
+  },
+  {
+   "t": 5.76,
+   "coup": "Nc7+",
+   "badge": "brillant"
+  },
+  {
+   "t": 8.66,
+   "coup": "Qxc7",
+   "badge": null
+  },
+  {
+   "t": 9.85,
+   "coup": "Qxc7",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.36,
+   "type": "sticker"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 1.15,
+   "type": "fleches"
+  },
+  {
+   "t": 1.39,
+   "type": "fleches"
+  },
+  {
+   "t": 3.07,
+   "type": "coup"
+  },
+  {
+   "t": 4.24,
+   "type": "coup"
+  },
+  {
+   "t": 5.39,
+   "type": "fleches"
+  },
+  {
+   "t": 5.39,
+   "type": "zoom"
+  },
+  {
+   "t": 5.76,
+   "type": "coup"
+  },
+  {
+   "t": 6.17,
+   "type": "fleches"
+  },
+  {
+   "t": 7.86,
+   "type": "sticker"
+  },
+  {
+   "t": 8.66,
+   "type": "coup"
+  },
+  {
+   "t": 9.35,
+   "type": "fleches"
+  },
+  {
+   "t": 9.35,
+   "type": "zoom"
+  },
+  {
+   "t": 9.85,
+   "type": "coup"
+  },
+  {
+   "t": 10.41,
+   "type": "sticker"
+  },
+  {
+   "t": 12.14,
+   "type": "position"
+  }
+ ],
+ "musique": "kitty_down_the_stairs.mp3"
+}

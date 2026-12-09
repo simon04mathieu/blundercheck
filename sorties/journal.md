@@ -2157,3 +2157,7 @@
     voix générée : 176 caractères
     silences coupés : voix 13.92 s -> 12.64 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/indienne_mat_f1_1_fr.mp4 {"voix_brute_s": 12.6, "tempo": 1.0, "video_s": 12.7, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "corny_candy.mp3", "mots_transcrits": 44, "minutage": "7 phrases, 4 coups, 0 pauses"}
+### commandes/perso_najdorf_badge_d5_1.json
+    voix générée : 194 caractères
+    silences coupés : voix 17.68 s -> 12.95 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/najdorf_badge_d5_1.mp4 {"voix_brute_s": 12.9, "tempo": 1.0, "video_s": 13.0, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "kitty_down_the_stairs.mp3", "mots_transcrits": 35, "minutage": "9 phrases, 6 coups, 0 pauses"}
