@@ -3568,3 +3568,4 @@ Reference&#32;&#35;15&#46;d4f8da17&#46;1795791095&#46;12e17fb6
 ### 2026-12-09 00:16 publications/tiktok-en/najdorf_badge_d5_1.json
 {"publish_id": "v_inbox_file~v2.7717091344737355798", "mode": "brouillon", "vie_privee": null, "legende": "He just blundered: push, or jump? 👇 11...Nh5?? 12.Nd5! Nf4 13.Nc7+ Qxc7 14.Qxc7 (Sicilian Najdorf) One new trap every day.\n\nWrite your move in the comments, then follow for tomorrow's.\n\n#chess #chesstactics #chesstraps #chesspuzzle #chesstok #chessgame"}
 {"compte": "BlunderCheck • Chess", "utilisateur": "blundercheck.ches", "abonnes": 93, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
+{"compte": "BlunderCheck • Chess", "utilisateur": "blundercheck.ches", "abonnes": 93, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
