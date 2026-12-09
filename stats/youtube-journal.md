@@ -3850,3 +3850,6 @@
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "204"}
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "204"}
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "204"}
+{"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "204"}
+### 2026-12-09 12:01 publications/youtube/najdorf_badge_d5_1.json
+{"id": "Mx_hrl3rGi0", "url": "https://www.youtube.com/shorts/Mx_hrl3rGi0", "statut": "public", "publier_le": null}
