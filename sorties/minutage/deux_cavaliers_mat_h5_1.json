@@ -1,0 +1,151 @@
+{
+ "nom": "deux_cavaliers_mat_h5_1",
+ "tempo": 1.0,
+ "duree_s": 11.96,
+ "hook": {
+  "texte": "Knight check:|fork the queen, or sacrifice?",
+  "fin": 2.2
+ },
+ "question": {
+  "texte": "Knight check:|fork the queen, or sacrifice?",
+  "t": 8.76
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "His king hides in the corner."
+  },
+  {
+   "t": 1.59,
+   "texte": "Fork?"
+  },
+  {
+   "t": 2.2,
+   "texte": "No!"
+  },
+  {
+   "t": 2.71,
+   "texte": "Give your knight away, with check!"
+  },
+  {
+   "t": 4.24,
+   "texte": "His pawn must take."
+  },
+  {
+   "t": 5.47,
+   "texte": "The side file opens: check!"
+  },
+  {
+   "t": 7.17,
+   "texte": "Only his queen can block."
+  },
+  {
+   "t": 8.62,
+   "texte": "Take her checkmate."
+  },
+  {
+   "t": 9.92,
+   "texte": "So never feel safe just because"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "Kh1",
+   "badge": "gaffe"
+  },
+  {
+   "t": 3.23,
+   "coup": "Ng3+",
+   "badge": "brillant"
+  },
+  {
+   "t": 4.74,
+   "coup": "hxg3",
+   "badge": null
+  },
+  {
+   "t": 6.76,
+   "coup": "Qh6+",
+   "badge": null
+  },
+  {
+   "t": 7.95,
+   "coup": "Qh5",
+   "badge": null
+  },
+  {
+   "t": 9.33,
+   "coup": "Qxh5#",
+   "badge": "mat"
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 1.59,
+   "type": "fleches"
+  },
+  {
+   "t": 2.71,
+   "type": "fleches"
+  },
+  {
+   "t": 2.71,
+   "type": "zoom"
+  },
+  {
+   "t": 3.23,
+   "type": "coup"
+  },
+  {
+   "t": 4.74,
+   "type": "coup"
+  },
+  {
+   "t": 5.47,
+   "type": "sticker"
+  },
+  {
+   "t": 5.47,
+   "type": "fleches"
+  },
+  {
+   "t": 6.76,
+   "type": "coup"
+  },
+  {
+   "t": 7.95,
+   "type": "coup"
+  },
+  {
+   "t": 8.62,
+   "type": "fleches"
+  },
+  {
+   "t": 9.33,
+   "type": "coup"
+  },
+  {
+   "t": 9.92,
+   "type": "sticker"
+  },
+  {
+   "t": 10.95,
+   "type": "position"
+  }
+ ],
+ "musique": "investigations.mp3"
+}
