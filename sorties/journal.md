@@ -2170,3 +2170,7 @@
     Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
     silences coupés : voix 12.56 s -> 10.90 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/indienne_mat_f1_1_fr.mp4 {"voix_brute_s": 10.9, "tempo": 1.0, "video_s": 10.9, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "corny_candy.mp3", "mots_transcrits": 37, "minutage": "7 phrases, 4 coups, 0 pauses"}
+### commandes/perso_najdorf_badge_d5_1.json
+    voix réutilisée (0 crédit)
+    silences coupés : voix 17.68 s -> 12.24 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/najdorf_badge_d5_1.mp4 {"voix_brute_s": 12.2, "tempo": 1.0, "video_s": 12.3, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "kitty_down_the_stairs.mp3", "mots_transcrits": 34, "minutage": "9 phrases, 6 coups, 0 pauses"}
