@@ -248,6 +248,56 @@
   "ligne_uci": "g1f3 g8f6 c2c4 g7g6 b1c3 f8g7 d2d4 e8g8 c1f4 d7d5 d1b3 d5c4 b3c4 c7c6 e2e4 b8d7 a1d1 d7b6 c4c5 c8g4 f4g5 b6a4 c5a3 a4c3 b2c3 f6e4 g5e7 d8b6 f1c4 e4c3 e7c5 f8e8 e1f1 g4e6 c5b6 e6c4 f1g1 c3e2 g1f1 e2d4 f1g1 d4e2 g1f1 e2c3 f1g1 a7b6 a3b4 a8a4 b4b6 c3d1 h2h3 a4a2 g1h2 d1f2 h1e1 e8e1 b6d8 g7f8 f3e1 c4d5 e1f3 f2e4 d8b8 b7b5 h3h4 h7h5 f3e5 g8g7 h2g1 f8c5 g1f1 e4g3 f1e1 c5b4 e1d1 d5b3 d1c1 g3e2 c1b1 e2c3 b1c1 a2c2"
  },
  {
+  "nom": "badge_dame_a4_1",
+  "langue": "en",
+  "concept": "badge_dame_a4",
+  "sujet": "He just blundered. Can you see why? ♟️",
+  "reseaux": {
+   "youtube": "publié 2026-12-05",
+   "tiktok-en": "publié 2026-12-05",
+   "facebook": "publié 2026-12-05",
+   "threads": "publié 2026-12-05"
+  },
+  "statut": "publié",
+  "test": null,
+  "variante": null,
+  "position_depart": "rnb1kb1r/ppp2ppp/1q2pn2/8/3P4/2N2N2/PPPB1PPP/1R1QKB1R b",
+  "position_finale": "rnb1kb1r/ppp2ppp/1q2pn2/8/3P4/2N2N2/PPPB1PPP/1R1QKB1R b",
+  "positions": [
+   "r1b1kb1r/ppp2ppp/1qn1pn2/8/3P4/2N2N2/PPPB1PPP/1R1QKB1R w",
+   "r1b1kb1r/ppp2ppp/1qn1pn2/8/N2P4/5N2/PPPB1PPP/1R1QKB1R b",
+   "r1b1kb1r/ppp2ppp/2n1pn2/8/N2N4/8/PPPB1PPP/1R1QKB1R b",
+   "r1b1kb1r/ppp2ppp/2n1pn2/8/N2q4/5N2/PPPB1PPP/1R1QKB1R w",
+   "r1b1kb1r/ppp2ppp/4pn2/8/N2n4/8/PPPB1PPP/1R1QKB1R w",
+   "rnb1kb1r/ppp2ppp/1q2pn2/8/3P4/2N2N2/PPPB1PPP/1R1QKB1R b"
+  ],
+  "ligne_uci": ""
+ },
+ {
+  "nom": "badge_dame_a4_1_fr",
+  "langue": "fr",
+  "concept": "badge_dame_a4",
+  "sujet": "Il vient de gaffer. Tu vois pourquoi ? 👇 7...Cc6?? 8.Ca4 ! enferme la dame. (défense française) Un piège d'éch",
+  "reseaux": {
+   "tiktok": "publié 2026-12-05",
+   "instagram": "publié 2026-12-05"
+  },
+  "statut": "publié",
+  "test": null,
+  "variante": null,
+  "position_depart": "rnb1kb1r/ppp2ppp/1q2pn2/8/3P4/2N2N2/PPPB1PPP/1R1QKB1R b",
+  "position_finale": "rnb1kb1r/ppp2ppp/1q2pn2/8/3P4/2N2N2/PPPB1PPP/1R1QKB1R b",
+  "positions": [
+   "r1b1kb1r/ppp2ppp/1qn1pn2/8/3P4/2N2N2/PPPB1PPP/1R1QKB1R w",
+   "r1b1kb1r/ppp2ppp/1qn1pn2/8/N2P4/5N2/PPPB1PPP/1R1QKB1R b",
+   "r1b1kb1r/ppp2ppp/2n1pn2/8/N2N4/8/PPPB1PPP/1R1QKB1R b",
+   "r1b1kb1r/ppp2ppp/2n1pn2/8/N2q4/5N2/PPPB1PPP/1R1QKB1R w",
+   "r1b1kb1r/ppp2ppp/4pn2/8/N2n4/8/PPPB1PPP/1R1QKB1R w",
+   "rnb1kb1r/ppp2ppp/1q2pn2/8/3P4/2N2N2/PPPB1PPP/1R1QKB1R b"
+  ],
+  "ligne_uci": ""
+ },
+ {
   "nom": "badge_enfilade_d8_1",
   "langue": "en",
   "concept": "badge_enfilade_d8",
@@ -300,17 +350,117 @@
   "ligne_uci": ""
  },
  {
+  "nom": "badge_hollandais_h6_1",
+  "langue": "en",
+  "concept": "badge_hollandais",
+  "sujet": "He just blundered. Can you see why? ♟️",
+  "reseaux": {
+   "youtube": "publié 2026-12-04",
+   "tiktok-en": "publié 2026-12-04",
+   "facebook": "publié 2026-12-04",
+   "threads": "publié 2026-12-04"
+  },
+  "statut": "publié",
+  "test": null,
+  "variante": null,
+  "position_depart": "rnbqkbnr/ppppp3/8/6pp/3P1p2/3BP1B1/PPP2PPP/RN1QK1NR b",
+  "position_finale": "rnbqkbnr/ppppp3/8/6pp/3P1p2/3BP1B1/PPP2PPP/RN1QK1NR b",
+  "positions": [
+   "rnbqkbn1/ppppp3/6B1/6pr/3P1p2/4P1B1/PPP2PPP/RN2K1NR b",
+   "rnbqkbn1/ppppp3/7r/6pQ/3P1p2/3BP1B1/PPP2PPP/RN2K1NR b",
+   "rnbqkbn1/ppppp3/7r/6pp/3P1p2/3BP1B1/PPP2PPP/RN1QK1NR w",
+   "rnbqkbn1/ppppp3/8/6pr/3P1p2/3BP1B1/PPP2PPP/RN2K1NR w",
+   "rnbqkbnr/ppppp3/8/6pp/3P1p2/3BP1B1/PPP2PPP/RN1QK1NR b"
+  ],
+  "ligne_uci": ""
+ },
+ {
+  "nom": "badge_hollandais_h6_1_fr",
+  "langue": "fr",
+  "concept": "badge_hollandais",
+  "sujet": "Ton fou est attaqué : tu le sauves, ou tu donnes la dame ? 👇 Dxh5+ !! puis Fg6 mat. (défense hollandaise) Un p",
+  "reseaux": {
+   "tiktok": "publié 2026-12-04",
+   "instagram": "publié 2026-12-04"
+  },
+  "statut": "publié",
+  "test": null,
+  "variante": null,
+  "position_depart": "rnbqkbnr/ppppp3/8/6pp/3P1p2/3BP1B1/PPP2PPP/RN1QK1NR b",
+  "position_finale": "rnbqkbnr/ppppp3/8/6pp/3P1p2/3BP1B1/PPP2PPP/RN1QK1NR b",
+  "positions": [
+   "rnbqkbn1/ppppp3/6B1/6pr/3P1p2/4P1B1/PPP2PPP/RN2K1NR b",
+   "rnbqkbn1/ppppp3/7r/6pQ/3P1p2/3BP1B1/PPP2PPP/RN2K1NR b",
+   "rnbqkbn1/ppppp3/7r/6pp/3P1p2/3BP1B1/PPP2PPP/RN1QK1NR w",
+   "rnbqkbn1/ppppp3/8/6pr/3P1p2/3BP1B1/PPP2PPP/RN2K1NR w",
+   "rnbqkbnr/ppppp3/8/6pp/3P1p2/3BP1B1/PPP2PPP/RN1QK1NR b"
+  ],
+  "ligne_uci": ""
+ },
+ {
+  "nom": "badge_horwitz_f6_1",
+  "langue": "en",
+  "concept": "badge_horwitz_f6",
+  "sujet": "He just blundered. Can you see why? ♟️",
+  "reseaux": {
+   "youtube": "publié 2026-12-06",
+   "tiktok-en": "publié 2026-12-06",
+   "facebook": "publié 2026-12-06",
+   "threads": "publié 2026-12-06"
+  },
+  "statut": "publié",
+  "test": null,
+  "variante": null,
+  "position_depart": "rn1qk1nr/pbpp1ppp/1p1bp3/4N3/3P1B2/4P3/PPP2PPP/RN1QKB1R b",
+  "position_finale": "rn1qk1nr/pbpp1ppp/1p1bp3/4N3/3P1B2/4P3/PPP2PPP/RN1QKB1R b",
+  "positions": [
+   "rn1qk1nQ/pbpp4/1p1bppp1/8/3P1B2/4P3/PPP2PPP/RN2KB1R b",
+   "rn1qk1nr/pbpp1ppp/1p1bp3/4N3/3P1B2/4P3/PPP2PPP/RN1QKB1R b",
+   "rn1qk1nr/pbpp2pp/1p1bpp2/4N2Q/3P1B2/4P3/PPP2PPP/RN2KB1R b",
+   "rn1qk1nr/pbpp2pp/1p1bpp2/4N3/3P1B2/4P3/PPP2PPP/RN1QKB1R w",
+   "rn1qk1nr/pbpp3p/1p1bppN1/7Q/3P1B2/4P3/PPP2PPP/RN2KB1R b",
+   "rn1qk1nr/pbpp3p/1p1bppp1/4N2Q/3P1B2/4P3/PPP2PPP/RN2KB1R w",
+   "rn1qk1nr/pbpp4/1p1bppp1/7Q/3P1B2/4P3/PPP2PPP/RN2KB1R w"
+  ],
+  "ligne_uci": ""
+ },
+ {
+  "nom": "badge_horwitz_f6_1_fr",
+  "langue": "fr",
+  "concept": "badge_horwitz_f6",
+  "sujet": "Il vient de gaffer. Tu vois pourquoi ? 👇 5...f6?? 6.Dh5+ g6 7.Cxg6 ! hxg6 8.Dxh8 Un piège d'échecs par jour.",
+  "reseaux": {
+   "tiktok": "publié 2026-12-06",
+   "instagram": "publié 2026-12-06"
+  },
+  "statut": "publié",
+  "test": null,
+  "variante": null,
+  "position_depart": "rn1qk1nr/pbpp1ppp/1p1bp3/4N3/3P1B2/4P3/PPP2PPP/RN1QKB1R b",
+  "position_finale": "rn1qk1nr/pbpp1ppp/1p1bp3/4N3/3P1B2/4P3/PPP2PPP/RN1QKB1R b",
+  "positions": [
+   "rn1qk1nQ/pbpp4/1p1bppp1/8/3P1B2/4P3/PPP2PPP/RN2KB1R b",
+   "rn1qk1nr/pbpp1ppp/1p1bp3/4N3/3P1B2/4P3/PPP2PPP/RN1QKB1R b",
+   "rn1qk1nr/pbpp2pp/1p1bpp2/4N2Q/3P1B2/4P3/PPP2PPP/RN2KB1R b",
+   "rn1qk1nr/pbpp2pp/1p1bpp2/4N3/3P1B2/4P3/PPP2PPP/RN1QKB1R w",
+   "rn1qk1nr/pbpp3p/1p1bppN1/7Q/3P1B2/4P3/PPP2PPP/RN2KB1R b",
+   "rn1qk1nr/pbpp3p/1p1bppp1/4N2Q/3P1B2/4P3/PPP2PPP/RN2KB1R w",
+   "rn1qk1nr/pbpp4/1p1bppp1/7Q/3P1B2/4P3/PPP2PPP/RN2KB1R w"
+  ],
+  "ligne_uci": ""
+ },
+ {
   "nom": "badge_promo_f8_1",
   "langue": "en",
   "concept": "badge_promo_f8",
   "sujet": "He just blundered. Can you see why? ♟️",
   "reseaux": {
-   "youtube": "programmé 2026-12-02",
-   "tiktok-en": "programmé 2026-12-02",
-   "facebook": "programmé 2026-12-02",
-   "threads": "programmé 2026-12-02"
+   "youtube": "publié 2026-12-02",
+   "tiktok-en": "publié 2026-12-02",
+   "facebook": "publié 2026-12-02",
+   "threads": "publié 2026-12-02"
   },
-  "statut": "programmé",
+  "statut": "publié",
   "test": null,
   "variante": null,
   "position_depart": "3k2K1/5P2/8/8/8/8/7r/7N b",
@@ -403,6 +553,65 @@
    "r1bqkb1r/pppp1pp1/2n5/1B2p2p/4P1n1/5N1P/PPPP1PP1/RNBQ1RK1 w"
   ],
   "ligne_uci": "e2e4 e7e5 g1f3 b8c6 f1b5 g8f6 e1g1 f6g4 h2h3 h7h5 c2c3"
+ },
+ {
+  "nom": "canne_en_1",
+  "langue": "en",
+  "concept": "canne",
+  "sujet": "Free knight: take it, or leave it? ♟️",
+  "reseaux": {
+   "youtube": "publié 2026-12-04",
+   "tiktok-en": "publié 2026-12-04",
+   "facebook": "publié 2026-12-04",
+   "threads": "publié 2026-12-04"
+  },
+  "statut": "publié",
+  "test": null,
+  "variante": null,
+  "position_depart": "r1bqkb1r/pppp1ppp/2n5/1B2p3/4P1n1/5N1P/PPPP1PP1/RNBQ1RK1 b",
+  "position_finale": "r1bqkb1r/pppp1ppp/2n5/1B2p3/4P1n1/5N1P/PPPP1PP1/RNBQ1RK1 b",
+  "positions": [
+   "r1b1kb1r/pppp1pp1/2n5/1B2p3/3PP2q/5Pp1/PPP3P1/RNBQNRK1 b",
+   "r1b1kb1r/pppp1pp1/2n5/1B2p3/3PP3/5Pp1/PPP3P1/RNBQNRKq w",
+   "r1b1kb1r/pppp1pp1/2n5/1B2p3/4P1pq/5P2/PPPP2P1/RNBQNRK1 b",
+   "r1b1kb1r/pppp1pp1/2n5/1B2p3/4P1pq/8/PPPP1PP1/RNBQNRK1 w",
+   "r1b1kb1r/pppp1pp1/2n5/1B2p3/4P2q/5Pp1/PPPP2P1/RNBQNRK1 w",
+   "r1bqkb1r/pppp1pp1/2n5/1B2p2p/4P1P1/5N2/PPPP1PP1/RNBQ1RK1 b",
+   "r1bqkb1r/pppp1pp1/2n5/1B2p2p/4P1n1/2P2N1P/PP1P1PP1/RNBQ1RK1 b",
+   "r1bqkb1r/pppp1pp1/2n5/1B2p2p/4P1n1/5N1P/PPPP1PP1/RNBQ1RK1 w",
+   "r1bqkb1r/pppp1pp1/2n5/1B2p3/4P1p1/5N2/PPPP1PP1/RNBQ1RK1 w",
+   "r1bqkb1r/pppp1pp1/2n5/1B2p3/4P1p1/8/PPPP1PP1/RNBQNRK1 b",
+   "r1bqkb1r/pppp1ppp/2n5/1B2p3/4P1n1/5N1P/PPPP1PP1/RNBQ1RK1 b"
+  ],
+  "ligne_uci": ""
+ },
+ {
+  "nom": "capablanca_db2_1",
+  "langue": "en",
+  "concept": "capablanca_db2",
+  "sujet": "Weak back rank: check, or sneak in? ♟️",
+  "reseaux": {
+   "youtube": "publié 2026-12-06",
+   "tiktok-en": "publié 2026-12-06",
+   "facebook": "publié 2026-12-06",
+   "threads": "publié 2026-12-06"
+  },
+  "statut": "publié",
+  "test": null,
+  "variante": null,
+  "position_depart": "3r2k1/p4ppp/1q6/8/8/2r1P3/P3QPPP/2R3K1 w",
+  "position_finale": "3r2k1/p4ppp/1q6/8/8/2r1P3/P3QPPP/2R3K1 w",
+  "positions": [
+   "3r2k1/p4ppp/1q6/8/8/2R1P3/P3QPPP/6K1 b",
+   "3r2k1/p4ppp/1q6/8/8/2r1P3/P3QPPP/2R3K1 w",
+   "3r2k1/p4ppp/8/8/8/2R1P3/P3QPPP/1q4K1 w",
+   "3r2k1/p4ppp/8/8/8/2R1P3/P4PPP/1q3QK1 b",
+   "3r2k1/p4ppp/8/8/8/2R1P3/PQ3PPP/6K1 b",
+   "3r2k1/p4ppp/8/8/8/2R1P3/Pq2QPPP/6K1 w",
+   "3r2k1/p4ppp/8/8/8/2R1P3/q4PPP/5QK1 w",
+   "6k1/p4ppp/8/8/8/2R1P3/PQ3PPP/3r2K1 w"
+  ],
+  "ligne_uci": ""
  },
  {
   "nom": "carokann",
@@ -796,12 +1005,12 @@
   "concept": "dames_cavalier_f6",
   "sujet": "Both queens hang. Take, or check? ♟️",
   "reseaux": {
-   "youtube": "programmé 2026-12-02",
-   "tiktok-en": "programmé 2026-12-02",
-   "facebook": "programmé 2026-12-02",
-   "threads": "programmé 2026-12-02"
+   "youtube": "publié 2026-12-02",
+   "tiktok-en": "publié 2026-12-02",
+   "facebook": "publié 2026-12-02",
+   "threads": "publié 2026-12-02"
   },
-  "statut": "programmé",
+  "statut": "publié",
   "test": null,
   "variante": null,
   "position_depart": "3qk1K1/8/8/8/4N3/7Q/8/8 b",
@@ -823,10 +1032,10 @@
   "concept": "dames_cavalier_f6",
   "sujet": "Deux dames en prise : tu prends, ou échec ? 👇 1.Cf6+ ! fourchette roi-dame. 1.Dxd7+ ? Rxd7 est nulle (position",
   "reseaux": {
-   "tiktok": "programmé 2026-12-02",
-   "instagram": "programmé 2026-12-02"
+   "tiktok": "publié 2026-12-02",
+   "instagram": "publié 2026-12-02"
   },
-  "statut": "programmé",
+  "statut": "publié",
   "test": null,
   "variante": null,
   "position_depart": "3qk1K1/8/8/8/4N3/7Q/8/8 b",
@@ -1547,6 +1756,111 @@
   "ligne_uci": "h5f3 e1e7 c6e7 a4d7 e8d7 d3f5 d7e8 f5d7 e8f8 a3e7"
  },
  {
+  "nom": "exemple_clair_dame_1",
+  "langue": "en",
+  "concept": "exemple_clair_dame",
+  "sujet": "Save the queen, or take the rook?",
+  "reseaux": {},
+  "statut": "script seulement (publication avant le 22/10 ou jamais)",
+  "test": null,
+  "variante": null,
+  "position_depart": "2r1r1k1/5ppp/8/8/8/8/3Q1PPP/3R2K1 b",
+  "position_finale": "2r1r1k1/5ppp/8/8/8/8/3Q1PPP/3R2K1 b",
+  "positions": [
+   "2r1r1k1/5ppp/8/8/8/8/3Q1PPP/3R2K1 b",
+   "2rQ2k1/5ppp/8/8/8/8/5PPP/3R2K1 b",
+   "2rr2k1/5ppp/8/8/8/8/3Q1PPP/3R2K1 w",
+   "3R2k1/5ppp/8/8/8/8/5PPP/6K1 b",
+   "3r2k1/5ppp/8/8/8/8/5PPP/3R2K1 w"
+  ],
+  "ligne_uci": ""
+ },
+ {
+  "nom": "exemple_clair_dames_1",
+  "langue": "en",
+  "concept": "exemple_clair_dames",
+  "sujet": "Queen takes, or knight checks?",
+  "reseaux": {},
+  "statut": "script seulement (publication avant le 22/10 ou jamais)",
+  "test": null,
+  "variante": null,
+  "position_depart": "3qk1K1/8/8/8/4N3/7Q/8/8 b",
+  "position_finale": "3qk1K1/8/8/8/4N3/7Q/8/8 b",
+  "positions": [
+   "3qk1K1/8/8/8/4N3/7Q/8/8 b",
+   "4k1K1/3Q4/8/8/4N3/8/8/8 b",
+   "4k1K1/3q4/5N2/8/8/7Q/8/8 b",
+   "4k1K1/3q4/8/8/4N3/7Q/8/8 w",
+   "6K1/3Nk3/8/8/8/7Q/8/8 b",
+   "6K1/3k4/8/8/4N3/8/8/8 w",
+   "6K1/3qk3/5N2/8/8/7Q/8/8 w"
+  ],
+  "ligne_uci": ""
+ },
+ {
+  "nom": "exemple_clair_pat_1",
+  "langue": "en",
+  "concept": "exemple_clair_pat",
+  "sujet": "Move the queen, or the knight?",
+  "reseaux": {},
+  "statut": "script seulement (publication avant le 22/10 ou jamais)",
+  "test": null,
+  "variante": null,
+  "position_depart": "8/8/8/K7/8/N7/6Q1/1k6 b",
+  "position_finale": "8/8/8/K7/8/N7/6Q1/1k6 b",
+  "positions": [
+   "8/8/8/K7/2N5/8/1Q6/1k6 b",
+   "8/8/8/K7/2N5/8/6Q1/1k6 w",
+   "8/8/8/K7/2N5/8/6Q1/k7 b",
+   "8/8/8/K7/8/N7/2Q5/k7 b",
+   "8/8/8/K7/8/N7/6Q1/1k6 b",
+   "8/8/8/K7/8/N7/6Q1/k7 w"
+  ],
+  "ligne_uci": ""
+ },
+ {
+  "nom": "exemple_clair_promo_1",
+  "langue": "en",
+  "concept": "exemple_clair_promo",
+  "sujet": "Promote: queen, or rook?",
+  "reseaux": {},
+  "statut": "script seulement (publication avant le 22/10 ou jamais)",
+  "test": null,
+  "variante": null,
+  "position_depart": "3k2K1/5P2/8/8/8/8/7r/7N b",
+  "position_finale": "3k2K1/5P2/8/8/8/8/7r/7N b",
+  "positions": [
+   "3k1QK1/8/7r/8/8/8/8/7N b",
+   "3k1RK1/8/7r/8/8/8/8/7N b",
+   "3k2K1/5P2/7r/8/8/8/8/7N w",
+   "3k2K1/5P2/8/8/8/8/7r/7N b",
+   "5QK1/3k4/7r/8/8/8/8/7N w",
+   "5RK1/3k4/7r/8/8/8/8/7N w",
+   "6K1/3k4/7Q/8/8/8/8/7N b"
+  ],
+  "ligne_uci": ""
+ },
+ {
+  "nom": "exemple_clair_tour_1",
+  "langue": "en",
+  "concept": "exemple_clair_tour",
+  "sujet": "Free rook: take it, or not?",
+  "reseaux": {},
+  "statut": "script seulement (publication avant le 22/10 ou jamais)",
+  "test": null,
+  "variante": null,
+  "position_depart": "6k1/5ppp/8/1Q6/3r4/8/r4PPP/6K1 b",
+  "position_finale": "6k1/5ppp/8/1Q6/3r4/8/r4PPP/6K1 b",
+  "positions": [
+   "4Q1k1/5ppp/8/8/3r4/8/1r3PPP/6K1 b",
+   "6k1/5ppp/8/1Q6/3r4/8/1r3PPP/6K1 w",
+   "6k1/5ppp/8/1Q6/3r4/8/r4PPP/6K1 b",
+   "6k1/5ppp/8/8/3r4/8/1Q3PPP/6K1 b",
+   "6k1/5ppp/8/8/8/8/1Q3PPP/3r2K1 w"
+  ],
+  "ligne_uci": ""
+ },
+ {
   "nom": "exemple_morra_1",
   "langue": "en",
   "concept": "exemple_morra",
@@ -1603,6 +1917,106 @@
    "r1bqkbnr/pp1p1ppp/2n5/1N2p3/4PB2/8/PP3PPP/R2QKBNR w"
   ],
   "ligne_uci": "e6e5"
+ },
+ {
+  "nom": "exemple_vrai_albin_1",
+  "langue": "en",
+  "concept": "exemple_vrai_albin",
+  "sujet": "Your bishop is attacked: retreat, or check? ♟️",
+  "reseaux": {
+   "youtube": "publié 2026-12-03",
+   "tiktok-en": "publié 2026-12-03",
+   "facebook": "publié 2026-12-03",
+   "threads": "publié 2026-12-03"
+  },
+  "statut": "publié",
+  "test": null,
+  "variante": null,
+  "position_depart": "r2qk2r/ppp1bppp/2n4n/4P3/1PPp1Pb1/P4N2/3NP1PP/R1BQKB1R w",
+  "position_finale": "r2qk2r/ppp1bppp/2n4n/4P3/1PPp1Pb1/P4N2/3NP1PP/R1BQKB1R w",
+  "positions": [
+   "r2qk2r/ppp1bppp/2n4n/4P3/1PPp1Pb1/P4N1P/3NP1P1/R1BQKB1R b",
+   "r2qk2r/ppp1bppp/2n4n/4P3/1PPp1Pb1/P4N2/3NP1PP/R1BQKB1R w",
+   "r2qk2r/ppp2ppp/2n4n/4P3/1PPp1PbN/P6P/3NP1P1/R1BQKB1R b",
+   "r2qk2r/ppp2ppp/2n4n/4P3/1PPp1Pbb/P4N1P/3NP1P1/R1BQKB1R w",
+   "r3k2r/ppp2ppp/2n4n/4P3/1PPp1Pb1/P5qP/3NP3/R1BQKB1R w",
+   "r3k2r/ppp2ppp/2n4n/4P3/1PPp1Pbq/P5PP/3NP3/R1BQKB1R b",
+   "r3k2r/ppp2ppp/2n4n/4P3/1PPp1Pbq/P6P/3NP1P1/R1BQKB1R w"
+  ],
+  "ligne_uci": ""
+ },
+ {
+  "nom": "exemple_vrai_albin_1_fr",
+  "langue": "fr",
+  "concept": "exemple_vrai_albin",
+  "sujet": "Ton fou est attaqué : reculer, ou échec ? 👇 Fh4+ et mat en trois. (contre-gambit Albin, vraies parties Lichess",
+  "reseaux": {
+   "tiktok": "publié 2026-12-03",
+   "instagram": "publié 2026-12-03"
+  },
+  "statut": "publié",
+  "test": null,
+  "variante": null,
+  "position_depart": "r2qk2r/ppp1bppp/2n4n/4P3/1PPp1Pb1/P4N2/3NP1PP/R1BQKB1R w",
+  "position_finale": "r2qk2r/ppp1bppp/2n4n/4P3/1PPp1Pb1/P4N2/3NP1PP/R1BQKB1R w",
+  "positions": [
+   "r2qk2r/ppp1bppp/2n4n/4P3/1PPp1Pb1/P4N1P/3NP1P1/R1BQKB1R b",
+   "r2qk2r/ppp1bppp/2n4n/4P3/1PPp1Pb1/P4N2/3NP1PP/R1BQKB1R w",
+   "r2qk2r/ppp2ppp/2n4n/4P3/1PPp1PbN/P6P/3NP1P1/R1BQKB1R b",
+   "r2qk2r/ppp2ppp/2n4n/4P3/1PPp1Pbb/P4N1P/3NP1P1/R1BQKB1R w",
+   "r3k2r/ppp2ppp/2n4n/4P3/1PPp1Pb1/P5qP/3NP3/R1BQKB1R w",
+   "r3k2r/ppp2ppp/2n4n/4P3/1PPp1Pbq/P5PP/3NP3/R1BQKB1R b",
+   "r3k2r/ppp2ppp/2n4n/4P3/1PPp1Pbq/P6P/3NP1P1/R1BQKB1R w"
+  ],
+  "ligne_uci": ""
+ },
+ {
+  "nom": "exemple_vrai_englund_1",
+  "langue": "en",
+  "concept": "exemple_vrai_englund",
+  "sujet": "Your queen is attacked: run, or check? ♟️",
+  "reseaux": {
+   "youtube": "publié 2026-12-03",
+   "tiktok-en": "publié 2026-12-03",
+   "facebook": "publié 2026-12-03",
+   "threads": "publié 2026-12-03"
+  },
+  "statut": "publié",
+  "test": null,
+  "variante": null,
+  "position_depart": "r1b1k2r/ppp2ppp/3p4/2b5/3qPPn1/2NB4/PPP3PP/R1BQ1R1K w",
+  "position_finale": "r1b1k2r/ppp2ppp/3p4/2b5/3qPPn1/2NB4/PPP3PP/R1BQ1R1K w",
+  "positions": [
+   "r1b1k2r/ppp2ppp/3p4/1Nb5/3qPPn1/3B4/PPP3PP/R1BQ1R1K b",
+   "r1b1k2r/ppp2ppp/3p4/1Nb5/4PP2/3B4/PPP2nPP/R1BQ2RK w",
+   "r1b1k2r/ppp2ppp/3p4/1Nb5/4PPn1/3B4/PPP3PP/R1BQ1RqK w",
+   "r1b1k2r/ppp2ppp/3p4/1Nb5/4PPn1/3B4/PPP3PP/R1BQ2RK b",
+   "r1b1k2r/ppp2ppp/3p4/2b5/3qPPn1/2NB4/PPP3PP/R1BQ1R1K w"
+  ],
+  "ligne_uci": ""
+ },
+ {
+  "nom": "exemple_vrai_englund_1_fr",
+  "langue": "fr",
+  "concept": "exemple_vrai_englund",
+  "sujet": "Ta dame est attaquée : fuir, ou échec ? 👇 Dg1+ !! puis Cf2 mat étouffé. (gambit Englund, vraies parties Liches",
+  "reseaux": {
+   "tiktok": "publié 2026-12-03",
+   "instagram": "publié 2026-12-03"
+  },
+  "statut": "publié",
+  "test": null,
+  "variante": null,
+  "position_depart": "r1b1k2r/ppp2ppp/3p4/2b5/3qPPn1/2NB4/PPP3PP/R1BQ1R1K w",
+  "position_finale": "r1b1k2r/ppp2ppp/3p4/2b5/3qPPn1/2NB4/PPP3PP/R1BQ1R1K w",
+  "positions": [
+   "r1b1k2r/ppp2ppp/3p4/1Nb5/3qPPn1/3B4/PPP3PP/R1BQ1R1K b",
+   "r1b1k2r/ppp2ppp/3p4/1Nb5/4PP2/3B4/PPP2nPP/R1BQ2RK w",
+   "r1b1k2r/ppp2ppp/3p4/1Nb5/4PPn1/3B4/PPP3PP/R1BQ1RqK w",
+   "r1b1k2r/ppp2ppp/3p4/1Nb5/4PPn1/3B4/PPP3PP/R1BQ2RK b",
+   "r1b1k2r/ppp2ppp/3p4/2b5/3qPPn1/2NB4/PPP3PP/R1BQ1R1K w"
+  ],
+  "ligne_uci": ""
  },
  {
   "nom": "fausse_fourchette_b6_1",
@@ -1909,6 +2323,168 @@
   "ligne_uci": ""
  },
  {
+  "nom": "francaise_burn_e4_1",
+  "langue": "en",
+  "concept": "francaise_burn_e4",
+  "sujet": "Take on e4: knight, or pawn? ♟️",
+  "reseaux": {
+   "youtube": "publié 2026-12-07",
+   "tiktok-en": "publié 2026-12-07",
+   "facebook": "publié 2026-12-07",
+   "threads": "publié 2026-12-07"
+  },
+  "statut": "publié",
+  "test": null,
+  "variante": null,
+  "position_depart": "rnbqkb1r/ppp2ppp/4pn2/3p4/3PP3/2N5/PPP2PPP/R1BQKBNR w",
+  "position_finale": "rnbqkb1r/ppp2ppp/4pn2/3p4/3PP3/2N5/PPP2PPP/R1BQKBNR w",
+  "positions": [
+   "rnbBkb1r/ppp2ppp/4p3/3p4/3Pn3/2N5/PPP2PPP/R2QKBNR b",
+   "rnbk1b1r/ppp2ppp/4p3/3p4/3Pn3/2N5/PPP2PPP/R2QKBNR w",
+   "rnbqkb1r/ppp2ppp/4p3/3p2B1/3Pn3/2N5/PPP2PPP/R2QKBNR w",
+   "rnbqkb1r/ppp2ppp/4pn2/3p2B1/3PP3/2N5/PPP2PPP/R2QKBNR b",
+   "rnbqkb1r/ppp2ppp/4pn2/3p4/3PP3/2N5/PPP2PPP/R1BQKBNR w",
+   "rnbqkb1r/ppp2ppp/4pn2/6B1/3Pp3/2N5/PPP2PPP/R2QKBNR w"
+  ],
+  "ligne_uci": ""
+ },
+ {
+  "nom": "francaise_burn_e4_1_fr",
+  "langue": "fr",
+  "concept": "francaise_burn_e4",
+  "sujet": "Prends en e4 : cavalier, ou pion ? 👇 4...Cxe4 ?? 5.Fxd8 gagne la dame. 4...dxe4 ! (défense française) Un piège",
+  "reseaux": {
+   "tiktok": "publié 2026-12-07",
+   "instagram": "publié 2026-12-07"
+  },
+  "statut": "publié",
+  "test": null,
+  "variante": null,
+  "position_depart": "rnbqkb1r/ppp2ppp/4pn2/3p4/3PP3/2N5/PPP2PPP/R1BQKBNR w",
+  "position_finale": "rnbqkb1r/ppp2ppp/4pn2/3p4/3PP3/2N5/PPP2PPP/R1BQKBNR w",
+  "positions": [
+   "rnbBkb1r/ppp2ppp/4p3/3p4/3Pn3/2N5/PPP2PPP/R2QKBNR b",
+   "rnbk1b1r/ppp2ppp/4p3/3p4/3Pn3/2N5/PPP2PPP/R2QKBNR w",
+   "rnbqkb1r/ppp2ppp/4p3/3p2B1/3Pn3/2N5/PPP2PPP/R2QKBNR w",
+   "rnbqkb1r/ppp2ppp/4pn2/3p2B1/3PP3/2N5/PPP2PPP/R2QKBNR b",
+   "rnbqkb1r/ppp2ppp/4pn2/3p4/3PP3/2N5/PPP2PPP/R1BQKBNR w",
+   "rnbqkb1r/ppp2ppp/4pn2/6B1/3Pp3/2N5/PPP2PPP/R2QKBNR w"
+  ],
+  "ligne_uci": ""
+ },
+ {
+  "nom": "francaise_f2_mat_1",
+  "langue": "en",
+  "concept": "francaise_f2_mat",
+  "sujet": "Two pieces attacked: run, or strike? ♟️",
+  "reseaux": {
+   "youtube": "publié 2026-12-08",
+   "tiktok-en": "publié 2026-12-08",
+   "facebook": "publié 2026-12-08",
+   "threads": "publié 2026-12-08"
+  },
+  "statut": "publié",
+  "test": null,
+  "variante": null,
+  "position_depart": "rnb1k2r/pp1n1ppp/1q2p3/2bpP3/5P2/2N5/PPP1N1PP/R1BQKB1R w",
+  "position_finale": "rnb1k2r/pp1n1ppp/1q2p3/2bpP3/5P2/2N5/PPP1N1PP/R1BQKB1R w",
+  "positions": [
+   "rnb1k2r/pp1n1ppp/1q2p3/2bpP3/5P2/2N5/PPP1N1PP/R1BQKB1R w",
+   "rnb1k2r/pp1n1ppp/1q2p3/2bpP3/N4P2/8/PPP1N1PP/R1BQKB1R b",
+   "rnb1k2r/pp1n1ppp/1q2p3/3pP3/N4P2/8/PPP1NbPP/R1BQKB1R w",
+   "rnb1k2r/pp1n1ppp/1q2p3/3pP3/N4P2/8/PPPKNbPP/R1BQ1B1R b",
+   "rnb1k2r/pp1n1ppp/4p3/3pP3/N4P2/4q3/PPPKNbPP/R1BQ1B1R w"
+  ],
+  "ligne_uci": ""
+ },
+ {
+  "nom": "francaise_f2_mat_1_fr",
+  "langue": "fr",
+  "concept": "francaise_f2_mat",
+  "sujet": "Deux pièces attaquées : fuir, ou frapper ? 👇 8.Ca4 ?? Ff2+ ! 9.Rd2 De3# (défense française) Un piège d'échecs ",
+  "reseaux": {
+   "tiktok": "publié 2026-12-08",
+   "instagram": "publié 2026-12-08"
+  },
+  "statut": "publié",
+  "test": null,
+  "variante": null,
+  "position_depart": "rnb1k2r/pp1n1ppp/1q2p3/2bpP3/5P2/2N5/PPP1N1PP/R1BQKB1R w",
+  "position_finale": "rnb1k2r/pp1n1ppp/1q2p3/2bpP3/5P2/2N5/PPP1N1PP/R1BQKB1R w",
+  "positions": [
+   "rnb1k2r/pp1n1ppp/1q2p3/2bpP3/5P2/2N5/PPP1N1PP/R1BQKB1R w",
+   "rnb1k2r/pp1n1ppp/1q2p3/2bpP3/N4P2/8/PPP1N1PP/R1BQKB1R b",
+   "rnb1k2r/pp1n1ppp/1q2p3/3pP3/N4P2/8/PPP1NbPP/R1BQKB1R w",
+   "rnb1k2r/pp1n1ppp/1q2p3/3pP3/N4P2/8/PPPKNbPP/R1BQ1B1R b",
+   "rnb1k2r/pp1n1ppp/4p3/3pP3/N4P2/4q3/PPPKNbPP/R1BQ1B1R w"
+  ],
+  "ligne_uci": ""
+ },
+ {
+  "nom": "francaise_pion_d4_1",
+  "langue": "en",
+  "concept": "francaise_pion_d4",
+  "sujet": "Free pawn: take it, or develop? ♟️",
+  "reseaux": {
+   "youtube": "publié 2026-12-06",
+   "tiktok-en": "publié 2026-12-06",
+   "facebook": "publié 2026-12-06",
+   "threads": "publié 2026-12-06"
+  },
+  "statut": "publié",
+  "test": null,
+  "variante": null,
+  "position_depart": "r1b1kbnr/pp3ppp/1qn1p3/3pP3/3p4/2PB1N2/PP3PPP/RNBQK2R w",
+  "position_finale": "r1b1kbnr/pp3ppp/1qn1p3/3pP3/3p4/2PB1N2/PP3PPP/RNBQK2R w",
+  "positions": [
+   "r1b1kbnr/pp3ppp/1q2p3/3pP3/3N4/3B4/PP3PPP/RNBQK2R b",
+   "r1b1kbnr/pp3ppp/1q2p3/3pP3/3n4/3B1N2/PP3PPP/RNBQK2R w",
+   "r1b1kbnr/pp3ppp/1qn1p3/3pP3/3P4/3B1N2/PP3PPP/RNBQK2R b",
+   "r1b1kbnr/pp3ppp/1qn1p3/3pP3/3p4/2PB1N2/PP3PPP/RNBQK2R w",
+   "r1b1kbnr/pp3ppp/4p3/1B1pP3/3q4/8/PP3PPP/RNBQK2R b",
+   "r1b1kbnr/pp3ppp/4p3/3pP3/3q4/3B4/PP3PPP/RNBQK2R w",
+   "r3kbnr/pp1B1ppp/4p3/3pP3/3q4/8/PP3PPP/RNBQK2R b",
+   "r3kbnr/pp1b1ppp/1qn1p3/3pP3/3P4/3B1N2/PP3PPP/RNBQK2R w",
+   "r3kbnr/pp1b1ppp/4p3/1B1pP3/3q4/8/PP3PPP/RNBQK2R w",
+   "r4bnr/pp1k1ppp/4p3/3pP3/3Q4/8/PP3PPP/RNB1K2R b",
+   "r4bnr/pp1k1ppp/4p3/3pP3/3q4/8/PP3PPP/RNBQK2R w"
+  ],
+  "ligne_uci": ""
+ },
+ {
+  "nom": "goring_reprise_1",
+  "langue": "en",
+  "concept": "goring_reprise",
+  "sujet": "He took your knight: take back, or push? ♟️",
+  "reseaux": {
+   "youtube": "publié 2026-12-05",
+   "tiktok-en": "publié 2026-12-05",
+   "facebook": "publié 2026-12-05",
+   "threads": "publié 2026-12-05"
+  },
+  "statut": "publié",
+  "test": null,
+  "variante": null,
+  "position_depart": "r1bq1knr/pppp2p1/2n4p/2b3N1/2B1P3/2p5/PP3PPP/RNBQK2R w",
+  "position_finale": "r1bq1knr/pppp2p1/2n4p/2b3N1/2B1P3/2p5/PP3PPP/RNBQK2R w",
+  "positions": [
+   "r1b2kBr/pppp2p1/2n2q1p/2b3N1/4P3/5Q2/PB3PPP/RN2K2R b",
+   "r1b2kBr/pppp2p1/2n2q1p/2b3N1/4P3/5Q2/Pp3PPP/RNB1K2R w",
+   "r1b2kBr/pppp2p1/2n4p/2b3N1/4P3/5q2/PB3PPP/RN2K2R w",
+   "r1b2kBr/pppp2p1/2n4p/2b5/4P3/5N2/PB3PPP/RN2K2R b",
+   "r1b2kr1/pppp2p1/2n4p/2b5/4P3/5N2/PB3PPP/RN2K2R w",
+   "r1bq1k1r/pppp1Qp1/2n4p/2b3N1/4P3/2p5/PP3PPP/RNB1K2R b",
+   "r1bq1k1r/pppp2p1/2n4p/2bQ2N1/4P3/2p5/PP3PPP/RNB1K2R w",
+   "r1bq1kBr/pppp2p1/2n4p/2b3N1/4P3/2p5/PP3PPP/RNBQK2R b",
+   "r1bq1kBr/pppp2p1/2n4p/2b3N1/4P3/5Q2/Pp3PPP/RNB1K2R b",
+   "r1bq1kBr/pppp2p1/2n4p/2b3N1/4P3/8/Pp3PPP/RNBQK2R w",
+   "r1bq1knr/pppp2p1/2n4p/2b3N1/2B1P3/2p5/PP3PPP/RNBQK2R w",
+   "r1bq2kr/pppp2p1/2n4p/2b3N1/4P3/2p5/PP3PPP/RNBQK2R w",
+   "r1bq2kr/pppp2p1/2n4p/2bQ2N1/4P3/2p5/PP3PPP/RNB1K2R b"
+  ],
+  "ligne_uci": ""
+ },
+ {
   "nom": "gourmande_en_1",
   "langue": "en",
   "concept": "gourmande",
@@ -1956,6 +2532,33 @@
   "ligne_uci": "g1f3 g7g6 d2d4 f8g7 c2c4 d7d6 b1c3 e7e5 e2e4 e5d4 c1g5 g8e7 c3d5 b8c6 f3d4 g7d4 d1d4 c6d4 d5f6 e8f8 g5h6"
  },
  {
+  "nom": "grec_mat_g6_1",
+  "langue": "en",
+  "concept": "grec_mat_g6",
+  "sujet": "Queen attacked: retreat, or sacrifice? ♟️",
+  "reseaux": {
+   "youtube": "publié 2026-12-08",
+   "tiktok-en": "publié 2026-12-08",
+   "facebook": "publié 2026-12-08",
+   "threads": "publié 2026-12-08"
+  },
+  "statut": "publié",
+  "test": null,
+  "variante": null,
+  "position_depart": "r1bqr1k1/pppn1ppp/3b4/3pN2Q/3P1P2/2PB4/P1P3PP/R1B2RK1 b",
+  "position_finale": "r1bqr1k1/pppn1ppp/3b4/3pN2Q/3P1P2/2PB4/P1P3PP/R1B2RK1 b",
+  "positions": [
+   "r1bqr1k1/ppp2Qpn/3b4/3pN3/3P1P2/2P5/P1P3PP/R1B2RK1 b",
+   "r1bqr1k1/ppp2ppB/3b1n2/3pN2Q/3P1P2/2P5/P1P3PP/R1B2RK1 b",
+   "r1bqr1k1/ppp2ppn/3b4/3pN2Q/3P1P2/2P5/P1P3PP/R1B2RK1 w",
+   "r1bqr1k1/ppp2ppp/3b1n2/3pN2Q/3P1P2/2PB4/P1P3PP/R1B2RK1 w",
+   "r1bqr1k1/pppn1ppp/3b4/3pN2Q/3P1P2/2PB4/P1P3PP/R1B2RK1 b",
+   "r1bqr2k/ppp2Qpn/3b2N1/3p4/3P1P2/2P5/P1P3PP/R1B2RK1 b",
+   "r1bqr2k/ppp2Qpn/3b4/3pN3/3P1P2/2P5/P1P3PP/R1B2RK1 w"
+  ],
+  "ligne_uci": ""
+ },
+ {
   "nom": "immortelle",
   "langue": "fr",
   "concept": "immortelle",
@@ -1984,6 +2587,35 @@
    "rnb1kb1r/p2p1ppp/5n2/1p3Nq1/4PpP1/3P4/PPP4P/RNBQ1KR1 w"
   ],
   "ligne_uci": "e2e4 e7e5 f2f4 e5f4 f1c4 d8h4 e1f1 b7b5 c4b5 g8f6 g1f3 h4h6 d2d3 f6h5 f3h4 h6g5 h4f5 c7c6 g2g4 h5f6 h1g1 c6b5 h2h4 g5g6 h4h5 g6g5 d1f3 f6g8 c1f4 g5f6 b1c3 f8c5 c3d5 f6b2 f4d6 c5g1 e4e5 b2a1 f1e2 b8a6 f5g7 e8d8 f3f6 g8f6 d6e7"
+ },
+ {
+  "nom": "italienne_fourchette_b5_1",
+  "langue": "en",
+  "concept": "italienne_fourchette_b5",
+  "sujet": "Bishop attacked: retreat, or trade? ♟️",
+  "reseaux": {
+   "youtube": "publié 2026-12-08",
+   "tiktok-en": "publié 2026-12-08",
+   "facebook": "publié 2026-12-08",
+   "threads": "publié 2026-12-08"
+  },
+  "statut": "publié",
+  "test": null,
+  "variante": null,
+  "position_depart": "r1bq1rk1/1pp2pp1/p2p1n1p/2b1p3/2BnP3/2NPBN1P/PPP2PP1/R2QR1K1 w",
+  "position_finale": "r1bq1rk1/1pp2pp1/p2p1n1p/2b1p3/2BnP3/2NPBN1P/PPP2PP1/R2QR1K1 w",
+  "positions": [
+   "r1bq1rk1/1pp2pp1/p2p1n1p/2b1p3/2BnP3/2NPBN1P/PPP2PP1/R2QR1K1 w",
+   "r1bq1rk1/1pp2pp1/p2p1n1p/2b1p3/N1B1P3/3PBQ1P/PPP2PP1/R3R1K1 b",
+   "r1bq1rk1/1pp2pp1/p2p1n1p/2b1p3/N1B1P3/3PBn1P/PPP2PP1/R2QR1K1 w",
+   "r1bq1rk1/1pp2pp1/p2p1n1p/2b1p3/N1BnP3/3PBN1P/PPP2PP1/R2QR1K1 b",
+   "r1bq1rk1/1pp2pp1/p2p1n1p/4p3/N1B1P3/3PQ2P/PPP2PP1/R3R1K1 b",
+   "r1bq1rk1/1pp2pp1/p2p1n1p/4p3/N1B1P3/3PbQ1P/PPP2PP1/R3R1K1 w",
+   "r1bq1rk1/2p2pp1/p2p1n1p/1p2p3/2B1P3/2NPQ2P/PPP2PP1/R3R1K1 b",
+   "r1bq1rk1/2p2pp1/p2p1n1p/1p2p3/N1B1P3/3PQ2P/PPP2PP1/R3R1K1 w",
+   "r1bq1rk1/2p2pp1/p2p1n1p/4p3/2p1P3/2NPQ2P/PPP2PP1/R3R1K1 w"
+  ],
+  "ligne_uci": ""
  },
  {
   "nom": "kasparov_topalov_1",
@@ -2086,6 +2718,29 @@
    "rnb1k2r/pp3ppp/4pB2/3P4/8/4qN2/PPPK1bPP/RN1Q1B1R w"
   ],
   "ligne_uci": "d1e2"
+ },
+ {
+  "nom": "krause_echec_1_fr",
+  "langue": "fr",
+  "concept": "krause_echec",
+  "sujet": "Cavalier pris : tu reprends, ou échec ? 👇 7...Fxf2+ ! et mat au coup suivant. (début du pion dame, variante Kr",
+  "reseaux": {
+   "tiktok": "publié 2026-12-04",
+   "instagram": "publié 2026-12-04"
+  },
+  "statut": "publié",
+  "test": null,
+  "variante": null,
+  "position_depart": "rnb1k2r/pp3ppp/1q2pn2/2bP2B1/8/5N2/PPP2PPP/RN1QKB1R w",
+  "position_finale": "rnb1k2r/pp3ppp/1q2pn2/2bP2B1/8/5N2/PPP2PPP/RN1QKB1R w",
+  "positions": [
+   "rnb1k2r/pp3ppp/1q2pB2/2bP4/8/5N2/PPP2PPP/RN1QKB1R b",
+   "rnb1k2r/pp3ppp/1q2pB2/3P4/8/5N2/PPP2bPP/RN1QKB1R w",
+   "rnb1k2r/pp3ppp/1q2pB2/3P4/8/5N2/PPPK1bPP/RN1Q1B1R b",
+   "rnb1k2r/pp3ppp/1q2pn2/2bP2B1/8/5N2/PPP2PPP/RN1QKB1R w",
+   "rnb1k2r/pp3ppp/4pB2/3P4/8/4qN2/PPPK1bPP/RN1Q1B1R w"
+  ],
+  "ligne_uci": ""
  },
  {
   "nom": "lasker",
@@ -2444,6 +3099,58 @@
   "ligne_uci": "d5e7 g8h8 e7c8"
  },
  {
+  "nom": "moderne_badge_a6_1",
+  "langue": "en",
+  "concept": "moderne_badge_a6",
+  "sujet": "He just blundered: take, or avoid? ♟️",
+  "reseaux": {
+   "youtube": "publié 2026-12-08",
+   "tiktok-en": "publié 2026-12-08",
+   "facebook": "publié 2026-12-08",
+   "threads": "publié 2026-12-08"
+  },
+  "statut": "publié",
+  "test": null,
+  "variante": null,
+  "position_depart": "rnbqk2r/p1p1npbp/1p2p1p1/3p4/3P1P2/2PBPN2/PP4PP/RNBQ1RK1 b",
+  "position_finale": "rnbqk2r/p1p1npbp/1p2p1p1/3p4/3P1P2/2PBPN2/PP4PP/RNBQ1RK1 b",
+  "positions": [
+   "r2qk2r/p1p1npbp/np2p1p1/3p4/3P1P2/2P1PN2/PP4PP/RNBQ1RK1 w",
+   "r2qk2r/p1p1npbp/np2p1p1/3p4/Q2P1P2/2P1PN2/PP4PP/RNB2RK1 b",
+   "r3k2r/p1pqnpbp/Qp2p1p1/3p4/3P1P2/2P1PN2/PP4PP/RNB2RK1 b",
+   "r3k2r/p1pqnpbp/np2p1p1/3p4/Q2P1P2/2P1PN2/PP4PP/RNB2RK1 w",
+   "rn1qk2r/p1p1npbp/Bp2p1p1/3p4/3P1P2/2P1PN2/PP4PP/RNBQ1RK1 b",
+   "rn1qk2r/p1p1npbp/bp2p1p1/3p4/3P1P2/2PBPN2/PP4PP/RNBQ1RK1 w",
+   "rnbqk2r/p1p1npbp/1p2p1p1/3p4/3P1P2/2PBPN2/PP4PP/RNBQ1RK1 b"
+  ],
+  "ligne_uci": ""
+ },
+ {
+  "nom": "moderne_badge_a6_1_fr",
+  "langue": "fr",
+  "concept": "moderne_badge_a6",
+  "sujet": "Il vient de gaffer : tu prends, ou tu évites ? 👇 7...Fa6 ?? 8.Fxa6 Cxa6 9.Da4+ gagne le cavalier (défense mode",
+  "reseaux": {
+   "tiktok": "publié 2026-12-08",
+   "instagram": "publié 2026-12-08"
+  },
+  "statut": "publié",
+  "test": null,
+  "variante": null,
+  "position_depart": "rnbqk2r/p1p1npbp/1p2p1p1/3p4/3P1P2/2PBPN2/PP4PP/RNBQ1RK1 b",
+  "position_finale": "rnbqk2r/p1p1npbp/1p2p1p1/3p4/3P1P2/2PBPN2/PP4PP/RNBQ1RK1 b",
+  "positions": [
+   "r2qk2r/p1p1npbp/np2p1p1/3p4/3P1P2/2P1PN2/PP4PP/RNBQ1RK1 w",
+   "r2qk2r/p1p1npbp/np2p1p1/3p4/Q2P1P2/2P1PN2/PP4PP/RNB2RK1 b",
+   "r3k2r/p1pqnpbp/Qp2p1p1/3p4/3P1P2/2P1PN2/PP4PP/RNB2RK1 b",
+   "r3k2r/p1pqnpbp/np2p1p1/3p4/Q2P1P2/2P1PN2/PP4PP/RNB2RK1 w",
+   "rn1qk2r/p1p1npbp/Bp2p1p1/3p4/3P1P2/2P1PN2/PP4PP/RNBQ1RK1 b",
+   "rn1qk2r/p1p1npbp/bp2p1p1/3p4/3P1P2/2PBPN2/PP4PP/RNBQ1RK1 w",
+   "rnbqk2r/p1p1npbp/1p2p1p1/3p4/3P1P2/2PBPN2/PP4PP/RNBQ1RK1 b"
+  ],
+  "ligne_uci": ""
+ },
+ {
   "nom": "mur_trois_pions_1",
   "langue": "en",
   "concept": "mur_trois_pions",
@@ -2669,6 +3376,35 @@
   "ligne_uci": "b4c3 b2c3 a5c3 d1d2 c3a1 d2d1 a1d1 e1d1 g7f6"
  },
  {
+  "nom": "noe_en_1",
+  "langue": "en",
+  "concept": "noe",
+  "sujet": "Queen grabs a pawn: develop, or hit her? ♟️",
+  "reseaux": {
+   "youtube": "publié 2026-12-04",
+   "tiktok-en": "publié 2026-12-04",
+   "facebook": "publié 2026-12-04",
+   "threads": "publié 2026-12-04"
+  },
+  "statut": "publié",
+  "test": null,
+  "variante": null,
+  "position_depart": "r1bqkbnr/2p2ppp/p2p4/1p6/3pP3/1B6/PPP2PPP/RNBQK2R w",
+  "position_finale": "r1bqkbnr/2p2ppp/p2p4/1p6/3pP3/1B6/PPP2PPP/RNBQK2R w",
+  "positions": [
+   "r1bqkbnr/2p2ppp/p2p4/1p6/3QP3/1B6/PPP2PPP/RNB1K2R b",
+   "r1bqkbnr/2p2ppp/p2p4/1p6/3pP3/1B6/PPP2PPP/RNBQK2R w",
+   "r1bqkbnr/5ppp/p2p4/1pp5/3QP3/1B6/PPP2PPP/RNB1K2R w",
+   "r1bqkbnr/5ppp/p2p4/1ppQ4/4P3/1B6/PPP2PPP/RNB1K2R b",
+   "r2qkbnr/3b1ppp/p1Qp4/1pp5/4P3/1B6/PPP2PPP/RNB1K2R w",
+   "r2qkbnr/3b1ppp/p2p4/1p1Q4/2p1P3/1B6/PPP2PPP/RNB1K2R w",
+   "r2qkbnr/3b1ppp/p2p4/1ppQ4/4P3/1B6/PPP2PPP/RNB1K2R b",
+   "r2qkbnr/5ppp/p1Qpb3/1pp5/4P3/1B6/PPP2PPP/RNB1K2R b",
+   "r2qkbnr/5ppp/p2pb3/1ppQ4/4P3/1B6/PPP2PPP/RNB1K2R w"
+  ],
+  "ligne_uci": ""
+ },
+ {
   "nom": "opera",
   "langue": "fr",
   "concept": "opera",
@@ -2698,6 +3434,33 @@
    "rn2kb1r/p3qppp/5n2/1p2p1B1/2B1P3/1Q6/PPP2PPP/R3K2R w"
   ],
   "ligne_uci": "e2e4 e7e5 g1f3 d7d6 d2d4 c8g4 d4e5 g4f3 d1f3 d6e5 f1c4 g8f6 f3b3 d8e7 b1c3 c7c6 c1g5 b7b5 c3b5 c6b5 c4b5 b8d7 e1c1 a8d8 d1d7 d8d7 h1d1 e7e6 b5d7 f6d7 b3b8 d7b8 d1d8"
+ },
+ {
+  "nom": "opera_dame_b8_1",
+  "langue": "en",
+  "concept": "opera_dame_b8",
+  "sujet": "Trade queens, or sacrifice yours? ♟️",
+  "reseaux": {
+   "youtube": "publié 2026-12-07",
+   "tiktok-en": "publié 2026-12-07",
+   "facebook": "publié 2026-12-07",
+   "threads": "publié 2026-12-07"
+  },
+  "statut": "publié",
+  "test": null,
+  "variante": null,
+  "position_depart": "4kb1r/p2B1ppp/4qn2/4p1B1/4P3/1Q6/PPP2PPP/2KR4 b",
+  "position_finale": "4kb1r/p2B1ppp/4qn2/4p1B1/4P3/1Q6/PPP2PPP/2KR4 b",
+  "positions": [
+   "1Q2kb1r/p2n1ppp/4q3/4p1B1/4P3/8/PPP2PPP/2KR4 b",
+   "1n1Rkb1r/p4ppp/4q3/4p1B1/4P3/8/PPP2PPP/2K5 b",
+   "1n2kb1r/p4ppp/4q3/4p1B1/4P3/8/PPP2PPP/2KR4 w",
+   "4kb1r/p2B1ppp/4qn2/4p1B1/4P3/1Q6/PPP2PPP/2KR4 b",
+   "4kb1r/p2n1ppp/4Q3/4p1B1/4P3/8/PPP2PPP/2KR4 b",
+   "4kb1r/p2n1ppp/4q3/4p1B1/4P3/1Q6/PPP2PPP/2KR4 w",
+   "4kb1r/p2n2pp/4p3/4p1B1/4P3/8/PPP2PPP/2KR4 w"
+  ],
+  "ligne_uci": ""
  },
  {
   "nom": "opposition_ke5_1",
@@ -3060,6 +3823,62 @@
   "ligne_uci": ""
  },
  {
+  "nom": "percee_b6_1",
+  "langue": "en",
+  "concept": "percee_b6",
+  "sujet": "King's coming: side pawn, or middle pawn? ♟️",
+  "reseaux": {
+   "youtube": "publié 2026-12-05",
+   "tiktok-en": "publié 2026-12-05",
+   "facebook": "publié 2026-12-05",
+   "threads": "publié 2026-12-05"
+  },
+  "statut": "publié",
+  "test": null,
+  "variante": null,
+  "position_depart": "7k/ppp5/8/PPP5/8/8/8/6K1 b",
+  "position_finale": "7k/ppp5/8/PPP5/8/8/8/6K1 b",
+  "positions": [
+   "7k/ppp5/8/PPP5/8/8/8/6K1 b",
+   "8/1pp3k1/1p6/P1P5/8/8/8/6K1 w",
+   "8/1pp3k1/1pP5/P7/8/8/8/6K1 b",
+   "8/2p3k1/1pp5/P7/8/8/8/6K1 w",
+   "8/2p3k1/Ppp5/8/8/8/8/6K1 b",
+   "8/p1p3k1/p7/1PP5/8/8/8/6K1 w",
+   "8/ppp3k1/1P6/P1P5/8/8/8/6K1 b",
+   "8/ppp3k1/8/PPP5/8/8/8/6K1 w",
+   "8/ppp3k1/P7/1PP5/8/8/8/6K1 b"
+  ],
+  "ligne_uci": ""
+ },
+ {
+  "nom": "percee_b6_1_fr",
+  "langue": "fr",
+  "concept": "percee_b6",
+  "sujet": "Le roi arrive : pion du bord, ou du milieu ? 👇 2.b6 !! puis c6 ! (percée à trois contre trois) Un piège d'éche",
+  "reseaux": {
+   "tiktok": "publié 2026-12-05",
+   "instagram": "publié 2026-12-05"
+  },
+  "statut": "publié",
+  "test": null,
+  "variante": null,
+  "position_depart": "7k/ppp5/8/PPP5/8/8/8/6K1 b",
+  "position_finale": "7k/ppp5/8/PPP5/8/8/8/6K1 b",
+  "positions": [
+   "7k/ppp5/8/PPP5/8/8/8/6K1 b",
+   "8/1pp3k1/1p6/P1P5/8/8/8/6K1 w",
+   "8/1pp3k1/1pP5/P7/8/8/8/6K1 b",
+   "8/2p3k1/1pp5/P7/8/8/8/6K1 w",
+   "8/2p3k1/Ppp5/8/8/8/8/6K1 b",
+   "8/p1p3k1/p7/1PP5/8/8/8/6K1 w",
+   "8/ppp3k1/1P6/P1P5/8/8/8/6K1 b",
+   "8/ppp3k1/8/PPP5/8/8/8/6K1 w",
+   "8/ppp3k1/P7/1PP5/8/8/8/6K1 b"
+  ],
+  "ligne_uci": ""
+ },
+ {
   "nom": "percee_b_d_1",
   "langue": "en",
   "concept": "percee_b_d",
@@ -3253,6 +4072,62 @@
   "ligne_uci": "e2e4 e7e5 g1f3 d7d6 f1c4 c8g4 b1c3 g7g6 f3e5 g4d1 c4f7 e8e7 c3d5"
  },
  {
+  "nom": "peruvienne_1934_1",
+  "langue": "en",
+  "concept": "peruvienne_1934",
+  "sujet": "Free bishop: take it, or leave it? ♟️",
+  "reseaux": {
+   "youtube": "publié 2026-12-06",
+   "tiktok-en": "publié 2026-12-06",
+   "facebook": "publié 2026-12-06",
+   "threads": "publié 2026-12-06"
+  },
+  "statut": "publié",
+  "test": null,
+  "variante": null,
+  "position_depart": "r3k1nr/pp1n1ppp/2p1p3/q7/1b1P1B2/P1N2Q1P/1PP1BPP1/R3K2R b",
+  "position_finale": "r3k1nr/pp1n1ppp/2p1p3/q7/1b1P1B2/P1N2Q1P/1PP1BPP1/R3K2R b",
+  "positions": [
+   "2kr2nr/p2n1ppp/2p1p3/8/1P1P1B2/2N4P/1PPKBPP1/7q w",
+   "2kr2nr/p2n1ppp/B1p1p3/8/1P1P1B2/2N4P/1PPK1PP1/7q b",
+   "2kr2nr/pp1n1ppp/2Q1p3/8/1P1P1B2/2N4P/1PPKBPP1/7q b",
+   "2kr2nr/pp1n1ppp/2p1p3/8/1P1P1B2/2N2Q1P/1PP1BPP1/q3K2R w",
+   "2kr2nr/pp1n1ppp/2p1p3/8/1P1P1B2/2N2Q1P/1PPKBPP1/7q w",
+   "2kr2nr/pp1n1ppp/2p1p3/8/1P1P1B2/2N2Q1P/1PPKBPP1/q6R b",
+   "2kr2nr/pp1n1ppp/2p1p3/q7/1P1P1B2/2N2Q1P/1PP1BPP1/R3K2R b",
+   "2kr2nr/pp1n1ppp/2p1p3/q7/1b1P1B2/P1N2Q1P/1PP1BPP1/R3K2R w",
+   "r3k1nr/pp1n1ppp/2p1p3/q7/1b1P1B2/P1N2Q1P/1PP1BPP1/R3K2R b"
+  ],
+  "ligne_uci": ""
+ },
+ {
+  "nom": "peruvienne_1934_1_fr",
+  "langue": "fr",
+  "concept": "peruvienne_1934",
+  "sujet": "Fou gratuit : tu prends, ou tu laisses ? 👇 11.axb4 !! puis 13.Dxc6+ !! 14.Fa6# (l'Immortelle péruvienne, 1934)",
+  "reseaux": {
+   "tiktok": "publié 2026-12-06",
+   "instagram": "publié 2026-12-06"
+  },
+  "statut": "publié",
+  "test": null,
+  "variante": null,
+  "position_depart": "r3k1nr/pp1n1ppp/2p1p3/q7/1b1P1B2/P1N2Q1P/1PP1BPP1/R3K2R b",
+  "position_finale": "r3k1nr/pp1n1ppp/2p1p3/q7/1b1P1B2/P1N2Q1P/1PP1BPP1/R3K2R b",
+  "positions": [
+   "2kr2nr/p2n1ppp/2p1p3/8/1P1P1B2/2N4P/1PPKBPP1/7q w",
+   "2kr2nr/p2n1ppp/B1p1p3/8/1P1P1B2/2N4P/1PPK1PP1/7q b",
+   "2kr2nr/pp1n1ppp/2Q1p3/8/1P1P1B2/2N4P/1PPKBPP1/7q b",
+   "2kr2nr/pp1n1ppp/2p1p3/8/1P1P1B2/2N2Q1P/1PP1BPP1/q3K2R w",
+   "2kr2nr/pp1n1ppp/2p1p3/8/1P1P1B2/2N2Q1P/1PPKBPP1/7q w",
+   "2kr2nr/pp1n1ppp/2p1p3/8/1P1P1B2/2N2Q1P/1PPKBPP1/q6R b",
+   "2kr2nr/pp1n1ppp/2p1p3/q7/1P1P1B2/2N2Q1P/1PP1BPP1/R3K2R b",
+   "2kr2nr/pp1n1ppp/2p1p3/q7/1b1P1B2/P1N2Q1P/1PP1BPP1/R3K2R w",
+   "r3k1nr/pp1n1ppp/2p1p3/q7/1b1P1B2/P1N2Q1P/1PP1BPP1/R3K2R b"
+  ],
+  "ligne_uci": ""
+ },
+ {
   "nom": "petrov",
   "langue": "fr",
   "concept": "petrov",
@@ -3294,6 +4169,37 @@
    "rnb1k2r/ppp2ppp/8/2bpN2q/5P2/3B2P1/PPPP2P1/RNB2R1K w"
   ],
   "ligne_uci": "e4g3 h2g3 f6h6 d1h5 h6h5"
+ },
+ {
+  "nom": "petrov_run_block_1",
+  "langue": "en",
+  "concept": "petrov_run_block",
+  "sujet": "Your knight is attacked: run, or block? ♟️",
+  "reseaux": {
+   "youtube": "publié 2026-12-03",
+   "tiktok-en": "publié 2026-12-03",
+   "facebook": "publié 2026-12-03",
+   "threads": "publié 2026-12-03"
+  },
+  "statut": "publié",
+  "test": null,
+  "variante": null,
+  "position_depart": "rnbqkb1r/pppp1ppp/8/4N3/4n3/8/PPPP1PPP/RNBQKB1R w",
+  "position_finale": "rnbqkb1r/pppp1ppp/8/4N3/4n3/8/PPPP1PPP/RNBQKB1R w",
+  "positions": [
+   "rnb1kb1r/ppp1qppp/3p4/4N3/3PQ3/8/PPP2PPP/RNB1KB1R b",
+   "rnb1kb1r/ppp1qppp/3p4/4N3/4Q3/8/PPPP1PPP/RNB1KB1R w",
+   "rnb1kb1r/ppp1qppp/8/4p3/3PQ3/8/PPP2PPP/RNB1KB1R w",
+   "rnb1kb1r/ppppNppp/5n2/8/8/8/PPPPQPPP/RNB1KB1R b",
+   "rnb1kb1r/ppppqppp/2N2n2/8/8/8/PPPPQPPP/RNB1KB1R w",
+   "rnb1kb1r/ppppqppp/8/4N3/4Q3/8/PPPP1PPP/RNB1KB1R b",
+   "rnb1kb1r/ppppqppp/8/4N3/4n3/8/PPPPQPPP/RNB1KB1R w",
+   "rnbqkb1r/pppp1ppp/2N2n2/8/8/8/PPPPQPPP/RNB1KB1R b",
+   "rnbqkb1r/pppp1ppp/5n2/4N3/8/8/PPPPQPPP/RNB1KB1R w",
+   "rnbqkb1r/pppp1ppp/8/4N3/4n3/8/PPPP1PPP/RNBQKB1R w",
+   "rnbqkb1r/pppp1ppp/8/4N3/4n3/8/PPPPQPPP/RNB1KB1R b"
+  ],
+  "ligne_uci": ""
  },
  {
   "nom": "pigeon_en_1",
@@ -5943,17 +6849,44 @@
   "ligne_uci": "g2g3 c8c3 g3h4 d8d2 e2d2 b7e4 d2g2 c3h3"
  },
  {
+  "nom": "rubinstein_dame_c7_1",
+  "langue": "en",
+  "concept": "rubinstein_dame_c7",
+  "sujet": "That pawn is guarded: take it, or leave it? ♟️",
+  "reseaux": {
+   "youtube": "publié 2026-12-03",
+   "tiktok-en": "publié 2026-12-03",
+   "facebook": "publié 2026-12-03",
+   "threads": "publié 2026-12-03"
+  },
+  "statut": "publié",
+  "test": null,
+  "variante": null,
+  "position_depart": "r1bqr1k1/1p1nbppp/p1p5/3p4/3PnB2/2NBPN2/PPQ2PPP/2R2RK1 b",
+  "position_finale": "r1bqr1k1/1p1nbppp/p1p5/3p4/3PnB2/2NBPN2/PPQ2PPP/2R2RK1 b",
+  "positions": [
+   "r1b1r1k1/1pQnb1pp/p7/3p1p2/3Pn3/3BPN2/PP3PPP/2R2RK1 b",
+   "r1b1r1k1/1pqnb1pp/p7/3p1p2/3Pn3/3BPN2/PPQ2PPP/2R2RK1 w",
+   "r1bqr1k1/1p1nb1pp/p1p5/3N1p2/3PnB2/3BPN2/PPQ2PPP/2R2RK1 b",
+   "r1bqr1k1/1p1nb1pp/p1p5/3p1p2/3PnB2/2NBPN2/PPQ2PPP/2R2RK1 w",
+   "r1bqr1k1/1p1nb1pp/p7/3p1p2/3PnB2/3BPN2/PPQ2PPP/2R2RK1 w",
+   "r1bqr1k1/1p1nbppp/p1p5/3p4/3PnB2/2NBPN2/PPQ2PPP/2R2RK1 b",
+   "r1bqr1k1/1pBnb1pp/p7/3p1p2/3Pn3/3BPN2/PPQ2PPP/2R2RK1 b"
+  ],
+  "ligne_uci": ""
+ },
+ {
   "nom": "sans_pat_a1_1",
   "langue": "en",
   "concept": "sans_pat_a1",
   "sujet": "He has no legal move left. Which move wins? ♟️",
   "reseaux": {
-   "youtube": "programmé 2026-12-02",
-   "tiktok-en": "programmé 2026-12-02",
-   "facebook": "programmé 2026-12-02",
-   "threads": "programmé 2026-12-02"
+   "youtube": "publié 2026-12-02",
+   "tiktok-en": "publié 2026-12-02",
+   "facebook": "publié 2026-12-02",
+   "threads": "publié 2026-12-02"
   },
-  "statut": "programmé",
+  "statut": "publié",
   "test": null,
   "variante": null,
   "position_depart": "8/8/8/K7/8/N7/6Q1/1k6 b",
@@ -5966,6 +6899,54 @@
    "8/8/8/K7/8/N7/2Q5/k7 b",
    "8/8/8/K7/8/N7/6Q1/1k6 b",
    "8/8/8/K7/8/N7/6Q1/k7 w"
+  ],
+  "ligne_uci": ""
+ },
+ {
+  "nom": "sans_pat_b6_1",
+  "langue": "en",
+  "concept": "sans_pat_b6",
+  "sujet": "One slip is stalemate: which move wins? ♟️",
+  "reseaux": {
+   "youtube": "publié 2026-12-07",
+   "tiktok-en": "publié 2026-12-07",
+   "facebook": "publié 2026-12-07",
+   "threads": "publié 2026-12-07"
+  },
+  "statut": "publié",
+  "test": null,
+  "variante": null,
+  "position_depart": "8/k7/1QK5/8/8/8/8/8 b",
+  "position_finale": "8/k7/1QK5/8/8/8/8/8 b",
+  "positions": [
+   "8/k7/1QK5/8/8/8/8/8 b",
+   "k7/1Q6/2K5/8/8/8/8/8 b",
+   "k7/2K5/1Q6/8/8/8/8/8 b",
+   "k7/2Q5/2K5/8/8/8/8/8 b",
+   "k7/8/1QK5/8/8/8/8/8 w"
+  ],
+  "ligne_uci": ""
+ },
+ {
+  "nom": "sans_pat_b6_1_fr",
+  "langue": "fr",
+  "concept": "sans_pat_b6",
+  "sujet": "Une erreur et c'est pat : quel coup gagne ? 👇 Dc7 ? Rc7 ? Pat. Db7# gagne. Un piège d'échecs par jour.",
+  "reseaux": {
+   "tiktok": "publié 2026-12-07",
+   "instagram": "publié 2026-12-07"
+  },
+  "statut": "publié",
+  "test": null,
+  "variante": null,
+  "position_depart": "8/k7/1QK5/8/8/8/8/8 b",
+  "position_finale": "8/k7/1QK5/8/8/8/8/8 b",
+  "positions": [
+   "8/k7/1QK5/8/8/8/8/8 b",
+   "k7/1Q6/2K5/8/8/8/8/8 b",
+   "k7/2K5/1Q6/8/8/8/8/8 b",
+   "k7/2Q5/2K5/8/8/8/8/8 b",
+   "k7/8/1QK5/8/8/8/8/8 w"
   ],
   "ligne_uci": ""
  },
@@ -6084,6 +7065,31 @@
   "ligne_uci": "h3h4 h7h5 g1h2 e8c8 h2g3 c8e8 g3f4 b7c8 f4g5 c8d7 g5h6"
  },
  {
+  "nom": "siberien_badge_h3_1",
+  "langue": "en",
+  "concept": "siberien_badge_h3",
+  "sujet": "He just blundered. See why? ♟️",
+  "reseaux": {
+   "youtube": "publié 2026-12-07",
+   "tiktok-en": "publié 2026-12-07",
+   "facebook": "publié 2026-12-07",
+   "threads": "publié 2026-12-07"
+  },
+  "statut": "publié",
+  "test": null,
+  "variante": null,
+  "position_depart": "r1b1kb1r/ppqp1ppp/2n1p3/8/2B1P1n1/2N2N2/PP2QPPP/R1B2RK1 w",
+  "position_finale": "r1b1kb1r/ppqp1ppp/2n1p3/8/2B1P1n1/2N2N2/PP2QPPP/R1B2RK1 w",
+  "positions": [
+   "r1b1kb1r/pp1p1ppp/4p3/8/2BNP1n1/2N4P/PP2QPPq/R1B2RK1 w",
+   "r1b1kb1r/ppqp1ppp/2n1p3/8/2B1P1n1/2N2N1P/PP2QPP1/R1B2RK1 b",
+   "r1b1kb1r/ppqp1ppp/2n1p3/8/2B1P1n1/2N2N2/PP2QPPP/R1B2RK1 w",
+   "r1b1kb1r/ppqp1ppp/4p3/8/2BNP1n1/2N4P/PP2QPP1/R1B2RK1 b",
+   "r1b1kb1r/ppqp1ppp/4p3/8/2BnP1n1/2N2N1P/PP2QPP1/R1B2RK1 w"
+  ],
+  "ligne_uci": ""
+ },
+ {
   "nom": "sicilienne_dame_1",
   "langue": "en",
   "concept": "sicilienne_dame",
@@ -6111,6 +7117,62 @@
    "r4b1r/pp1kpppp/3p4/2p5/4P3/2P5/PP1P1PPP/RNBbR1K1 w"
   ],
   "ligne_uci": "f6d7 f3e5 g4d1 b5d7 d8d7 e5d7 e8d7 e1d1"
+ },
+ {
+  "nom": "sicilienne_saut_d5_1",
+  "langue": "en",
+  "concept": "sicilienne_saut_d5",
+  "sujet": "His queen steps in: push, or jump? ♟️",
+  "reseaux": {
+   "youtube": "publié 2026-12-05",
+   "tiktok-en": "publié 2026-12-05",
+   "facebook": "publié 2026-12-05",
+   "threads": "publié 2026-12-05"
+  },
+  "statut": "publié",
+  "test": null,
+  "variante": null,
+  "position_depart": "r2qk1nr/p3ppbp/b1pp2p1/8/Q2PP3/2N2N2/PP3PPP/R1B1K2R b",
+  "position_finale": "r2qk1nr/p3ppbp/b1pp2p1/8/Q2PP3/2N2N2/PP3PPP/R1B1K2R b",
+  "positions": [
+   "r2k2nr/p1N1ppbp/q1pp2p1/8/3PP3/5N2/PP3PPP/R1B1K2R w",
+   "r2k2nr/p3ppbp/N1pp2p1/8/3PP3/5N2/PP3PPP/R1B1K2R b",
+   "r2qk1nr/p3ppbp/b1pp2p1/8/Q2PP3/2N2N2/PP3PPP/R1B1K2R b",
+   "r3k1nr/p1N1ppbp/q1pp2p1/8/3PP3/5N2/PP3PPP/R1B1K2R b",
+   "r3k1nr/p3ppbp/bqpp2p1/3N4/Q2PP3/5N2/PP3PPP/R1B1K2R b",
+   "r3k1nr/p3ppbp/bqpp2p1/8/Q2PP3/2N2N2/PP3PPP/R1B1K2R w",
+   "r3k1nr/p3ppbp/q1pp2p1/3N4/3PP3/5N2/PP3PPP/R1B1K2R w",
+   "r3k1nr/pq2ppbp/Q1pp2p1/3N4/3PP3/5N2/PP3PPP/R1B1K2R b",
+   "r3k1nr/pq2ppbp/b1pp2p1/3N4/Q2PP3/5N2/PP3PPP/R1B1K2R w"
+  ],
+  "ligne_uci": ""
+ },
+ {
+  "nom": "site_dragon_g4_1",
+  "langue": "en",
+  "concept": "site_dragon",
+  "sujet": "Attack the bishop: good move, or blunder? ♟️",
+  "reseaux": {
+   "youtube": "publié 2026-12-04",
+   "tiktok-en": "publié 2026-12-04",
+   "facebook": "publié 2026-12-04",
+   "threads": "publié 2026-12-04"
+  },
+  "statut": "publié",
+  "test": null,
+  "variante": null,
+  "position_depart": "rnbqkb1r/pp2pp1p/3p1np1/8/3NP3/2N1B3/PPP2PPP/R2QKB1R b",
+  "position_finale": "rnbqkb1r/pp2pp1p/3p1np1/8/3NP3/2N1B3/PPP2PPP/R2QKB1R b",
+  "positions": [
+   "rn1qkb1r/pp1bpp1p/3p2p1/1B6/3NP1Q1/2N1B3/PPP2PPP/R3K2R b",
+   "rn1qkb1r/pp1bpp1p/3p2p1/1B6/3NP1n1/2N1B3/PPP2PPP/R2QK2R w",
+   "rn1qkb1r/pp2pp1p/3p2p1/1N6/4P1Q1/2N1B3/PPP2PPP/R3K2R b",
+   "rn1qkb1r/pp2pp1p/3p2p1/1b6/3NP1Q1/2N1B3/PPP2PPP/R3K2R w",
+   "rnbqkb1r/pp2pp1p/3p1np1/8/3NP3/2N1B3/PPP2PPP/R2QKB1R b",
+   "rnbqkb1r/pp2pp1p/3p2p1/1B6/3NP1n1/2N1B3/PPP2PPP/R2QK2R b",
+   "rnbqkb1r/pp2pp1p/3p2p1/8/3NP1n1/2N1B3/PPP2PPP/R2QKB1R w"
+  ],
+  "ligne_uci": ""
  },
  {
   "nom": "site_gaffe_f6_1",
@@ -6241,6 +7303,711 @@
    "rnbqk2r/ppp2pbp/5np1/4p1B1/4P3/2N5/PPPQ1PPP/R3KBNR w"
   ],
   "ligne_uci": "d2d8 e8d8 c3d5 h7h6 g5f6 g7f6 d5f6"
+ },
+ {
+  "nom": "test_albin_v1",
+  "langue": "en",
+  "concept": "test_albin_v1",
+  "sujet": "Bishop attacked: retreat, or check?",
+  "reseaux": {},
+  "statut": "script seulement (publication avant le 22/10 ou jamais)",
+  "test": null,
+  "variante": null,
+  "position_depart": "r2qk2r/ppp1bppp/2n4n/4P3/1PPp1Pb1/P4N2/3NP1PP/R1BQKB1R w",
+  "position_finale": "r2qk2r/ppp1bppp/2n4n/4P3/1PPp1Pb1/P4N2/3NP1PP/R1BQKB1R w",
+  "positions": [
+   "r2qk2r/ppp1bppp/2n4n/4P3/1PPp1Pb1/P4N1P/3NP1P1/R1BQKB1R b",
+   "r2qk2r/ppp1bppp/2n4n/4P3/1PPp1Pb1/P4N2/3NP1PP/R1BQKB1R w",
+   "r2qk2r/ppp2ppp/2n4n/4P3/1PPp1PbN/P6P/3NP1P1/R1BQKB1R b",
+   "r2qk2r/ppp2ppp/2n4n/4P3/1PPp1Pbb/P4N1P/3NP1P1/R1BQKB1R w",
+   "r3k2r/ppp2ppp/2n4n/4P3/1PPp1Pb1/P5qP/3NP3/R1BQKB1R w",
+   "r3k2r/ppp2ppp/2n4n/4P3/1PPp1Pbq/P5PP/3NP3/R1BQKB1R b",
+   "r3k2r/ppp2ppp/2n4n/4P3/1PPp1Pbq/P6P/3NP1P1/R1BQKB1R w"
+  ],
+  "ligne_uci": ""
+ },
+ {
+  "nom": "test_albin_v2",
+  "langue": "en",
+  "concept": "test_albin_v2",
+  "sujet": "Bishop attacked: retreat, or check?",
+  "reseaux": {},
+  "statut": "script seulement (publication avant le 22/10 ou jamais)",
+  "test": null,
+  "variante": null,
+  "position_depart": "r2qk2r/ppp1bppp/2n4n/4P3/1PPp1Pb1/P4N2/3NP1PP/R1BQKB1R w",
+  "position_finale": "r2qk2r/ppp1bppp/2n4n/4P3/1PPp1Pb1/P4N2/3NP1PP/R1BQKB1R w",
+  "positions": [
+   "r2qk2r/ppp1bppp/2n4n/4P3/1PPp1Pb1/P4N1P/3NP1P1/R1BQKB1R b",
+   "r2qk2r/ppp1bppp/2n4n/4P3/1PPp1Pb1/P4N2/3NP1PP/R1BQKB1R w",
+   "r2qk2r/ppp2ppp/2n4n/4P3/1PPp1PbN/P6P/3NP1P1/R1BQKB1R b",
+   "r2qk2r/ppp2ppp/2n4n/4P3/1PPp1Pbb/P4N1P/3NP1P1/R1BQKB1R w",
+   "r3k2r/ppp2ppp/2n4n/4P3/1PPp1Pb1/P5qP/3NP3/R1BQKB1R w",
+   "r3k2r/ppp2ppp/2n4n/4P3/1PPp1Pbq/P5PP/3NP3/R1BQKB1R b",
+   "r3k2r/ppp2ppp/2n4n/4P3/1PPp1Pbq/P6P/3NP1P1/R1BQKB1R w"
+  ],
+  "ligne_uci": ""
+ },
+ {
+  "nom": "test_cahier_7_12_1",
+  "langue": "en",
+  "concept": "test_cahier",
+  "sujet": "He just castled. Free piece?",
+  "reseaux": {},
+  "statut": "script seulement (publication avant le 22/10 ou jamais)",
+  "test": null,
+  "variante": null,
+  "position_depart": "r1bqk2r/pp2bppp/3p1n2/3Bp1B1/4P3/5N2/PPP2PPP/R2QK2R w",
+  "position_finale": "r1bqk2r/pp2bppp/3p1n2/3Bp1B1/4P3/5N2/PPP2PPP/R2QK2R w",
+  "positions": [
+   "r1b1k2r/pp3ppp/3p4/3Qp1q1/4P3/8/PPP2PPP/R4RK1 w",
+   "r1bqk2r/pp2bppp/3p1n2/3Bp1B1/4P3/5N2/PPP2PPP/R2Q1RK1 b",
+   "r1bqk2r/pp2bppp/3p1n2/3Bp1B1/4P3/5N2/PPP2PPP/R2QK2R w",
+   "r1bqk2r/pp2bppp/3p4/3Qp1B1/4P3/5N2/PPP2PPP/R4RK1 b",
+   "r1bqk2r/pp2bppp/3p4/3np1B1/4P3/5N2/PPP2PPP/R2Q1RK1 w",
+   "r1bqk2r/pp3ppp/3p4/3Qp1N1/4P3/8/PPP2PPP/R4RK1 b",
+   "r1bqk2r/pp3ppp/3p4/3Qp1b1/4P3/5N2/PPP2PPP/R4RK1 w"
+  ],
+  "ligne_uci": ""
+ },
+ {
+  "nom": "test_cahier_7_12_2",
+  "langue": "en",
+  "concept": "test_cahier",
+  "sujet": "Free pawn: take it, or develop?",
+  "reseaux": {},
+  "statut": "script seulement (publication avant le 22/10 ou jamais)",
+  "test": null,
+  "variante": null,
+  "position_depart": "r1b1kbnr/pp3ppp/1qn1p3/3pP3/3p4/2PB1N2/PP3PPP/RNBQK2R w",
+  "position_finale": "r1b1kbnr/pp3ppp/1qn1p3/3pP3/3p4/2PB1N2/PP3PPP/RNBQK2R w",
+  "positions": [
+   "r1b1kbnr/pp3ppp/1q2p3/3pP3/3N4/3B4/PP3PPP/RNBQK2R b",
+   "r1b1kbnr/pp3ppp/1q2p3/3pP3/3n4/3B1N2/PP3PPP/RNBQK2R w",
+   "r1b1kbnr/pp3ppp/1qn1p3/3pP3/3P4/3B1N2/PP3PPP/RNBQK2R b",
+   "r1b1kbnr/pp3ppp/1qn1p3/3pP3/3p4/2PB1N2/PP3PPP/RNBQK2R w",
+   "r1b1kbnr/pp3ppp/4p3/1B1pP3/3q4/8/PP3PPP/RNBQK2R b",
+   "r1b1kbnr/pp3ppp/4p3/3pP3/3q4/3B4/PP3PPP/RNBQK2R w",
+   "r3kbnr/pp1B1ppp/4p3/3pP3/3q4/8/PP3PPP/RNBQK2R b",
+   "r3kbnr/pp1b1ppp/1qn1p3/3pP3/3P4/3B1N2/PP3PPP/RNBQK2R w",
+   "r3kbnr/pp1b1ppp/4p3/1B1pP3/3q4/8/PP3PPP/RNBQK2R w",
+   "r4bnr/pp1k1ppp/4p3/3pP3/3Q4/8/PP3PPP/RNB1K2R b",
+   "r4bnr/pp1k1ppp/4p3/3pP3/3q4/8/PP3PPP/RNBQK2R w"
+  ],
+  "ligne_uci": ""
+ },
+ {
+  "nom": "test_cahier_7_12_3",
+  "langue": "en",
+  "concept": "test_cahier",
+  "sujet": "He just castled. Free piece?",
+  "reseaux": {},
+  "statut": "script seulement (publication avant le 22/10 ou jamais)",
+  "test": null,
+  "variante": null,
+  "position_depart": "r1bqk2r/pp2bppp/3p1n2/3Bp1B1/4P3/5N2/PPP2PPP/R2QK2R w",
+  "position_finale": "r1bqk2r/pp2bppp/3p1n2/3Bp1B1/4P3/5N2/PPP2PPP/R2QK2R w",
+  "positions": [
+   "r1b1k2r/pp3ppp/3p4/3Qp1q1/4P3/8/PPP2PPP/R4RK1 w",
+   "r1bqk2r/pp2bppp/3p1n2/3Bp1B1/4P3/5N2/PPP2PPP/R2Q1RK1 b",
+   "r1bqk2r/pp2bppp/3p1n2/3Bp1B1/4P3/5N2/PPP2PPP/R2QK2R w",
+   "r1bqk2r/pp2bppp/3p4/3Qp1B1/4P3/5N2/PPP2PPP/R4RK1 b",
+   "r1bqk2r/pp2bppp/3p4/3np1B1/4P3/5N2/PPP2PPP/R2Q1RK1 w",
+   "r1bqk2r/pp3ppp/3p4/3Qp1N1/4P3/8/PPP2PPP/R4RK1 b",
+   "r1bqk2r/pp3ppp/3p4/3Qp1b1/4P3/5N2/PPP2PPP/R4RK1 w"
+  ],
+  "ligne_uci": ""
+ },
+ {
+  "nom": "test_cahier_7_12_4",
+  "langue": "en",
+  "concept": "test_cahier",
+  "sujet": "He just castled and lost a piece.",
+  "reseaux": {},
+  "statut": "script seulement (publication avant le 22/10 ou jamais)",
+  "test": null,
+  "variante": null,
+  "position_depart": "r1bqk2r/pp2bppp/3p1n2/3Bp1B1/4P3/5N2/PPP2PPP/R2QK2R w",
+  "position_finale": "r1bqk2r/pp2bppp/3p1n2/3Bp1B1/4P3/5N2/PPP2PPP/R2QK2R w",
+  "positions": [
+   "r1b1k2r/pp3ppp/3p4/3Qp1q1/4P3/8/PPP2PPP/R4RK1 w",
+   "r1bqk2r/pp2bppp/3p1n2/3Bp1B1/4P3/5N2/PPP2PPP/R2Q1RK1 b",
+   "r1bqk2r/pp2bppp/3p1n2/3Bp1B1/4P3/5N2/PPP2PPP/R2QK2R w",
+   "r1bqk2r/pp2bppp/3p4/3Qp1B1/4P3/5N2/PPP2PPP/R4RK1 b",
+   "r1bqk2r/pp2bppp/3p4/3np1B1/4P3/5N2/PPP2PPP/R2Q1RK1 w",
+   "r1bqk2r/pp3ppp/3p4/3Qp1N1/4P3/8/PPP2PPP/R4RK1 b",
+   "r1bqk2r/pp3ppp/3p4/3Qp1b1/4P3/5N2/PPP2PPP/R4RK1 w"
+  ],
+  "ligne_uci": ""
+ },
+ {
+  "nom": "test_cahier_7_12_5",
+  "langue": "en",
+  "concept": "test_cahier",
+  "sujet": "Free pawn: take it, or develop?",
+  "reseaux": {},
+  "statut": "script seulement (publication avant le 22/10 ou jamais)",
+  "test": null,
+  "variante": null,
+  "position_depart": "r1b1kbnr/pp3ppp/1qn1p3/3pP3/3p4/2PB1N2/PP3PPP/RNBQK2R w",
+  "position_finale": "r1b1kbnr/pp3ppp/1qn1p3/3pP3/3p4/2PB1N2/PP3PPP/RNBQK2R w",
+  "positions": [
+   "r1b1kbnr/pp3ppp/1q2p3/3pP3/3N4/3B4/PP3PPP/RNBQK2R b",
+   "r1b1kbnr/pp3ppp/1q2p3/3pP3/3n4/3B1N2/PP3PPP/RNBQK2R w",
+   "r1b1kbnr/pp3ppp/1qn1p3/3pP3/3P4/3B1N2/PP3PPP/RNBQK2R b",
+   "r1b1kbnr/pp3ppp/1qn1p3/3pP3/3p4/2PB1N2/PP3PPP/RNBQK2R w",
+   "r1b1kbnr/pp3ppp/4p3/1B1pP3/3q4/8/PP3PPP/RNBQK2R b",
+   "r1b1kbnr/pp3ppp/4p3/3pP3/3q4/3B4/PP3PPP/RNBQK2R w",
+   "r3kbnr/pp1B1ppp/4p3/3pP3/3q4/8/PP3PPP/RNBQK2R b",
+   "r3kbnr/pp1b1ppp/1qn1p3/3pP3/3P4/3B1N2/PP3PPP/RNBQK2R w",
+   "r3kbnr/pp1b1ppp/4p3/1B1pP3/3q4/8/PP3PPP/RNBQK2R w",
+   "r4bnr/pp1k1ppp/4p3/3pP3/3Q4/8/PP3PPP/RNB1K2R b",
+   "r4bnr/pp1k1ppp/4p3/3pP3/3q4/8/PP3PPP/RNBQK2R w"
+  ],
+  "ligne_uci": ""
+ },
+ {
+  "nom": "test_dragon_dame_court_v1",
+  "langue": "en",
+  "concept": "test_dragon_dame_court_v1",
+  "sujet": "His queen wandered: can you trap her?",
+  "reseaux": {},
+  "statut": "script seulement (publication avant le 22/10 ou jamais)",
+  "test": null,
+  "variante": null,
+  "position_depart": "r1b1k2r/pp1pppbp/2n2np1/8/1q2P3/1NNBB3/PPP2PPP/R2QK2R b",
+  "position_finale": "r1b1k2r/pp1pppbp/2n2np1/8/1q2P3/1NNBB3/PPP2PPP/R2QK2R b",
+  "positions": [
+   "r1b1k2r/pp1pppbp/2n2np1/8/1q2P3/1NNBB3/PPP2PPP/R2QK2R b",
+   "r1b1k2r/pp2ppbp/2n2np1/2Bp4/1q2P3/1NNB4/PPP2PPP/R2QK2R b",
+   "r1b1k2r/pp2ppbp/2n2np1/2Bp4/4P3/1NPB4/P1P2PPP/R2QK2R b",
+   "r1b1k2r/pp2ppbp/2n2np1/2Bp4/4P3/1NqB4/PPP2PPP/R2QK2R w",
+   "r1b1k2r/pp2ppbp/2n2np1/3p4/1q2P3/1NNBB3/PPP2PPP/R2QK2R w"
+  ],
+  "ligne_uci": "e2e4 c7c5 b1c3 b8c6 g1f3 g7g6 d2d4 c5d4 f3d4 f8g7 c1e3 g8f6 f1c4 d8b6 d4b3 b6b4 c4d3"
+ },
+ {
+  "nom": "test_dragon_dame_court_v2",
+  "langue": "en",
+  "concept": "test_dragon_dame_court_v2",
+  "sujet": "His queen wandered: can you trap her?",
+  "reseaux": {},
+  "statut": "script seulement (publication avant le 22/10 ou jamais)",
+  "test": null,
+  "variante": null,
+  "position_depart": "r1b1k2r/pp1pppbp/2n2np1/8/1q2P3/1NNBB3/PPP2PPP/R2QK2R b",
+  "position_finale": "r1b1k2r/pp1pppbp/2n2np1/8/1q2P3/1NNBB3/PPP2PPP/R2QK2R b",
+  "positions": [
+   "r1b1k2r/pp1pppbp/2n2np1/8/1q2P3/1NNBB3/PPP2PPP/R2QK2R b",
+   "r1b1k2r/pp2ppbp/2n2np1/2Bp4/1q2P3/1NNB4/PPP2PPP/R2QK2R b",
+   "r1b1k2r/pp2ppbp/2n2np1/2Bp4/4P3/1NPB4/P1P2PPP/R2QK2R b",
+   "r1b1k2r/pp2ppbp/2n2np1/2Bp4/4P3/1NqB4/PPP2PPP/R2QK2R w",
+   "r1b1k2r/pp2ppbp/2n2np1/3p4/1q2P3/1NNBB3/PPP2PPP/R2QK2R w"
+  ],
+  "ligne_uci": "e2e4 c7c5 b1c3 b8c6 g1f3 g7g6 d2d4 c5d4 f3d4 f8g7 c1e3 g8f6 f1c4 d8b6 d4b3 b6b4 c4d3"
+ },
+ {
+  "nom": "test_dragon_ng4_v1",
+  "langue": "en",
+  "concept": "test_dragon_ng4_v1",
+  "sujet": "Knight out: take, or check?",
+  "reseaux": {},
+  "statut": "script seulement (publication avant le 22/10 ou jamais)",
+  "test": null,
+  "variante": null,
+  "position_depart": "rnbqkb1r/pp2pp1p/3p1np1/8/3NP3/2N1B3/PPP2PPP/R2QKB1R b",
+  "position_finale": "rnbqkb1r/pp2pp1p/3p1np1/8/3NP3/2N1B3/PPP2PPP/R2QKB1R b",
+  "positions": [
+   "rn1qkb1r/pp1bpp1p/3p2p1/1B6/3NP1Q1/2N1B3/PPP2PPP/R3K2R b",
+   "rn1qkb1r/pp1bpp1p/3p2p1/1B6/3NP1n1/2N1B3/PPP2PPP/R2QK2R w",
+   "rn1qkb1r/pp2pp1p/3p2p1/1N6/4P1Q1/2N1B3/PPP2PPP/R3K2R b",
+   "rn1qkb1r/pp2pp1p/3p2p1/1b6/3NP1Q1/2N1B3/PPP2PPP/R3K2R w",
+   "rnbqkb1r/pp2pp1p/3p1np1/8/3NP3/2N1B3/PPP2PPP/R2QKB1R b",
+   "rnbqkb1r/pp2pp1p/3p2p1/1B6/3NP1n1/2N1B3/PPP2PPP/R2QK2R b",
+   "rnbqkb1r/pp2pp1p/3p2p1/8/3NP1n1/2N1B3/PPP2PPP/R2QKB1R w"
+  ],
+  "ligne_uci": ""
+ },
+ {
+  "nom": "test_dragon_ng4_v2",
+  "langue": "en",
+  "concept": "test_dragon_ng4_v2",
+  "sujet": "Knight out: take, or check?",
+  "reseaux": {},
+  "statut": "script seulement (publication avant le 22/10 ou jamais)",
+  "test": null,
+  "variante": null,
+  "position_depart": "rnbqkb1r/pp2pp1p/3p1np1/8/3NP3/2N1B3/PPP2PPP/R2QKB1R b",
+  "position_finale": "rnbqkb1r/pp2pp1p/3p1np1/8/3NP3/2N1B3/PPP2PPP/R2QKB1R b",
+  "positions": [
+   "rn1qkb1r/pp1bpp1p/3p2p1/1B6/3NP1Q1/2N1B3/PPP2PPP/R3K2R b",
+   "rn1qkb1r/pp1bpp1p/3p2p1/1B6/3NP1n1/2N1B3/PPP2PPP/R2QK2R w",
+   "rn1qkb1r/pp2pp1p/3p2p1/1N6/4P1Q1/2N1B3/PPP2PPP/R3K2R b",
+   "rn1qkb1r/pp2pp1p/3p2p1/1b6/3NP1Q1/2N1B3/PPP2PPP/R3K2R w",
+   "rnbqkb1r/pp2pp1p/3p1np1/8/3NP3/2N1B3/PPP2PPP/R2QKB1R b",
+   "rnbqkb1r/pp2pp1p/3p2p1/1B6/3NP1n1/2N1B3/PPP2PPP/R2QK2R b",
+   "rnbqkb1r/pp2pp1p/3p2p1/8/3NP1n1/2N1B3/PPP2PPP/R2QKB1R w"
+  ],
+  "ligne_uci": ""
+ },
+ {
+  "nom": "test_ecossaise_v1",
+  "langue": "en",
+  "concept": "test_ecossaise_v1",
+  "sujet": "He just castled and lost a piece.",
+  "reseaux": {},
+  "statut": "script seulement (publication avant le 22/10 ou jamais)",
+  "test": null,
+  "variante": null,
+  "position_depart": "r1bqk2r/pp2bppp/3p1n2/3Bp1B1/4P3/5N2/PPP2PPP/R2QK2R w",
+  "position_finale": "r1bqk2r/pp2bppp/3p1n2/3Bp1B1/4P3/5N2/PPP2PPP/R2QK2R w",
+  "positions": [
+   "r1b1k2r/pp3ppp/3p4/3Qp1q1/4P3/8/PPP2PPP/R4RK1 w",
+   "r1bqk2r/pp2bppp/3p1n2/3Bp1B1/4P3/5N2/PPP2PPP/R2Q1RK1 b",
+   "r1bqk2r/pp2bppp/3p1n2/3Bp1B1/4P3/5N2/PPP2PPP/R2QK2R w",
+   "r1bqk2r/pp2bppp/3p4/3Qp1B1/4P3/5N2/PPP2PPP/R4RK1 b",
+   "r1bqk2r/pp2bppp/3p4/3np1B1/4P3/5N2/PPP2PPP/R2Q1RK1 w",
+   "r1bqk2r/pp3ppp/3p4/3Qp1N1/4P3/8/PPP2PPP/R4RK1 b",
+   "r1bqk2r/pp3ppp/3p4/3Qp1b1/4P3/5N2/PPP2PPP/R4RK1 w"
+  ],
+  "ligne_uci": ""
+ },
+ {
+  "nom": "test_englund_court_v1",
+  "langue": "en",
+  "concept": "test_englund_court_v1",
+  "sujet": "His knight attacks your queen.",
+  "reseaux": {},
+  "statut": "script seulement (publication avant le 22/10 ou jamais)",
+  "test": null,
+  "variante": null,
+  "position_depart": "r1b1k2r/ppp2ppp/3p4/2b5/3qPPn1/2NB4/PPP3PP/R1BQ1R1K w",
+  "position_finale": "r1b1k2r/ppp2ppp/3p4/2b5/3qPPn1/2NB4/PPP3PP/R1BQ1R1K w",
+  "positions": [
+   "r1b1k2r/ppp2ppp/3p4/1Nb5/3qPPn1/3B4/PPP3PP/R1BQ1R1K b",
+   "r1b1k2r/ppp2ppp/3p4/1Nb5/4PP2/3B4/PPP2nPP/R1BQ2RK w",
+   "r1b1k2r/ppp2ppp/3p4/1Nb5/4PPn1/3B4/PPP3PP/R1BQ1RqK w",
+   "r1b1k2r/ppp2ppp/3p4/1Nb5/4PPn1/3B4/PPP3PP/R1BQ2RK b",
+   "r1b1k2r/ppp2ppp/3p4/2b5/3qPPn1/2NB4/PPP3PP/R1BQ1R1K w"
+  ],
+  "ligne_uci": ""
+ },
+ {
+  "nom": "test_englund_court_v2",
+  "langue": "en",
+  "concept": "test_englund_court_v2",
+  "sujet": "Queen's attacked: run, or check?",
+  "reseaux": {},
+  "statut": "script seulement (publication avant le 22/10 ou jamais)",
+  "test": null,
+  "variante": null,
+  "position_depart": "r1b1k2r/ppp2ppp/3p4/2b5/3qPPn1/2NB4/PPP3PP/R1BQ1R1K w",
+  "position_finale": "r1b1k2r/ppp2ppp/3p4/2b5/3qPPn1/2NB4/PPP3PP/R1BQ1R1K w",
+  "positions": [
+   "r1b1k2r/ppp2ppp/3p4/1Nb5/3qPPn1/3B4/PPP3PP/R1BQ1R1K b",
+   "r1b1k2r/ppp2ppp/3p4/1Nb5/4PP2/3B4/PPP2nPP/R1BQ2RK w",
+   "r1b1k2r/ppp2ppp/3p4/1Nb5/4PPn1/3B4/PPP3PP/R1BQ1RqK w",
+   "r1b1k2r/ppp2ppp/3p4/1Nb5/4PPn1/3B4/PPP3PP/R1BQ2RK b",
+   "r1b1k2r/ppp2ppp/3p4/2b5/3qPPn1/2NB4/PPP3PP/R1BQ1R1K w"
+  ],
+  "ligne_uci": ""
+ },
+ {
+  "nom": "test_englund_court_v3",
+  "langue": "en",
+  "concept": "test_englund_court_v3",
+  "sujet": "Queen's attacked: run, or check?",
+  "reseaux": {},
+  "statut": "script seulement (publication avant le 22/10 ou jamais)",
+  "test": null,
+  "variante": null,
+  "position_depart": "r1b1k2r/ppp2ppp/3p4/2b5/3qPPn1/2NB4/PPP3PP/R1BQ1R1K w",
+  "position_finale": "r1b1k2r/ppp2ppp/3p4/2b5/3qPPn1/2NB4/PPP3PP/R1BQ1R1K w",
+  "positions": [
+   "r1b1k2r/ppp2ppp/3p4/1Nb5/3qPPn1/3B4/PPP3PP/R1BQ1R1K b",
+   "r1b1k2r/ppp2ppp/3p4/1Nb5/4PP2/3B4/PPP2nPP/R1BQ2RK w",
+   "r1b1k2r/ppp2ppp/3p4/1Nb5/4PPn1/3B4/PPP3PP/R1BQ1RqK w",
+   "r1b1k2r/ppp2ppp/3p4/1Nb5/4PPn1/3B4/PPP3PP/R1BQ2RK b",
+   "r1b1k2r/ppp2ppp/3p4/2b5/3qPPn1/2NB4/PPP3PP/R1BQ1R1K w"
+  ],
+  "ligne_uci": ""
+ },
+ {
+  "nom": "test_englund_court_v4",
+  "langue": "en",
+  "concept": "test_englund_court_v4",
+  "sujet": "Queen's attacked: run, or check?",
+  "reseaux": {},
+  "statut": "script seulement (publication avant le 22/10 ou jamais)",
+  "test": null,
+  "variante": null,
+  "position_depart": "r1b1k2r/ppp2ppp/3p4/2b5/3qPPn1/2NB4/PPP3PP/R1BQ1R1K w",
+  "position_finale": "r1b1k2r/ppp2ppp/3p4/2b5/3qPPn1/2NB4/PPP3PP/R1BQ1R1K w",
+  "positions": [
+   "r1b1k2r/ppp2ppp/3p4/1Nb5/3qPPn1/3B4/PPP3PP/R1BQ1R1K b",
+   "r1b1k2r/ppp2ppp/3p4/1Nb5/4PP2/3B4/PPP2nPP/R1BQ2RK w",
+   "r1b1k2r/ppp2ppp/3p4/1Nb5/4PPn1/3B4/PPP3PP/R1BQ1RqK w",
+   "r1b1k2r/ppp2ppp/3p4/1Nb5/4PPn1/3B4/PPP3PP/R1BQ2RK b",
+   "r1b1k2r/ppp2ppp/3p4/2b5/3qPPn1/2NB4/PPP3PP/R1BQ1R1K w"
+  ],
+  "ligne_uci": ""
+ },
+ {
+  "nom": "test_fishing_pole_v1",
+  "langue": "en",
+  "concept": "test_fishing_pole_v1",
+  "sujet": "Free knight: take it?",
+  "reseaux": {},
+  "statut": "script seulement (publication avant le 22/10 ou jamais)",
+  "test": null,
+  "variante": null,
+  "position_depart": "r1bqkb1r/pppp1pp1/2n5/1B2p2p/4P1n1/5N1P/PPPP1PP1/RNBQ1RK1 w",
+  "position_finale": "r1bqkb1r/pppp1pp1/2n5/1B2p2p/4P1n1/5N1P/PPPP1PP1/RNBQ1RK1 w",
+  "positions": [
+   "r1b1kb1r/pppp1pp1/2n5/1B2p3/3PP2q/5Pp1/PPP3P1/RNBQNRK1 b",
+   "r1b1kb1r/pppp1pp1/2n5/1B2p3/3PP3/5Pp1/PPP3P1/RNBQNRKq w",
+   "r1b1kb1r/pppp1pp1/2n5/1B2p3/4P1pq/5P2/PPPP2P1/RNBQNRK1 b",
+   "r1b1kb1r/pppp1pp1/2n5/1B2p3/4P1pq/8/PPPP1PP1/RNBQNRK1 w",
+   "r1b1kb1r/pppp1pp1/2n5/1B2p3/4P2q/5Pp1/PPPP2P1/RNBQNRK1 w",
+   "r1bqkb1r/pppp1pp1/2n5/1B2p2p/4P1P1/5N2/PPPP1PP1/RNBQ1RK1 b",
+   "r1bqkb1r/pppp1pp1/2n5/1B2p2p/4P1n1/5N1P/PPPP1PP1/RNBQ1RK1 w",
+   "r1bqkb1r/pppp1pp1/2n5/1B2p3/4P1p1/5N2/PPPP1PP1/RNBQ1RK1 w",
+   "r1bqkb1r/pppp1pp1/2n5/1B2p3/4P1p1/8/PPPP1PP1/RNBQNRK1 b"
+  ],
+  "ligne_uci": ""
+ },
+ {
+  "nom": "test_hollandaise_court_v1",
+  "langue": "en",
+  "concept": "test_hollandaise_court_v1",
+  "sujet": "Rook attacked: run, or sacrifice?",
+  "reseaux": {},
+  "statut": "script seulement (publication avant le 22/10 ou jamais)",
+  "test": null,
+  "variante": null,
+  "position_depart": "rnbqkbnr/ppppp3/8/6pp/3P1p2/3BP1B1/PPP2PPP/RN1QK1NR b",
+  "position_finale": "rnbqkbnr/ppppp3/8/6pp/3P1p2/3BP1B1/PPP2PPP/RN1QK1NR b",
+  "positions": [
+   "rnbqkbn1/ppppp3/6B1/6pr/3P1p2/4P1B1/PPP2PPP/RN2K1NR b",
+   "rnbqkbn1/ppppp3/7r/6pQ/3P1p2/3BP1B1/PPP2PPP/RN2K1NR b",
+   "rnbqkbn1/ppppp3/7r/6pp/3P1p2/3BP1B1/PPP2PPP/RN1QK1NR w",
+   "rnbqkbn1/ppppp3/8/6pr/3P1p2/3BP1B1/PPP2PPP/RN2K1NR w",
+   "rnbqkbnr/ppppp3/8/6pp/3P1p2/3BP1B1/PPP2PPP/RN1QK1NR b"
+  ],
+  "ligne_uci": ""
+ },
+ {
+  "nom": "test_hollandaise_court_v2",
+  "langue": "en",
+  "concept": "test_hollandaise_court_v2",
+  "sujet": "Rook attacked: run, or sacrifice?",
+  "reseaux": {},
+  "statut": "script seulement (publication avant le 22/10 ou jamais)",
+  "test": null,
+  "variante": null,
+  "position_depart": "rnbqkbnr/ppppp3/8/6pp/3P1p2/3BP1B1/PPP2PPP/RN1QK1NR b",
+  "position_finale": "rnbqkbnr/ppppp3/8/6pp/3P1p2/3BP1B1/PPP2PPP/RN1QK1NR b",
+  "positions": [
+   "rnbqkbn1/ppppp3/6B1/6pr/3P1p2/4P1B1/PPP2PPP/RN2K1NR b",
+   "rnbqkbn1/ppppp3/7r/6pQ/3P1p2/3BP1B1/PPP2PPP/RN2K1NR b",
+   "rnbqkbn1/ppppp3/7r/6pp/3P1p2/3BP1B1/PPP2PPP/RN1QK1NR w",
+   "rnbqkbn1/ppppp3/8/6pr/3P1p2/3BP1B1/PPP2PPP/RN2K1NR w",
+   "rnbqkbnr/ppppp3/8/6pp/3P1p2/3BP1B1/PPP2PPP/RN1QK1NR b"
+  ],
+  "ligne_uci": ""
+ },
+ {
+  "nom": "test_krause_bxf6_v2",
+  "langue": "en",
+  "concept": "test_krause_bxf6_v2",
+  "sujet": "Free knight? Think again.",
+  "reseaux": {},
+  "statut": "script seulement (publication avant le 22/10 ou jamais)",
+  "test": null,
+  "variante": null,
+  "position_depart": "rnb1k2r/pp3ppp/1q2pn2/2bP2B1/8/5N2/PPP2PPP/RN1QKB1R w",
+  "position_finale": "rnb1k2r/pp3ppp/1q2pn2/2bP2B1/8/5N2/PPP2PPP/RN1QKB1R w",
+  "positions": [
+   "rnb1k2r/pp3ppp/1q2pB2/2bP4/8/5N2/PPP2PPP/RN1QKB1R b",
+   "rnb1k2r/pp3ppp/1q2pB2/3P4/8/5N2/PPP2bPP/RN1QKB1R w",
+   "rnb1k2r/pp3ppp/1q2pB2/3P4/8/5N2/PPPK1bPP/RN1Q1B1R b",
+   "rnb1k2r/pp3ppp/1q2pn2/2bP2B1/8/5N2/PPP2PPP/RN1QKB1R w",
+   "rnb1k2r/pp3ppp/4pB2/3P4/8/4qN2/PPPK1bPP/RN1Q1B1R w"
+  ],
+  "ligne_uci": ""
+ },
+ {
+  "nom": "test_krause_bxf6_v3",
+  "langue": "en",
+  "concept": "test_krause_bxf6_v3",
+  "sujet": "Free knight? Think again.",
+  "reseaux": {},
+  "statut": "script seulement (publication avant le 22/10 ou jamais)",
+  "test": null,
+  "variante": null,
+  "position_depart": "rnb1k2r/pp3ppp/1q2pn2/2bP2B1/8/5N2/PPP2PPP/RN1QKB1R w",
+  "position_finale": "rnb1k2r/pp3ppp/1q2pn2/2bP2B1/8/5N2/PPP2PPP/RN1QKB1R w",
+  "positions": [
+   "rnb1k2r/pp3ppp/1q2pB2/2bP4/8/5N2/PPP2PPP/RN1QKB1R b",
+   "rnb1k2r/pp3ppp/1q2pB2/3P4/8/5N2/PPP2bPP/RN1QKB1R w",
+   "rnb1k2r/pp3ppp/1q2pB2/3P4/8/5N2/PPPK1bPP/RN1Q1B1R b",
+   "rnb1k2r/pp3ppp/1q2pn2/2bP2B1/8/5N2/PPP2PPP/RN1QKB1R w",
+   "rnb1k2r/pp3ppp/4pB2/3P4/8/4qN2/PPPK1bPP/RN1Q1B1R w"
+  ],
+  "ligne_uci": ""
+ },
+ {
+  "nom": "test_passant_decouverte_v2",
+  "langue": "en",
+  "concept": "test_passant_decouverte_v2",
+  "sujet": "King in check. Watch this.",
+  "reseaux": {},
+  "statut": "script seulement (publication avant le 22/10 ou jamais)",
+  "test": null,
+  "variante": null,
+  "position_depart": "r1bq1b1r/pppp1kpp/2n5/4P1N1/6n1/2Pp4/PP3PPP/RNBQK2R b",
+  "position_finale": "r1bq1b1r/pppp1kpp/2n5/4P1N1/6n1/2Pp4/PP3PPP/RNBQK2R b",
+  "positions": [
+   "r1bq1b1r/pppp1kpp/2n5/4P1N1/6n1/2Pp4/PP3PPP/RNBQK2R b",
+   "r1bq1bkr/ppp3pp/2n5/3pP1N1/6n1/1QPp4/PP3PPP/RNB1K2R w",
+   "r1bq1bkr/ppp3pp/2nP4/6N1/6n1/1QPp4/PP3PPP/RNB1K2R b",
+   "r1bq1bkr/pppp2pp/2n5/4P1N1/6n1/1QPp4/PP3PPP/RNB1K2R b",
+   "r1bq1bkr/pppp2pp/2n5/4P1N1/6n1/2Pp4/PP3PPP/RNBQK2R w",
+   "r2q1bkr/ppp3pp/2nPQ3/6N1/6n1/2Pp4/PP3PPP/RNB1K2R b",
+   "r2q1bkr/ppp3pp/2nPb3/6N1/6n1/1QPp4/PP3PPP/RNB1K2R w"
+  ],
+  "ligne_uci": ""
+ },
+ {
+  "nom": "test_passant_decouverte_v3",
+  "langue": "en",
+  "concept": "test_passant_decouverte_v3",
+  "sujet": "King in check. Watch this.",
+  "reseaux": {},
+  "statut": "script seulement (publication avant le 22/10 ou jamais)",
+  "test": null,
+  "variante": null,
+  "position_depart": "r1bq1b1r/pppp1kpp/2n5/4P1N1/6n1/2Pp4/PP3PPP/RNBQK2R b",
+  "position_finale": "r1bq1b1r/pppp1kpp/2n5/4P1N1/6n1/2Pp4/PP3PPP/RNBQK2R b",
+  "positions": [
+   "r1bq1b1r/pppp1kpp/2n5/4P1N1/6n1/2Pp4/PP3PPP/RNBQK2R b",
+   "r1bq1bkr/ppp3pp/2n5/3pP1N1/6n1/1QPp4/PP3PPP/RNB1K2R w",
+   "r1bq1bkr/ppp3pp/2nP4/6N1/6n1/1QPp4/PP3PPP/RNB1K2R b",
+   "r1bq1bkr/pppp2pp/2n5/4P1N1/6n1/1QPp4/PP3PPP/RNB1K2R b",
+   "r1bq1bkr/pppp2pp/2n5/4P1N1/6n1/2Pp4/PP3PPP/RNBQK2R w",
+   "r2q1bkr/ppp3pp/2nPQ3/6N1/6n1/2Pp4/PP3PPP/RNB1K2R b",
+   "r2q1bkr/ppp3pp/2nPb3/6N1/6n1/1QPp4/PP3PPP/RNB1K2R w"
+  ],
+  "ligne_uci": ""
+ },
+ {
+  "nom": "test_passant_decouverte_v4",
+  "langue": "en",
+  "concept": "test_passant_decouverte_v4",
+  "sujet": "King in check. Watch this.",
+  "reseaux": {},
+  "statut": "script seulement (publication avant le 22/10 ou jamais)",
+  "test": null,
+  "variante": null,
+  "position_depart": "r1bq1b1r/pppp1kpp/2n5/4P1N1/6n1/2Pp4/PP3PPP/RNBQK2R b",
+  "position_finale": "r1bq1b1r/pppp1kpp/2n5/4P1N1/6n1/2Pp4/PP3PPP/RNBQK2R b",
+  "positions": [
+   "r1bq1b1r/pppp1kpp/2n5/4P1N1/6n1/2Pp4/PP3PPP/RNBQK2R b",
+   "r1bq1bkr/ppp3pp/2n5/3pP1N1/6n1/1QPp4/PP3PPP/RNB1K2R w",
+   "r1bq1bkr/ppp3pp/2nP4/6N1/6n1/1QPp4/PP3PPP/RNB1K2R b",
+   "r1bq1bkr/pppp2pp/2n5/4P1N1/6n1/1QPp4/PP3PPP/RNB1K2R b",
+   "r1bq1bkr/pppp2pp/2n5/4P1N1/6n1/2Pp4/PP3PPP/RNBQK2R w",
+   "r2q1bkr/ppp3pp/2nPQ3/6N1/6n1/2Pp4/PP3PPP/RNB1K2R b",
+   "r2q1bkr/ppp3pp/2nPb3/6N1/6n1/1QPp4/PP3PPP/RNB1K2R w"
+  ],
+  "ligne_uci": ""
+ },
+ {
+  "nom": "test_petrov_court_v1",
+  "langue": "en",
+  "concept": "test_petrov_court_v1",
+  "sujet": "Knight attacked: run, or block?",
+  "reseaux": {},
+  "statut": "script seulement (publication avant le 22/10 ou jamais)",
+  "test": null,
+  "variante": null,
+  "position_depart": "rnbqkb1r/pppp1ppp/8/4N3/4n3/8/PPPPQPPP/RNB1KB1R b",
+  "position_finale": "rnbqkb1r/pppp1ppp/8/4N3/4n3/8/PPPPQPPP/RNB1KB1R b",
+  "positions": [
+   "rnb1kb1r/ppppNppp/5n2/8/8/8/PPPPQPPP/RNB1KB1R b",
+   "rnb1kb1r/ppppqppp/2N2n2/8/8/8/PPPPQPPP/RNB1KB1R w",
+   "rnbqkb1r/pppp1ppp/2N2n2/8/8/8/PPPPQPPP/RNB1KB1R b",
+   "rnbqkb1r/pppp1ppp/5n2/4N3/8/8/PPPPQPPP/RNB1KB1R w",
+   "rnbqkb1r/pppp1ppp/8/4N3/4n3/8/PPPPQPPP/RNB1KB1R b"
+  ],
+  "ligne_uci": ""
+ },
+ {
+  "nom": "test_petrov_court_v2",
+  "langue": "en",
+  "concept": "test_petrov_court_v2",
+  "sujet": "Knight attacked: run, or block?",
+  "reseaux": {},
+  "statut": "script seulement (publication avant le 22/10 ou jamais)",
+  "test": null,
+  "variante": null,
+  "position_depart": "rnbqkb1r/pppp1ppp/8/4N3/4n3/8/PPPPQPPP/RNB1KB1R b",
+  "position_finale": "rnbqkb1r/pppp1ppp/8/4N3/4n3/8/PPPPQPPP/RNB1KB1R b",
+  "positions": [
+   "rnb1kb1r/ppppNppp/5n2/8/8/8/PPPPQPPP/RNB1KB1R b",
+   "rnb1kb1r/ppppqppp/2N2n2/8/8/8/PPPPQPPP/RNB1KB1R w",
+   "rnbqkb1r/pppp1ppp/2N2n2/8/8/8/PPPPQPPP/RNB1KB1R b",
+   "rnbqkb1r/pppp1ppp/5n2/4N3/8/8/PPPPQPPP/RNB1KB1R w",
+   "rnbqkb1r/pppp1ppp/8/4N3/4n3/8/PPPPQPPP/RNB1KB1R b"
+  ],
+  "ligne_uci": ""
+ },
+ {
+  "nom": "test_petrov_mat3_v2",
+  "langue": "en",
+  "concept": "test_petrov_mat3_v2",
+  "sujet": "King in the corner. Mate in 3!",
+  "reseaux": {},
+  "statut": "script seulement (publication avant le 22/10 ou jamais)",
+  "test": null,
+  "variante": null,
+  "position_depart": "rnb1k2r/ppp2ppp/5q2/2bpN3/4nP2/3B4/PPPP2PP/RNBQ1R1K b",
+  "position_finale": "rnb1k2r/ppp2ppp/5q2/2bpN3/4nP2/3B4/PPPP2PP/RNBQ1R1K b",
+  "positions": [
+   "rnb1k2r/ppp2ppp/5q2/2bpN3/4nP2/3B4/PPPP2PP/RNBQ1R1K b",
+   "rnb1k2r/ppp2ppp/5q2/2bpN3/5P2/3B2P1/PPPP2P1/RNBQ1R1K b",
+   "rnb1k2r/ppp2ppp/5q2/2bpN3/5P2/3B2n1/PPPP2PP/RNBQ1R1K w",
+   "rnb1k2r/ppp2ppp/7q/2bpN2Q/5P2/3B2P1/PPPP2P1/RNB2R1K b",
+   "rnb1k2r/ppp2ppp/7q/2bpN3/5P2/3B2P1/PPPP2P1/RNBQ1R1K w",
+   "rnb1k2r/ppp2ppp/8/2bpN2q/5P2/3B2P1/PPPP2P1/RNB2R1K w"
+  ],
+  "ligne_uci": ""
+ },
+ {
+  "nom": "test_russe_court_v1",
+  "langue": "en",
+  "concept": "test_russe_court_v1",
+  "sujet": "Quiet pawn move: what does it threaten?",
+  "reseaux": {},
+  "statut": "script seulement (publication avant le 22/10 ou jamais)",
+  "test": null,
+  "variante": null,
+  "position_depart": "rnbqkb1r/ppp2ppp/3p4/8/4n3/2P2N2/PP1P1PPP/RNBQKB1R b",
+  "position_finale": "rnbqkb1r/ppp2ppp/3p4/8/4n3/2P2N2/PP1P1PPP/RNBQKB1R b",
+  "positions": [
+   "r1bqkb1r/pp3ppp/2np4/2p5/4Q3/2P2N2/PP1P1PPP/RNB1KB1R b",
+   "r1bqkb1r/pp3ppp/2np4/2p5/Q3n3/2P2N2/PP1P1PPP/RNB1KB1R w",
+   "rnbqkb1r/pp3ppp/3p4/2p5/4n3/2P2N2/PP1P1PPP/RNBQKB1R w",
+   "rnbqkb1r/pp3ppp/3p4/2p5/Q3n3/2P2N2/PP1P1PPP/RNB1KB1R b",
+   "rnbqkb1r/ppp2ppp/3p4/8/4n3/2P2N2/PP1P1PPP/RNBQKB1R b"
+  ],
+  "ligne_uci": "e2e4 e7e5 g1f3 g8f6 f3e5 d7d6 e5f3 f6e4 c2c3"
+ },
+ {
+  "nom": "test_russe_court_v2",
+  "langue": "en",
+  "concept": "test_russe_court_v2",
+  "sujet": "Quiet pawn move: what does it threaten?",
+  "reseaux": {},
+  "statut": "script seulement (publication avant le 22/10 ou jamais)",
+  "test": null,
+  "variante": null,
+  "position_depart": "rnbqkb1r/ppp2ppp/3p4/8/4n3/2P2N2/PP1P1PPP/RNBQKB1R b",
+  "position_finale": "rnbqkb1r/ppp2ppp/3p4/8/4n3/2P2N2/PP1P1PPP/RNBQKB1R b",
+  "positions": [
+   "r1bqkb1r/pp3ppp/2np4/2p5/4Q3/2P2N2/PP1P1PPP/RNB1KB1R b",
+   "r1bqkb1r/pp3ppp/2np4/2p5/Q3n3/2P2N2/PP1P1PPP/RNB1KB1R w",
+   "rnbqkb1r/pp3ppp/3p4/2p5/4n3/2P2N2/PP1P1PPP/RNBQKB1R w",
+   "rnbqkb1r/pp3ppp/3p4/2p5/Q3n3/2P2N2/PP1P1PPP/RNB1KB1R b",
+   "rnbqkb1r/ppp2ppp/3p4/8/4n3/2P2N2/PP1P1PPP/RNBQKB1R b"
+  ],
+  "ligne_uci": "e2e4 e7e5 g1f3 g8f6 f3e5 d7d6 e5f3 f6e4 c2c3"
+ },
+ {
+  "nom": "test_smith_morra_court_v1",
+  "langue": "en",
+  "concept": "test_smith_morra_court_v1",
+  "sujet": "Kick the knight, or hold the center?",
+  "reseaux": {},
+  "statut": "script seulement (publication avant le 22/10 ou jamais)",
+  "test": null,
+  "variante": null,
+  "position_depart": "r1bqkbnr/pp1p1ppp/2n1p3/1N6/4PB2/8/PP3PPP/R2QKBNR b",
+  "position_finale": "r1bqkbnr/pp1p1ppp/2n1p3/1N6/4PB2/8/PP3PPP/R2QKBNR b",
+  "positions": [
+   "r1b1kbnr/1pBp1ppp/p1n1p3/8/4P3/8/PP3PPP/R2QKBNR b",
+   "r1b1kbnr/1pqp1ppp/p1n1p3/8/4PB2/8/PP3PPP/R2QKBNR w",
+   "r1bqkbnr/1p1p1ppp/p1n1p3/1N6/4PB2/8/PP3PPP/R2QKBNR w",
+   "r1bqkbnr/1pNp1ppp/p1n1p3/8/4PB2/8/PP3PPP/R2QKBNR b",
+   "r1bqkbnr/pp1p1ppp/2n1p3/1N6/4PB2/8/PP3PPP/R2QKBNR b"
+  ],
+  "ligne_uci": ""
+ },
+ {
+  "nom": "test_vienne_stanley_v2",
+  "langue": "en",
+  "concept": "test_vienne_stanley_v2",
+  "sujet": "Free rook. Take it?",
+  "reseaux": {},
+  "statut": "script seulement (publication avant le 22/10 ou jamais)",
+  "test": null,
+  "variante": null,
+  "position_depart": "r1b1k1nr/pppp1pQ1/8/2bNp2p/2BnP2q/7N/PPPP2PP/R1BK3R w",
+  "position_finale": "r1b1k1nr/pppp1pQ1/8/2bNp2p/2BnP2q/7N/PPPP2PP/R1BK3R w",
+  "positions": [
+   "r1b1k1nQ/pppp1p2/8/2bNp2p/2B1P1q1/7N/PPnP2PP/R1B1K2R w",
+   "r1b1k1nQ/pppp1p2/8/2bNp2p/2B1P1q1/7N/PPnP2PP/R1B2K1R b",
+   "r1b1k1nQ/pppp1p2/8/2bNp2p/2B1P3/7N/PPnP2PP/R1Bq1K1R w",
+   "r1b1k1nQ/pppp1p2/8/2bNp2p/2BnP1q1/7N/PPPP2PP/R1B1K2R b",
+   "r1b1k1nQ/pppp1p2/8/2bNp2p/2BnP1q1/7N/PPPP2PP/R1BK3R w",
+   "r1b1k1nQ/pppp1p2/8/2bNp2p/2BnP2q/7N/PPPP2PP/R1BK3R b",
+   "r1b1k1nr/pppp1pQ1/8/2bNp2p/2BnP2q/7N/PPPP2PP/R1BK3R w"
+  ],
+  "ligne_uci": ""
+ },
+ {
+  "nom": "test_vienne_stanley_v3",
+  "langue": "en",
+  "concept": "test_vienne_stanley_v3",
+  "sujet": "Free rook. Take it?",
+  "reseaux": {},
+  "statut": "script seulement (publication avant le 22/10 ou jamais)",
+  "test": null,
+  "variante": null,
+  "position_depart": "r1b1k1nr/pppp1pQ1/8/2bNp2p/2BnP2q/7N/PPPP2PP/R1BK3R w",
+  "position_finale": "r1b1k1nr/pppp1pQ1/8/2bNp2p/2BnP2q/7N/PPPP2PP/R1BK3R w",
+  "positions": [
+   "r1b1k1nQ/pppp1p2/8/2bNp2p/2B1P1q1/7N/PPnP2PP/R1B1K2R w",
+   "r1b1k1nQ/pppp1p2/8/2bNp2p/2B1P1q1/7N/PPnP2PP/R1B2K1R b",
+   "r1b1k1nQ/pppp1p2/8/2bNp2p/2B1P3/7N/PPnP2PP/R1Bq1K1R w",
+   "r1b1k1nQ/pppp1p2/8/2bNp2p/2BnP1q1/7N/PPPP2PP/R1B1K2R b",
+   "r1b1k1nQ/pppp1p2/8/2bNp2p/2BnP1q1/7N/PPPP2PP/R1BK3R w",
+   "r1b1k1nQ/pppp1p2/8/2bNp2p/2BnP2q/7N/PPPP2PP/R1BK3R b",
+   "r1b1k1nr/pppp1pQ1/8/2bNp2p/2BnP2q/7N/PPPP2PP/R1BK3R w"
+  ],
+  "ligne_uci": ""
+ },
+ {
+  "nom": "test_vienne_v4",
+  "langue": "en",
+  "concept": "test_vienne_v4",
+  "sujet": "Free rook: take it?",
+  "reseaux": {},
+  "statut": "script seulement (publication avant le 22/10 ou jamais)",
+  "test": null,
+  "variante": null,
+  "position_depart": "r1b1k1nr/pppp1pQ1/8/2bNp2p/2BnP2q/7N/PPPP2PP/R1BK3R w",
+  "position_finale": "r1b1k1nr/pppp1pQ1/8/2bNp2p/2BnP2q/7N/PPPP2PP/R1BK3R w",
+  "positions": [
+   "r1b1k1nQ/pppp1p2/8/2bNp2p/2B1P1q1/7N/PPnP2PP/R1B1K2R w",
+   "r1b1k1nQ/pppp1p2/8/2bNp2p/2B1P1q1/7N/PPnP2PP/R1B2K1R b",
+   "r1b1k1nQ/pppp1p2/8/2bNp2p/2B1P3/7N/PPnP2PP/R1Bq1K1R w",
+   "r1b1k1nQ/pppp1p2/8/2bNp2p/2BnP1q1/7N/PPPP2PP/R1B1K2R b",
+   "r1b1k1nQ/pppp1p2/8/2bNp2p/2BnP1q1/7N/PPPP2PP/R1BK3R w",
+   "r1b1k1nQ/pppp1p2/8/2bNp2p/2BnP2q/7N/PPPP2PP/R1BK3R b",
+   "r1b1k1nr/pppp1pQ1/8/2bNp2p/2BnP2q/7N/PPPP2PP/R1BK3R w"
+  ],
+  "ligne_uci": ""
  },
  {
   "nom": "torre_lasker_1",
@@ -6644,12 +8411,12 @@
   "concept": "tour_libre_b2",
   "sujet": "A free rook! Take it, or not? ♟️",
   "reseaux": {
-   "youtube": "programmé 2026-12-02",
-   "tiktok-en": "programmé 2026-12-02",
-   "facebook": "programmé 2026-12-02",
-   "threads": "programmé 2026-12-02"
+   "youtube": "publié 2026-12-02",
+   "tiktok-en": "publié 2026-12-02",
+   "facebook": "publié 2026-12-02",
+   "threads": "publié 2026-12-02"
   },
-  "statut": "programmé",
+  "statut": "publié",
   "test": null,
   "variante": null,
   "position_depart": "6k1/5ppp/8/1Q6/3r4/8/r4PPP/6K1 b",
@@ -6669,10 +8436,10 @@
   "concept": "tour_libre_b2",
   "sujet": "Tour gratuite : tu la prends, ou pas ? 👇 1.De8# est mat. 1.Dxb2 ?? Td1# (position composée). Un défi d'échecs ",
   "reseaux": {
-   "tiktok": "programmé 2026-12-02",
-   "instagram": "programmé 2026-12-02"
+   "tiktok": "publié 2026-12-02",
+   "instagram": "publié 2026-12-02"
   },
-  "statut": "programmé",
+  "statut": "publié",
   "test": null,
   "variante": null,
   "position_depart": "6k1/5ppp/8/1Q6/3r4/8/r4PPP/6K1 b",
