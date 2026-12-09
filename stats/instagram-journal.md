@@ -207,3 +207,5 @@
 {"reseau": "instagram", "id": "18107026796536620"}
 ### 2026-12-09 12:01 publications/instagram/indienne_mat_f1_1_fr.json
 {"reseau": "instagram", "id": "18029833409930186"}
+### 2026-12-09 18:02 publications/instagram/najdorf_badge_d5_1_fr.json
+{"reseau": "instagram", "id": "18592361914078161"}
