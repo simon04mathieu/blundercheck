@@ -1,14 +1,14 @@
 {
  "nom": "najdorf_badge_d5_1_fr",
  "tempo": 1.0,
- "duree_s": 13.2,
+ "duree_s": 12.53,
  "hook": {
   "texte": "Il vient de gaffer :|tu pousses, ou tu sautes ?",
-  "fin": 2.29
+  "fin": 2.27
  },
  "question": {
   "texte": "Il vient de gaffer :|tu pousses, ou tu sautes ?",
-  "t": 10.0
+  "t": 9.33
  },
  "phrases": [
   {
@@ -20,31 +20,31 @@
    "texte": "Pousser, ou sauter ?"
   },
   {
-   "t": 2.29,
+   "t": 2.27,
    "texte": "Saute !"
   },
   {
-   "t": 3.14,
+   "t": 3.27,
    "texte": "Plein centre."
   },
   {
-   "t": 4.43,
+   "t": 4.02,
    "texte": "Il l'attaque."
   },
   {
-   "t": 5.21,
+   "t": 4.58,
    "texte": "Ignore-le  échec !"
   },
   {
-   "t": 6.74,
+   "t": 6.09,
    "texte": "Roi et tour en fourchette."
   },
   {
-   "t": 8.33,
+   "t": 7.68,
    "texte": "Seule sa dame peut prendre et la tienne la croque."
   },
   {
-   "t": 11.14,
+   "t": 10.49,
    "texte": "Regarde deux fois car"
   }
  ],
@@ -55,27 +55,27 @@
    "badge": "gaffe"
   },
   {
-   "t": 3.14,
+   "t": 3.27,
    "coup": "Nd5",
    "badge": "brillant"
   },
   {
-   "t": 4.83,
+   "t": 4.2,
    "coup": "Nf4",
    "badge": null
   },
   {
-   "t": 6.13,
+   "t": 5.5,
    "coup": "Nc7+",
    "badge": "brillant"
   },
   {
-   "t": 9.09,
+   "t": 8.44,
    "coup": "Qxc7",
    "badge": null
   },
   {
-   "t": 10.49,
+   "t": 9.84,
    "coup": "Qxc7",
    "badge": null
   }
@@ -103,59 +103,59 @@
    "type": "fleches"
   },
   {
-   "t": 2.05,
+   "t": 2.03,
    "type": "fleches"
   },
   {
-   "t": 3.14,
+   "t": 3.27,
    "type": "coup"
   },
   {
-   "t": 4.83,
+   "t": 4.2,
    "type": "coup"
   },
   {
-   "t": 6.13,
+   "t": 5.5,
    "type": "fleches"
   },
   {
-   "t": 6.13,
+   "t": 5.5,
    "type": "coup"
   },
   {
-   "t": 6.13,
+   "t": 5.5,
    "type": "zoom"
   },
   {
-   "t": 6.74,
+   "t": 6.09,
    "type": "fleches"
   },
   {
-   "t": 8.33,
+   "t": 7.68,
    "type": "sticker"
   },
   {
-   "t": 9.09,
+   "t": 8.44,
    "type": "coup"
   },
   {
-   "t": 9.63,
+   "t": 8.96,
    "type": "fleches"
   },
   {
-   "t": 9.63,
+   "t": 8.96,
    "type": "zoom"
+  },
+  {
+   "t": 9.84,
+   "type": "coup"
   },
   {
    "t": 10.49,
-   "type": "coup"
-  },
-  {
-   "t": 11.14,
    "type": "sticker"
   },
   {
-   "t": 12.07,
+   "t": 11.42,
    "type": "position"
   }
  ],
