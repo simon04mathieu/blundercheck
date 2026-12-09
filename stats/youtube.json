@@ -1,5 +1,5 @@
 {
- "date": "2026-12-09T18:01:55.253882+00:00",
+ "date": "2026-12-09T18:11:22.859615+00:00",
  "chaine": {
   "id": "UCOeNkeulS5bvT5MQ9ZjhqmA",
   "nom": "BlunderCheck",
@@ -7,13 +7,22 @@
   "uploads": "UUOeNkeulS5bvT5MQ9ZjhqmA"
  },
  "videos": {
+  "59aFgNyhXPY": {
+   "titre": "Knight check: fork the queen, or sacrifice? ♟️ #chess #shorts",
+   "publiee": "2026-12-09T18:02:13Z",
+   "statut": "public",
+   "duree": "PT13S",
+   "vues": 0,
+   "jaime": 0,
+   "commentaires": 0
+  },
   "Z83tBdS-q3c": {
    "titre": "Rook in the corner: grab it, or check first? ♟️ #chess #shorts",
    "publiee": "2026-12-09T15:01:59Z",
    "statut": "public",
    "duree": "PT13S",
-   "vues": 1424,
-   "jaime": 13,
+   "vues": 1464,
+   "jaime": 14,
    "commentaires": 0
   },
   "Mx_hrl3rGi0": {
@@ -21,7 +30,7 @@
    "publiee": "2026-12-09T12:01:38Z",
    "statut": "public",
    "duree": "PT13S",
-   "vues": 2401,
+   "vues": 2437,
    "jaime": 15,
    "commentaires": 0
   },
@@ -30,7 +39,7 @@
    "publiee": "2026-12-09T09:01:49Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 1328,
+   "vues": 1319,
    "jaime": 4,
    "commentaires": 0
   },
@@ -39,7 +48,7 @@
    "publiee": "2026-12-08T18:01:38Z",
    "statut": "public",
    "duree": "PT13S",
-   "vues": 17130,
+   "vues": 17231,
    "jaime": 90,
    "commentaires": 0
   },
@@ -48,7 +57,7 @@
    "publiee": "2026-12-08T15:01:48Z",
    "statut": "public",
    "duree": "PT14S",
-   "vues": 5747,
+   "vues": 5814,
    "jaime": 32,
    "commentaires": 0
   },
@@ -57,7 +66,7 @@
    "publiee": "2026-12-08T12:01:43Z",
    "statut": "public",
    "duree": "PT14S",
-   "vues": 3038,
+   "vues": 3048,
    "jaime": 5,
    "commentaires": 0
   },
@@ -66,8 +75,8 @@
    "publiee": "2026-12-08T09:01:51Z",
    "statut": "public",
    "duree": "PT10S",
-   "vues": 4691,
-   "jaime": 12,
+   "vues": 4750,
+   "jaime": 13,
    "commentaires": 0
   },
   "pbMjohfrnSA": {
@@ -75,8 +84,8 @@
    "publiee": "2026-12-07T18:01:46Z",
    "statut": "public",
    "duree": "PT23S",
-   "vues": 2357,
-   "jaime": 21,
+   "vues": 2331,
+   "jaime": 20,
    "commentaires": 0
   },
   "QfTHpJeh8yA": {
@@ -102,7 +111,7 @@
    "publiee": "2026-12-07T09:01:28Z",
    "statut": "public",
    "duree": "PT23S",
-   "vues": 1260,
+   "vues": 1261,
    "jaime": 6,
    "commentaires": 1
   },
@@ -111,7 +120,7 @@
    "publiee": "2026-12-06T18:01:37Z",
    "statut": "public",
    "duree": "PT24S",
-   "vues": 4226,
+   "vues": 4224,
    "jaime": 34,
    "commentaires": 2
   },
@@ -120,7 +129,7 @@
    "publiee": "2026-12-06T15:01:43Z",
    "statut": "public",
    "duree": "PT24S",
-   "vues": 1480,
+   "vues": 1481,
    "jaime": 26,
    "commentaires": 0
   },
@@ -138,7 +147,7 @@
    "publiee": "2026-12-06T09:01:46Z",
    "statut": "public",
    "duree": "PT24S",
-   "vues": 3381,
+   "vues": 3375,
    "jaime": 16,
    "commentaires": 0
   },
@@ -219,7 +228,7 @@
    "publiee": "2026-12-03T18:01:33Z",
    "statut": "public",
    "duree": "PT23S",
-   "vues": 6673,
+   "vues": 6678,
    "jaime": 24,
    "commentaires": 3
   },
@@ -291,7 +300,7 @@
    "publiee": "2026-12-01T18:01:39Z",
    "statut": "public",
    "duree": "PT24S",
-   "vues": 21407,
+   "vues": 21408,
    "jaime": 75,
    "commentaires": 2
   },
@@ -1795,15 +1804,6 @@
    "statut": "public",
    "duree": "PT51S",
    "vues": 5,
-   "jaime": 1,
-   "commentaires": 0
-  },
-  "TJSHfUvgb2c": {
-   "titre": "Piège d'échecs : il a mordu à l'hameçon (la canne à pêche) #Shorts",
-   "publiee": "2026-10-21T19:31:12Z",
-   "statut": "public",
-   "duree": "PT51S",
-   "vues": 2,
    "jaime": 1,
    "commentaires": 0
   }
