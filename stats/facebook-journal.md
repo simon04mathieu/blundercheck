@@ -362,3 +362,5 @@
 {"reseau": "facebook", "id": "2287802998430905", "ok": true}
 ### 2026-12-09 12:01 publications/facebook/najdorf_badge_d5_1.json
 {"reseau": "facebook", "id": "1047322085051633", "ok": true}
+### 2026-12-09 15:01 publications/facebook/englund_tour_a1_1.json
+{"reseau": "facebook", "id": "2159952824887694", "ok": true}
