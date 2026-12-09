@@ -1,0 +1,163 @@
+{
+ "nom": "najdorf_badge_d5_1_fr",
+ "tempo": 1.0,
+ "duree_s": 13.2,
+ "hook": {
+  "texte": "Il vient de gaffer :|tu pousses, ou tu sautes ?",
+  "fin": 2.29
+ },
+ "question": {
+  "texte": "Il vient de gaffer :|tu pousses, ou tu sautes ?",
+  "t": 10.0
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "Il vient de gaffer."
+  },
+  {
+   "t": 1.27,
+   "texte": "Pousser, ou sauter ?"
+  },
+  {
+   "t": 2.29,
+   "texte": "Saute !"
+  },
+  {
+   "t": 3.14,
+   "texte": "Plein centre."
+  },
+  {
+   "t": 4.43,
+   "texte": "Il l'attaque."
+  },
+  {
+   "t": 5.21,
+   "texte": "Ignore-le  échec !"
+  },
+  {
+   "t": 6.74,
+   "texte": "Roi et tour en fourchette."
+  },
+  {
+   "t": 8.33,
+   "texte": "Seule sa dame peut prendre et la tienne la croque."
+  },
+  {
+   "t": 11.14,
+   "texte": "Regarde deux fois car"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "Nh5",
+   "badge": "gaffe"
+  },
+  {
+   "t": 3.14,
+   "coup": "Nd5",
+   "badge": "brillant"
+  },
+  {
+   "t": 4.83,
+   "coup": "Nf4",
+   "badge": null
+  },
+  {
+   "t": 6.13,
+   "coup": "Nc7+",
+   "badge": "brillant"
+  },
+  {
+   "t": 9.09,
+   "coup": "Qxc7",
+   "badge": null
+  },
+  {
+   "t": 10.49,
+   "coup": "Qxc7",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.36,
+   "type": "sticker"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 1.27,
+   "type": "fleches"
+  },
+  {
+   "t": 2.05,
+   "type": "fleches"
+  },
+  {
+   "t": 3.14,
+   "type": "coup"
+  },
+  {
+   "t": 4.83,
+   "type": "coup"
+  },
+  {
+   "t": 6.13,
+   "type": "fleches"
+  },
+  {
+   "t": 6.13,
+   "type": "coup"
+  },
+  {
+   "t": 6.13,
+   "type": "zoom"
+  },
+  {
+   "t": 6.74,
+   "type": "fleches"
+  },
+  {
+   "t": 8.33,
+   "type": "sticker"
+  },
+  {
+   "t": 9.09,
+   "type": "coup"
+  },
+  {
+   "t": 9.63,
+   "type": "fleches"
+  },
+  {
+   "t": 9.63,
+   "type": "zoom"
+  },
+  {
+   "t": 10.49,
+   "type": "coup"
+  },
+  {
+   "t": 11.14,
+   "type": "sticker"
+  },
+  {
+   "t": 12.07,
+   "type": "position"
+  }
+ ],
+ "musique": "zoobeedoo.mp3"
+}

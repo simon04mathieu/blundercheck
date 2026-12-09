@@ -2161,3 +2161,7 @@
     voix générée : 194 caractères
     silences coupés : voix 17.68 s -> 12.95 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/najdorf_badge_d5_1.mp4 {"voix_brute_s": 12.9, "tempo": 1.0, "video_s": 13.0, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "kitty_down_the_stairs.mp3", "mots_transcrits": 35, "minutage": "9 phrases, 6 coups, 0 pauses"}
+### commandes/perso_najdorf_badge_d5_1_fr.json
+    voix générée : 198 caractères
+    silences coupés : voix 16.40 s -> 12.94 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/najdorf_badge_d5_1_fr.mp4 {"voix_brute_s": 12.9, "tempo": 1.0, "video_s": 13.0, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "zoobeedoo.mp3", "mots_transcrits": 35, "minutage": "9 phrases, 6 coups, 0 pauses"}
