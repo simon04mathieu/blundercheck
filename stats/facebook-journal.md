@@ -358,3 +358,5 @@
 {"reseau": "facebook", "id": "2086047832081688", "ok": true}
 ### 2026-12-08 18:02 publications/facebook/grec_mat_g6_1.json
 {"reseau": "facebook", "id": "2232927040969733", "ok": true}
+### 2026-12-09 09:01 publications/facebook/indienne_mat_f1_1.json
+{"reseau": "facebook", "id": "2287802998430905", "ok": true}
