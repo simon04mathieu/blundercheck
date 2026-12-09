@@ -377,3 +377,5 @@ jeton Threads renouvelé (valable 60 jours)
 {"reseau": "threads", "id": "18138694745497073"}
 ### 2026-12-09 09:02 publications/threads/indienne_mat_f1_1.json
 {"reseau": "threads", "id": "18200660491399780"}
+### 2026-12-09 12:02 publications/threads/najdorf_badge_d5_1.json
+{"reseau": "threads", "id": "17991241464132888"}

@@ -205,3 +205,5 @@
 {"reseau": "instagram", "id": "18151488973594154"}
 ### 2026-12-08 18:02 publications/instagram/moderne_badge_a6_1_fr.json
 {"reseau": "instagram", "id": "18107026796536620"}
+### 2026-12-09 12:01 publications/instagram/indienne_mat_f1_1_fr.json
+{"reseau": "instagram", "id": "18029833409930186"}

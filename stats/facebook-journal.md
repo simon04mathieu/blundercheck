@@ -360,3 +360,5 @@
 {"reseau": "facebook", "id": "2232927040969733", "ok": true}
 ### 2026-12-09 09:01 publications/facebook/indienne_mat_f1_1.json
 {"reseau": "facebook", "id": "2287802998430905", "ok": true}
+### 2026-12-09 12:01 publications/facebook/najdorf_badge_d5_1.json
+{"reseau": "facebook", "id": "1047322085051633", "ok": true}
