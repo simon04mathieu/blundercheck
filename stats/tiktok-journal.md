@@ -3556,3 +3556,8 @@ http.client.IncompleteRead: IncompleteRead(263 bytes read)
 {"compte": "BlunderCheck", "utilisateur": "blundercheckapp", "abonnes": 22, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
 {"compte": "BlunderCheck", "utilisateur": "blundercheckapp", "abonnes": 22, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
 {"compte": "BlunderCheck", "utilisateur": "blundercheckapp", "abonnes": 22, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
+{"compte": "BlunderCheck", "utilisateur": "blundercheckapp", "abonnes": 22, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
+### 2026-12-09 00:15 publications/tiktok/indienne_mat_f1_1_fr.json
+{"publish_id": "v_inbox_file~v2.7717091207486359574", "mode": "brouillon", "vie_privee": null, "legende": "Tu prends le fou, ou le pion ? 👇 9.axb4 ?? Dxf2+ ! 10.Rd1 Dxf1# Un piège d'échecs par jour.\n\nTrouvé ? Abonne-toi, un nouveau défi chaque jour.\n\n#echecs #chess #echecsfr #chesstok #puzzle"}
+### 2026-12-09 00:16 publications/tiktok/najdorf_badge_d5_1_fr.json
+{"publish_id": "v_inbox_file~v2.7717091147315103766", "mode": "brouillon", "vie_privee": null, "legende": "Il vient de gaffer : tu pousses, ou tu sautes ? 👇 11...Ch5 ?? 12.Cd5 ! Cf4 13.Cc7+ Dxc7 14.Dxc7 (sicilienne Najdorf) Un piège d'échecs par jour.\n\nRaté ? Abonne-toi, tu auras le prochain.\n\n#echecs #chess #echecsfr #chesstok #puzzle"}
