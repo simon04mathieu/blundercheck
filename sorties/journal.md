@@ -2165,3 +2165,8 @@
     voix générée : 198 caractères
     silences coupés : voix 16.40 s -> 12.94 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/najdorf_badge_d5_1_fr.mp4 {"voix_brute_s": 12.9, "tempo": 1.0, "video_s": 13.0, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "zoobeedoo.mp3", "mots_transcrits": 35, "minutage": "9 phrases, 6 coups, 0 pauses"}
+## 2026-12-09 00:12 UTC · run 48193735412
+### commandes/perso_indienne_mat_f1_1_fr.json
+    Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+    silences coupés : voix 12.56 s -> 10.90 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/indienne_mat_f1_1_fr.mp4 {"voix_brute_s": 10.9, "tempo": 1.0, "video_s": 10.9, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "corny_candy.mp3", "mots_transcrits": 37, "minutage": "7 phrases, 4 coups, 0 pauses"}

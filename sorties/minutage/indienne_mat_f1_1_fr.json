@@ -1,42 +1,42 @@
 {
  "nom": "indienne_mat_f1_1_fr",
  "tempo": 1.0,
- "duree_s": 13.14,
+ "duree_s": 11.06,
  "hook": {
   "texte": "Tu prends le fou,|ou le pion ?",
-  "fin": 2.75
+  "fin": 2.31
  },
  "question": {
   "texte": "Tu prends le fou,|ou le pion ?",
-  "t": 9.94
+  "t": 7.86
  },
  "phrases": [
   {
-   "t": 0.0,
+   "t": 0.2,
    "texte": "Il prend ton fou."
   },
   {
-   "t": 0.99,
-   "texte": "Tu prends le sien ?"
+   "t": 1.03,
+   "texte": "Le sien ?"
   },
   {
-   "t": 2.75,
+   "t": 2.31,
    "texte": "Non !"
   },
   {
-   "t": 3.49,
-   "texte": "Prends le pion avec échec !"
+   "t": 3.31,
+   "texte": "Le pion échec !"
   },
   {
-   "t": 5.59,
-   "texte": "Son roi n'a qu'une seule case."
+   "t": 5.45,
+   "texte": "Son roi n'a qu'une case."
   },
   {
-   "t": 7.14,
-   "texte": "Et ta dame glisse, croque le dernier gardien  mat."
+   "t": 6.67,
+   "texte": "Ta dame glisse et c'est mat."
   },
   {
-   "t": 11.66,
+   "t": 9.8,
    "texte": "Pas de panique quand"
   }
  ],
@@ -47,17 +47,17 @@
    "badge": "gaffe"
   },
   {
-   "t": 3.85,
+   "t": 3.55,
    "coup": "Qxf2+",
    "badge": "brillant"
   },
   {
-   "t": 6.32,
+   "t": 6.26,
    "coup": "Kd1",
    "badge": null
   },
   {
-   "t": 8.29,
+   "t": 8.45,
    "coup": "Qxf1#",
    "badge": "mat"
   }
@@ -77,43 +77,43 @@
    "type": "zoom"
   },
   {
-   "t": 0.99,
+   "t": 1.03,
    "type": "fleches"
   },
   {
-   "t": 3.49,
+   "t": 3.31,
    "type": "fleches"
   },
   {
-   "t": 3.49,
+   "t": 3.31,
    "type": "zoom"
   },
   {
-   "t": 3.85,
+   "t": 3.55,
    "type": "coup"
   },
   {
-   "t": 6.32,
+   "t": 6.26,
    "type": "coup"
   },
   {
-   "t": 7.14,
+   "t": 6.67,
    "type": "sticker"
   },
   {
-   "t": 7.38,
+   "t": 7.31,
    "type": "fleches"
   },
   {
-   "t": 8.29,
+   "t": 8.45,
    "type": "coup"
   },
   {
-   "t": 11.66,
+   "t": 9.8,
    "type": "sticker"
   },
   {
-   "t": 12.49,
+   "t": 10.43,
    "type": "position"
   }
  ],
