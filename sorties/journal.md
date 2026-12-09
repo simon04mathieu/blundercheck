@@ -2145,3 +2145,7 @@
     Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
     silences coupés : voix 17.52 s -> 12.02 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/deux_cavaliers_mat_h5_1.mp4 {"voix_brute_s": 12.0, "tempo": 1.0, "video_s": 12.1, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "investigations.mp3", "mots_transcrits": 37, "minutage": "9 phrases, 6 coups, 0 pauses"}
+### commandes/perso_englund_tour_a1_1.json
+    voix générée : 217 caractères
+    silences coupés : voix 18.48 s -> 12.90 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/englund_tour_a1_1.mp4 {"voix_brute_s": 12.9, "tempo": 1.0, "video_s": 12.9, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "losing_your_marbles.mp3", "mots_transcrits": 41, "minutage": "9 phrases, 6 coups, 0 pauses"}

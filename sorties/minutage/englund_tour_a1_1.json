@@ -1,0 +1,159 @@
+{
+ "nom": "englund_tour_a1_1",
+ "tempo": 1.0,
+ "duree_s": 12.98,
+ "hook": {
+  "texte": "Rook in the corner:|grab it, or check first?",
+  "fin": 2.06
+ },
+ "question": {
+  "texte": "Rook in the corner:|grab it, or check first?",
+  "t": 9.78
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "His knight leaves home."
+  },
+  {
+   "t": 1.31,
+   "texte": "Grab the rook?"
+  },
+  {
+   "t": 2.06,
+   "texte": "Not yet!"
+  },
+  {
+   "t": 2.73,
+   "texte": "First, a bishop check."
+  },
+  {
+   "t": 3.96,
+   "texte": "His knight takes it."
+  },
+  {
+   "t": 5.07,
+   "texte": "Now your queen checks, and stares at the corner."
+  },
+  {
+   "t": 7.7,
+   "texte": "Only his queen can block."
+  },
+  {
+   "t": 9.29,
+   "texte": "Now grab that rook, with check!"
+  },
+  {
+   "t": 11.16,
+   "texte": "So don't rush when"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "Nd5",
+   "badge": "gaffe"
+  },
+  {
+   "t": 3.27,
+   "coup": "Bb4+",
+   "badge": "brillant"
+  },
+  {
+   "t": 4.38,
+   "coup": "Nxb4",
+   "badge": null
+  },
+  {
+   "t": 5.83,
+   "coup": "Qc3+",
+   "badge": null
+  },
+  {
+   "t": 8.58,
+   "coup": "Qd2",
+   "badge": null
+  },
+  {
+   "t": 9.93,
+   "coup": "Qxa1+",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 1.31,
+   "type": "fleches"
+  },
+  {
+   "t": 2.73,
+   "type": "fleches"
+  },
+  {
+   "t": 3.27,
+   "type": "coup"
+  },
+  {
+   "t": 4.38,
+   "type": "coup"
+  },
+  {
+   "t": 5.49,
+   "type": "fleches"
+  },
+  {
+   "t": 5.49,
+   "type": "zoom"
+  },
+  {
+   "t": 5.83,
+   "type": "coup"
+  },
+  {
+   "t": 6.23,
+   "type": "fleches"
+  },
+  {
+   "t": 7.7,
+   "type": "sticker"
+  },
+  {
+   "t": 8.58,
+   "type": "coup"
+  },
+  {
+   "t": 9.29,
+   "type": "fleches"
+  },
+  {
+   "t": 9.29,
+   "type": "zoom"
+  },
+  {
+   "t": 9.93,
+   "type": "coup"
+  },
+  {
+   "t": 11.16,
+   "type": "sticker"
+  },
+  {
+   "t": 12.21,
+   "type": "position"
+  }
+ ],
+ "musique": "losing_your_marbles.mp3"
+}
