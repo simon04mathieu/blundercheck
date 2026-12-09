@@ -3833,3 +3833,4 @@
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "204"}
 ### 2026-12-09 09:01 publications/youtube/indienne_mat_f1_1.json
 {"id": "5OoRRahh7OY", "url": "https://www.youtube.com/shorts/5OoRRahh7OY", "statut": "public", "publier_le": null}
+{"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "204"}

@@ -1,5 +1,5 @@
 {
- "date": "2026-12-09T09:01:24.425063+00:00",
+ "date": "2026-12-09T09:11:19.272255+00:00",
  "chaine": {
   "id": "UCOeNkeulS5bvT5MQ9ZjhqmA",
   "nom": "BlunderCheck",
@@ -7,12 +7,21 @@
   "uploads": "UUOeNkeulS5bvT5MQ9ZjhqmA"
  },
  "videos": {
+  "5OoRRahh7OY": {
+   "titre": "Take the bishop, or the pawn? ♟️ #chess #shorts",
+   "publiee": "2026-12-09T09:01:49Z",
+   "statut": "public",
+   "duree": "PT11S",
+   "vues": 0,
+   "jaime": 0,
+   "commentaires": 0
+  },
   "gEcvMS4jMu8": {
    "titre": "Queen attacked: retreat, or sacrifice? ♟️ #chess #shorts",
    "publiee": "2026-12-08T18:01:38Z",
    "statut": "public",
    "duree": "PT13S",
-   "vues": 8951,
+   "vues": 9140,
    "jaime": 77,
    "commentaires": 0
   },
@@ -21,7 +30,7 @@
    "publiee": "2026-12-08T15:01:48Z",
    "statut": "public",
    "duree": "PT14S",
-   "vues": 3591,
+   "vues": 3614,
    "jaime": 23,
    "commentaires": 0
   },
@@ -30,7 +39,7 @@
    "publiee": "2026-12-08T12:01:43Z",
    "statut": "public",
    "duree": "PT14S",
-   "vues": 1303,
+   "vues": 1377,
    "jaime": 2,
    "commentaires": 0
   },
@@ -39,7 +48,7 @@
    "publiee": "2026-12-08T09:01:51Z",
    "statut": "public",
    "duree": "PT10S",
-   "vues": 2003,
+   "vues": 2008,
    "jaime": 6,
    "commentaires": 0
   },
@@ -1796,15 +1805,6 @@
    "duree": "PT51S",
    "vues": 3,
    "jaime": 1,
-   "commentaires": 0
-  },
-  "1L8sC3GDFr8": {
-   "titre": "Piège d'échecs : il copie son adversaire… et perd sa dame (Petrov) #Shorts",
-   "publiee": "2026-10-21T16:30:46Z",
-   "statut": "public",
-   "duree": "PT52S",
-   "vues": 4,
-   "jaime": 0,
    "commentaires": 0
   }
  }
