@@ -1,0 +1,147 @@
+{
+ "nom": "gambit_from_mat_g3_1",
+ "tempo": 1.0,
+ "duree_s": 10.13,
+ "hook": {
+  "texte": "He develops a knight:|develop too, or check?",
+  "fin": 1.82
+ },
+ "question": {
+  "texte": "He develops a knight:|develop too, or check?",
+  "t": 6.93
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "He develops a knight."
+  },
+  {
+   "t": 1.07,
+   "texte": "Develop too?"
+  },
+  {
+   "t": 1.82,
+   "texte": "No!"
+  },
+  {
+   "t": 2.27,
+   "texte": "Queen check!"
+  },
+  {
+   "t": 3.0,
+   "texte": "He has one move: that pawn."
+  },
+  {
+   "t": 4.76,
+   "texte": "Now give her away!"
+  },
+  {
+   "t": 5.79,
+   "texte": "His pawn must take."
+  },
+  {
+   "t": 6.96,
+   "texte": "And your bishop mates him all alone."
+  },
+  {
+   "t": 9.03,
+   "texte": "So wake up when"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "Nc3",
+   "badge": "gaffe"
+  },
+  {
+   "t": 2.53,
+   "coup": "Qh4+",
+   "badge": null
+  },
+  {
+   "t": 4.05,
+   "coup": "g3",
+   "badge": null
+  },
+  {
+   "t": 5.3,
+   "coup": "Qxg3+",
+   "badge": "brillant"
+  },
+  {
+   "t": 6.21,
+   "coup": "hxg3",
+   "badge": null
+  },
+  {
+   "t": 7.56,
+   "coup": "Bxg3#",
+   "badge": "mat"
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 1.07,
+   "type": "fleches"
+  },
+  {
+   "t": 2.27,
+   "type": "fleches"
+  },
+  {
+   "t": 2.53,
+   "type": "coup"
+  },
+  {
+   "t": 4.05,
+   "type": "coup"
+  },
+  {
+   "t": 4.76,
+   "type": "sticker"
+  },
+  {
+   "t": 4.76,
+   "type": "fleches"
+  },
+  {
+   "t": 5.3,
+   "type": "coup"
+  },
+  {
+   "t": 6.21,
+   "type": "coup"
+  },
+  {
+   "t": 6.96,
+   "type": "fleches"
+  },
+  {
+   "t": 7.56,
+   "type": "coup"
+  },
+  {
+   "t": 9.03,
+   "type": "sticker"
+  },
+  {
+   "t": 9.56,
+   "type": "position"
+  }
+ ],
+ "musique": "investigations.mp3"
+}

@@ -2191,3 +2191,7 @@
     voix générée : 217 caractères
     silences coupés : voix 18.88 s -> 13.88 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/fajarowicz_dame_d1_1_fr.mp4 {"voix_brute_s": 13.9, "tempo": 1.0, "video_s": 13.9, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "losing_your_marbles.mp3", "mots_transcrits": 42, "minutage": "10 phrases, 6 coups, 0 pauses"}
+### commandes/perso_gambit_from_mat_g3_1.json
+    voix générée : 172 caractères
+    silences coupés : voix 15.44 s -> 10.03 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/gambit_from_mat_g3_1.mp4 {"voix_brute_s": 10.0, "tempo": 1.0, "video_s": 10.1, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "investigations.mp3", "mots_transcrits": 34, "minutage": "9 phrases, 6 coups, 0 pauses"}
