@@ -3708,3 +3708,8 @@ http.client.IncompleteRead: IncompleteRead(263 bytes read)
 {"compte": "BlunderCheck", "utilisateur": "blundercheckapp", "abonnes": 22, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
 {"compte": "BlunderCheck", "utilisateur": "blundercheckapp", "abonnes": 22, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
 {"compte": "BlunderCheck", "utilisateur": "blundercheckapp", "abonnes": 22, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
+{"compte": "BlunderCheck", "utilisateur": "blundercheckapp", "abonnes": 22, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
+### 2026-12-10 00:28 publications/tiktok/fajarowicz_dame_d1_1_fr.json
+{"publish_id": "v_inbox_file~v2.7717465298495981571", "mode": "brouillon", "vie_privee": null, "legende": "Il pousse un pion : tu développes, ou tu sacrifies ? 👇 6.g3?? Cxf2 !! 7.Rxf2 Fxg3+ 8.Rxg3 Dxd1 (piège Fajarowicz) Un piège d'échecs par jour.\n\nSeuls les vrais joueurs trouvent. Trouvé ? Abonne-toi.\n\n#echecs #chess #echecsfr #chesstok #puzzle"}
+### 2026-12-10 00:28 publications/tiktok/gambit_from_mat_g3_1_fr.json
+{"publish_id": "v_inbox_file~v2.7717465298496112643", "mode": "brouillon", "vie_privee": null, "legende": "Il sort un cavalier : tu développes, ou échec ? 👇 4.Cc3?? Dh4+ 5.g3 Dxg3+ !! 6.hxg3 Fxg3# (gambit From) Un piège d'échecs par jour.\n\nTrouvé ? Abonne-toi, un nouveau défi chaque jour.\n\n#echecs #chess #echecsfr #chesstok #puzzle"}
