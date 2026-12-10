@@ -1,14 +1,14 @@
 {
  "nom": "fajarowicz_dame_d1_1_fr",
  "tempo": 1.0,
- "duree_s": 14.16,
+ "duree_s": 14.71,
  "hook": {
   "texte": "Il pousse un pion :|tu développes, ou tu sacrifies ?",
   "fin": 2.87
  },
  "question": {
   "texte": "Il pousse un pion :|tu développes, ou tu sacrifies ?",
-  "t": 10.96
+  "t": 11.51
  },
  "phrases": [
   {
@@ -24,31 +24,31 @@
    "texte": "Non !"
   },
   {
-   "t": 3.3,
+   "t": 3.85,
    "texte": "Jette ton cavalier près de son roi."
   },
   {
-   "t": 5.07,
+   "t": 5.78,
    "texte": "Il le croque."
   },
   {
-   "t": 5.94,
+   "t": 6.65,
    "texte": "Ton fou plonge aussi  échec !"
   },
   {
-   "t": 7.88,
+   "t": 8.65,
    "texte": "Deux pièces données ?"
   },
   {
-   "t": 9.88,
+   "t": 10.45,
    "texte": "Son roi le prend."
   },
   {
-   "t": 11.09,
+   "t": 11.66,
    "texte": "Et ta dame prend la sienne !"
   },
   {
-   "t": 12.74,
+   "t": 13.31,
    "texte": "Alors méfie-toi quand"
   }
  ],
@@ -59,27 +59,27 @@
    "badge": "gaffe"
   },
   {
-   "t": 4.1,
+   "t": 4.21,
    "coup": "Nxf2",
    "badge": "brillant"
   },
   {
-   "t": 5.43,
+   "t": 6.14,
    "coup": "Kxf2",
    "badge": null
   },
   {
-   "t": 6.82,
+   "t": 7.53,
    "coup": "Bxg3+",
    "badge": "brillant"
   },
   {
-   "t": 10.58,
+   "t": 11.15,
    "coup": "Kxg3",
    "badge": null
   },
   {
-   "t": 12.09,
+   "t": 12.66,
    "coup": "Qxd1",
    "badge": null
   }
@@ -103,51 +103,51 @@
    "type": "fleches"
   },
   {
-   "t": 3.3,
+   "t": 2.87,
    "type": "fleches"
   },
   {
-   "t": 3.3,
+   "t": 2.87,
    "type": "zoom"
   },
   {
-   "t": 4.1,
+   "t": 4.21,
    "type": "coup"
   },
   {
-   "t": 5.43,
+   "t": 6.14,
    "type": "coup"
   },
   {
-   "t": 5.94,
+   "t": 6.65,
    "type": "fleches"
   },
   {
-   "t": 5.94,
+   "t": 7.53,
+   "type": "coup"
+  },
+  {
+   "t": 8.65,
+   "type": "fleches"
+  },
+  {
+   "t": 10.45,
    "type": "zoom"
   },
   {
-   "t": 6.82,
+   "t": 11.15,
    "type": "coup"
   },
   {
-   "t": 7.88,
-   "type": "fleches"
-  },
-  {
-   "t": 10.58,
+   "t": 12.66,
    "type": "coup"
   },
   {
-   "t": 12.09,
-   "type": "coup"
-  },
-  {
-   "t": 12.74,
+   "t": 13.31,
    "type": "sticker"
   },
   {
-   "t": 13.65,
+   "t": 14.2,
    "type": "position"
   }
  ],
