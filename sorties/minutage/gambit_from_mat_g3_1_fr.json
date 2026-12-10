@@ -1,0 +1,151 @@
+{
+ "nom": "gambit_from_mat_g3_1_fr",
+ "tempo": 1.0,
+ "duree_s": 13.7,
+ "hook": {
+  "texte": "Il sort un cavalier :|tu développes, ou échec ?",
+  "fin": 2.29
+ },
+ "question": {
+  "texte": "Il sort un cavalier :|tu développes, ou échec ?",
+  "t": 10.5
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "Il sort un cavalier."
+  },
+  {
+   "t": 1.37,
+   "texte": "Toi aussi ?"
+  },
+  {
+   "t": 2.29,
+   "texte": "Non !"
+  },
+  {
+   "t": 3.27,
+   "texte": "Échec avec la dame !"
+  },
+  {
+   "t": 5.23,
+   "texte": "Il n'a qu'un coup  ce pion."
+  },
+  {
+   "t": 6.79,
+   "texte": "Donne-la, cadeau !"
+  },
+  {
+   "t": 8.11,
+   "texte": "Son pion doit prendre."
+  },
+  {
+   "t": 9.67,
+   "texte": "Et ton fou le mate tout seul."
+  },
+  {
+   "t": 12.02,
+   "texte": "Alors réveille-toi quand"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "Nc3",
+   "badge": "gaffe"
+  },
+  {
+   "t": 3.59,
+   "coup": "Qh4+",
+   "badge": null
+  },
+  {
+   "t": 6.2,
+   "coup": "g3",
+   "badge": null
+  },
+  {
+   "t": 7.31,
+   "coup": "Qxg3+",
+   "badge": "brillant"
+  },
+  {
+   "t": 8.53,
+   "coup": "hxg3",
+   "badge": null
+  },
+  {
+   "t": 10.29,
+   "coup": "Bxg3#",
+   "badge": "mat"
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 1.37,
+   "type": "fleches"
+  },
+  {
+   "t": 3.27,
+   "type": "fleches"
+  },
+  {
+   "t": 3.59,
+   "type": "coup"
+  },
+  {
+   "t": 6.2,
+   "type": "coup"
+  },
+  {
+   "t": 6.79,
+   "type": "sticker"
+  },
+  {
+   "t": 6.79,
+   "type": "fleches"
+  },
+  {
+   "t": 6.79,
+   "type": "zoom"
+  },
+  {
+   "t": 7.31,
+   "type": "coup"
+  },
+  {
+   "t": 8.53,
+   "type": "coup"
+  },
+  {
+   "t": 9.67,
+   "type": "fleches"
+  },
+  {
+   "t": 10.29,
+   "type": "coup"
+  },
+  {
+   "t": 12.02,
+   "type": "sticker"
+  },
+  {
+   "t": 13.09,
+   "type": "position"
+  }
+ ],
+ "musique": "got_him_from_behind.mp3"
+}
