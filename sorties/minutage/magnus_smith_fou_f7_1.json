@@ -1,0 +1,129 @@
+{
+ "nom": "magnus_smith_fou_f7_1",
+ "tempo": 1.0,
+ "duree_s": 10.33,
+ "hook": {
+  "texte": "He takes your pawn:|recapture, or sacrifice?",
+  "fin": 1.56
+ },
+ "question": {
+  "texte": "He takes your pawn:|recapture, or sacrifice?",
+  "t": 7.13
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "He takes your pawn."
+  },
+  {
+   "t": 0.99,
+   "texte": "Take back?"
+  },
+  {
+   "t": 1.56,
+   "texte": "No!"
+  },
+  {
+   "t": 2.23,
+   "texte": "Your bishop smashes in next to his king."
+  },
+  {
+   "t": 4.34,
+   "texte": "Check!"
+  },
+  {
+   "t": 5.01,
+   "texte": "Only the king can grab it."
+  },
+  {
+   "t": 6.54,
+   "texte": "And look his queen is all alone."
+  },
+  {
+   "t": 8.28,
+   "texte": "Take her!"
+  },
+  {
+   "t": 8.89,
+   "texte": "So smile when"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "dxe5",
+   "badge": "gaffe"
+  },
+  {
+   "t": 2.67,
+   "coup": "Bxf7+",
+   "badge": "brillant"
+  },
+  {
+   "t": 5.71,
+   "coup": "Kxf7",
+   "badge": null
+  },
+  {
+   "t": 8.52,
+   "coup": "Qxd8",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 0.99,
+   "type": "fleches"
+  },
+  {
+   "t": 2.23,
+   "type": "fleches"
+  },
+  {
+   "t": 2.67,
+   "type": "coup"
+  },
+  {
+   "t": 5.71,
+   "type": "coup"
+  },
+  {
+   "t": 6.54,
+   "type": "sticker"
+  },
+  {
+   "t": 7.03,
+   "type": "fleches"
+  },
+  {
+   "t": 7.03,
+   "type": "zoom"
+  },
+  {
+   "t": 8.52,
+   "type": "coup"
+  },
+  {
+   "t": 8.89,
+   "type": "sticker"
+  },
+  {
+   "t": 9.48,
+   "type": "position"
+  }
+ ],
+ "musique": "kitty_down_the_stairs.mp3"
+}

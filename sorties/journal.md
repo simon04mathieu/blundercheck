@@ -2199,3 +2199,7 @@
     voix générée : 186 caractères
     silences coupés : voix 15.12 s -> 13.42 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/gambit_from_mat_g3_1_fr.mp4 {"voix_brute_s": 13.4, "tempo": 1.0, "video_s": 13.5, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "got_him_from_behind.mp3", "mots_transcrits": 48, "minutage": "9 phrases, 6 coups, 0 pauses"}
+### commandes/perso_magnus_smith_fou_f7_1.json
+    voix générée : 167 caractères
+    silences coupés : voix 14.88 s -> 10.05 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/magnus_smith_fou_f7_1.mp4 {"voix_brute_s": 10.1, "tempo": 1.0, "video_s": 10.1, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "kitty_down_the_stairs.mp3", "mots_transcrits": 34, "minutage": "9 phrases, 4 coups, 0 pauses"}
