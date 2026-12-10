@@ -1,14 +1,14 @@
 {
  "nom": "elephant_fou_b4_1",
  "tempo": 1.0,
- "duree_s": 13.7,
+ "duree_s": 12.93,
  "hook": {
   "texte": "Knight pinned:|stay, or take?",
-  "fin": 2.43
+  "fin": 2.37
  },
  "question": {
   "texte": "Knight pinned:|stay, or take?",
-  "t": 10.5
+  "t": 9.73
  },
  "phrases": [
   {
@@ -16,51 +16,47 @@
    "texte": "He grabs a pawn."
   },
   {
-   "t": 0.99,
+   "t": 1.09,
    "texte": "Your knight's pinned."
   },
   {
-   "t": 2.0,
+   "t": 1.96,
    "texte": "Take?"
   },
   {
-   "t": 2.43,
+   "t": 2.37,
    "texte": "Yes!"
   },
   {
-   "t": 3.02,
+   "t": 3.04,
    "texte": "Give him your queen."
   },
   {
-   "t": 3.91,
+   "t": 3.87,
    "texte": "He takes her."
   },
   {
-   "t": 4.7,
+   "t": 4.66,
    "texte": "Now your bishop checks!"
   },
   {
-   "t": 5.87,
+   "t": 5.93,
    "texte": "Only his queen can block."
   },
   {
-   "t": 7.28,
+   "t": 7.38,
    "texte": "Eat her."
   },
   {
-   "t": 7.89,
+   "t": 7.99,
    "texte": "His king takes back."
   },
   {
-   "t": 9.1,
+   "t": 9.16,
    "texte": "And yours grabs that bishop."
   },
   {
-   "t": 10.61,
-   "texte": "A whole piece up!"
-  },
-  {
-   "t": 11.66,
+   "t": 10.57,
    "texte": "So never trust a pin when"
   }
  ],
@@ -71,37 +67,37 @@
    "badge": "gaffe"
   },
   {
-   "t": 3.02,
+   "t": 3.04,
    "coup": "Nxd5",
    "badge": "brillant"
   },
   {
-   "t": 4.03,
+   "t": 3.99,
    "coup": "Bxd8",
    "badge": null
   },
   {
-   "t": 5.34,
+   "t": 5.42,
    "coup": "Bb4+",
    "badge": null
   },
   {
-   "t": 6.63,
+   "t": 6.73,
    "coup": "Qd2",
    "badge": null
   },
   {
-   "t": 7.5,
+   "t": 7.62,
    "coup": "Bxd2+",
    "badge": null
   },
   {
-   "t": 8.3,
+   "t": 8.42,
    "coup": "Kxd2",
    "badge": null
   },
   {
-   "t": 9.82,
+   "t": 9.8,
    "coup": "Kxd8",
    "badge": null
   }
@@ -121,67 +117,67 @@
    "type": "zoom"
   },
   {
-   "t": 0.99,
+   "t": 1.09,
    "type": "fleches"
   },
   {
-   "t": 2.0,
+   "t": 1.96,
    "type": "sticker"
   },
   {
-   "t": 2.0,
+   "t": 1.96,
    "type": "fleches"
   },
   {
-   "t": 3.02,
+   "t": 3.04,
    "type": "coup"
   },
   {
-   "t": 4.03,
+   "t": 3.99,
    "type": "coup"
   },
   {
-   "t": 4.7,
+   "t": 4.66,
    "type": "fleches"
   },
   {
-   "t": 5.34,
+   "t": 5.42,
    "type": "coup"
   },
   {
-   "t": 6.63,
+   "t": 6.73,
    "type": "coup"
   },
   {
-   "t": 7.28,
+   "t": 7.38,
    "type": "sticker"
   },
   {
-   "t": 7.5,
+   "t": 7.62,
    "type": "coup"
   },
   {
-   "t": 8.3,
+   "t": 8.42,
    "type": "coup"
   },
   {
-   "t": 9.11,
+   "t": 9.21,
    "type": "fleches"
   },
   {
-   "t": 9.11,
+   "t": 9.21,
    "type": "zoom"
   },
   {
-   "t": 9.82,
+   "t": 9.8,
    "type": "coup"
   },
   {
-   "t": 10.61,
+   "t": 10.57,
    "type": "sticker"
   },
   {
-   "t": 12.79,
+   "t": 12.14,
    "type": "position"
   }
  ],
