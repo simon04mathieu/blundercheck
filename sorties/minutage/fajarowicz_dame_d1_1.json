@@ -1,0 +1,151 @@
+{
+ "nom": "fajarowicz_dame_d1_1",
+ "tempo": 1.0,
+ "duree_s": 12.71,
+ "hook": {
+  "texte": "Pawn pushed:|develop, or sacrifice?",
+  "fin": 1.7
+ },
+ "question": {
+  "texte": "Pawn pushed:|develop, or sacrifice?",
+  "t": 9.51
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "He pushes one pawn."
+  },
+  {
+   "t": 1.25,
+   "texte": "Develop?"
+  },
+  {
+   "t": 1.7,
+   "texte": "No!"
+  },
+  {
+   "t": 2.21,
+   "texte": "Throw your knight in, right by his king."
+  },
+  {
+   "t": 4.25,
+   "texte": "He takes it."
+  },
+  {
+   "t": 5.1,
+   "texte": "Now your bishop dives in too check!"
+  },
+  {
+   "t": 7.2,
+   "texte": "Two pieces gone?"
+  },
+  {
+   "t": 8.25,
+   "texte": "His king grabs that one."
+  },
+  {
+   "t": 9.62,
+   "texte": "And your queen takes his queen!"
+  },
+  {
+   "t": 11.31,
+   "texte": "So watch out when"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "g3",
+   "badge": "gaffe"
+  },
+  {
+   "t": 2.79,
+   "coup": "Nxf2",
+   "badge": "brillant"
+  },
+  {
+   "t": 4.45,
+   "coup": "Kxf2",
+   "badge": null
+  },
+  {
+   "t": 6.18,
+   "coup": "Bxg3+",
+   "badge": "brillant"
+  },
+  {
+   "t": 8.67,
+   "coup": "Kxg3",
+   "badge": null
+  },
+  {
+   "t": 10.26,
+   "coup": "Qxd1",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 1.25,
+   "type": "fleches"
+  },
+  {
+   "t": 2.21,
+   "type": "fleches"
+  },
+  {
+   "t": 2.79,
+   "type": "coup"
+  },
+  {
+   "t": 4.45,
+   "type": "coup"
+  },
+  {
+   "t": 5.1,
+   "type": "fleches"
+  },
+  {
+   "t": 5.1,
+   "type": "zoom"
+  },
+  {
+   "t": 6.18,
+   "type": "coup"
+  },
+  {
+   "t": 7.2,
+   "type": "fleches"
+  },
+  {
+   "t": 8.67,
+   "type": "coup"
+  },
+  {
+   "t": 10.26,
+   "type": "coup"
+  },
+  {
+   "t": 11.31,
+   "type": "sticker"
+  },
+  {
+   "t": 12.06,
+   "type": "position"
+  }
+ ],
+ "musique": "fluffing_a_duck.mp3"
+}

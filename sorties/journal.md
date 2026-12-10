@@ -2183,3 +2183,7 @@
     Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
     silences coupés : voix 20.96 s -> 13.62 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/elephant_fou_b4_1.mp4 {"voix_brute_s": 13.6, "tempo": 1.0, "video_s": 13.7, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "kitty_down_the_stairs.mp3", "mots_transcrits": 46, "minutage": "13 phrases, 8 coups, 0 pauses"}
+### commandes/perso_fajarowicz_dame_d1_1.json
+    voix générée : 215 caractères
+    silences coupés : voix 18.16 s -> 12.67 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/fajarowicz_dame_d1_1.mp4 {"voix_brute_s": 12.7, "tempo": 1.0, "video_s": 12.7, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "fluffing_a_duck.mp3", "mots_transcrits": 42, "minutage": "10 phrases, 6 coups, 0 pauses"}
