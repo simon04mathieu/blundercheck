@@ -1,0 +1,36 @@
+{
+ "titre": "Knight pinned: stay, or take? ♟️ #chess #shorts",
+ "description": "Knight pinned: stay, or take? 👇 6.Nxd5?? Nxd5!! 7.Bxd8 Bb4+ 8.Qd2 Bxd2+ 9.Kxd2 Kxd8 (Elephant Trap) Find your own blunders, free: https://blundercheck.app/try?src=youtube-en\n\n#chess #shorts",
+ "tags": [
+  "chess",
+  "chess traps",
+  "chess openings",
+  "chess tactics"
+ ],
+ "envoyer_apres": "2026-12-10T16:00:00+01:00",
+ "fichier": "sorties/elephant_fou_b4_1.mp4",
+ "concept": "elephant_fou_b4",
+ "format": "TACTIQUE",
+ "langue": "en",
+ "duree": 12.9,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "faux clouage",
+  "langue": "en",
+  "duree_s": 12,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "elephant_fou_b4",
+  "niveau": "1000-1500",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 30,
+  "look": "emeraude",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "titre": "He develops a knight: develop too, or check? ♟️ #chess #shorts",
+ "description": "He develops a knight: develop too, or check? 👇 4.Nc3?? Qh4+ 5.g3 Qxg3+!! 6.hxg3 Bxg3# (From's Gambit)\n\n#chess #shorts",
+ "tags": [
+  "chess",
+  "chess traps",
+  "chess openings",
+  "chess tactics"
+ ],
+ "envoyer_apres": "2026-12-10T10:00:00+01:00",
+ "fichier": "sorties/gambit_from_mat_g3_1.mp4",
+ "concept": "gambit_from_mat_g3",
+ "format": "TACTIQUE",
+ "langue": "en",
+ "duree": 10.1,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "sacrifice de dame et mat",
+  "langue": "en",
+  "duree_s": 10,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "gambit_from_mat_g3",
+  "niveau": "1000-1400",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 29,
+  "look": "ardoise",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}

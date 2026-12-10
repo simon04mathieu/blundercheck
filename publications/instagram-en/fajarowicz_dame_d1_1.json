@@ -1,0 +1,29 @@
+{
+ "legende": "Pawn pushed: develop, or sacrifice? 👇 6.g3?? Nxf2!! 7.Kxf2 Bxg3+ 8.Kxg3 Qxd1 (Fajarowicz trap) One new trap every day.\n\n#chess #chesstactics #chesstraps",
+ "envoyer_apres": "2026-12-10T19:00:00+01:00",
+ "fichier": "sorties/fajarowicz_dame_d1_1.mp4",
+ "concept": "fajarowicz_dame_d1",
+ "format": "TACTIQUE",
+ "langue": "en",
+ "duree": 12.7,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "double sacrifice, dame gagnée",
+  "langue": "en",
+  "duree_s": 12,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "fajarowicz_dame_d1",
+  "niveau": "1300-1600",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 29,
+  "look": "ardoise",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}

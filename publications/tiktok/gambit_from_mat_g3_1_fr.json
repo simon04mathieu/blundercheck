@@ -1,0 +1,33 @@
+{
+ "legende": "Il sort un cavalier : tu développes, ou échec ? 👇 4.Cc3?? Dh4+ 5.g3 Dxg3+ !! 6.hxg3 Fxg3# (gambit From) Un piège d'échecs par jour. #echecs #chess #echecsfr",
+ "envoyer_apres": "2026-12-10T00:00:00+01:00",
+ "heure_conseillee": "2026-12-10T13:00:00+01:00",
+ "repere": "13 h · gambit_from_mat_g3_1_fr · 13.7 s",
+ "ia": true,
+ "marque": true,
+ "fichier": "sorties/gambit_from_mat_g3_1_fr.mp4",
+ "concept": "gambit_from_mat_g3",
+ "format": "TACTIQUE",
+ "langue": "fr",
+ "duree": 13.7,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "sacrifice de dame et mat",
+  "langue": "fr",
+  "duree_s": 13,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "gambit_from_mat_g3",
+  "niveau": "1000-1400",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 29,
+  "look": "ardoise",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}

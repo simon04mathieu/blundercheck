@@ -1,0 +1,29 @@
+{
+ "legende": "Il pousse un pion : tu développes, ou tu sacrifies ? 👇 6.g3?? Cxf2 !! 7.Rxf2 Fxg3+ 8.Rxg3 Dxd1 (piège Fajarowicz) Un piège d'échecs par jour.\n\n#echecs #chess #echecsfr",
+ "envoyer_apres": "2026-12-10T19:00:00+01:00",
+ "fichier": "sorties/fajarowicz_dame_d1_1_fr.mp4",
+ "concept": "fajarowicz_dame_d1",
+ "format": "TACTIQUE",
+ "langue": "fr",
+ "duree": 14.7,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "double sacrifice, dame gagnée",
+  "langue": "fr",
+  "duree_s": 14,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "fajarowicz_dame_d1",
+  "niveau": "1300-1600",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 29,
+  "look": "ardoise",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}
