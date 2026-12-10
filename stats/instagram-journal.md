@@ -211,3 +211,5 @@
 {"reseau": "instagram", "id": "18592361914078161"}
 ### 2026-12-10 12:03 publications/instagram/gambit_from_mat_g3_1_fr.json
 {"reseau": "instagram", "id": "17997847968068084"}
+### 2026-12-10 18:02 publications/instagram/fajarowicz_dame_d1_1_fr.json
+{"reseau": "instagram", "id": "18106294115389041"}

@@ -372,3 +372,5 @@
 {"reseau": "facebook", "id": "2089252425060706", "ok": true}
 ### 2026-12-10 15:01 publications/facebook/elephant_fou_b4_1.json
 {"reseau": "facebook", "id": "1509343377837270", "ok": true}
+### 2026-12-10 18:02 publications/facebook/fajarowicz_dame_d1_1.json
+{"reseau": "facebook", "id": "1731847711836000", "ok": true}
