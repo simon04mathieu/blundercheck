@@ -1,14 +1,14 @@
 {
  "nom": "gambit_from_mat_g3_1_fr",
  "tempo": 1.0,
- "duree_s": 12.95,
+ "duree_s": 13.7,
  "hook": {
   "texte": "Il sort un cavalier :|tu développes, ou échec ?",
   "fin": 2.29
  },
  "question": {
   "texte": "Il sort un cavalier :|tu développes, ou échec ?",
-  "t": 9.75
+  "t": 10.5
  },
  "phrases": [
   {
@@ -36,15 +36,15 @@
    "texte": "Donne-la, cadeau !"
   },
   {
-   "t": 8.17,
+   "t": 8.11,
    "texte": "Son pion doit prendre."
   },
   {
-   "t": 9.32,
+   "t": 9.67,
    "texte": "Et ton fou le mate tout seul."
   },
   {
-   "t": 11.27,
+   "t": 12.02,
    "texte": "Alors réveille-toi quand"
   }
  ],
@@ -65,17 +65,17 @@
    "badge": null
   },
   {
-   "t": 7.37,
+   "t": 7.31,
    "coup": "Qxg3+",
    "badge": "brillant"
   },
   {
-   "t": 8.59,
+   "t": 8.53,
    "coup": "hxg3",
    "badge": null
   },
   {
-   "t": 9.9,
+   "t": 10.29,
    "coup": "Bxg3#",
    "badge": "mat"
   }
@@ -107,6 +107,10 @@
    "type": "coup"
   },
   {
+   "t": 5.23,
+   "type": "sticker"
+  },
+  {
    "t": 6.2,
    "type": "coup"
   },
@@ -123,27 +127,27 @@
    "type": "zoom"
   },
   {
-   "t": 7.37,
+   "t": 7.31,
    "type": "coup"
   },
   {
-   "t": 8.59,
+   "t": 8.53,
    "type": "coup"
   },
   {
-   "t": 9.32,
+   "t": 9.67,
    "type": "fleches"
   },
   {
-   "t": 9.9,
+   "t": 10.29,
    "type": "coup"
   },
   {
-   "t": 11.27,
+   "t": 12.02,
    "type": "sticker"
   },
   {
-   "t": 12.34,
+   "t": 13.09,
    "type": "position"
   }
  ],

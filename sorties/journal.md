@@ -2225,3 +2225,8 @@
     voix réutilisée (0 crédit)
     silences coupés : voix 15.12 s -> 12.67 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/gambit_from_mat_g3_1_fr.mp4 {"voix_brute_s": 12.7, "tempo": 1.0, "video_s": 12.7, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "got_him_from_behind.mp3", "mots_transcrits": 44, "minutage": "9 phrases, 6 coups, 0 pauses"}
+## 2026-12-10 00:26 UTC · run 48439541828
+### commandes/perso_gambit_from_mat_g3_1_fr.json
+    Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+    silences coupés : voix 15.12 s -> 13.42 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/gambit_from_mat_g3_1_fr.mp4 {"voix_brute_s": 13.4, "tempo": 1.0, "video_s": 13.5, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "got_him_from_behind.mp3", "mots_transcrits": 48, "minutage": "9 phrases, 6 coups, 0 pauses"}
