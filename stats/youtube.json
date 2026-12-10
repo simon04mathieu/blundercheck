@@ -1,5 +1,5 @@
 {
- "date": "2026-12-10T12:02:03.263308+00:00",
+ "date": "2026-12-10T12:11:32.401655+00:00",
  "chaine": {
   "id": "UCOeNkeulS5bvT5MQ9ZjhqmA",
   "nom": "BlunderCheck",
@@ -7,6 +7,15 @@
   "uploads": "UUOeNkeulS5bvT5MQ9ZjhqmA"
  },
  "videos": {
+  "E2xVBfKc8UM": {
+   "titre": "He takes your pawn: recapture, or sacrifice? ♟️ #chess #shorts",
+   "publiee": "2026-12-10T12:02:17Z",
+   "statut": "public",
+   "duree": "PT11S",
+   "vues": 13,
+   "jaime": 1,
+   "commentaires": 0
+  },
   "3E8aMZDDraU": {
    "titre": "He develops a knight: develop too, or check? ♟️ #chess #shorts",
    "publiee": "2026-12-10T09:01:48Z",
@@ -21,7 +30,7 @@
    "publiee": "2026-12-09T18:02:13Z",
    "statut": "public",
    "duree": "PT13S",
-   "vues": 6291,
+   "vues": 6367,
    "jaime": 23,
    "commentaires": 2
   },
@@ -30,7 +39,7 @@
    "publiee": "2026-12-09T15:01:59Z",
    "statut": "public",
    "duree": "PT13S",
-   "vues": 8902,
+   "vues": 8928,
    "jaime": 31,
    "commentaires": 2
   },
@@ -39,7 +48,7 @@
    "publiee": "2026-12-09T12:01:38Z",
    "statut": "public",
    "duree": "PT13S",
-   "vues": 4683,
+   "vues": 5174,
    "jaime": 23,
    "commentaires": 0
   },
@@ -48,7 +57,7 @@
    "publiee": "2026-12-09T09:01:49Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 2494,
+   "vues": 2501,
    "jaime": 8,
    "commentaires": 1
   },
@@ -57,7 +66,7 @@
    "publiee": "2026-12-08T18:01:38Z",
    "statut": "public",
    "duree": "PT13S",
-   "vues": 22402,
+   "vues": 22801,
    "jaime": 103,
    "commentaires": 1
   },
@@ -66,7 +75,7 @@
    "publiee": "2026-12-08T15:01:48Z",
    "statut": "public",
    "duree": "PT14S",
-   "vues": 9442,
+   "vues": 9456,
    "jaime": 37,
    "commentaires": 0
   },
@@ -75,7 +84,7 @@
    "publiee": "2026-12-08T12:01:43Z",
    "statut": "public",
    "duree": "PT14S",
-   "vues": 7051,
+   "vues": 7090,
    "jaime": 11,
    "commentaires": 1
   },
@@ -84,7 +93,7 @@
    "publiee": "2026-12-08T09:01:51Z",
    "statut": "public",
    "duree": "PT10S",
-   "vues": 8784,
+   "vues": 8872,
    "jaime": 14,
    "commentaires": 0
   },
@@ -93,7 +102,7 @@
    "publiee": "2026-12-07T18:01:46Z",
    "statut": "public",
    "duree": "PT23S",
-   "vues": 2508,
+   "vues": 2503,
    "jaime": 23,
    "commentaires": 0
   },
@@ -102,7 +111,7 @@
    "publiee": "2026-12-07T15:01:39Z",
    "statut": "public",
    "duree": "PT18S",
-   "vues": 2795,
+   "vues": 2786,
    "jaime": 24,
    "commentaires": 0
   },
@@ -120,7 +129,7 @@
    "publiee": "2026-12-07T09:01:28Z",
    "statut": "public",
    "duree": "PT23S",
-   "vues": 1277,
+   "vues": 1274,
    "jaime": 6,
    "commentaires": 1
   },
@@ -129,7 +138,7 @@
    "publiee": "2026-12-06T18:01:37Z",
    "statut": "public",
    "duree": "PT24S",
-   "vues": 4245,
+   "vues": 4244,
    "jaime": 34,
    "commentaires": 2
   },
@@ -156,7 +165,7 @@
    "publiee": "2026-12-06T09:01:46Z",
    "statut": "public",
    "duree": "PT24S",
-   "vues": 3484,
+   "vues": 3485,
    "jaime": 16,
    "commentaires": 0
   },
@@ -183,7 +192,7 @@
    "publiee": "2026-12-05T12:01:31Z",
    "statut": "public",
    "duree": "PT19S",
-   "vues": 24548,
+   "vues": 24549,
    "jaime": 80,
    "commentaires": 2
   },
@@ -237,7 +246,7 @@
    "publiee": "2026-12-03T18:01:33Z",
    "statut": "public",
    "duree": "PT23S",
-   "vues": 6679,
+   "vues": 6678,
    "jaime": 24,
    "commentaires": 3
   },
@@ -1796,15 +1805,6 @@
    "duree": "PT56S",
    "vues": 37,
    "jaime": 2,
-   "commentaires": 0
-  },
-  "-ZnPBEFwgYI": {
-   "titre": "S'il prend ce cavalier, c'est mat : le piège sibérien ♟️ #echecs #shorts",
-   "publiee": "2026-10-21T22:04:35Z",
-   "statut": "public",
-   "duree": "PT56S",
-   "vues": 10,
-   "jaime": 1,
    "commentaires": 0
   }
  }
