@@ -2812,3 +2812,25 @@ _P9 = {
 }
 PERSO.update({k: {"cote": c, "sous_titres": "phrase", "hook": h, "script": sc, "voix": _lu(sc)} for k, (c, h, sc) in _P9.items()})
 QUESTIONS.update({k: v[1] for k, v in _P9.items()})
+
+# 10/12 (Producteur) : file du Scénariste du 9/12 (pièges connus From, Magnus Smith, Éléphant, Fajarowicz ; vérifiés python-chess + Stockfish 17.1)
+F10 = "fen:rnbqk1nr/ppp2ppp/3b4/8/8/8/PPPPP1PP/RNBQKBNR_w_KQkq_-_0_4"
+M10 = "fen:r1bqkb1r/p3pp1p/2pp1np1/4P3/2B5/2N5/PPP2PPP/R1BQK2R_b_KQkq_-_0_8"
+L10 = "fen:r1bqkb1r/pppn1ppp/5n2/3p2B1/3P4/2N5/PP2PPPP/R2QKBNR_w_KQkq_-_0_6"
+J10 = "fen:rnbqk2r/ppp2ppp/3b4/8/2P1n3/P7/1P2PPPP/RNBQKBNR_w_KQkq_-_0_6"
+_P10 = {
+"gambit_from_mat_g3_1": ("noirs", "He develops a knight:|develop too, or check?",
+"""[p """ + F10 + """] [m Nc3 gaffe] [z e3 1.24 1.2] He develops a knight. [f !g8f6] Develop too? [h] No! [f d8h4] Queen [m Qh4+] check! He has one move: [m g3] that pawn. [s tag g3 1.2 FORCED] [f h4g3] Now give her [m Qxg3+ brillant] [x impact] away! His pawn [m hxg3] must take. [f d6g3] And your bishop [m Bxg3# mat] [x impact] mates him, all alone. [s tag g3 1.5 CHECKMATE] So wake up [p """ + F10 + """] when"""),
+"magnus_smith_fou_f7_1": ("blancs", "He takes your pawn:|recapture, or sacrifice?",
+"""[p """ + M10 + """] [m dxe5 gaffe] [z e6 1.24 1.2] He takes your pawn. [f !d1d8] Take back? [h] No! [f c4f7] Your bishop [m Bxf7+ brillant] [x impact] smashes in next to his king. Check! Only the king [m Kxf7] can grab it. [s tag f7 1.2 FORCED] And look: [f d1d8] his queen is all alone. Take [m Qxd8] [x impact] her! [s tag d8 1.5 QUEEN_WON] So smile [p """ + M10 + """] when"""),
+"elephant_fou_b4_1": ("noirs", "Knight pinned:|stay, or take?",
+"""[p """ + L10 + """] [m Nxd5 gaffe] [z e5 1.24 1.2] He grabs a pawn. [f !g5d8] Your knight's pinned. [s tag f6 1.0 PINNED] [f f6d5] Take? [h] Yes! [m Nxd5 brillant] [x impact] Give him your queen. He [m Bxd8] takes her. [f f8b4] Now your bishop [m Bb4+] checks! Only his queen [m Qd2] can block. [s tag d2 1.0 FORCED] Eat [m Bxd2+] her. His king [m Kxd2] takes back. [f e8d8] And yours grabs [m Kxd8] [x impact] that bishop. [s tag d8 1.5 PIECE_UP] A whole piece up! So never trust a pin [p """ + L10 + """] when"""),
+"fajarowicz_dame_d1_1": ("noirs", "Pawn pushed:|develop, or sacrifice?",
+"""[p """ + J10 + """] [m g3 gaffe] [z f3 1.24 1.2] He pushes one pawn. [f !b8c6] Develop? [h] No! [f e4f2] Throw your knight [m Nxf2 brillant] [x impact] in, right by his king. He [m Kxf2] takes it. [f d6g3] Now your bishop dives [m Bxg3+ brillant] [x impact] in too: check! [f !d8d1] Two pieces gone? His king [m Kxg3] grabs that one. And your queen [m Qxd1] [x impact] takes his queen! [s tag d1 1.5 QUEEN_WON] So watch out [p """ + J10 + """] when"""),
+"gambit_from_mat_g3_1_fr": ("noirs", "Il sort un cavalier :|tu développes, ou échec ?",
+"""[p """ + F10 + """] [m Nc3 gaffe] [z e3 1.24 1.2] Il sort un cavalier. [f !g8f6] Toi aussi ? [h] Non ! [f d8h4] Échec [m Qh4+] avec la dame ! Il n'a qu'un coup : [m g3] ce pion. [s tag g3 1.2 FORCÉ] [f h4g3] Donne-la, [m Qxg3+ brillant] [x impact] cadeau ! Son pion [m hxg3] doit prendre. [f d6g3] Et ton fou [m Bxg3# mat] [x impact] le mate, tout seul. [s tag g3 1.5 ÉCHEC_ET_MAT] Alors réveille-toi [p """ + F10 + """] quand"""),
+"fajarowicz_dame_d1_1_fr": ("noirs", "Il pousse un pion :|tu développes, ou tu sacrifies ?",
+"""[p """ + J10 + """] [m g3 gaffe] [z f3 1.24 1.2] Il pousse un seul pion. [f !b8c6] Tu développes ? [h] Non ! [f e4f2] Jette ton cavalier [m Nxf2 brillant] [x impact] près de son roi. Il le [m Kxf2] croque. [f d6g3] Ton fou plonge [m Bxg3+ brillant] [x impact] aussi : échec ! [f !d8d1] Deux pièces données ? Son roi [m Kxg3] le prend. Et ta dame prend [m Qxd1] [x impact] la sienne ! [s tag d1 1.5 DAME_GAGNÉE] Alors méfie-toi [p """ + J10 + """] quand"""),
+}
+PERSO.update({k: {"cote": c, "sous_titres": "phrase", "hook": h, "script": sc, "voix": _lu(sc)} for k, (c, h, sc) in _P10.items()})
+QUESTIONS.update({k: v[1] for k, v in _P10.items()})
