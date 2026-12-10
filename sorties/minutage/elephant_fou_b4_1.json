@@ -1,0 +1,189 @@
+{
+ "nom": "elephant_fou_b4_1",
+ "tempo": 1.0,
+ "duree_s": 13.7,
+ "hook": {
+  "texte": "Knight pinned:|stay, or take?",
+  "fin": 2.43
+ },
+ "question": {
+  "texte": "Knight pinned:|stay, or take?",
+  "t": 10.5
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "He grabs a pawn."
+  },
+  {
+   "t": 0.99,
+   "texte": "Your knight's pinned."
+  },
+  {
+   "t": 2.0,
+   "texte": "Take?"
+  },
+  {
+   "t": 2.43,
+   "texte": "Yes!"
+  },
+  {
+   "t": 3.02,
+   "texte": "Give him your queen."
+  },
+  {
+   "t": 3.91,
+   "texte": "He takes her."
+  },
+  {
+   "t": 4.7,
+   "texte": "Now your bishop checks!"
+  },
+  {
+   "t": 5.87,
+   "texte": "Only his queen can block."
+  },
+  {
+   "t": 7.28,
+   "texte": "Eat her."
+  },
+  {
+   "t": 7.89,
+   "texte": "His king takes back."
+  },
+  {
+   "t": 9.1,
+   "texte": "And yours grabs that bishop."
+  },
+  {
+   "t": 10.61,
+   "texte": "A whole piece up!"
+  },
+  {
+   "t": 11.66,
+   "texte": "So never trust a pin when"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "Nxd5",
+   "badge": "gaffe"
+  },
+  {
+   "t": 3.02,
+   "coup": "Nxd5",
+   "badge": "brillant"
+  },
+  {
+   "t": 4.03,
+   "coup": "Bxd8",
+   "badge": null
+  },
+  {
+   "t": 5.34,
+   "coup": "Bb4+",
+   "badge": null
+  },
+  {
+   "t": 6.63,
+   "coup": "Qd2",
+   "badge": null
+  },
+  {
+   "t": 7.5,
+   "coup": "Bxd2+",
+   "badge": null
+  },
+  {
+   "t": 8.3,
+   "coup": "Kxd2",
+   "badge": null
+  },
+  {
+   "t": 9.82,
+   "coup": "Kxd8",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 0.99,
+   "type": "fleches"
+  },
+  {
+   "t": 2.0,
+   "type": "sticker"
+  },
+  {
+   "t": 2.0,
+   "type": "fleches"
+  },
+  {
+   "t": 3.02,
+   "type": "coup"
+  },
+  {
+   "t": 4.03,
+   "type": "coup"
+  },
+  {
+   "t": 4.7,
+   "type": "fleches"
+  },
+  {
+   "t": 5.34,
+   "type": "coup"
+  },
+  {
+   "t": 6.63,
+   "type": "coup"
+  },
+  {
+   "t": 7.28,
+   "type": "sticker"
+  },
+  {
+   "t": 7.5,
+   "type": "coup"
+  },
+  {
+   "t": 8.3,
+   "type": "coup"
+  },
+  {
+   "t": 9.11,
+   "type": "fleches"
+  },
+  {
+   "t": 9.11,
+   "type": "zoom"
+  },
+  {
+   "t": 9.82,
+   "type": "coup"
+  },
+  {
+   "t": 10.61,
+   "type": "sticker"
+  },
+  {
+   "t": 12.79,
+   "type": "position"
+  }
+ ],
+ "musique": "kitty_down_the_stairs.mp3"
+}

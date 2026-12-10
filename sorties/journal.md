@@ -2178,3 +2178,8 @@
     voix réutilisée (0 crédit)
     silences coupés : voix 16.40 s -> 12.29 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/najdorf_badge_d5_1_fr.mp4 {"voix_brute_s": 12.3, "tempo": 1.0, "video_s": 12.3, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "zoobeedoo.mp3", "mots_transcrits": 35, "minutage": "9 phrases, 6 coups, 0 pauses"}
+## 2026-12-10 00:04 UTC · run 48436175449
+### commandes/perso_elephant_fou_b4_1.json
+    Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+    silences coupés : voix 20.96 s -> 13.62 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/elephant_fou_b4_1.mp4 {"voix_brute_s": 13.6, "tempo": 1.0, "video_s": 13.7, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "kitty_down_the_stairs.mp3", "mots_transcrits": 46, "minutage": "13 phrases, 8 coups, 0 pauses"}
