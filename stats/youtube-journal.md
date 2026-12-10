@@ -4047,3 +4047,4 @@
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "206"}
 ### 2026-12-10 18:01 publications/youtube/fajarowicz_dame_d1_1.json
 {"id": "Dnf9crcRtvE", "url": "https://www.youtube.com/shorts/Dnf9crcRtvE", "statut": "public", "publier_le": null}
+{"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "206"}

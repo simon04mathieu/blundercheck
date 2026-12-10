@@ -1,5 +1,5 @@
 {
- "date": "2026-12-10T18:01:45.099218+00:00",
+ "date": "2026-12-10T18:12:04.243930+00:00",
  "chaine": {
   "id": "UCOeNkeulS5bvT5MQ9ZjhqmA",
   "nom": "BlunderCheck",
@@ -7,12 +7,21 @@
   "uploads": "UUOeNkeulS5bvT5MQ9ZjhqmA"
  },
  "videos": {
+  "Dnf9crcRtvE": {
+   "titre": "Pawn pushed: develop, or sacrifice? ♟️ #chess #shorts",
+   "publiee": "2026-12-10T18:01:58Z",
+   "statut": "public",
+   "duree": "PT13S",
+   "vues": 0,
+   "jaime": 0,
+   "commentaires": 0
+  },
   "XHAyGJBVtrw": {
    "titre": "Knight pinned: stay, or take? ♟️ #chess #shorts",
    "publiee": "2026-12-10T15:01:51Z",
    "statut": "public",
    "duree": "PT13S",
-   "vues": 856,
+   "vues": 882,
    "jaime": 11,
    "commentaires": 0
   },
@@ -21,8 +30,8 @@
    "publiee": "2026-12-10T12:02:17Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 3854,
-   "jaime": 20,
+   "vues": 3907,
+   "jaime": 22,
    "commentaires": 0
   },
   "3E8aMZDDraU": {
@@ -39,8 +48,8 @@
    "publiee": "2026-12-09T18:02:13Z",
    "statut": "public",
    "duree": "PT13S",
-   "vues": 12686,
-   "jaime": 31,
+   "vues": 12809,
+   "jaime": 32,
    "commentaires": 2
   },
   "Z83tBdS-q3c": {
@@ -48,7 +57,7 @@
    "publiee": "2026-12-09T15:01:59Z",
    "statut": "public",
    "duree": "PT13S",
-   "vues": 12205,
+   "vues": 12258,
    "jaime": 35,
    "commentaires": 2
   },
@@ -57,7 +66,7 @@
    "publiee": "2026-12-09T12:01:38Z",
    "statut": "public",
    "duree": "PT13S",
-   "vues": 6601,
+   "vues": 6622,
    "jaime": 26,
    "commentaires": 0
   },
@@ -66,7 +75,7 @@
    "publiee": "2026-12-09T09:01:49Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 3555,
+   "vues": 3599,
    "jaime": 7,
    "commentaires": 2
   },
@@ -75,7 +84,7 @@
    "publiee": "2026-12-08T18:01:38Z",
    "statut": "public",
    "duree": "PT13S",
-   "vues": 23453,
+   "vues": 23477,
    "jaime": 104,
    "commentaires": 1
   },
@@ -84,7 +93,7 @@
    "publiee": "2026-12-08T15:01:48Z",
    "statut": "public",
    "duree": "PT14S",
-   "vues": 10657,
+   "vues": 10725,
    "jaime": 38,
    "commentaires": 0
   },
@@ -93,7 +102,7 @@
    "publiee": "2026-12-08T12:01:43Z",
    "statut": "public",
    "duree": "PT14S",
-   "vues": 9662,
+   "vues": 9685,
    "jaime": 12,
    "commentaires": 1
   },
@@ -102,7 +111,7 @@
    "publiee": "2026-12-08T09:01:51Z",
    "statut": "public",
    "duree": "PT10S",
-   "vues": 9066,
+   "vues": 9197,
    "jaime": 14,
    "commentaires": 0
   },
@@ -768,7 +777,7 @@
    "publiee": "2026-11-19T15:41:04Z",
    "statut": "public",
    "duree": "PT19S",
-   "vues": 6510,
+   "vues": 6511,
    "jaime": 37,
    "commentaires": 1
   },
@@ -1796,15 +1805,6 @@
    "duree": "PT55S",
    "vues": 417,
    "jaime": 9,
-   "commentaires": 0
-  },
-  "qXUtz9Ty04k": {
-   "titre": "Le gambit Englund : mat en c1 si tu joues le mauvais coup ♟️ #echecs #shorts",
-   "publiee": "2026-10-22T08:58:52Z",
-   "statut": "public",
-   "duree": "PT56S",
-   "vues": 1798,
-   "jaime": 23,
    "commentaires": 0
   }
  }
