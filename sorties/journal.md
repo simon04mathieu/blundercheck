@@ -2216,3 +2216,8 @@
     voix réutilisée (0 crédit)
     silences coupés : voix 14.88 s -> 10.15 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/magnus_smith_fou_f7_1.mp4 {"voix_brute_s": 10.1, "tempo": 1.0, "video_s": 10.2, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "kitty_down_the_stairs.mp3", "mots_transcrits": 34, "minutage": "9 phrases, 4 coups, 0 pauses"}
+## 2026-12-10 00:15 UTC · run 48437921449
+### commandes/perso_fajarowicz_dame_d1_1_fr.json
+    Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+    silences coupés : voix 18.88 s -> 14.43 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/fajarowicz_dame_d1_1_fr.mp4 {"voix_brute_s": 14.4, "tempo": 1.0, "video_s": 14.5, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "losing_your_marbles.mp3", "mots_transcrits": 43, "minutage": "10 phrases, 6 coups, 0 pauses"}
