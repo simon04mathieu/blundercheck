@@ -383,3 +383,5 @@ jeton Threads renouvelé (valable 60 jours)
 {"reseau": "threads", "id": "18121933184023876"}
 ### 2026-12-09 18:03 publications/threads/deux_cavaliers_mat_h5_1.json
 {"reseau": "threads", "id": "18151281622587310"}
+### 2026-12-10 09:02 publications/threads/gambit_from_mat_g3_1.json
+{"reseau": "threads", "id": "18129391948924186"}

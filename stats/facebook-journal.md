@@ -366,3 +366,5 @@
 {"reseau": "facebook", "id": "2159952824887694", "ok": true}
 ### 2026-12-09 18:02 publications/facebook/deux_cavaliers_mat_h5_1.json
 {"reseau": "facebook", "id": "2396229227612347", "ok": true}
+### 2026-12-10 09:01 publications/facebook/gambit_from_mat_g3_1.json
+{"reseau": "facebook", "id": "1210080308100593", "ok": true}
