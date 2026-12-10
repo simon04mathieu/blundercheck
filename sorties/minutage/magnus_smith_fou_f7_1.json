@@ -1,14 +1,14 @@
 {
  "nom": "magnus_smith_fou_f7_1",
  "tempo": 1.0,
- "duree_s": 10.33,
+ "duree_s": 10.43,
  "hook": {
   "texte": "He takes your pawn:|recapture, or sacrifice?",
   "fin": 1.56
  },
  "question": {
   "texte": "He takes your pawn:|recapture, or sacrifice?",
-  "t": 7.13
+  "t": 7.23
  },
  "phrases": [
   {
@@ -24,27 +24,27 @@
    "texte": "No!"
   },
   {
-   "t": 2.23,
+   "t": 2.27,
    "texte": "Your bishop smashes in next to his king."
   },
   {
-   "t": 4.34,
+   "t": 4.4,
    "texte": "Check!"
   },
   {
-   "t": 5.01,
+   "t": 5.11,
    "texte": "Only the king can grab it."
   },
   {
-   "t": 6.54,
+   "t": 6.64,
    "texte": "And look his queen is all alone."
   },
   {
-   "t": 8.28,
+   "t": 8.38,
    "texte": "Take her!"
   },
   {
-   "t": 8.89,
+   "t": 8.99,
    "texte": "So smile when"
   }
  ],
@@ -55,17 +55,17 @@
    "badge": "gaffe"
   },
   {
-   "t": 2.67,
+   "t": 2.71,
    "coup": "Bxf7+",
    "badge": "brillant"
   },
   {
-   "t": 5.71,
+   "t": 5.83,
    "coup": "Kxf7",
    "badge": null
   },
   {
-   "t": 8.52,
+   "t": 8.62,
    "coup": "Qxd8",
    "badge": null
   }
@@ -89,39 +89,39 @@
    "type": "fleches"
   },
   {
-   "t": 2.23,
+   "t": 2.27,
    "type": "fleches"
   },
   {
-   "t": 2.67,
+   "t": 2.71,
    "type": "coup"
   },
   {
-   "t": 5.71,
-   "type": "coup"
-  },
-  {
-   "t": 6.54,
-   "type": "sticker"
-  },
-  {
-   "t": 7.03,
-   "type": "fleches"
-  },
-  {
-   "t": 7.03,
+   "t": 4.4,
    "type": "zoom"
   },
   {
-   "t": 8.52,
+   "t": 5.83,
    "type": "coup"
   },
   {
-   "t": 8.89,
+   "t": 6.64,
    "type": "sticker"
   },
   {
-   "t": 9.48,
+   "t": 7.13,
+   "type": "fleches"
+  },
+  {
+   "t": 8.62,
+   "type": "coup"
+  },
+  {
+   "t": 8.99,
+   "type": "sticker"
+  },
+  {
+   "t": 9.58,
    "type": "position"
   }
  ],
