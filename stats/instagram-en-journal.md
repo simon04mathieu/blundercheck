@@ -345,3 +345,5 @@ jeton Instagram EN renouvelé (valable 60 jours)
 {"reseau": "instagram-en", "id": "18457678342124687"}
 ### 2026-12-10 09:02 publications/instagram-en/gambit_from_mat_g3_1.json
 {"reseau": "instagram-en", "id": "18677508724013173"}
+### 2026-12-10 12:05 publications/instagram-en/magnus_smith_fou_f7_1.json
+{"reseau": "instagram-en", "id": "18189913822423451"}

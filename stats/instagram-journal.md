@@ -209,3 +209,5 @@
 {"reseau": "instagram", "id": "18029833409930186"}
 ### 2026-12-09 18:02 publications/instagram/najdorf_badge_d5_1_fr.json
 {"reseau": "instagram", "id": "18592361914078161"}
+### 2026-12-10 12:03 publications/instagram/gambit_from_mat_g3_1_fr.json
+{"reseau": "instagram", "id": "17997847968068084"}

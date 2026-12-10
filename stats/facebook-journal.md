@@ -368,3 +368,5 @@
 {"reseau": "facebook", "id": "2396229227612347", "ok": true}
 ### 2026-12-10 09:01 publications/facebook/gambit_from_mat_g3_1.json
 {"reseau": "facebook", "id": "1210080308100593", "ok": true}
+### 2026-12-10 12:03 publications/facebook/magnus_smith_fou_f7_1.json
+{"reseau": "facebook", "id": "2089252425060706", "ok": true}
