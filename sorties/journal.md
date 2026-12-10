@@ -2187,3 +2187,7 @@
     voix générée : 215 caractères
     silences coupés : voix 18.16 s -> 12.67 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/fajarowicz_dame_d1_1.mp4 {"voix_brute_s": 12.7, "tempo": 1.0, "video_s": 12.7, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "fluffing_a_duck.mp3", "mots_transcrits": 42, "minutage": "10 phrases, 6 coups, 0 pauses"}
+### commandes/perso_fajarowicz_dame_d1_1_fr.json
+    voix générée : 217 caractères
+    silences coupés : voix 18.88 s -> 13.88 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/fajarowicz_dame_d1_1_fr.mp4 {"voix_brute_s": 13.9, "tempo": 1.0, "video_s": 13.9, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "losing_your_marbles.mp3", "mots_transcrits": 42, "minutage": "10 phrases, 6 coups, 0 pauses"}

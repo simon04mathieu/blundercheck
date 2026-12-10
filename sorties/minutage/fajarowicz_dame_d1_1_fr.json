@@ -1,0 +1,155 @@
+{
+ "nom": "fajarowicz_dame_d1_1_fr",
+ "tempo": 1.0,
+ "duree_s": 14.16,
+ "hook": {
+  "texte": "Il pousse un pion :|tu développes, ou tu sacrifies ?",
+  "fin": 2.87
+ },
+ "question": {
+  "texte": "Il pousse un pion :|tu développes, ou tu sacrifies ?",
+  "t": 10.96
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "Il pousse un seul pion."
+  },
+  {
+   "t": 1.41,
+   "texte": "Tu développes ?"
+  },
+  {
+   "t": 2.87,
+   "texte": "Non !"
+  },
+  {
+   "t": 3.3,
+   "texte": "Jette ton cavalier près de son roi."
+  },
+  {
+   "t": 5.07,
+   "texte": "Il le croque."
+  },
+  {
+   "t": 5.94,
+   "texte": "Ton fou plonge aussi  échec !"
+  },
+  {
+   "t": 7.88,
+   "texte": "Deux pièces données ?"
+  },
+  {
+   "t": 9.88,
+   "texte": "Son roi le prend."
+  },
+  {
+   "t": 11.09,
+   "texte": "Et ta dame prend la sienne !"
+  },
+  {
+   "t": 12.74,
+   "texte": "Alors méfie-toi quand"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "g3",
+   "badge": "gaffe"
+  },
+  {
+   "t": 4.1,
+   "coup": "Nxf2",
+   "badge": "brillant"
+  },
+  {
+   "t": 5.43,
+   "coup": "Kxf2",
+   "badge": null
+  },
+  {
+   "t": 6.82,
+   "coup": "Bxg3+",
+   "badge": "brillant"
+  },
+  {
+   "t": 10.58,
+   "coup": "Kxg3",
+   "badge": null
+  },
+  {
+   "t": 12.09,
+   "coup": "Qxd1",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 1.41,
+   "type": "fleches"
+  },
+  {
+   "t": 3.3,
+   "type": "fleches"
+  },
+  {
+   "t": 3.3,
+   "type": "zoom"
+  },
+  {
+   "t": 4.1,
+   "type": "coup"
+  },
+  {
+   "t": 5.43,
+   "type": "coup"
+  },
+  {
+   "t": 5.94,
+   "type": "fleches"
+  },
+  {
+   "t": 5.94,
+   "type": "zoom"
+  },
+  {
+   "t": 6.82,
+   "type": "coup"
+  },
+  {
+   "t": 7.88,
+   "type": "fleches"
+  },
+  {
+   "t": 10.58,
+   "type": "coup"
+  },
+  {
+   "t": 12.09,
+   "type": "coup"
+  },
+  {
+   "t": 12.74,
+   "type": "sticker"
+  },
+  {
+   "t": 13.65,
+   "type": "position"
+  }
+ ],
+ "musique": "losing_your_marbles.mp3"
+}
