@@ -1,5 +1,5 @@
 {
- "date": "2026-12-10T15:01:35.807918+00:00",
+ "date": "2026-12-10T15:11:39.997149+00:00",
  "chaine": {
   "id": "UCOeNkeulS5bvT5MQ9ZjhqmA",
   "nom": "BlunderCheck",
@@ -7,13 +7,22 @@
   "uploads": "UUOeNkeulS5bvT5MQ9ZjhqmA"
  },
  "videos": {
+  "XHAyGJBVtrw": {
+   "titre": "Knight pinned: stay, or take? ♟️ #chess #shorts",
+   "publiee": "2026-12-10T15:01:51Z",
+   "statut": "public",
+   "duree": "PT13S",
+   "vues": 4,
+   "jaime": 0,
+   "commentaires": 0
+  },
   "E2xVBfKc8UM": {
    "titre": "He takes your pawn: recapture, or sacrifice? ♟️ #chess #shorts",
    "publiee": "2026-12-10T12:02:17Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 1924,
-   "jaime": 11,
+   "vues": 2015,
+   "jaime": 14,
    "commentaires": 0
   },
   "3E8aMZDDraU": {
@@ -21,8 +30,8 @@
    "publiee": "2026-12-10T09:01:48Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 1194,
-   "jaime": 6,
+   "vues": 1197,
+   "jaime": 7,
    "commentaires": 0
   },
   "59aFgNyhXPY": {
@@ -30,7 +39,7 @@
    "publiee": "2026-12-09T18:02:13Z",
    "statut": "public",
    "duree": "PT13S",
-   "vues": 9853,
+   "vues": 10020,
    "jaime": 27,
    "commentaires": 2
   },
@@ -39,7 +48,7 @@
    "publiee": "2026-12-09T15:01:59Z",
    "statut": "public",
    "duree": "PT13S",
-   "vues": 10514,
+   "vues": 10579,
    "jaime": 35,
    "commentaires": 2
   },
@@ -48,7 +57,7 @@
    "publiee": "2026-12-09T12:01:38Z",
    "statut": "public",
    "duree": "PT13S",
-   "vues": 5817,
+   "vues": 5868,
    "jaime": 25,
    "commentaires": 0
   },
@@ -75,7 +84,7 @@
    "publiee": "2026-12-08T15:01:48Z",
    "statut": "public",
    "duree": "PT14S",
-   "vues": 9979,
+   "vues": 9996,
    "jaime": 38,
    "commentaires": 0
   },
@@ -84,7 +93,7 @@
    "publiee": "2026-12-08T12:01:43Z",
    "statut": "public",
    "duree": "PT14S",
-   "vues": 7915,
+   "vues": 8011,
    "jaime": 11,
    "commentaires": 1
   },
@@ -102,7 +111,7 @@
    "publiee": "2026-12-07T18:01:46Z",
    "statut": "public",
    "duree": "PT23S",
-   "vues": 2588,
+   "vues": 2590,
    "jaime": 22,
    "commentaires": 0
   },
@@ -1515,7 +1524,7 @@
    "publiee": "2026-10-29T14:01:21Z",
    "statut": "public",
    "duree": "PT20S",
-   "vues": 2833,
+   "vues": 2837,
    "jaime": 17,
    "commentaires": 1
   },
@@ -1524,7 +1533,7 @@
    "publiee": "2026-10-29T10:48:25Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 1444,
+   "vues": 1445,
    "jaime": 11,
    "commentaires": 0
   },
@@ -1796,15 +1805,6 @@
    "duree": "PT56S",
    "vues": 1798,
    "jaime": 23,
-   "commentaires": 0
-  },
-  "ZiWwhsQQH3g": {
-   "titre": "Oh no, my queen : le piège du gambit Stafford ♟️ #echecs #shorts",
-   "publiee": "2026-10-21T23:04:38Z",
-   "statut": "public",
-   "duree": "PT56S",
-   "vues": 37,
-   "jaime": 2,
    "commentaires": 0
   }
  }
