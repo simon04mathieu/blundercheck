@@ -3987,3 +3987,4 @@
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "205"}
 ### 2026-12-10 09:01 publications/youtube/gambit_from_mat_g3_1.json
 {"id": "3E8aMZDDraU", "url": "https://www.youtube.com/shorts/3E8aMZDDraU", "statut": "public", "publier_le": null}
+{"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "205"}
