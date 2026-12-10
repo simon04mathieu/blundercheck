@@ -2230,3 +2230,6 @@
     Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
     silences coupés : voix 15.12 s -> 13.42 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/gambit_from_mat_g3_1_fr.mp4 {"voix_brute_s": 13.4, "tempo": 1.0, "video_s": 13.5, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "got_him_from_behind.mp3", "mots_transcrits": 48, "minutage": "9 phrases, 6 coups, 0 pauses"}
+## 2026-12-10 00:28 UTC · pièges · run 48439931485
+### commandes/pieges/2026-12-10.json
+    OK stock/pieges-candidats.md : 11 nouveaux pièges ajoutés, 46 en réserve ; écartés : {'export refusé': 3, 'déjà en réserve': 20, 'variété': 186, 'gain < 3 pions': 1, 'pas une faute': 2}
