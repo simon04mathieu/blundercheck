@@ -1,8 +1,40 @@
 {
- "releve": "2026-12-09T02:08:04Z",
+ "releve": "2026-12-10T06:27:04Z",
  "compte": "blundercheckapp",
  "abonnes": 7,
  "publications": [
+  {
+   "id": "18592361914078161",
+   "caption": "Il vient de gaffer : tu pousses, ou tu sautes ? 👇 11...Ch5 ?? 12.Cd5 ! Cf4 13.Cc",
+   "comments_count": 0,
+   "like_count": 2,
+   "media_product_type": "REELS",
+   "permalink": "https://www.instagram.com/reel/DgvLN9BhRWb/",
+   "timestamp": "2026-12-09T18:02:10+0000",
+   "insights": {
+    "views": 188,
+    "reach": 121,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 2
+   }
+  },
+  {
+   "id": "18029833409930186",
+   "caption": "Tu prends le fou, ou le pion ? 👇 9.axb4 ?? Dxf2+ ! 10.Rd1 Dxf1# Un piège d'échec",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "REELS",
+   "permalink": "https://www.instagram.com/reel/Dguh_YsyOTH/",
+   "timestamp": "2026-12-09T12:01:40+0000",
+   "insights": {
+    "views": 256,
+    "reach": 145,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0
+   }
+  },
   {
    "id": "18107026796536620",
    "caption": "Il vient de gaffer : tu prends, ou tu évites ? 👇 7...Fa6 ?? 8.Fxa6 Cxa6 9.Da4+ g",
@@ -12,8 +44,8 @@
    "permalink": "https://www.instagram.com/reel/DgsmZcdgJLi/",
    "timestamp": "2026-12-08T18:01:59+0000",
    "insights": {
-    "views": 203,
-    "reach": 126,
+    "views": 204,
+    "reach": 127,
     "shares": 0,
     "saved": 0,
     "total_interactions": 1
@@ -380,8 +412,8 @@
    "permalink": "https://www.instagram.com/reel/DgPocMZJpbb/",
    "timestamp": "2026-11-27T12:01:48+0000",
    "insights": {
-    "views": 1921,
-    "reach": 1195,
+    "views": 1923,
+    "reach": 1196,
     "shares": 0,
     "saved": 0,
     "total_interactions": 10
@@ -446,38 +478,6 @@
    "insights": {
     "views": 185,
     "reach": 123,
-    "shares": 0,
-    "saved": 0,
-    "total_interactions": 2
-   }
-  },
-  {
-   "id": "17911051617671429",
-   "caption": "Prendre, ou échec ? 👇 1.Fe4+ ! Rxe4 2.Dxc2+ gagne la dame. 1.Dxc2+ ? Rxc2 : il n",
-   "comments_count": 0,
-   "like_count": 0,
-   "media_product_type": "REELS",
-   "permalink": "https://www.instagram.com/reel/DgIjPiKD2GA/",
-   "timestamp": "2026-11-24T18:01:44+0000",
-   "insights": {
-    "views": 164,
-    "reach": 109,
-    "shares": 0,
-    "saved": 0,
-    "total_interactions": 0
-   }
-  },
-  {
-   "id": "18079227665729561",
-   "caption": "Tu la prends, ou pas ? 👇 1.Ff5# : mat. 1.Dxa3 ? Dxa3 et tu perds la dame (Stockf",
-   "comments_count": 0,
-   "like_count": 2,
-   "media_product_type": "REELS",
-   "permalink": "https://www.instagram.com/reel/DgH6EqQCQpA/",
-   "timestamp": "2026-11-24T12:01:58+0000",
-   "insights": {
-    "views": 220,
-    "reach": 124,
     "shares": 0,
     "saved": 0,
     "total_interactions": 2
