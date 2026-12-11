@@ -1,0 +1,189 @@
+{
+ "nom": "londres_dame_piegee_d8_1",
+ "tempo": 1.0,
+ "duree_s": 14.52,
+ "hook": {
+  "texte": "A quiet pawn move:|wait, or sacrifice?",
+  "fin": 2.14
+ },
+ "question": {
+  "texte": "A quiet pawn move:|wait, or sacrifice?",
+  "t": 11.32
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "He nudges a tiny pawn."
+  },
+  {
+   "t": 1.55,
+   "texte": "Wait?"
+  },
+  {
+   "t": 2.14,
+   "texte": "No!"
+  },
+  {
+   "t": 2.85,
+   "texte": "Your bishop smashes in beside his king."
+  },
+  {
+   "t": 5.04,
+   "texte": "He takes it."
+  },
+  {
+   "t": 5.91,
+   "texte": "Now your knight jumps in check!"
+  },
+  {
+   "t": 7.77,
+   "texte": "He steps back."
+  },
+  {
+   "t": 8.66,
+   "texte": "The knight lands next to his queen."
+  },
+  {
+   "t": 10.35,
+   "texte": "She can't move!"
+  },
+  {
+   "t": 11.34,
+   "texte": "He can only watch."
+  },
+  {
+   "t": 12.31,
+   "texte": "Take her."
+  },
+  {
+   "t": 12.94,
+   "texte": "So stay sharp when"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "a6",
+   "badge": "gaffe"
+  },
+  {
+   "t": 2.85,
+   "coup": "Bxf7+",
+   "badge": "brillant"
+  },
+  {
+   "t": 5.26,
+   "coup": "Kxf7",
+   "badge": null
+  },
+  {
+   "t": 6.59,
+   "coup": "Ng5+",
+   "badge": null
+  },
+  {
+   "t": 7.95,
+   "coup": "Kg8",
+   "badge": null
+  },
+  {
+   "t": 9.0,
+   "coup": "Ne6",
+   "badge": null
+  },
+  {
+   "t": 11.46,
+   "coup": "Nf8",
+   "badge": null
+  },
+  {
+   "t": 12.55,
+   "coup": "Nxd8",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 1.55,
+   "type": "fleches"
+  },
+  {
+   "t": 2.14,
+   "type": "fleches"
+  },
+  {
+   "t": 2.85,
+   "type": "coup"
+  },
+  {
+   "t": 5.26,
+   "type": "coup"
+  },
+  {
+   "t": 5.91,
+   "type": "fleches"
+  },
+  {
+   "t": 5.91,
+   "type": "zoom"
+  },
+  {
+   "t": 6.59,
+   "type": "coup"
+  },
+  {
+   "t": 7.95,
+   "type": "coup"
+  },
+  {
+   "t": 8.66,
+   "type": "fleches"
+  },
+  {
+   "t": 8.66,
+   "type": "zoom"
+  },
+  {
+   "t": 9.0,
+   "type": "coup"
+  },
+  {
+   "t": 10.35,
+   "type": "sticker"
+  },
+  {
+   "t": 11.46,
+   "type": "coup"
+  },
+  {
+   "t": 12.31,
+   "type": "fleches"
+  },
+  {
+   "t": 12.55,
+   "type": "coup"
+  },
+  {
+   "t": 12.94,
+   "type": "sticker"
+  },
+  {
+   "t": 13.89,
+   "type": "position"
+  }
+ ],
+ "musique": "sneaky_spelunking.mp3"
+}
