@@ -18,11 +18,11 @@ quels que soient le nom, la langue ou le texte. Avant d'écrire une fiche : cher
 | He grabbed your knight. Can you punish it? ♟️ | — | `badge_tour_h6_1` (facebook 2026-11-28, threads 2026-11-28, tiktok-en 2026-11-28, youtube 2026-11-28) | badge_tour_h6 | publié | `8/8/1kr4N/1P6/R6p/4p3/8/5K2 b` |
 | berger | `berger` | — | berger | script seulement (publication avant le 22/10 ou jamais) | `r1bqkb1r/pppp1p1p/2n2np1/4p3/2B1P3/5Q2/PPPP1PPP/RNB1K1NR w` |
 | blackburne | `blackburne` | — | blackburne | script seulement (publication avant le 22/10 ou jamais) | `r1bqkbnr/pppp1ppp/8/4p3/2BNP3/8/PPPP1PPP/RNBQK2R b` |
-| Son cavalier s'enfuit : tu le chasses, ou échec ? | `busch_mat_f2_1_fr` ; `site_busch_mat_f2_1` | — | busch_mat_f2 | script seulement (publication avant le 22/10 ou jamais) | `rnbq1rk1/pp3ppp/2p5/3NN3/2B1n3/8/PPPP2PP/R1BQ2KR w` |
+| His knight runs away: chase it, or check? ♟️ | `busch_mat_f2_1_fr` (instagram 2026-12-11, tiktok 2026-12-11) | `site_busch_mat_f2_1` (facebook 2026-12-11, threads 2026-12-11, tiktok-en 2026-12-11, youtube 2026-12-11) | busch_mat_f2 | programmé | `rnbq1rk1/pp3ppp/2p5/3NN3/2B1n3/8/PPPP2PP/R1BQ2KR w` |
 | canne | `canne` | — | canne | script seulement (publication avant le 22/10 ou jamais) | `r1bqkb1r/pppp1pp1/2n5/1B2p2p/4P1n1/2P2N1P/PP1P1PP1/RNBQ1RK1 b` |
 | Free knight: take it, or leave it? ♟️ | — | `canne_en_1` (facebook 2026-12-04, threads 2026-12-04, tiktok-en 2026-12-04, youtube 2026-12-04) | canne | publié | `r1bqkb1r/pppp1ppp/2n5/1B2p3/4P1n1/5N1P/PPPP1PP1/RNBQ1RK1 b` |
 | Weak back rank: check, or sneak in? ♟️ | — | `capablanca_db2_1` (facebook 2026-12-06, threads 2026-12-06, tiktok-en 2026-12-06, youtube 2026-12-06) | capablanca_db2 | publié | `3r2k1/p4ppp/1q6/8/8/2r1P3/P3QPPP/2R3K1 w` |
-| He develops a bishop: develop too, or take his knight? | `caro_fourchette_pion_d4_1` | — | caro_fourchette_pion_d4 | script seulement (publication avant le 22/10 ou jamais) | `r2qkb1r/pp3ppp/2n1pn2/3p3b/8/2NP1N1P/PPP1BPP1/R1BQ1RK1 w` |
+| He develops a bishop: develop too, or take his knight? ♟️ | — | `caro_fourchette_pion_d4_1` (facebook 2026-12-11, threads 2026-12-11, tiktok-en 2026-12-11, youtube 2026-12-11) | caro_fourchette_pion_d4 | programmé | `r2qkb1r/pp3ppp/2n1pn2/3p3b/8/2NP1N1P/PPP1BPP1/R1BQ1RK1 w` |
 | carokann | `carokann` | — | carokann | script seulement (publication avant le 22/10 ou jamais) | `r1bqkbnr/pp2pppp/2p2n2/8/3PN3/8/PPP1QPPP/R1B1KBNR w` |
 | case_attaquee | `case_attaquee` | — | case_attaquee | script seulement (publication avant le 22/10 ou jamais) | `r1bqk1nr/pppp1ppp/2n5/4p3/2b1P3/5N2/PPP1QPPP/RNB1K2R b` |
 | A knight hangs twice. Which one takes? ♟️ | `cavalier_double_e3_1_fr` (instagram 2026-11-27, tiktok 2026-11-27) | `cavalier_double_e3_1` (facebook 2026-11-27, threads 2026-11-27, tiktok-en 2026-11-27, youtube 2026-11-27) | cavalier_double_e3 | publié | `8/8/1B2K3/8/2n1k3/8/4Q3/8 b` |
@@ -56,7 +56,7 @@ quels que soient le nom, la langue ou le texte. Avant d'écrire une fiche : cher
 | Rook in the corner: grab it, or check first? ♟️ | — | `englund_tour_a1_1` (facebook 2026-12-09, threads 2026-12-09, tiktok-en 2026-12-09, youtube 2026-12-09) | englund_tour_a1 | publié | `r1b1kbnr/ppBp1ppp/8/8/8/2N2P2/PqP1PP1P/R2QKB1R w` |
 | enpassant | `enpassant` | — | enpassant | script seulement (publication avant le 22/10 ou jamais) |  |
 | Queen to the corner?! | `etouffe_h8_1_fr` | `etouffe_h8_1` | etouffe_h8 | script seulement (publication avant le 22/10 ou jamais) | `5r1k/p5pp/7N/3Q4/8/8/8/6K1 w` |
-| His queen steps out: develop, or sacrifice? | `evans_double_sacrifice_d8_1` | — | evans_double_sacrifice_d8 | script seulement (publication avant le 22/10 ou jamais) | `r1b1k1nr/ppp1qppp/1b6/4p3/2B1P3/BQP5/P4PPP/RN1R2K1 b` |
+| His queen steps out: develop, or sacrifice? ♟️ | — | `evans_double_sacrifice_d8_1` (facebook 2026-12-11, threads 2026-12-11, tiktok-en 2026-12-11, youtube 2026-12-11) | evans_double_sacrifice_d8 | programmé | `r1b1k1nr/ppp1qppp/1b6/4p3/2B1P3/BQP5/P4PPP/RN1R2K1 b` |
 | He took a free knight. Look what happens. ♟️ | — | `evergreen_1` (facebook 2026-11-04, threads 2026-11-04, tiktok-en 2026-11-04, youtube 2026-11-04) | evergreen | publié | `1r3kr1/pbpBBp1p/1b3P2/8/8/2P2q2/P4PPP/3R2K1 b` |
 | Save the queen, or take the rook? | — | `exemple_clair_dame_1` | exemple_clair_dame | script seulement (publication avant le 22/10 ou jamais) | `2r1r1k1/5ppp/8/8/8/8/3Q1PPP/3R2K1 b` |
 | Move the queen, or the knight? | — | `exemple_clair_pat_1` ; `sans_pat_a1_1` (facebook 2026-12-02, threads 2026-12-02, tiktok-en 2026-12-02, youtube 2026-12-02) | exemple_clair_pat | publié | `8/8/8/K7/8/N7/6Q1/1k6 b` |
@@ -90,7 +90,7 @@ quels que soient le nom, la langue ou le texte. Avant d'écrire une fiche : cher
 | Black takes the knight. What does Lasker play? ♟️ | `lasker_bauer_1_fr` (instagram 2026-11-07, tiktok 2026-11-07) | `lasker_bauer_1` (facebook 2026-11-07, threads 2026-11-07, tiktok-en 2026-11-07, youtube 2026-11-07) | lasker_bauer | publié | `r4r2/1Q3p2/pp3b1k/2ppp3/5P2/1P2P3/P1PP2PP/R5K1 b` |
 | The shortest game ever… or a myth? ♟️ | `legende_miniature_1_fr` (instagram 2026-11-03, tiktok 2026-11-03) | `legende_miniature_1` (facebook 2026-11-03, threads 2026-11-03, tiktok-en 2026-11-03, youtube 2026-11-03) | legende_miniature | publié | `rnb1kb1r/pppp1ppp/8/4P3/8/4P1qP/PPPNP3/R1BQKBNR w` |
 | His queen is attacked. Does it run? ♟️ | `levitsky_marshall_1_fr` (instagram 2026-11-11, tiktok 2026-11-11) | `levitsky_marshall_1` (facebook 2026-11-11, threads 2026-11-11, tiktok-en 2026-11-11, youtube 2026-11-11) | levitsky_marshall | publié | `5rk1/pp4pp/4p3/2R5/8/6nr/P1P2PPP/5R1K w` |
-| A quiet pawn move: wait, or sacrifice? | `londres_dame_piegee_d8_1` ; `londres_dame_piegee_d8_1_fr` | — | londres_dame_piegee_d8 | script seulement (publication avant le 22/10 ou jamais) | `r1bqr1k1/pppnppbp/3p1np1/8/2BP1B2/2P1PN2/PP1N1PPP/R2Q1RK1 b` |
+| A quiet pawn move: wait, or sacrifice? ♟️ | `londres_dame_piegee_d8_1_fr` (instagram 2026-12-11, tiktok 2026-12-11) | `londres_dame_piegee_d8_1` (facebook 2026-12-11, threads 2026-12-11, tiktok-en 2026-12-11, youtube 2026-12-11) | londres_dame_piegee_d8 | programmé | `r1bqr1k1/pppnppbp/3p1np1/8/2BP1B2/2P1PN2/PP1N1PPP/R2Q1RK1 b` |
 | magnus | `magnus` | — | magnus | script seulement (publication avant le 22/10 ou jamais) | `r1bqkb1r/p3pp1p/2pp2p1/4P3/2B3n1/2N5/PPP2PPP/R1BQK2R w` |
 | He takes your pawn: recapture, or sacrifice? ♟️ | — | `magnus_smith_fou_f7_1` (facebook 2026-12-10, threads 2026-12-10, tiktok-en 2026-12-10, youtube 2026-12-10) | magnus_smith_fou_f7 | publié | `r1bqkb1r/p3pp1p/2pp1np1/4P3/2B5/2N5/PPP2PPP/R1BQK2R b` |
 | Black castles. What does White play? ♟️ | — | `marshall_grec_1` (facebook 2026-11-06, threads 2026-11-06, tiktok-en 2026-11-06, youtube 2026-11-06) | marshall_grec | publié | `r1br2nQ/1p1k1ppN/p1n1p3/2bpP3/8/2N5/PPP2PPP/R4RK1 w` |
@@ -252,5 +252,5 @@ quels que soient le nom, la langue ou le texte. Avant d'écrire une fiche : cher
 | Sa dame tombe en 8 coups : le gambit Tennison ♟️ | `v_tennison` (youtube 2026-10-23) | — | v_tennison | réserve | `r1bqkb1r/ppp1pppp/2n2n2/6N1/8/3B4/PPP2PPP/RNBQK2R w` |
 | A free rook on h8. Should he take it? ♟️ | — | `vienne_stanley_1` (facebook 2026-11-07, threads 2026-11-07, tiktok-en 2026-11-07, youtube 2026-11-07) | vienne_stanley | publié | `r1b1k1nQ/pppp1p2/8/2bNp2p/2B1P3/7N/PPnP2PP/R1Bq1K1R w` |
 
-Total : 388 vidéos (155 FR, 233 EN), 246 sujets distincts.
+Total : 388 vidéos (151 FR, 237 EN), 246 sujets distincts.
 « script seulement » = fabriqué dans le dépôt mais sans fichier de publication (publié avant le 22/10 par Metricool ou jamais) : à considérer comme déjà fait.

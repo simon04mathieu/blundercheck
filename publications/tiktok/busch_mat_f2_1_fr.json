@@ -1,0 +1,33 @@
+{
+ "legende": "Son cavalier s'enfuit : tu le chasses, ou échec ? 👇 9.Cf4?? Dd4+ 10.Rf1 Df2# (gambit Busch-Gass) Un piège d'échecs par jour. #echecs #chess #echecsfr",
+ "envoyer_apres": "2026-12-11T00:00:00+01:00",
+ "heure_conseillee": "2026-12-11T19:00:00+01:00",
+ "repere": "19 h · busch_mat_f2_1_fr · 10.9 s",
+ "ia": true,
+ "marque": true,
+ "fichier": "sorties/busch_mat_f2_1_fr.mp4",
+ "concept": "busch_mat_f2",
+ "format": "TACTIQUE",
+ "langue": "fr",
+ "duree": 10.9,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "mat éclair, ligne ouverte",
+  "langue": "fr",
+  "duree_s": 10,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "busch_mat_f2",
+  "niveau": "1100-1500",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 27,
+  "look": "ardoise",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}

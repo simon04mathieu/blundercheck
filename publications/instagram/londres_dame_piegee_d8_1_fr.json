@@ -1,0 +1,29 @@
+{
+ "legende": "Un petit coup de pion : tu attends, ou tu sacrifies ? 👇 8...a6?? 9.Fxf7+ !! Rxf7 10.Cg5+ Rg8 11.Ce6 Cf8 12.Cxd8 (système de Londres) Un piège d'échecs par jour.\n\n#echecs #chess #echecsfr",
+ "envoyer_apres": "2026-12-11T13:00:00+01:00",
+ "fichier": "sorties/londres_dame_piegee_d8_1_fr.mp4",
+ "concept": "londres_dame_piegee_d8",
+ "format": "TACTIQUE",
+ "langue": "fr",
+ "duree": 15.2,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "sacrifice, dame enfermée",
+  "langue": "fr",
+  "duree_s": 15,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "londres_dame_piegee_d8",
+  "niveau": "1300-1700",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 32,
+  "look": "papier",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}

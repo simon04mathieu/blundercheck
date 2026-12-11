@@ -1,0 +1,33 @@
+{
+ "legende": "His queen steps out: develop, or sacrifice? 👇 12...Qf6?? 13.Bxf7+!! Qxf7 14.Rd8+!! Kxd8 15.Qxf7 (Evans Gambit) One new trap every day. #chess #chesstactics #chesstraps",
+ "envoyer_apres": "2026-12-11T00:00:00+01:00",
+ "heure_conseillee": "2026-12-11T19:00:00+01:00",
+ "repere": "19 h · evans_double_sacrifice_d8_1 · 12.5 s",
+ "ia": true,
+ "marque": true,
+ "fichier": "sorties/evans_double_sacrifice_d8_1.mp4",
+ "concept": "evans_double_sacrifice_d8",
+ "format": "TACTIQUE",
+ "langue": "en",
+ "duree": 12.5,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "double sacrifice, dame gagnée",
+  "langue": "en",
+  "duree_s": 12,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "evans_double_sacrifice_d8",
+  "niveau": "1200-1700",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 27,
+  "look": "ardoise",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}

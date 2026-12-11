@@ -1,0 +1,29 @@
+{
+ "legende": "He develops a bishop: develop too, or take his knight? 👇 9.Be3?? Bxf3 10.Bxf3 d4 11.Bd2 dxc3 (Caro-Kann) Find your own blunders, free: https://blundercheck.app/try?src=facebook-en\n\n#chess #chesstactics #chesstraps",
+ "envoyer_apres": "2026-12-11T16:00:00+01:00",
+ "fichier": "sorties/caro_fourchette_pion_d4_1.mp4",
+ "concept": "caro_fourchette_pion_d4",
+ "format": "TACTIQUE",
+ "langue": "en",
+ "duree": 12.0,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "fourchette de pion",
+  "langue": "en",
+  "duree_s": 12,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "caro_fourchette_pion_d4",
+  "niveau": "1100-1500",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 30,
+  "look": "emeraude",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}
