@@ -538,6 +538,26 @@
   "ligne_uci": "e2e4 e7e5 g1f3 b8c6 f1c4 c6d4 f3d4"
  },
  {
+  "nom": "busch_mat_f2_1_fr",
+  "langue": "fr",
+  "concept": "busch_mat_f2",
+  "sujet": "Son cavalier s'enfuit : tu le chasses, ou échec ?",
+  "reseaux": {},
+  "statut": "script seulement (publication avant le 22/10 ou jamais)",
+  "test": null,
+  "variante": null,
+  "position_depart": "rnbq1rk1/pp3ppp/2p5/3NN3/2B1n3/8/PPPP2PP/R1BQ2KR w",
+  "position_finale": "rnbq1rk1/pp3ppp/2p5/3NN3/2B1n3/8/PPPP2PP/R1BQ2KR w",
+  "positions": [
+   "rnb2rk1/pp3ppp/2p5/4N3/2B1nN2/8/PPPP1qPP/R1BQ1K1R w",
+   "rnb2rk1/pp3ppp/2p5/4N3/2BqnN2/8/PPPP2PP/R1BQ1K1R b",
+   "rnb2rk1/pp3ppp/2p5/4N3/2BqnN2/8/PPPP2PP/R1BQ2KR w",
+   "rnbq1rk1/pp3ppp/2p5/3NN3/2B1n3/8/PPPP2PP/R1BQ2KR w",
+   "rnbq1rk1/pp3ppp/2p5/4N3/2B1nN2/8/PPPP2PP/R1BQ2KR b"
+  ],
+  "ligne_uci": ""
+ },
+ {
   "nom": "canne",
   "langue": "fr",
   "concept": "canne",
@@ -610,6 +630,28 @@
    "3r2k1/p4ppp/8/8/8/2R1P3/Pq2QPPP/6K1 w",
    "3r2k1/p4ppp/8/8/8/2R1P3/q4PPP/5QK1 w",
    "6k1/p4ppp/8/8/8/2R1P3/PQ3PPP/3r2K1 w"
+  ],
+  "ligne_uci": ""
+ },
+ {
+  "nom": "caro_fourchette_pion_d4_1",
+  "langue": "fr",
+  "concept": "caro_fourchette_pion_d4",
+  "sujet": "He develops a bishop: develop too, or take his knight?",
+  "reseaux": {},
+  "statut": "script seulement (publication avant le 22/10 ou jamais)",
+  "test": null,
+  "variante": null,
+  "position_depart": "r2qkb1r/pp3ppp/2n1pn2/3p3b/8/2NP1N1P/PPP1BPP1/R1BQ1RK1 w",
+  "position_finale": "r2qkb1r/pp3ppp/2n1pn2/3p3b/8/2NP1N1P/PPP1BPP1/R1BQ1RK1 w",
+  "positions": [
+   "r2qkb1r/pp3ppp/2n1pn2/3p3b/8/2NP1N1P/PPP1BPP1/R1BQ1RK1 w",
+   "r2qkb1r/pp3ppp/2n1pn2/3p3b/8/2NPBN1P/PPP1BPP1/R2Q1RK1 b",
+   "r2qkb1r/pp3ppp/2n1pn2/3p4/8/2NPBB1P/PPP2PP1/R2Q1RK1 b",
+   "r2qkb1r/pp3ppp/2n1pn2/3p4/8/2NPBb1P/PPP1BPP1/R2Q1RK1 w",
+   "r2qkb1r/pp3ppp/2n1pn2/8/3p4/2NP1B1P/PPPB1PP1/R2Q1RK1 b",
+   "r2qkb1r/pp3ppp/2n1pn2/8/3p4/2NPBB1P/PPP2PP1/R2Q1RK1 w",
+   "r2qkb1r/pp3ppp/2n1pn2/8/8/2pP1B1P/PPPB1PP1/R2Q1RK1 w"
   ],
   "ligne_uci": ""
  },
@@ -1701,11 +1743,16 @@
  },
  {
   "nom": "elephant_fou_b4_1",
-  "langue": "fr",
+  "langue": "en",
   "concept": "elephant_fou_b4",
-  "sujet": "Knight pinned: stay, or take?",
-  "reseaux": {},
-  "statut": "script seulement (publication avant le 22/10 ou jamais)",
+  "sujet": "Knight pinned: stay, or take? ♟️",
+  "reseaux": {
+   "youtube": "publié 2026-12-10",
+   "tiktok-en": "publié 2026-12-10",
+   "facebook": "publié 2026-12-10",
+   "threads": "publié 2026-12-10"
+  },
+  "statut": "publié",
   "test": null,
   "variante": null,
   "position_depart": "r1bqkb1r/pppn1ppp/5n2/3p2B1/3P4/2N5/PP2PPPP/R2QKBNR w",
@@ -1799,6 +1846,28 @@
    "5rQk/p5pp/7N/8/8/8/8/6K1 b",
    "6rk/p4Npp/8/8/8/8/8/6K1 b",
    "6rk/p5pp/7N/8/8/8/8/6K1 w"
+  ],
+  "ligne_uci": ""
+ },
+ {
+  "nom": "evans_double_sacrifice_d8_1",
+  "langue": "fr",
+  "concept": "evans_double_sacrifice_d8",
+  "sujet": "His queen steps out: develop, or sacrifice?",
+  "reseaux": {},
+  "statut": "script seulement (publication avant le 22/10 ou jamais)",
+  "test": null,
+  "variante": null,
+  "position_depart": "r1b1k1nr/ppp1qppp/1b6/4p3/2B1P3/BQP5/P4PPP/RN1R2K1 b",
+  "position_finale": "r1b1k1nr/ppp1qppp/1b6/4p3/2B1P3/BQP5/P4PPP/RN1R2K1 b",
+  "positions": [
+   "r1b1k1nr/ppp1qppp/1b6/4p3/2B1P3/BQP5/P4PPP/RN1R2K1 b",
+   "r1b1k1nr/ppp2Bpp/1b3q2/4p3/4P3/BQP5/P4PPP/RN1R2K1 b",
+   "r1b1k1nr/ppp2ppp/1b3q2/4p3/2B1P3/BQP5/P4PPP/RN1R2K1 w",
+   "r1b1k1nr/ppp2qpp/1b6/4p3/4P3/BQP5/P4PPP/RN1R2K1 w",
+   "r1bRk1nr/ppp2qpp/1b6/4p3/4P3/BQP5/P4PPP/RN4K1 b",
+   "r1bk2nr/ppp2Qpp/1b6/4p3/4P3/B1P5/P4PPP/RN4K1 b",
+   "r1bk2nr/ppp2qpp/1b6/4p3/4P3/BQP5/P4PPP/RN4K1 w"
   ],
   "ligne_uci": ""
  },
@@ -2098,11 +2167,16 @@
  },
  {
   "nom": "fajarowicz_dame_d1_1",
-  "langue": "fr",
+  "langue": "en",
   "concept": "fajarowicz_dame_d1",
-  "sujet": "Pawn pushed: develop, or sacrifice?",
-  "reseaux": {},
-  "statut": "script seulement (publication avant le 22/10 ou jamais)",
+  "sujet": "Pawn pushed: develop, or sacrifice? ♟️",
+  "reseaux": {
+   "youtube": "publié 2026-12-10",
+   "tiktok-en": "publié 2026-12-10",
+   "facebook": "publié 2026-12-10",
+   "threads": "publié 2026-12-10"
+  },
+  "statut": "publié",
   "test": null,
   "variante": null,
   "position_depart": "rnbqk2r/ppp2ppp/3b4/8/2P1n3/P7/1P2PPPP/RNBQKBNR w",
@@ -2122,9 +2196,12 @@
   "nom": "fajarowicz_dame_d1_1_fr",
   "langue": "fr",
   "concept": "fajarowicz_dame_d1",
-  "sujet": "Il pousse un pion : tu développes, ou tu sacrifies ?",
-  "reseaux": {},
-  "statut": "script seulement (publication avant le 22/10 ou jamais)",
+  "sujet": "Il pousse un pion : tu développes, ou tu sacrifies ? 👇 6.g3?? Cxf2 !! 7.Rxf2 Fxg3+ 8.Rxg3 Dxd1 (piège Fajarowi",
+  "reseaux": {
+   "tiktok": "publié 2026-12-10",
+   "instagram": "publié 2026-12-10"
+  },
+  "statut": "publié",
   "test": null,
   "variante": null,
   "position_depart": "rnbqk2r/ppp2ppp/3b4/8/2P1n3/P7/1P2PPPP/RNBQKBNR w",
@@ -2575,11 +2652,16 @@
  },
  {
   "nom": "gambit_from_mat_g3_1",
-  "langue": "fr",
+  "langue": "en",
   "concept": "gambit_from_mat_g3",
-  "sujet": "He develops a knight: develop too, or check?",
-  "reseaux": {},
-  "statut": "script seulement (publication avant le 22/10 ou jamais)",
+  "sujet": "He develops a knight: develop too, or check? ♟️",
+  "reseaux": {
+   "youtube": "publié 2026-12-10",
+   "tiktok-en": "publié 2026-12-10",
+   "facebook": "publié 2026-12-10",
+   "threads": "publié 2026-12-10"
+  },
+  "statut": "publié",
   "test": null,
   "variante": null,
   "position_depart": "rnbqk1nr/ppp2ppp/3b4/8/8/8/PPPPP1PP/RNBQKBNR w",
@@ -2599,9 +2681,12 @@
   "nom": "gambit_from_mat_g3_1_fr",
   "langue": "fr",
   "concept": "gambit_from_mat_g3",
-  "sujet": "Il sort un cavalier : tu développes, ou échec ?",
-  "reseaux": {},
-  "statut": "script seulement (publication avant le 22/10 ou jamais)",
+  "sujet": "Il sort un cavalier : tu développes, ou échec ? 👇 4.Cc3?? Dh4+ 5.g3 Dxg3+ !! 6.hxg3 Fxg3# (gambit From) Un piè",
+  "reseaux": {
+   "tiktok": "publié 2026-12-10",
+   "instagram": "publié 2026-12-10"
+  },
+  "statut": "publié",
   "test": null,
   "variante": null,
   "position_depart": "rnbqk1nr/ppp2ppp/3b4/8/8/8/PPPPP1PP/RNBQKBNR w",
@@ -3214,6 +3299,54 @@
   "ligne_uci": "g5g3 d4e2 g1h1 e2g3"
  },
  {
+  "nom": "londres_dame_piegee_d8_1",
+  "langue": "fr",
+  "concept": "londres_dame_piegee_d8",
+  "sujet": "A quiet pawn move: wait, or sacrifice?",
+  "reseaux": {},
+  "statut": "script seulement (publication avant le 22/10 ou jamais)",
+  "test": null,
+  "variante": null,
+  "position_depart": "r1bqr1k1/pppnppbp/3p1np1/8/2BP1B2/2P1PN2/PP1N1PPP/R2Q1RK1 b",
+  "position_finale": "r1bqr1k1/pppnppbp/3p1np1/8/2BP1B2/2P1PN2/PP1N1PPP/R2Q1RK1 b",
+  "positions": [
+   "r1bNrnk1/1pp1p1bp/p2p1np1/8/3P1B2/2P1P3/PP1N1PPP/R2Q1RK1 b",
+   "r1bqr1k1/1ppnp1bp/p2p1np1/6N1/3P1B2/2P1P3/PP1N1PPP/R2Q1RK1 w",
+   "r1bqr1k1/1ppnp1bp/p2pNnp1/8/3P1B2/2P1P3/PP1N1PPP/R2Q1RK1 b",
+   "r1bqr1k1/1ppnpBbp/p2p1np1/8/3P1B2/2P1PN2/PP1N1PPP/R2Q1RK1 b",
+   "r1bqr1k1/1ppnppbp/p2p1np1/8/2BP1B2/2P1PN2/PP1N1PPP/R2Q1RK1 w",
+   "r1bqr1k1/pppnppbp/3p1np1/8/2BP1B2/2P1PN2/PP1N1PPP/R2Q1RK1 b",
+   "r1bqr3/1ppnpkbp/p2p1np1/6N1/3P1B2/2P1P3/PP1N1PPP/R2Q1RK1 b",
+   "r1bqr3/1ppnpkbp/p2p1np1/8/3P1B2/2P1PN2/PP1N1PPP/R2Q1RK1 w",
+   "r1bqrnk1/1pp1p1bp/p2pNnp1/8/3P1B2/2P1P3/PP1N1PPP/R2Q1RK1 w"
+  ],
+  "ligne_uci": ""
+ },
+ {
+  "nom": "londres_dame_piegee_d8_1_fr",
+  "langue": "fr",
+  "concept": "londres_dame_piegee_d8",
+  "sujet": "Un petit coup de pion : tu attends, ou tu sacrifies ?",
+  "reseaux": {},
+  "statut": "script seulement (publication avant le 22/10 ou jamais)",
+  "test": null,
+  "variante": null,
+  "position_depart": "r1bqr1k1/pppnppbp/3p1np1/8/2BP1B2/2P1PN2/PP1N1PPP/R2Q1RK1 b",
+  "position_finale": "r1bqr1k1/pppnppbp/3p1np1/8/2BP1B2/2P1PN2/PP1N1PPP/R2Q1RK1 b",
+  "positions": [
+   "r1bNrnk1/1pp1p1bp/p2p1np1/8/3P1B2/2P1P3/PP1N1PPP/R2Q1RK1 b",
+   "r1bqr1k1/1ppnp1bp/p2p1np1/6N1/3P1B2/2P1P3/PP1N1PPP/R2Q1RK1 w",
+   "r1bqr1k1/1ppnp1bp/p2pNnp1/8/3P1B2/2P1P3/PP1N1PPP/R2Q1RK1 b",
+   "r1bqr1k1/1ppnpBbp/p2p1np1/8/3P1B2/2P1PN2/PP1N1PPP/R2Q1RK1 b",
+   "r1bqr1k1/1ppnppbp/p2p1np1/8/2BP1B2/2P1PN2/PP1N1PPP/R2Q1RK1 w",
+   "r1bqr1k1/pppnppbp/3p1np1/8/2BP1B2/2P1PN2/PP1N1PPP/R2Q1RK1 b",
+   "r1bqr3/1ppnpkbp/p2p1np1/6N1/3P1B2/2P1P3/PP1N1PPP/R2Q1RK1 b",
+   "r1bqr3/1ppnpkbp/p2p1np1/8/3P1B2/2P1PN2/PP1N1PPP/R2Q1RK1 w",
+   "r1bqrnk1/1pp1p1bp/p2pNnp1/8/3P1B2/2P1P3/PP1N1PPP/R2Q1RK1 w"
+  ],
+  "ligne_uci": ""
+ },
+ {
   "nom": "magnus",
   "langue": "fr",
   "concept": "magnus",
@@ -3232,11 +3365,16 @@
  },
  {
   "nom": "magnus_smith_fou_f7_1",
-  "langue": "fr",
+  "langue": "en",
   "concept": "magnus_smith_fou_f7",
-  "sujet": "He takes your pawn: recapture, or sacrifice?",
-  "reseaux": {},
-  "statut": "script seulement (publication avant le 22/10 ou jamais)",
+  "sujet": "He takes your pawn: recapture, or sacrifice? ♟️",
+  "reseaux": {
+   "youtube": "publié 2026-12-10",
+   "tiktok-en": "publié 2026-12-10",
+   "facebook": "publié 2026-12-10",
+   "threads": "publié 2026-12-10"
+  },
+  "statut": "publié",
   "test": null,
   "variante": null,
   "position_depart": "r1bqkb1r/p3pp1p/2pp1np1/4P3/2B5/2N5/PPP2PPP/R1BQK2R b",
@@ -7430,6 +7568,26 @@
    "r3k1nr/p3ppbp/q1pp2p1/3N4/3PP3/5N2/PP3PPP/R1B1K2R w",
    "r3k1nr/pq2ppbp/Q1pp2p1/3N4/3PP3/5N2/PP3PPP/R1B1K2R b",
    "r3k1nr/pq2ppbp/b1pp2p1/3N4/Q2PP3/5N2/PP3PPP/R1B1K2R w"
+  ],
+  "ligne_uci": ""
+ },
+ {
+  "nom": "site_busch_mat_f2_1",
+  "langue": "fr",
+  "concept": "site_busch_mat_f2",
+  "sujet": "His knight runs away: chase it, or check?",
+  "reseaux": {},
+  "statut": "script seulement (publication avant le 22/10 ou jamais)",
+  "test": null,
+  "variante": null,
+  "position_depart": "rnbq1rk1/pp3ppp/2p5/3NN3/2B1n3/8/PPPP2PP/R1BQ2KR w",
+  "position_finale": "rnbq1rk1/pp3ppp/2p5/3NN3/2B1n3/8/PPPP2PP/R1BQ2KR w",
+  "positions": [
+   "rnb2rk1/pp3ppp/2p5/4N3/2B1nN2/8/PPPP1qPP/R1BQ1K1R w",
+   "rnb2rk1/pp3ppp/2p5/4N3/2BqnN2/8/PPPP2PP/R1BQ1K1R b",
+   "rnb2rk1/pp3ppp/2p5/4N3/2BqnN2/8/PPPP2PP/R1BQ2KR w",
+   "rnbq1rk1/pp3ppp/2p5/3NN3/2B1n3/8/PPPP2PP/R1BQ2KR w",
+   "rnbq1rk1/pp3ppp/2p5/4N3/2B1nN2/8/PPPP2PP/R1BQ2KR b"
   ],
   "ligne_uci": ""
  },

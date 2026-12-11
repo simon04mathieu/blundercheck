@@ -2834,3 +2834,25 @@ _P10 = {
 }
 PERSO.update({k: {"cote": c, "sous_titres": "phrase", "hook": h, "script": sc, "voix": _lu(sc)} for k, (c, h, sc) in _P10.items()})
 QUESTIONS.update({k: v[1] for k, v in _P10.items()})
+
+# 11/12 (Producteur) : file du Scénariste du 10/12 (Busch-Gass, Londres, Caro-Kann, Evans ; vraies parties Lichess, vérifiés python-chess + Stockfish 17.1)
+A11 = "fen:rnbq1rk1/pp3ppp/2p5/3NN3/2B1n3/8/PPPP2PP/R1BQ2KR_w_-_-_0_9"
+B11 = "fen:r1bqr1k1/pppnppbp/3p1np1/8/2BP1B2/2P1PN2/PP1N1PPP/R2Q1RK1_b_-_-_2_8"
+C11 = "fen:r2qkb1r/pp3ppp/2n1pn2/3p3b/8/2NP1N1P/PPP1BPP1/R1BQ1RK1_w_kq_-_0_9"
+D11 = "fen:r1b1k1nr/ppp1qppp/1b6/4p3/2B1P3/BQP5/P4PPP/RN1R2K1_b_kq_-_3_12"
+_P11 = {
+"site_busch_mat_f2_1": ("noirs", "His knight runs away:|chase it, or check?",
+"""[p """ + A11 + """] [m Nf4 gaffe] [z d4e5 1.24 1.2] His knight runs away. [f !g7g5] Chase it? [f d8d4] [h] No! [m Qd4+] Check! He just opened the road. [m Kf1] One square left. [s tag f1 1.0 FORCED] Your queen [f d4f2] slides next to him: [m Qf2# mat] [x impact] mate. [s tag f2 1.5 CHECKMATE] BlunderCheck finds the ones you miss. So don't relax [p """ + A11 + """] when"""),
+"londres_dame_piegee_d8_1": ("blancs", "A quiet pawn move:|wait, or sacrifice?",
+"""[p """ + B11 + """] [m a6 gaffe] [z d6 1.24 1.2] He nudges a tiny pawn. [f !h2h3] Wait? [f c4f7] [h] No! [m Bxf7+ brillant] [x impact] Your bishop smashes in beside his king. He [m Kxf7] takes it. [f f3g5] Now your knight [m Ng5+] jumps in: check! He [m Kg8] steps back. [f g5e6] The knight [m Ne6] lands next to his queen. [s tag d8 1.2 TRAPPED] She can't move! He [m Nf8] can only watch. [f e6d8] Take [m Nxd8] [x impact] her. [s tag d8 1.5 QUEEN_WON] So stay sharp [p """ + B11 + """] when"""),
+"caro_fourchette_pion_d4_1": ("noirs", "He develops a bishop:|develop too, or take his knight?",
+"""[p """ + C11 + """] [m Be3 gaffe] [z e4 1.24 1.2] He develops a bishop. [f !f8d6] Develop too? [f h5f3] [h] No! [m Bxf3] Take his knight first. His bishop [m Bxf3] takes back. [f d5d4] Now push [m d4] one pawn. [f !d4e3] [f !d4c3] [s tag d4 1.2 FORK] Two pieces attacked! He saves one: [m Bd2] his bishop. And your little pawn [m dxc3] [x impact] eats the knight. [s tag c3 1.5 PIECE_WON] So look twice [p """ + C11 + """] when"""),
+"evans_double_sacrifice_d8_1": ("blancs", "His queen steps out:|develop, or sacrifice?",
+"""[p """ + D11 + """] [m Qf6 gaffe] [z e6 1.24 1.2] His queen steps out. [f !c1g5] Develop? [f c4f7] [h] No! [m Bxf7+ brillant] [x impact] Throw your bishop in beside his king: check! Only his queen [m Qxf7] can take. [s tag f7 1.0 FORCED] [f d1d8] Now your rook [m Rd8+ brillant] [x impact] flies to the back row: check! Two pieces gone? Only his king [m Kxd8] can grab it. [f b3f7] And your queen [m Qxf7] [x impact] takes his queen! [s tag f7 1.5 QUEEN_WON] So pounce [p """ + D11 + """] when"""),
+"londres_dame_piegee_d8_1_fr": ("blancs", "Un petit coup de pion :|tu attends, ou tu sacrifies ?",
+"""[p """ + B11 + """] [m a6 gaffe] [z d6 1.24 1.2] Il pousse un petit pion. [f !h2h3] Tu attends ? [f c4f7] [h] Non ! [m Bxf7+ brillant] [x impact] Ton fou fracasse la porte de son roi. Il le [m Kxf7] prend. [f f3g5] Ton cavalier [m Ng5+] bondit : échec ! Il [m Kg8] recule. [f g5e6] Le cavalier [m Ne6] se colle à sa dame. [s tag d8 1.2 PIÉGÉE] Elle ne peut plus bouger ! Il [m Nf8] regarde. [f e6d8] Tu la [m Nxd8] [x impact] prends. [s tag d8 1.5 DAME_GAGNÉE] Alors reste aux aguets [p """ + B11 + """] quand"""),
+"busch_mat_f2_1_fr": ("noirs", "Son cavalier s'enfuit :|tu le chasses, ou échec ?",
+"""[p """ + A11 + """] [m Nf4 gaffe] [z d4e5 1.24 1.2] Son cavalier s'enfuit. [f !g7g5] Tu le chasses ? [f d8d4] [h] Non ! [m Qd4+] Échec ! Il vient d'ouvrir la route. [m Kf1] Une seule case. [s tag f1 1.0 FORCÉ] Ta dame [f d4f2] se colle à lui : [m Qf2# mat] [x impact] échec et mat. [s tag f2 1.5 ÉCHEC_ET_MAT] Alors reste concentré [p """ + A11 + """] quand"""),
+}
+PERSO.update({k: {"cote": c, "sous_titres": "phrase", "hook": h, "script": sc, "voix": _lu(sc)} for k, (c, h, sc) in _P11.items()})
+QUESTIONS.update({k: v[1] for k, v in _P11.items()})
