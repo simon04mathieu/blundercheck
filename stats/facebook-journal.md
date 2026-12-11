@@ -380,3 +380,5 @@
 {"reseau": "facebook", "id": "1765755638215991", "ok": true}
 ### 2026-12-11 15:01 publications/facebook/caro_fourchette_pion_d4_1.json
 {"reseau": "facebook", "id": "1900871127766118", "ok": true}
+### 2026-12-11 18:02 publications/facebook/evans_double_sacrifice_d8_1.json
+{"reseau": "facebook", "id": "1645672580372759", "ok": true}
