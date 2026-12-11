@@ -1,0 +1,193 @@
+{
+ "nom": "londres_dame_piegee_d8_1_fr",
+ "tempo": 1.0,
+ "duree_s": 17.87,
+ "hook": {
+  "texte": "Un petit coup de pion :|tu attends, ou tu sacrifies ?",
+  "fin": 3.11
+ },
+ "question": {
+  "texte": "Un petit coup de pion :|tu attends, ou tu sacrifies ?",
+  "t": 14.67
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "Il pousse un petit pion."
+  },
+  {
+   "t": 1.87,
+   "texte": "Tu attends ?"
+  },
+  {
+   "t": 3.11,
+   "texte": "Non !"
+  },
+  {
+   "t": 4.27,
+   "texte": "Ton fou fracasse la porte de son roi."
+  },
+  {
+   "t": 6.72,
+   "texte": "Il le prend."
+  },
+  {
+   "t": 7.45,
+   "texte": "Ton cavalier bondit : échec !"
+  },
+  {
+   "t": 10.12,
+   "texte": "Il recule."
+  },
+  {
+   "t": 10.97,
+   "texte": "Le cavalier se colle à sa dame."
+  },
+  {
+   "t": 12.72,
+   "texte": "Elle ne peut plus bouger !"
+  },
+  {
+   "t": 14.03,
+   "texte": "Il regarde."
+  },
+  {
+   "t": 14.98,
+   "texte": "Tu la prends."
+  },
+  {
+   "t": 15.73,
+   "texte": "Alors reste aux aguets quand"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "a6",
+   "badge": "gaffe"
+  },
+  {
+   "t": 4.27,
+   "coup": "Bxf7+",
+   "badge": "brillant"
+  },
+  {
+   "t": 7.06,
+   "coup": "Kxf7",
+   "badge": null
+  },
+  {
+   "t": 8.05,
+   "coup": "Ng5+",
+   "badge": null
+  },
+  {
+   "t": 10.28,
+   "coup": "Kg8",
+   "badge": null
+  },
+  {
+   "t": 11.65,
+   "coup": "Ne6",
+   "badge": null
+  },
+  {
+   "t": 14.39,
+   "coup": "Nf8",
+   "badge": null
+  },
+  {
+   "t": 15.36,
+   "coup": "Nxd8",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 1.87,
+   "type": "fleches"
+  },
+  {
+   "t": 3.11,
+   "type": "fleches"
+  },
+  {
+   "t": 3.11,
+   "type": "zoom"
+  },
+  {
+   "t": 4.27,
+   "type": "coup"
+  },
+  {
+   "t": 7.06,
+   "type": "coup"
+  },
+  {
+   "t": 7.45,
+   "type": "fleches"
+  },
+  {
+   "t": 7.45,
+   "type": "zoom"
+  },
+  {
+   "t": 8.05,
+   "type": "coup"
+  },
+  {
+   "t": 10.28,
+   "type": "coup"
+  },
+  {
+   "t": 10.97,
+   "type": "fleches"
+  },
+  {
+   "t": 10.97,
+   "type": "zoom"
+  },
+  {
+   "t": 11.65,
+   "type": "coup"
+  },
+  {
+   "t": 12.72,
+   "type": "sticker"
+  },
+  {
+   "t": 14.39,
+   "type": "coup"
+  },
+  {
+   "t": 14.98,
+   "type": "fleches"
+  },
+  {
+   "t": 15.36,
+   "type": "coup"
+  },
+  {
+   "t": 15.73,
+   "type": "sticker"
+  },
+  {
+   "t": 17.34,
+   "type": "position"
+  }
+ ],
+ "musique": "chicago.mp3"
+}
