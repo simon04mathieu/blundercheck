@@ -4139,3 +4139,6 @@
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "206"}
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "206"}
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "206"}
+{"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "206"}
+### 2026-12-11 09:01 publications/youtube/site_busch_mat_f2_1.json
+{"id": "7VMHn8U_OX8", "url": "https://www.youtube.com/shorts/7VMHn8U_OX8", "statut": "public", "publier_le": null}
