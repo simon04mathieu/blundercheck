@@ -2267,3 +2267,7 @@
     voix générée : 199 caractères
     silences coupés : voix 19.12 s -> 12.39 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/evans_double_sacrifice_d8_1.mp4 {"voix_brute_s": 12.4, "tempo": 1.0, "video_s": 12.4, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "losing_your_marbles.mp3", "mots_transcrits": 37, "minutage": "10 phrases, 6 coups, 0 pauses"}
+### commandes/perso_londres_dame_piegee_d8_1_fr.json
+    voix générée : 221 caractères
+    silences coupés : voix 19.76 s -> 15.12 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/londres_dame_piegee_d8_1_fr.mp4 {"voix_brute_s": 15.1, "tempo": 1.0, "video_s": 15.2, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "chicago.mp3", "mots_transcrits": 50, "minutage": "12 phrases, 8 coups, 0 pauses"}

@@ -1,62 +1,62 @@
 {
  "nom": "londres_dame_piegee_d8_1_fr",
  "tempo": 1.0,
- "duree_s": 17.87,
+ "duree_s": 15.4,
  "hook": {
   "texte": "Un petit coup de pion :|tu attends, ou tu sacrifies ?",
-  "fin": 3.11
+  "fin": 1.85
  },
  "question": {
   "texte": "Un petit coup de pion :|tu attends, ou tu sacrifies ?",
-  "t": 14.67
+  "t": 12.2
  },
  "phrases": [
   {
    "t": 0.0,
-   "texte": "Il pousse un petit pion."
+   "texte": "Il pousse un pion."
   },
   {
-   "t": 1.87,
+   "t": 1.07,
    "texte": "Tu attends ?"
   },
   {
-   "t": 3.11,
+   "t": 1.85,
    "texte": "Non !"
   },
   {
-   "t": 4.27,
-   "texte": "Ton fou fracasse la porte de son roi."
+   "t": 2.83,
+   "texte": "Ton fou fonce sur son roi."
   },
   {
-   "t": 6.72,
+   "t": 4.78,
    "texte": "Il le prend."
   },
   {
-   "t": 7.45,
+   "t": 5.63,
    "texte": "Ton cavalier bondit : échec !"
   },
   {
-   "t": 10.12,
+   "t": 7.94,
    "texte": "Il recule."
   },
   {
-   "t": 10.97,
+   "t": 8.85,
    "texte": "Le cavalier se colle à sa dame."
   },
   {
-   "t": 12.72,
-   "texte": "Elle ne peut plus bouger !"
+   "t": 10.56,
+   "texte": "Plus une case !"
   },
   {
-   "t": 14.03,
+   "t": 11.49,
    "texte": "Il regarde."
   },
   {
-   "t": 14.98,
+   "t": 12.38,
    "texte": "Tu la prends."
   },
   {
-   "t": 15.73,
+   "t": 13.38,
    "texte": "Alors reste aux aguets quand"
   }
  ],
@@ -67,37 +67,37 @@
    "badge": "gaffe"
   },
   {
-   "t": 4.27,
+   "t": 1.85,
    "coup": "Bxf7+",
    "badge": "brillant"
   },
   {
-   "t": 7.06,
+   "t": 5.22,
    "coup": "Kxf7",
    "badge": null
   },
   {
-   "t": 8.05,
+   "t": 6.27,
    "coup": "Ng5+",
    "badge": null
   },
   {
-   "t": 10.28,
+   "t": 8.1,
    "coup": "Kg8",
    "badge": null
   },
   {
-   "t": 11.65,
+   "t": 9.49,
    "coup": "Ne6",
    "badge": null
   },
   {
-   "t": 14.39,
+   "t": 11.67,
    "coup": "Nf8",
    "badge": null
   },
   {
-   "t": 15.36,
+   "t": 12.6,
    "coup": "Nxd8",
    "badge": null
   }
@@ -117,75 +117,71 @@
    "type": "zoom"
   },
   {
-   "t": 1.87,
+   "t": 1.07,
    "type": "fleches"
   },
   {
-   "t": 3.11,
+   "t": 1.85,
    "type": "fleches"
   },
   {
-   "t": 3.11,
+   "t": 1.85,
+   "type": "coup"
+  },
+  {
+   "t": 5.22,
+   "type": "coup"
+  },
+  {
+   "t": 5.63,
+   "type": "fleches"
+  },
+  {
+   "t": 5.63,
    "type": "zoom"
   },
   {
-   "t": 4.27,
+   "t": 6.27,
    "type": "coup"
   },
   {
-   "t": 7.06,
+   "t": 8.1,
    "type": "coup"
   },
   {
-   "t": 7.45,
+   "t": 8.85,
    "type": "fleches"
   },
   {
-   "t": 7.45,
+   "t": 8.85,
    "type": "zoom"
   },
   {
-   "t": 8.05,
+   "t": 9.49,
    "type": "coup"
   },
   {
-   "t": 10.28,
-   "type": "coup"
-  },
-  {
-   "t": 10.97,
-   "type": "fleches"
-  },
-  {
-   "t": 10.97,
-   "type": "zoom"
-  },
-  {
-   "t": 11.65,
-   "type": "coup"
-  },
-  {
-   "t": 12.72,
+   "t": 10.56,
    "type": "sticker"
   },
   {
-   "t": 14.39,
+   "t": 11.67,
    "type": "coup"
   },
   {
-   "t": 14.98,
+   "t": 12.38,
    "type": "fleches"
   },
   {
-   "t": 15.36,
+   "t": 12.6,
    "type": "coup"
   },
   {
-   "t": 15.73,
+   "t": 13.38,
    "type": "sticker"
   },
   {
-   "t": 17.34,
+   "t": 14.73,
    "type": "position"
   }
  ],
