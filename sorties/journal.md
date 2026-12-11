@@ -2233,3 +2233,8 @@
 ## 2026-12-10 00:28 UTC · pièges · run 48439931485
 ### commandes/pieges/2026-12-10.json
     OK stock/pieges-candidats.md : 11 nouveaux pièges ajoutés, 46 en réserve ; écartés : {'export refusé': 3, 'déjà en réserve': 20, 'variété': 186, 'gain < 3 pions': 1, 'pas une faute': 2}
+## 2026-12-11 00:04 UTC · run 48678132677
+### commandes/perso_busch_mat_f2_1_fr.json
+    Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+    silences coupés : voix 14.72 s -> 12.10 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/busch_mat_f2_1_fr.mp4 {"voix_brute_s": 12.1, "tempo": 1.0, "video_s": 12.1, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "baby_animals_playing.mp3", "mots_transcrits": 37, "minutage": "8 phrases, 4 coups, 0 pauses"}

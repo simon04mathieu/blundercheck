@@ -1,0 +1,121 @@
+{
+ "nom": "busch_mat_f2_1_fr",
+ "tempo": 1.0,
+ "duree_s": 12.38,
+ "hook": {
+  "texte": "Son cavalier s'enfuit :|tu le chasses, ou échec ?",
+  "fin": 2.47
+ },
+ "question": {
+  "texte": "Son cavalier s'enfuit :|tu le chasses, ou échec ?",
+  "t": 9.18
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "Son cavalier s'enfuit."
+  },
+  {
+   "t": 1.23,
+   "texte": "Tu le chasses ?"
+  },
+  {
+   "t": 2.47,
+   "texte": "Non !"
+  },
+  {
+   "t": 3.67,
+   "texte": "Échec !"
+  },
+  {
+   "t": 4.55,
+   "texte": "Il vient d'ouvrir la route."
+  },
+  {
+   "t": 7.17,
+   "texte": "Une seule case."
+  },
+  {
+   "t": 8.06,
+   "texte": "Ta dame se colle à lui : échec et mat."
+  },
+  {
+   "t": 10.22,
+   "texte": "Alors reste concentré quand"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "Nf4",
+   "badge": "gaffe"
+  },
+  {
+   "t": 3.67,
+   "coup": "Qd4+",
+   "badge": null
+  },
+  {
+   "t": 7.17,
+   "coup": "Kf1",
+   "badge": null
+  },
+  {
+   "t": 9.31,
+   "coup": "Qf2#",
+   "badge": "mat"
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 1.23,
+   "type": "fleches"
+  },
+  {
+   "t": 2.47,
+   "type": "fleches"
+  },
+  {
+   "t": 3.67,
+   "type": "coup"
+  },
+  {
+   "t": 7.17,
+   "type": "coup"
+  },
+  {
+   "t": 8.06,
+   "type": "sticker"
+  },
+  {
+   "t": 8.48,
+   "type": "fleches"
+  },
+  {
+   "t": 9.31,
+   "type": "coup"
+  },
+  {
+   "t": 10.22,
+   "type": "sticker"
+  },
+  {
+   "t": 11.63,
+   "type": "position"
+  }
+ ],
+ "musique": "baby_animals_playing.mp3"
+}
