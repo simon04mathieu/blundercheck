@@ -2238,3 +2238,7 @@
     Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
     silences coupés : voix 14.72 s -> 12.10 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/busch_mat_f2_1_fr.mp4 {"voix_brute_s": 12.1, "tempo": 1.0, "video_s": 12.1, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "baby_animals_playing.mp3", "mots_transcrits": 37, "minutage": "8 phrases, 4 coups, 0 pauses"}
+### commandes/perso_caro_fourchette_pion_d4_1.json
+    voix générée : 207 caractères
+    silences coupés : voix 18.08 s -> 11.70 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/caro_fourchette_pion_d4_1.mp4 {"voix_brute_s": 11.7, "tempo": 1.0, "video_s": 11.7, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "investigations.mp3", "mots_transcrits": 38, "minutage": "10 phrases, 6 coups, 0 pauses"}

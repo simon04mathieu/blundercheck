@@ -1,0 +1,159 @@
+{
+ "nom": "caro_fourchette_pion_d4_1",
+ "tempo": 1.0,
+ "duree_s": 11.98,
+ "hook": {
+  "texte": "He develops a bishop:|develop too, or take his knight?",
+  "fin": 1.84
+ },
+ "question": {
+  "texte": "He develops a bishop:|develop too, or take his knight?",
+  "t": 8.78
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "He develops a bishop."
+  },
+  {
+   "t": 1.09,
+   "texte": "Develop too?"
+  },
+  {
+   "t": 1.84,
+   "texte": "No!"
+  },
+  {
+   "t": 2.41,
+   "texte": "Take his knight first."
+  },
+  {
+   "t": 3.42,
+   "texte": "His bishop takes back."
+  },
+  {
+   "t": 4.65,
+   "texte": "Now push one pawn."
+  },
+  {
+   "t": 5.84,
+   "texte": "Two pieces attacked!"
+  },
+  {
+   "t": 6.95,
+   "texte": "He saves one his bishop."
+  },
+  {
+   "t": 8.45,
+   "texte": "And your little pawn eats the knight."
+  },
+  {
+   "t": 10.4,
+   "texte": "So look twice when"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "Be3",
+   "badge": "gaffe"
+  },
+  {
+   "t": 2.41,
+   "coup": "Bxf3",
+   "badge": null
+  },
+  {
+   "t": 3.86,
+   "coup": "Bxf3",
+   "badge": null
+  },
+  {
+   "t": 5.15,
+   "coup": "d4",
+   "badge": null
+  },
+  {
+   "t": 7.86,
+   "coup": "Bd2",
+   "badge": null
+  },
+  {
+   "t": 9.41,
+   "coup": "dxc3",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 1.09,
+   "type": "fleches"
+  },
+  {
+   "t": 1.84,
+   "type": "fleches"
+  },
+  {
+   "t": 2.41,
+   "type": "coup"
+  },
+  {
+   "t": 3.86,
+   "type": "coup"
+  },
+  {
+   "t": 4.65,
+   "type": "fleches"
+  },
+  {
+   "t": 4.65,
+   "type": "zoom"
+  },
+  {
+   "t": 5.15,
+   "type": "coup"
+  },
+  {
+   "t": 5.84,
+   "type": "fleches"
+  },
+  {
+   "t": 5.84,
+   "type": "fleches"
+  },
+  {
+   "t": 5.84,
+   "type": "sticker"
+  },
+  {
+   "t": 7.86,
+   "type": "coup"
+  },
+  {
+   "t": 9.41,
+   "type": "coup"
+  },
+  {
+   "t": 10.4,
+   "type": "sticker"
+  },
+  {
+   "t": 11.11,
+   "type": "position"
+  }
+ ],
+ "musique": "investigations.mp3"
+}
