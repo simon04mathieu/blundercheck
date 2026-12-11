@@ -351,3 +351,5 @@ jeton Instagram EN renouvelé (valable 60 jours)
 {"reseau": "instagram-en", "id": "18073674836795342"}
 ### 2026-12-10 18:04 publications/instagram-en/fajarowicz_dame_d1_1.json
 {"reseau": "instagram-en", "id": "17925280095453209"}
+### 2026-12-11 09:02 publications/instagram-en/site_busch_mat_f2_1.json
+{"reseau": "instagram-en", "id": "18108497702435599"}

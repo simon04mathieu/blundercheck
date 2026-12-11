@@ -374,3 +374,5 @@
 {"reseau": "facebook", "id": "1509343377837270", "ok": true}
 ### 2026-12-10 18:02 publications/facebook/fajarowicz_dame_d1_1.json
 {"reseau": "facebook", "id": "1731847711836000", "ok": true}
+### 2026-12-11 09:01 publications/facebook/site_busch_mat_f2_1.json
+{"reseau": "facebook", "id": "1736908808050085", "ok": true}
