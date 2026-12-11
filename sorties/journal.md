@@ -2258,3 +2258,8 @@
     voix générée : 179 caractères
     silences coupés : voix 15.76 s -> 10.75 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/site_busch_mat_f2_1.mp4 {"voix_brute_s": 10.7, "tempo": 1.0, "video_s": 10.8, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "corny_candy.mp3", "mots_transcrits": 33, "minutage": "9 phrases, 4 coups, 0 pauses"}
+## 2026-12-11 00:11 UTC · run 48679114394
+### commandes/perso_busch_mat_f2_1_fr.json
+    Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+    silences coupés : voix 13.28 s -> 10.76 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/busch_mat_f2_1_fr.mp4 {"voix_brute_s": 10.8, "tempo": 1.0, "video_s": 10.8, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "baby_animals_playing.mp3", "mots_transcrits": 32, "minutage": "8 phrases, 4 coups, 0 pauses"}

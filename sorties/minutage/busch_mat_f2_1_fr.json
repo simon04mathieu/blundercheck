@@ -1,14 +1,14 @@
 {
  "nom": "busch_mat_f2_1_fr",
  "tempo": 1.0,
- "duree_s": 12.38,
+ "duree_s": 10.86,
  "hook": {
   "texte": "Son cavalier s'enfuit :|tu le chasses, ou échec ?",
-  "fin": 2.47
+  "fin": 2.13
  },
  "question": {
   "texte": "Son cavalier s'enfuit :|tu le chasses, ou échec ?",
-  "t": 9.18
+  "t": 7.66
  },
  "phrases": [
   {
@@ -20,27 +20,27 @@
    "texte": "Tu le chasses ?"
   },
   {
-   "t": 2.47,
+   "t": 2.13,
    "texte": "Non !"
   },
   {
-   "t": 3.67,
+   "t": 2.79,
    "texte": "Échec !"
   },
   {
-   "t": 4.55,
-   "texte": "Il vient d'ouvrir la route."
+   "t": 3.95,
+   "texte": "La route est ouverte."
   },
   {
-   "t": 7.17,
+   "t": 5.26,
    "texte": "Une seule case."
   },
   {
-   "t": 8.06,
+   "t": 6.03,
    "texte": "Ta dame se colle à lui : échec et mat."
   },
   {
-   "t": 10.22,
+   "t": 8.77,
    "texte": "Alors reste concentré quand"
   }
  ],
@@ -51,17 +51,17 @@
    "badge": "gaffe"
   },
   {
-   "t": 3.67,
+   "t": 2.79,
    "coup": "Qd4+",
    "badge": null
   },
   {
-   "t": 7.17,
+   "t": 5.26,
    "coup": "Kf1",
    "badge": null
   },
   {
-   "t": 9.31,
+   "t": 7.44,
    "coup": "Qf2#",
    "badge": "mat"
   }
@@ -85,35 +85,35 @@
    "type": "fleches"
   },
   {
-   "t": 2.47,
+   "t": 2.13,
    "type": "fleches"
   },
   {
-   "t": 3.67,
+   "t": 2.79,
    "type": "coup"
   },
   {
-   "t": 7.17,
+   "t": 5.26,
    "type": "coup"
   },
   {
-   "t": 8.06,
+   "t": 6.03,
    "type": "sticker"
   },
   {
-   "t": 8.48,
+   "t": 6.59,
    "type": "fleches"
   },
   {
-   "t": 9.31,
+   "t": 7.44,
    "type": "coup"
   },
   {
-   "t": 10.22,
+   "t": 8.77,
    "type": "sticker"
   },
   {
-   "t": 11.63,
+   "t": 10.43,
    "type": "position"
   }
  ],
