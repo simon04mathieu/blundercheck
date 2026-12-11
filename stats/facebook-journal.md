@@ -376,3 +376,5 @@
 {"reseau": "facebook", "id": "1731847711836000", "ok": true}
 ### 2026-12-11 09:01 publications/facebook/site_busch_mat_f2_1.json
 {"reseau": "facebook", "id": "1736908808050085", "ok": true}
+### 2026-12-11 12:02 publications/facebook/londres_dame_piegee_d8_1.json
+{"reseau": "facebook", "id": "1765755638215991", "ok": true}
