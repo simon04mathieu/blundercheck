@@ -2263,3 +2263,7 @@
     Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
     silences coupés : voix 13.28 s -> 10.76 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/busch_mat_f2_1_fr.mp4 {"voix_brute_s": 10.8, "tempo": 1.0, "video_s": 10.8, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "baby_animals_playing.mp3", "mots_transcrits": 32, "minutage": "8 phrases, 4 coups, 0 pauses"}
+### commandes/perso_evans_double_sacrifice_d8_1.json
+    voix générée : 199 caractères
+    silences coupés : voix 19.12 s -> 12.39 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/evans_double_sacrifice_d8_1.mp4 {"voix_brute_s": 12.4, "tempo": 1.0, "video_s": 12.4, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "losing_your_marbles.mp3", "mots_transcrits": 37, "minutage": "10 phrases, 6 coups, 0 pauses"}

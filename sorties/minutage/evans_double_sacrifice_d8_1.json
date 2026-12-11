@@ -1,14 +1,14 @@
 {
  "nom": "evans_double_sacrifice_d8_1",
  "tempo": 1.0,
- "duree_s": 14.69,
+ "duree_s": 12.51,
  "hook": {
   "texte": "His queen steps out:|develop, or sacrifice?",
-  "fin": 2.06
+  "fin": 1.9
  },
  "question": {
   "texte": "His queen steps out:|develop, or sacrifice?",
-  "t": 11.49
+  "t": 9.31
  },
  "phrases": [
   {
@@ -16,39 +16,39 @@
    "texte": "His queen steps out."
   },
   {
-   "t": 1.37,
+   "t": 1.45,
    "texte": "Develop?"
   },
   {
-   "t": 2.06,
+   "t": 1.9,
    "texte": "No!"
   },
   {
-   "t": 2.69,
-   "texte": "Throw your bishop in beside his king: check!"
+   "t": 2.41,
+   "texte": "Your bishop crashes in: check!"
   },
   {
-   "t": 4.97,
-   "texte": "Only his queen can take."
+   "t": 4.17,
+   "texte": "His queen must take."
   },
   {
-   "t": 6.6,
-   "texte": "Now your rook flies to the back row check!"
+   "t": 5.48,
+   "texte": "Now your rook flies in check!"
   },
   {
-   "t": 9.22,
+   "t": 7.48,
    "texte": "Two pieces gone?"
   },
   {
-   "t": 10.25,
-   "texte": "Only his king can grab it."
+   "t": 8.45,
+   "texte": "His king grabs it."
   },
   {
-   "t": 11.82,
+   "t": 9.6,
    "texte": "And your queen takes his queen!"
   },
   {
-   "t": 13.47,
+   "t": 11.25,
    "texte": "So pounce when"
   }
  ],
@@ -59,27 +59,27 @@
    "badge": "gaffe"
   },
   {
-   "t": 2.69,
+   "t": 2.41,
    "coup": "Bxf7+",
    "badge": "brillant"
   },
   {
-   "t": 5.89,
+   "t": 4.73,
    "coup": "Qxf7",
    "badge": null
   },
   {
-   "t": 7.34,
+   "t": 6.28,
    "coup": "Rd8+",
    "badge": "brillant"
   },
   {
-   "t": 10.97,
+   "t": 8.87,
    "coup": "Kxd8",
    "badge": null
   },
   {
-   "t": 12.44,
+   "t": 10.24,
    "coup": "Qxf7",
    "badge": null
   }
@@ -99,59 +99,63 @@
    "type": "zoom"
   },
   {
-   "t": 1.37,
+   "t": 1.45,
    "type": "fleches"
   },
   {
-   "t": 2.06,
+   "t": 1.9,
    "type": "fleches"
   },
   {
-   "t": 2.69,
+   "t": 2.41,
    "type": "coup"
   },
   {
-   "t": 5.89,
+   "t": 4.73,
    "type": "coup"
   },
   {
-   "t": 6.6,
+   "t": 5.48,
    "type": "sticker"
   },
   {
-   "t": 6.6,
+   "t": 5.48,
    "type": "fleches"
   },
   {
-   "t": 6.6,
+   "t": 5.48,
    "type": "zoom"
   },
   {
-   "t": 7.34,
+   "t": 6.28,
    "type": "coup"
   },
   {
-   "t": 10.97,
-   "type": "coup"
-  },
-  {
-   "t": 11.82,
-   "type": "fleches"
-  },
-  {
-   "t": 11.82,
-   "type": "zoom"
-  },
-  {
-   "t": 12.44,
-   "type": "coup"
-  },
-  {
-   "t": 13.47,
+   "t": 8.45,
    "type": "sticker"
   },
   {
-   "t": 14.08,
+   "t": 8.87,
+   "type": "coup"
+  },
+  {
+   "t": 9.6,
+   "type": "fleches"
+  },
+  {
+   "t": 9.6,
+   "type": "zoom"
+  },
+  {
+   "t": 10.24,
+   "type": "coup"
+  },
+  {
+   "t": 11.25,
+   "type": "sticker"
+  },
+  {
+   "t": 11.86,
    "type": "position"
   }
  ],
