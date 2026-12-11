@@ -378,3 +378,5 @@
 {"reseau": "facebook", "id": "1736908808050085", "ok": true}
 ### 2026-12-11 12:02 publications/facebook/londres_dame_piegee_d8_1.json
 {"reseau": "facebook", "id": "1765755638215991", "ok": true}
+### 2026-12-11 15:01 publications/facebook/caro_fourchette_pion_d4_1.json
+{"reseau": "facebook", "id": "1900871127766118", "ok": true}
