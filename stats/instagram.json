@@ -1,8 +1,40 @@
 {
- "releve": "2026-12-10T06:27:04Z",
+ "releve": "2026-12-11T08:14:43Z",
  "compte": "blundercheckapp",
  "abonnes": 7,
  "publications": [
+  {
+   "id": "18106294115389041",
+   "caption": "Il pousse un pion : tu développes, ou tu sacrifies ? 👇 6.g3?? Cxf2 !! 7.Rxf2 Fxg",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "REELS",
+   "permalink": "https://www.instagram.com/reel/DgxwAgethY5/",
+   "timestamp": "2026-12-10T18:02:07+0000",
+   "insights": {
+    "views": 203,
+    "reach": 127,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0
+   }
+  },
+  {
+   "id": "17997847968068084",
+   "caption": "Il sort un cavalier : tu développes, ou échec ? 👇 4.Cc3?? Dh4+ 5.g3 Dxg3+ !! 6.h",
+   "comments_count": 0,
+   "like_count": 1,
+   "media_product_type": "REELS",
+   "permalink": "https://www.instagram.com/reel/DgxG-AUK_2H/",
+   "timestamp": "2026-12-10T12:03:34+0000",
+   "insights": {
+    "views": 178,
+    "reach": 120,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 1
+   }
+  },
   {
    "id": "18592361914078161",
    "caption": "Il vient de gaffer : tu pousses, ou tu sautes ? 👇 11...Ch5 ?? 12.Cd5 ! Cf4 13.Cc",
@@ -76,8 +108,8 @@
    "permalink": "https://www.instagram.com/reel/DgqBl7dh8Hy/",
    "timestamp": "2026-12-07T18:01:52+0000",
    "insights": {
-    "views": 181,
-    "reach": 125,
+    "views": 184,
+    "reach": 126,
     "shares": 0,
     "saved": 0,
     "total_interactions": 1
@@ -449,38 +481,6 @@
     "shares": 0,
     "saved": 0,
     "total_interactions": 8
-   }
-  },
-  {
-   "id": "17883777096548019",
-   "caption": "Un seul coup te sauve. Lequel ? 👇 1.Dh4+ ! Rxh4 et les Blancs n'ont plus de coup",
-   "comments_count": 1,
-   "like_count": 6,
-   "media_product_type": "REELS",
-   "permalink": "https://www.instagram.com/reel/DgLICXHB0Sy/",
-   "timestamp": "2026-11-25T18:01:44+0000",
-   "insights": {
-    "views": 1854,
-    "reach": 1115,
-    "shares": 0,
-    "saved": 0,
-    "total_interactions": 8
-   }
-  },
-  {
-   "id": "18017066861993061",
-   "caption": "Une tour attaquée deux fois. Qui prend ? 👇 Seul 1.Fxf6+ ! gagne : son roi bouge,",
-   "comments_count": 0,
-   "like_count": 2,
-   "media_product_type": "REELS",
-   "permalink": "https://www.instagram.com/reel/DgKe2MROj_T/",
-   "timestamp": "2026-11-25T12:01:46+0000",
-   "insights": {
-    "views": 185,
-    "reach": 123,
-    "shares": 0,
-    "saved": 0,
-    "total_interactions": 2
    }
   }
  ],
