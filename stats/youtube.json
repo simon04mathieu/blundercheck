@@ -1,5 +1,5 @@
 {
- "date": "2026-12-11T15:21:25.719306+00:00",
+ "date": "2026-12-11T15:31:29.778922+00:00",
  "chaine": {
   "id": "UCOeNkeulS5bvT5MQ9ZjhqmA",
   "nom": "BlunderCheck",
@@ -12,8 +12,8 @@
    "publiee": "2026-12-11T15:01:45Z",
    "statut": "public",
    "duree": "PT12S",
-   "vues": 16,
-   "jaime": 0,
+   "vues": 45,
+   "jaime": 1,
    "commentaires": 0
   },
   "wt2wFUWdwH4": {
@@ -21,7 +21,7 @@
    "publiee": "2026-12-11T12:01:42Z",
    "statut": "public",
    "duree": "PT15S",
-   "vues": 794,
+   "vues": 828,
    "jaime": 2,
    "commentaires": 0
   },
@@ -30,8 +30,8 @@
    "publiee": "2026-12-11T09:01:57Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 1995,
-   "jaime": 10,
+   "vues": 2011,
+   "jaime": 11,
    "commentaires": 0
   },
   "Dnf9crcRtvE": {
@@ -48,8 +48,8 @@
    "publiee": "2026-12-10T15:01:51Z",
    "statut": "public",
    "duree": "PT13S",
-   "vues": 4406,
-   "jaime": 21,
+   "vues": 4466,
+   "jaime": 22,
    "commentaires": 0
   },
   "E2xVBfKc8UM": {
@@ -57,7 +57,7 @@
    "publiee": "2026-12-10T12:02:17Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 15535,
+   "vues": 15591,
    "jaime": 34,
    "commentaires": 0
   },
@@ -84,7 +84,7 @@
    "publiee": "2026-12-09T15:01:59Z",
    "statut": "public",
    "duree": "PT13S",
-   "vues": 17968,
+   "vues": 17985,
    "jaime": 36,
    "commentaires": 2
   },
@@ -102,8 +102,8 @@
    "publiee": "2026-12-09T09:01:49Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 4698,
-   "jaime": 8,
+   "vues": 4716,
+   "jaime": 9,
    "commentaires": 3
   },
   "gEcvMS4jMu8": {
@@ -120,7 +120,7 @@
    "publiee": "2026-12-08T15:01:48Z",
    "statut": "public",
    "duree": "PT14S",
-   "vues": 12412,
+   "vues": 12420,
    "jaime": 43,
    "commentaires": 0
   },
@@ -138,7 +138,7 @@
    "publiee": "2026-12-08T09:01:51Z",
    "statut": "public",
    "duree": "PT10S",
-   "vues": 9486,
+   "vues": 9491,
    "jaime": 15,
    "commentaires": 0
   },
@@ -597,7 +597,7 @@
    "publiee": "2026-11-25T12:01:28Z",
    "statut": "public",
    "duree": "PT10S",
-   "vues": 28101,
+   "vues": 28100,
    "jaime": 28,
    "commentaires": 12
   },
