@@ -1,14 +1,14 @@
 {
  "nom": "site_busch_mat_f2_1",
  "tempo": 1.0,
- "duree_s": 10.87,
+ "duree_s": 9.99,
  "hook": {
   "texte": "His knight runs away:|chase it, or check?",
-  "fin": 1.94
+  "fin": 2.1
  },
  "question": {
   "texte": "His knight runs away:|chase it, or check?",
-  "t": 7.67
+  "t": 6.79
  },
  "phrases": [
   {
@@ -16,35 +16,35 @@
    "texte": "His knight runs away."
   },
   {
-   "t": 1.29,
+   "t": 1.33,
    "texte": "Chase it?"
   },
   {
-   "t": 1.94,
+   "t": 2.1,
    "texte": "No!"
   },
   {
-   "t": 2.45,
+   "t": 2.57,
    "texte": "Check!"
   },
   {
-   "t": 2.78,
+   "t": 3.0,
    "texte": "He just opened the road."
   },
   {
-   "t": 4.15,
+   "t": 4.29,
    "texte": "One square left."
   },
   {
-   "t": 5.28,
-   "texte": "Your queen slides next to him mate."
+   "t": 5.36,
+   "texte": "Your queen slides in: mate."
   },
   {
-   "t": 7.4,
-   "texte": "BlunderCheck finds the ones you miss."
+   "t": 7.08,
+   "texte": "BlunderCheck spots these."
   },
   {
-   "t": 9.47,
+   "t": 8.59,
    "texte": "So don't relax when"
   }
  ],
@@ -55,17 +55,17 @@
    "badge": "gaffe"
   },
   {
-   "t": 2.45,
+   "t": 2.57,
    "coup": "Qd4+",
    "badge": null
   },
   {
-   "t": 4.15,
+   "t": 4.29,
    "coup": "Kf1",
    "badge": null
   },
   {
-   "t": 6.97,
+   "t": 5.78,
    "coup": "Qf2#",
    "badge": "mat"
   }
@@ -85,39 +85,39 @@
    "type": "zoom"
   },
   {
-   "t": 1.29,
+   "t": 1.33,
    "type": "fleches"
   },
   {
-   "t": 1.94,
+   "t": 2.1,
    "type": "fleches"
   },
   {
-   "t": 2.45,
+   "t": 2.57,
    "type": "coup"
   },
   {
-   "t": 4.15,
+   "t": 4.29,
    "type": "coup"
   },
   {
-   "t": 5.28,
+   "t": 5.36,
    "type": "sticker"
   },
   {
-   "t": 5.76,
+   "t": 5.36,
    "type": "fleches"
   },
   {
-   "t": 6.97,
+   "t": 5.78,
    "type": "coup"
   },
   {
-   "t": 7.4,
+   "t": 7.08,
    "type": "sticker"
   },
   {
-   "t": 10.2,
+   "t": 9.34,
    "type": "position"
   }
  ],
