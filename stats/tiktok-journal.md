@@ -3862,3 +3862,4 @@ http.client.IncompleteRead: IncompleteRead(263 bytes read)
 ### 2026-12-11 00:17 publications/tiktok/londres_dame_piegee_d8_1_fr.json
 {"publish_id": "v_inbox_file~v2.7717833312001312790", "mode": "brouillon", "vie_privee": null, "legende": "Un petit coup de pion : tu attends, ou tu sacrifies ? 👇 8...a6?? 9.Fxf7+ !! Rxf7 10.Cg5+ Rg8 11.Ce6 Cf8 12.Cxd8 (système de Londres) Un piège d'échecs par jour.\n\nTrop facile ? Abonne-toi et tente celui de demain.\n\n#echecs #chess #echecsfr #chesstok #puzzle"}
 {"compte": "BlunderCheck", "utilisateur": "blundercheckapp", "abonnes": 22, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
+{"compte": "BlunderCheck", "utilisateur": "blundercheckapp", "abonnes": 22, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}

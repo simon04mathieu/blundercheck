@@ -3876,3 +3876,4 @@ Reference&#32;&#35;15&#46;d4f8da17&#46;1795791095&#46;12e17fb6
 ### 2026-12-11 00:18 publications/tiktok-en/site_busch_mat_f2_1.json
 {"publish_id": "v_inbox_file~v2.7717833389847742486", "mode": "brouillon", "vie_privee": null, "legende": "His knight runs away: chase it, or check? 👇 9.Nf4?? Qd4+ 10.Kf1 Qf2# (Busch-Gass Gambit) Find your own blunders, free: https://blundercheck.app/try?src=tiktok-en One new trap every day.\n\nWrite your move in the comments, then follow for tomorrow's.\n\n#chess #chesstactics #chesstraps #chesspuzzle #chesstok #chessgame"}
 {"compte": "BlunderCheck • Chess", "utilisateur": "blundercheck.ches", "abonnes": 93, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
+{"compte": "BlunderCheck • Chess", "utilisateur": "blundercheck.ches", "abonnes": 93, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
