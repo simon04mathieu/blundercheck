@@ -1,0 +1,159 @@
+{
+ "nom": "evans_double_sacrifice_d8_1",
+ "tempo": 1.0,
+ "duree_s": 14.69,
+ "hook": {
+  "texte": "His queen steps out:|develop, or sacrifice?",
+  "fin": 2.06
+ },
+ "question": {
+  "texte": "His queen steps out:|develop, or sacrifice?",
+  "t": 11.49
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "His queen steps out."
+  },
+  {
+   "t": 1.37,
+   "texte": "Develop?"
+  },
+  {
+   "t": 2.06,
+   "texte": "No!"
+  },
+  {
+   "t": 2.69,
+   "texte": "Throw your bishop in beside his king: check!"
+  },
+  {
+   "t": 4.97,
+   "texte": "Only his queen can take."
+  },
+  {
+   "t": 6.6,
+   "texte": "Now your rook flies to the back row check!"
+  },
+  {
+   "t": 9.22,
+   "texte": "Two pieces gone?"
+  },
+  {
+   "t": 10.25,
+   "texte": "Only his king can grab it."
+  },
+  {
+   "t": 11.82,
+   "texte": "And your queen takes his queen!"
+  },
+  {
+   "t": 13.47,
+   "texte": "So pounce when"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "Qf6",
+   "badge": "gaffe"
+  },
+  {
+   "t": 2.69,
+   "coup": "Bxf7+",
+   "badge": "brillant"
+  },
+  {
+   "t": 5.89,
+   "coup": "Qxf7",
+   "badge": null
+  },
+  {
+   "t": 7.34,
+   "coup": "Rd8+",
+   "badge": "brillant"
+  },
+  {
+   "t": 10.97,
+   "coup": "Kxd8",
+   "badge": null
+  },
+  {
+   "t": 12.44,
+   "coup": "Qxf7",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 1.37,
+   "type": "fleches"
+  },
+  {
+   "t": 2.06,
+   "type": "fleches"
+  },
+  {
+   "t": 2.69,
+   "type": "coup"
+  },
+  {
+   "t": 5.89,
+   "type": "coup"
+  },
+  {
+   "t": 6.6,
+   "type": "sticker"
+  },
+  {
+   "t": 6.6,
+   "type": "fleches"
+  },
+  {
+   "t": 6.6,
+   "type": "zoom"
+  },
+  {
+   "t": 7.34,
+   "type": "coup"
+  },
+  {
+   "t": 10.97,
+   "type": "coup"
+  },
+  {
+   "t": 11.82,
+   "type": "fleches"
+  },
+  {
+   "t": 11.82,
+   "type": "zoom"
+  },
+  {
+   "t": 12.44,
+   "type": "coup"
+  },
+  {
+   "t": 13.47,
+   "type": "sticker"
+  },
+  {
+   "t": 14.08,
+   "type": "position"
+  }
+ ],
+ "musique": "losing_your_marbles.mp3"
+}

@@ -2242,3 +2242,7 @@
     voix générée : 207 caractères
     silences coupés : voix 18.08 s -> 11.70 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/caro_fourchette_pion_d4_1.mp4 {"voix_brute_s": 11.7, "tempo": 1.0, "video_s": 11.7, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "investigations.mp3", "mots_transcrits": 38, "minutage": "10 phrases, 6 coups, 0 pauses"}
+### commandes/perso_evans_double_sacrifice_d8_1.json
+    voix générée : 238 caractères
+    silences coupés : voix 22.56 s -> 14.65 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/evans_double_sacrifice_d8_1.mp4 {"voix_brute_s": 14.6, "tempo": 1.0, "video_s": 14.7, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "losing_your_marbles.mp3", "mots_transcrits": 46, "minutage": "10 phrases, 6 coups, 0 pauses"}
