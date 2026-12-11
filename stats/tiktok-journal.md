@@ -3856,3 +3856,8 @@ http.client.IncompleteRead: IncompleteRead(263 bytes read)
 {"compte": "BlunderCheck", "utilisateur": "blundercheckapp", "abonnes": 22, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
 {"compte": "BlunderCheck", "utilisateur": "blundercheckapp", "abonnes": 22, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
 {"compte": "BlunderCheck", "utilisateur": "blundercheckapp", "abonnes": 22, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
+{"compte": "BlunderCheck", "utilisateur": "blundercheckapp", "abonnes": 22, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
+### 2026-12-11 00:17 publications/tiktok/busch_mat_f2_1_fr.json
+{"publish_id": "v_inbox_file~v2.7717833330783700995", "mode": "brouillon", "vie_privee": null, "legende": "Son cavalier s'enfuit : tu le chasses, ou échec ? 👇 9.Cf4?? Dd4+ 10.Rf1 Df2# (gambit Busch-Gass) Un piège d'échecs par jour.\n\nTrouvé ? Abonne-toi, un nouveau défi chaque jour.\n\n#echecs #chess #echecsfr #chesstok #puzzle"}
+### 2026-12-11 00:17 publications/tiktok/londres_dame_piegee_d8_1_fr.json
+{"publish_id": "v_inbox_file~v2.7717833312001312790", "mode": "brouillon", "vie_privee": null, "legende": "Un petit coup de pion : tu attends, ou tu sacrifies ? 👇 8...a6?? 9.Fxf7+ !! Rxf7 10.Cg5+ Rg8 11.Ce6 Cf8 12.Cxd8 (système de Londres) Un piège d'échecs par jour.\n\nTrop facile ? Abonne-toi et tente celui de demain.\n\n#echecs #chess #echecsfr #chesstok #puzzle"}
