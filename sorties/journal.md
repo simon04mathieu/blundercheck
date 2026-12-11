@@ -2254,3 +2254,7 @@
     voix générée : 249 caractères
     silences coupés : voix 22.96 s -> 17.69 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/londres_dame_piegee_d8_1_fr.mp4 {"voix_brute_s": 17.7, "tempo": 1.0, "video_s": 17.7, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "chicago.mp3", "mots_transcrits": 55, "minutage": "12 phrases, 8 coups, 0 pauses"}
+### commandes/perso_site_busch_mat_f2_1.json
+    voix générée : 179 caractères
+    silences coupés : voix 15.76 s -> 10.75 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/site_busch_mat_f2_1.mp4 {"voix_brute_s": 10.7, "tempo": 1.0, "video_s": 10.8, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "corny_candy.mp3", "mots_transcrits": 33, "minutage": "9 phrases, 4 coups, 0 pauses"}

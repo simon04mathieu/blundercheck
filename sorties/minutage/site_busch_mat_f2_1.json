@@ -1,0 +1,125 @@
+{
+ "nom": "site_busch_mat_f2_1",
+ "tempo": 1.0,
+ "duree_s": 10.87,
+ "hook": {
+  "texte": "His knight runs away:|chase it, or check?",
+  "fin": 1.94
+ },
+ "question": {
+  "texte": "His knight runs away:|chase it, or check?",
+  "t": 7.67
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "His knight runs away."
+  },
+  {
+   "t": 1.29,
+   "texte": "Chase it?"
+  },
+  {
+   "t": 1.94,
+   "texte": "No!"
+  },
+  {
+   "t": 2.45,
+   "texte": "Check!"
+  },
+  {
+   "t": 2.78,
+   "texte": "He just opened the road."
+  },
+  {
+   "t": 4.15,
+   "texte": "One square left."
+  },
+  {
+   "t": 5.28,
+   "texte": "Your queen slides next to him mate."
+  },
+  {
+   "t": 7.4,
+   "texte": "BlunderCheck finds the ones you miss."
+  },
+  {
+   "t": 9.47,
+   "texte": "So don't relax when"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "Nf4",
+   "badge": "gaffe"
+  },
+  {
+   "t": 2.45,
+   "coup": "Qd4+",
+   "badge": null
+  },
+  {
+   "t": 4.15,
+   "coup": "Kf1",
+   "badge": null
+  },
+  {
+   "t": 6.97,
+   "coup": "Qf2#",
+   "badge": "mat"
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 1.29,
+   "type": "fleches"
+  },
+  {
+   "t": 1.94,
+   "type": "fleches"
+  },
+  {
+   "t": 2.45,
+   "type": "coup"
+  },
+  {
+   "t": 4.15,
+   "type": "coup"
+  },
+  {
+   "t": 5.28,
+   "type": "sticker"
+  },
+  {
+   "t": 5.76,
+   "type": "fleches"
+  },
+  {
+   "t": 6.97,
+   "type": "coup"
+  },
+  {
+   "t": 7.4,
+   "type": "sticker"
+  },
+  {
+   "t": 10.2,
+   "type": "position"
+  }
+ ],
+ "musique": "corny_candy.mp3"
+}
