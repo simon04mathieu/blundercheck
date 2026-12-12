@@ -1,14 +1,14 @@
 {
  "nom": "deux_cavaliers_mat_h5_1_fr",
  "tempo": 1.0,
- "duree_s": 13.8,
+ "duree_s": 11.73,
  "hook": {
   "texte": "Échec du cavalier :|tu fourches la dame, ou tu sacrifies ?",
-  "fin": 2.35
+  "fin": 2.33
  },
  "question": {
   "texte": "Échec du cavalier :|tu fourches la dame, ou tu sacrifies ?",
-  "t": 10.6
+  "t": 8.53
  },
  "phrases": [
   {
@@ -20,7 +20,7 @@
    "texte": "Fourchette ?"
   },
   {
-   "t": 2.35,
+   "t": 2.33,
    "texte": "Non !"
   },
   {
@@ -28,23 +28,23 @@
    "texte": "Ton cavalier se sacrifie  échec !"
   },
   {
-   "t": 5.49,
+   "t": 5.0,
    "texte": "Son pion prend."
   },
   {
-   "t": 6.52,
+   "t": 6.03,
    "texte": "La colonne s'ouvre : échec !"
   },
   {
-   "t": 8.79,
+   "t": 7.97,
    "texte": "Seule sa dame bloque."
   },
   {
-   "t": 10.08,
+   "t": 9.02,
    "texte": "Prends-la  mat."
   },
   {
-   "t": 11.99,
+   "t": 9.88,
    "texte": "Alors méfie-toi quand"
   }
  ],
@@ -60,22 +60,22 @@
    "badge": "brillant"
   },
   {
-   "t": 6.05,
+   "t": 5.56,
    "coup": "hxg3",
    "badge": null
   },
   {
-   "t": 7.63,
+   "t": 7.1,
    "coup": "Qh6+",
    "badge": null
   },
   {
-   "t": 9.63,
+   "t": 8.53,
    "coup": "Qh5",
    "badge": null
   },
   {
-   "t": 11.99,
+   "t": 9.49,
    "coup": "Qxh5#",
    "badge": "mat"
   }
@@ -99,7 +99,7 @@
    "type": "fleches"
   },
   {
-   "t": 2.35,
+   "t": 2.33,
    "type": "fleches"
   },
   {
@@ -107,43 +107,47 @@
    "type": "coup"
   },
   {
-   "t": 6.05,
-   "type": "coup"
-  },
-  {
-   "t": 6.52,
+   "t": 4.39,
    "type": "sticker"
   },
   {
-   "t": 6.52,
+   "t": 5.56,
+   "type": "coup"
+  },
+  {
+   "t": 6.03,
+   "type": "sticker"
+  },
+  {
+   "t": 6.03,
    "type": "fleches"
   },
   {
-   "t": 6.52,
+   "t": 6.03,
    "type": "zoom"
   },
   {
-   "t": 7.63,
+   "t": 7.1,
    "type": "coup"
   },
   {
-   "t": 9.63,
+   "t": 8.53,
    "type": "coup"
   },
   {
-   "t": 10.08,
+   "t": 9.02,
    "type": "fleches"
   },
   {
-   "t": 11.99,
+   "t": 9.49,
    "type": "coup"
   },
   {
-   "t": 11.99,
+   "t": 9.88,
    "type": "sticker"
   },
   {
-   "t": 12.87,
+   "t": 10.81,
    "type": "position"
   }
  ],

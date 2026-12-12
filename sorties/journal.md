@@ -2322,3 +2322,8 @@
     voix générée : 170 caractères
     silences coupés : voix 13.76 s -> 9.36 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/petrov_fourchette_e5_1.mp4 {"voix_brute_s": 9.4, "tempo": 1.0, "video_s": 9.4, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "corny_candy.mp3", "mots_transcrits": 32, "minutage": "7 phrases, 4 coups, 0 pauses"}
+## 2026-12-12 00:14 UTC · run 48904123808
+### commandes/perso_deux_cavaliers_mat_h5_1_fr.json
+    Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+    silences coupés : voix 16.96 s -> 11.57 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/deux_cavaliers_mat_h5_1_fr.mp4 {"voix_brute_s": 11.6, "tempo": 1.0, "video_s": 11.6, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "zoobeedoo.mp3", "mots_transcrits": 34, "minutage": "9 phrases, 6 coups, 0 pauses"}
