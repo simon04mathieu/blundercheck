@@ -1,0 +1,113 @@
+{
+ "nom": "petrov_fourchette_e5_1",
+ "tempo": 1.0,
+ "duree_s": 8.2,
+ "hook": {
+  "texte": "Queen and bishop forked:|run, or check?",
+  "fin": 2.6
+ },
+ "question": {
+  "texte": "Queen and bishop forked:|run, or check?",
+  "t": 5.0
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "His knight forks your queen and bishop."
+  },
+  {
+   "t": 2.01,
+   "texte": "Run?"
+  },
+  {
+   "t": 2.6,
+   "texte": "No!"
+  },
+  {
+   "t": 3.15,
+   "texte": "Queen to the middle: check!"
+  },
+  {
+   "t": 4.41,
+   "texte": "He blocks."
+  },
+  {
+   "t": 5.0,
+   "texte": "You take the blocker: mate!"
+  },
+  {
+   "t": 6.58,
+   "texte": "So stay calm when"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "Nf6",
+   "badge": "gaffe"
+  },
+  {
+   "t": 3.96,
+   "coup": "Qe5+",
+   "badge": "brillant"
+  },
+  {
+   "t": 4.76,
+   "coup": "Be6",
+   "badge": null
+  },
+  {
+   "t": 6.11,
+   "coup": "Qxe6#",
+   "badge": "mat"
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 0.9,
+   "type": "fleches"
+  },
+  {
+   "t": 3.15,
+   "type": "fleches"
+  },
+  {
+   "t": 3.96,
+   "type": "coup"
+  },
+  {
+   "t": 4.76,
+   "type": "coup"
+  },
+  {
+   "t": 5.17,
+   "type": "fleches"
+  },
+  {
+   "t": 6.11,
+   "type": "coup"
+  },
+  {
+   "t": 6.58,
+   "type": "sticker"
+  },
+  {
+   "t": 7.67,
+   "type": "position"
+  }
+ ],
+ "musique": "corny_candy.mp3"
+}

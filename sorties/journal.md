@@ -2297,3 +2297,7 @@
     voix générée : 167 caractères
     silences coupés : voix 15.04 s -> 9.84 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/halosar_cavalier_c7_1.mp4 {"voix_brute_s": 9.8, "tempo": 1.0, "video_s": 9.9, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "kitty_down_the_stairs.mp3", "mots_transcrits": 29, "minutage": "9 phrases, 4 coups, 0 pauses"}
+### commandes/perso_petrov_fourchette_e5_1.json
+    voix générée : 133 caractères
+    silences coupés : voix 12.16 s -> 8.02 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/petrov_fourchette_e5_1.mp4 {"voix_brute_s": 8.0, "tempo": 1.0, "video_s": 8.1, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "corny_candy.mp3", "mots_transcrits": 25, "minutage": "7 phrases, 4 coups, 0 pauses"}
