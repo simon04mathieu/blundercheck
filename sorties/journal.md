@@ -2305,3 +2305,7 @@
     voix générée : 191 caractères
     silences coupés : voix 16.24 s -> 10.35 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/stafford_dame_e4_1.mp4 {"voix_brute_s": 10.3, "tempo": 1.0, "video_s": 10.4, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "sneaky_spelunking.mp3", "mots_transcrits": 34, "minutage": "10 phrases, 6 coups, 0 pauses"}
+### commandes/perso_tennison_dame_d8_1.json
+    voix générée : 175 caractères
+    silences coupés : voix 16.00 s -> 10.60 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/tennison_dame_d8_1.mp4 {"voix_brute_s": 10.6, "tempo": 1.0, "video_s": 10.6, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "got_him_from_behind.mp3", "mots_transcrits": 33, "minutage": "9 phrases, 6 coups, 0 pauses"}

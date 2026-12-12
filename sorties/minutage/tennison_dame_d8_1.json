@@ -1,0 +1,147 @@
+{
+ "nom": "tennison_dame_d8_1",
+ "tempo": 1.0,
+ "duree_s": 10.62,
+ "hook": {
+  "texte": "Knight kicked:|retreat, or sacrifice?",
+  "fin": 1.66
+ },
+ "question": {
+  "texte": "Knight kicked:|retreat, or sacrifice?",
+  "t": 7.42
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "He kicks your knight."
+  },
+  {
+   "t": 1.07,
+   "texte": "Retreat?"
+  },
+  {
+   "t": 1.66,
+   "texte": "No!"
+  },
+  {
+   "t": 2.11,
+   "texte": "Crash in next to his king."
+  },
+  {
+   "t": 3.8,
+   "texte": "He grabs it."
+  },
+  {
+   "t": 4.63,
+   "texte": "Now your bishop checks, and uncovers your queen!"
+  },
+  {
+   "t": 7.2,
+   "texte": "His king takes."
+  },
+  {
+   "t": 8.09,
+   "texte": "Take his queen!"
+  },
+  {
+   "t": 8.96,
+   "texte": "So never rush when"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "h6",
+   "badge": "gaffe"
+  },
+  {
+   "t": 2.31,
+   "coup": "Nxf7",
+   "badge": "brillant"
+  },
+  {
+   "t": 3.96,
+   "coup": "Kxf7",
+   "badge": null
+  },
+  {
+   "t": 5.27,
+   "coup": "Bg6+",
+   "badge": "brillant"
+  },
+  {
+   "t": 7.58,
+   "coup": "Kxg6",
+   "badge": null
+  },
+  {
+   "t": 8.38,
+   "coup": "Qxd8",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.4,
+   "type": "fleches"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 2.11,
+   "type": "fleches"
+  },
+  {
+   "t": 2.31,
+   "type": "coup"
+  },
+  {
+   "t": 3.96,
+   "type": "coup"
+  },
+  {
+   "t": 4.63,
+   "type": "fleches"
+  },
+  {
+   "t": 4.63,
+   "type": "zoom"
+  },
+  {
+   "t": 5.27,
+   "type": "coup"
+  },
+  {
+   "t": 5.67,
+   "type": "fleches"
+  },
+  {
+   "t": 7.58,
+   "type": "coup"
+  },
+  {
+   "t": 8.38,
+   "type": "coup"
+  },
+  {
+   "t": 9.01,
+   "type": "sticker"
+  },
+  {
+   "t": 10.02,
+   "type": "position"
+  }
+ ],
+ "musique": "got_him_from_behind.mp3"
+}
