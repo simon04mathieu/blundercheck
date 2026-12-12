@@ -1,5 +1,5 @@
 {
- "date": "2026-12-12T18:31:21.218677+00:00",
+ "date": "2026-12-12T18:41:12.968363+00:00",
  "chaine": {
   "id": "UCOeNkeulS5bvT5MQ9ZjhqmA",
   "nom": "BlunderCheck",
@@ -12,7 +12,7 @@
    "publiee": "2026-12-12T18:01:35Z",
    "statut": "public",
    "duree": "PT10S",
-   "vues": 125,
+   "vues": 201,
    "jaime": 1,
    "commentaires": 0
   },
@@ -21,7 +21,7 @@
    "publiee": "2026-12-12T15:01:37Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 1186,
+   "vues": 1239,
    "jaime": 7,
    "commentaires": 0
   },
@@ -30,17 +30,17 @@
    "publiee": "2026-12-12T12:01:44Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 1675,
+   "vues": 1745,
    "jaime": 8,
-   "commentaires": 0
+   "commentaires": 1
   },
   "Kmft_qQ4pRs": {
    "titre": "Queen and bishop forked: run, or check? ♟️ #chess #shorts",
    "publiee": "2026-12-12T09:01:33Z",
    "statut": "public",
    "duree": "PT10S",
-   "vues": 3079,
-   "jaime": 13,
+   "vues": 3245,
+   "jaime": 15,
    "commentaires": 0
   },
   "ObdYksYeNdQ": {
@@ -48,7 +48,7 @@
    "publiee": "2026-12-11T18:01:44Z",
    "statut": "public",
    "duree": "PT13S",
-   "vues": 4537,
+   "vues": 4570,
    "jaime": 16,
    "commentaires": 3
   },
@@ -75,7 +75,7 @@
    "publiee": "2026-12-11T09:01:57Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 5977,
+   "vues": 6031,
    "jaime": 17,
    "commentaires": 0
   },
@@ -84,7 +84,7 @@
    "publiee": "2026-12-10T18:01:58Z",
    "statut": "public",
    "duree": "PT13S",
-   "vues": 12739,
+   "vues": 12820,
    "jaime": 25,
    "commentaires": 0
   },
@@ -1605,7 +1605,7 @@
    "publiee": "2026-10-29T14:01:21Z",
    "statut": "public",
    "duree": "PT20S",
-   "vues": 2857,
+   "vues": 2855,
    "jaime": 18,
    "commentaires": 1
   },
