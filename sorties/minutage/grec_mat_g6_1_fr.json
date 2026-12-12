@@ -1,14 +1,14 @@
 {
  "nom": "grec_mat_g6_1_fr",
  "tempo": 1.0,
- "duree_s": 20.28,
+ "duree_s": 15.41,
  "hook": {
   "texte": "Dame attaquée :|tu recules, ou tu sacrifies ?",
-  "fin": 2.3
+  "fin": 2.95
  },
  "question": {
   "texte": "Dame attaquée :|tu recules, ou tu sacrifies ?",
-  "t": 17.08
+  "t": 12.21
  },
  "phrases": [
   {
@@ -16,31 +16,31 @@
    "texte": "Son cavalier attaque ta dame."
   },
   {
-   "t": 1.4,
+   "t": 1.83,
    "texte": "Tu recules ?"
   },
   {
-   "t": 2.3,
+   "t": 2.95,
    "texte": "Non !"
   },
   {
-   "t": 3.1,
-   "texte": "Offre ton fou avec échec."
+   "t": 3.83,
+   "texte": "Ton fou se sacrifie  échec !"
   },
   {
-   "t": 5.28,
-   "texte": "Son cavalier quitte son poste pour le prendre."
+   "t": 6.4,
+   "texte": "Son cavalier le prend."
   },
   {
-   "t": 8.5,
+   "t": 7.57,
    "texte": "Ta dame fonce : échec !"
   },
   {
-   "t": 11.22,
-   "texte": "Il se cache dans le coin et ton cavalier conclut  mat."
+   "t": 9.84,
+   "texte": "Il file dans le coin et ton cavalier mate."
   },
   {
-   "t": 16.08,
+   "t": 12.61,
    "texte": "Alors ne te relâche jamais quand"
   }
  ],
@@ -51,27 +51,27 @@
    "badge": "gaffe"
   },
   {
-   "t": 4.06,
+   "t": 3.83,
    "coup": "Bxh7+",
    "badge": "brillant"
   },
   {
-   "t": 6.98,
+   "t": 7.08,
    "coup": "Nxh7",
    "badge": null
   },
   {
-   "t": 10.14,
+   "t": 8.01,
    "coup": "Qxf7+",
    "badge": null
   },
   {
-   "t": 12.8,
+   "t": 10.3,
    "coup": "Kh8",
    "badge": null
   },
   {
-   "t": 14.42,
+   "t": 12.08,
    "coup": "Ng6#",
    "badge": "mat"
   }
@@ -91,59 +91,55 @@
    "type": "zoom"
   },
   {
-   "t": 1.4,
+   "t": 1.83,
    "type": "fleches"
   },
   {
-   "t": 3.1,
+   "t": 2.95,
    "type": "fleches"
   },
   {
-   "t": 3.1,
+   "t": 2.95,
    "type": "zoom"
   },
   {
-   "t": 4.06,
+   "t": 3.83,
    "type": "coup"
   },
   {
-   "t": 6.98,
+   "t": 7.08,
    "type": "coup"
   },
   {
-   "t": 9.3,
+   "t": 7.57,
    "type": "fleches"
   },
   {
-   "t": 9.3,
-   "type": "zoom"
-  },
-  {
-   "t": 10.14,
+   "t": 8.01,
    "type": "coup"
   },
   {
-   "t": 12.8,
+   "t": 10.3,
    "type": "coup"
   },
   {
-   "t": 13.36,
+   "t": 10.84,
    "type": "sticker"
   },
   {
-   "t": 13.36,
+   "t": 10.84,
    "type": "fleches"
   },
   {
-   "t": 14.42,
+   "t": 12.08,
    "type": "coup"
   },
   {
-   "t": 16.08,
+   "t": 12.61,
    "type": "sticker"
   },
   {
-   "t": 19.51,
+   "t": 14.7,
    "type": "position"
   }
  ],

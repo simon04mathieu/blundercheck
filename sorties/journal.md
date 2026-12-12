@@ -2314,3 +2314,7 @@
     Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
     silences coupés : voix 16.96 s -> 13.64 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/deux_cavaliers_mat_h5_1_fr.mp4 {"voix_brute_s": 13.6, "tempo": 1.0, "video_s": 13.7, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "zoobeedoo.mp3", "mots_transcrits": 37, "minutage": "9 phrases, 6 coups, 0 pauses"}
+### commandes/perso_grec_mat_g6_1_fr.json
+    voix générée : 202 caractères
+    silences coupés : voix 17.84 s -> 15.23 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/grec_mat_g6_1_fr.mp4 {"voix_brute_s": 15.2, "tempo": 1.0, "video_s": 15.3, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "investigations.mp3", "mots_transcrits": 40, "minutage": "8 phrases, 6 coups, 0 pauses"}
