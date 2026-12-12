@@ -1,8 +1,40 @@
 {
- "releve": "2026-12-11T08:14:43Z",
+ "releve": "2026-12-12T08:27:35Z",
  "compte": "blundercheckapp",
  "abonnes": 7,
  "publications": [
+  {
+   "id": "18132759547861769",
+   "caption": "Son cavalier s'enfuit : tu le chasses, ou échec ? 👇 9.Cf4?? Dd4+ 10.Rf1 Df2# (ga",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "REELS",
+   "permalink": "https://www.instagram.com/reel/Dg0UyRGARWn/",
+   "timestamp": "2026-12-11T18:01:57+0000",
+   "insights": {
+    "views": 193,
+    "reach": 128,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0
+   }
+  },
+  {
+   "id": "18661751989012927",
+   "caption": "Un petit coup de pion : tu attends, ou tu sacrifies ? 👇 8...a6?? 9.Fxf7+ !! Rxf7",
+   "comments_count": 0,
+   "like_count": 2,
+   "media_product_type": "REELS",
+   "permalink": "https://www.instagram.com/reel/DgzrldZB382/",
+   "timestamp": "2026-12-11T12:01:57+0000",
+   "insights": {
+    "views": 158,
+    "reach": 114,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 2
+   }
+  },
   {
    "id": "18106294115389041",
    "caption": "Il pousse un pion : tu développes, ou tu sacrifies ? 👇 6.g3?? Cxf2 !! 7.Rxf2 Fxg",
@@ -449,38 +481,6 @@
     "shares": 0,
     "saved": 0,
     "total_interactions": 10
-   }
-  },
-  {
-   "id": "17997431445119159",
-   "caption": "Dame contre dame. Tu prends, ou échec ? 👇 1.Fe5+ ! La dame garde le fou, son roi",
-   "comments_count": 0,
-   "like_count": 1,
-   "media_product_type": "REELS",
-   "permalink": "https://www.instagram.com/reel/DgNs1Q0hMnl/",
-   "timestamp": "2026-11-26T18:01:43+0000",
-   "insights": {
-    "views": 168,
-    "reach": 110,
-    "shares": 0,
-    "saved": 0,
-    "total_interactions": 1
-   }
-  },
-  {
-   "id": "18202377220392539",
-   "caption": "Une tour libre en f5. Tu la prends ? 👇 1.Cf3# ! Le cavalier part, la dame donne ",
-   "comments_count": 0,
-   "like_count": 8,
-   "media_product_type": "REELS",
-   "permalink": "https://www.instagram.com/reel/DgNDo4-ybhf/",
-   "timestamp": "2026-11-26T12:01:46+0000",
-   "insights": {
-    "views": 1728,
-    "reach": 1106,
-    "shares": 0,
-    "saved": 0,
-    "total_interactions": 8
    }
   }
  ],
