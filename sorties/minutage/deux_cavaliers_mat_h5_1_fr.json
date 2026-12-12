@@ -1,0 +1,151 @@
+{
+ "nom": "deux_cavaliers_mat_h5_1_fr",
+ "tempo": 1.0,
+ "duree_s": 14.55,
+ "hook": {
+  "texte": "Échec du cavalier :|tu fourches la dame, ou tu sacrifies ?",
+  "fin": 2.53
+ },
+ "question": {
+  "texte": "Échec du cavalier :|tu fourches la dame, ou tu sacrifies ?",
+  "t": 11.35
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "Son roi se cache dans le coin."
+  },
+  {
+   "t": 1.63,
+   "texte": "Fourchette ?"
+  },
+  {
+   "t": 2.53,
+   "texte": "Non !"
+  },
+  {
+   "t": 3.0,
+   "texte": "Offre ton cavalier avec échec !"
+  },
+  {
+   "t": 5.11,
+   "texte": "Son pion doit le prendre."
+  },
+  {
+   "t": 6.52,
+   "texte": "La colonne s'ouvre : échec !"
+  },
+  {
+   "t": 8.59,
+   "texte": "Seule sa dame peut bloquer."
+  },
+  {
+   "t": 10.15,
+   "texte": "Prends-la  échec et mat."
+  },
+  {
+   "t": 11.57,
+   "texte": "Alors ne te crois jamais en sécurité quand"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "Kh1",
+   "badge": "gaffe"
+  },
+  {
+   "t": 4.14,
+   "coup": "Ng3+",
+   "badge": "brillant"
+  },
+  {
+   "t": 5.77,
+   "coup": "hxg3",
+   "badge": null
+  },
+  {
+   "t": 7.61,
+   "coup": "Qh6+",
+   "badge": null
+  },
+  {
+   "t": 9.42,
+   "coup": "Qh5",
+   "badge": null
+  },
+  {
+   "t": 10.64,
+   "coup": "Qxh5#",
+   "badge": "mat"
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 1.63,
+   "type": "fleches"
+  },
+  {
+   "t": 3.0,
+   "type": "fleches"
+  },
+  {
+   "t": 3.0,
+   "type": "zoom"
+  },
+  {
+   "t": 4.14,
+   "type": "coup"
+  },
+  {
+   "t": 5.77,
+   "type": "coup"
+  },
+  {
+   "t": 6.52,
+   "type": "sticker"
+  },
+  {
+   "t": 6.52,
+   "type": "fleches"
+  },
+  {
+   "t": 7.61,
+   "type": "coup"
+  },
+  {
+   "t": 9.42,
+   "type": "coup"
+  },
+  {
+   "t": 10.15,
+   "type": "fleches"
+  },
+  {
+   "t": 10.64,
+   "type": "coup"
+  },
+  {
+   "t": 11.57,
+   "type": "sticker"
+  },
+  {
+   "t": 13.88,
+   "type": "position"
+  }
+ ],
+ "musique": "zoobeedoo.mp3"
+}

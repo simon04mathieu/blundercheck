@@ -2284,3 +2284,8 @@
     voix réutilisée (0 crédit)
     silences coupés : voix 15.36 s -> 9.99 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/site_busch_mat_f2_1.mp4 {"voix_brute_s": 10.0, "tempo": 1.0, "video_s": 10.0, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "corny_candy.mp3", "mots_transcrits": 28, "minutage": "9 phrases, 4 coups, 0 pauses"}
+## 2026-12-12 00:05 UTC · run 48902930886
+### commandes/perso_deux_cavaliers_mat_h5_1_fr.json
+    Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+    silences coupés : voix 18.00 s -> 14.27 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/deux_cavaliers_mat_h5_1_fr.mp4 {"voix_brute_s": 14.3, "tempo": 1.0, "video_s": 14.3, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "zoobeedoo.mp3", "mots_transcrits": 43, "minutage": "9 phrases, 6 coups, 0 pauses"}
