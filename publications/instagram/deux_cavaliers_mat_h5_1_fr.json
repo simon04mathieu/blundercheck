@@ -1,0 +1,29 @@
+{
+ "legende": "Échec du cavalier : tu fourches la dame, ou tu sacrifies ? 👇 10.Rh1?? Cg3+ !! 11.hxg3 Dh6+ 12.Dh5 Dxh5# Un piège d'échecs par jour.\n\n#echecs #chess #echecsfr",
+ "envoyer_apres": "2026-12-12T19:00:00+01:00",
+ "fichier": "sorties/deux_cavaliers_mat_h5_1_fr.mp4",
+ "concept": "deux_cavaliers_mat_h5",
+ "format": "TACTIQUE",
+ "langue": "fr",
+ "duree": 11.7,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "sacrifice de cavalier, mat",
+  "langue": "fr",
+  "duree_s": 12,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "deux_cavaliers_mat_h5",
+  "niveau": "1200-1600",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "mater",
+  "pieces": 26,
+  "look": "ardoise",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}

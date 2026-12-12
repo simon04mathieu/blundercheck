@@ -1,0 +1,29 @@
+{
+ "legende": "Dame attaquée : tu recules, ou tu sacrifies ? 👇 11...Cf6?? 12.Fxh7+ !! Cxh7 13.Dxf7+ Rh8 14.Cg6# Un piège d'échecs par jour.\n\n#echecs #chess #echecsfr",
+ "envoyer_apres": "2026-12-12T13:00:00+01:00",
+ "fichier": "sorties/grec_mat_g6_1_fr.mp4",
+ "concept": "grec_mat_g6",
+ "format": "TACTIQUE",
+ "langue": "fr",
+ "duree": 15.3,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "sacrifice grec, mat",
+  "langue": "fr",
+  "duree_s": 15,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "grec_mat_g6",
+  "niveau": "1200-1600",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "mater",
+  "pieces": 25,
+  "look": "ardoise",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}

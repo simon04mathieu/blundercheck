@@ -1,0 +1,29 @@
+{
+ "legende": "Knight kicked: retreat, or sacrifice? 👇 5...h6?? 6.Nxf7!! Kxf7 7.Bg6+!! Kxg6 8.Qxd8 (Tennison Gambit) Find your own blunders, free: https://blundercheck.app/try?src=instagram-en One new trap every day.\n\n#chess #chesstactics #chesstraps",
+ "envoyer_apres": "2026-12-12T16:00:00+01:00",
+ "fichier": "sorties/tennison_dame_d8_1.mp4",
+ "concept": "tennison_dame_d8",
+ "format": "TACTIQUE",
+ "langue": "en",
+ "duree": 10.6,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "double sacrifice, dame gagnée",
+  "langue": "en",
+  "duree_s": 11,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "oui",
+  "fin": "boucle",
+  "motif": "tennison_dame_d8",
+  "niveau": "1000-1400",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 30,
+  "look": "emeraude",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}

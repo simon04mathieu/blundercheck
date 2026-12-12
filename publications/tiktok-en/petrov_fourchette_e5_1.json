@@ -1,0 +1,33 @@
+{
+ "legende": "Queen and bishop forked: run, or check? 👇 10...Nf6?? 11.Qe5+ Be6 12.Qxe6# (Petrov Defense) One new trap every day. #chess #chesstactics #chesstraps",
+ "envoyer_apres": "2026-12-12T00:00:00+01:00",
+ "heure_conseillee": "2026-12-12T10:00:00+01:00",
+ "repere": "10 h · petrov_fourchette_e5_1 · 9.5 s",
+ "ia": true,
+ "marque": true,
+ "fichier": "sorties/petrov_fourchette_e5_1.mp4",
+ "concept": "petrov_fourchette_e5",
+ "format": "TACTIQUE",
+ "langue": "en",
+ "duree": 9.5,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "mat éclair, fourchette dame + fou",
+  "langue": "en",
+  "duree_s": 10,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "petrov_fourchette_e5",
+  "niveau": "1100-1500",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "mater",
+  "pieces": 27,
+  "look": "papier",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}

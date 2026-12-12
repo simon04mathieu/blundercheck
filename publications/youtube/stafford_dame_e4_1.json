@@ -1,0 +1,36 @@
+{
+ "titre": "Knight pinned: save your queen, or grab a pawn? ♟️ #chess #shorts",
+ "description": "Knight pinned: save your queen, or grab a pawn? 👇 6.Bg5?? Nxe4!! 7.Bxd8 Bxf2+ 8.Ke2 Bg4# (Stafford Gambit)\n\n#chess #shorts",
+ "tags": [
+  "chess",
+  "chess traps",
+  "chess openings",
+  "chess tactics"
+ ],
+ "envoyer_apres": "2026-12-12T13:00:00+01:00",
+ "fichier": "sorties/stafford_dame_e4_1.mp4",
+ "concept": "stafford_dame_e4",
+ "format": "TACTIQUE",
+ "langue": "en",
+ "duree": 10.5,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "sacrifice de dame, mat des deux fous",
+  "langue": "en",
+  "duree_s": 10,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "stafford_dame_e4",
+  "niveau": "1000-1400",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "mater",
+  "pieces": 29,
+  "look": "ardoise",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}

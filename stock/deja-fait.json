@@ -543,10 +543,10 @@
   "concept": "busch_mat_f2",
   "sujet": "Son cavalier s'enfuit : tu le chasses, ou échec ? 👇 9.Cf4?? Dd4+ 10.Rf1 Df2# (gambit Busch-Gass) Un piège d'éc",
   "reseaux": {
-   "tiktok": "programmé 2026-12-11",
-   "instagram": "programmé 2026-12-11"
+   "tiktok": "publié 2026-12-11",
+   "instagram": "publié 2026-12-11"
   },
-  "statut": "programmé",
+  "statut": "publié",
   "test": null,
   "variante": null,
   "position_depart": "rnbq1rk1/pp3ppp/2p5/3NN3/2B1n3/8/PPPP2PP/R1BQ2KR w",
@@ -642,12 +642,12 @@
   "concept": "caro_fourchette_pion_d4",
   "sujet": "He develops a bishop: develop too, or take his knight? ♟️",
   "reseaux": {
-   "youtube": "programmé 2026-12-11",
-   "tiktok-en": "programmé 2026-12-11",
-   "facebook": "programmé 2026-12-11",
-   "threads": "programmé 2026-12-11"
+   "youtube": "publié 2026-12-11",
+   "tiktok-en": "publié 2026-12-11",
+   "facebook": "publié 2026-12-11",
+   "threads": "publié 2026-12-11"
   },
-  "statut": "programmé",
+  "statut": "publié",
   "test": null,
   "variante": null,
   "position_depart": "r2qkb1r/pp3ppp/2n1pn2/3p3b/8/2NP1N1P/PPP1BPP1/R1BQ1RK1 w",
@@ -1565,6 +1565,31 @@
   "ligne_uci": ""
  },
  {
+  "nom": "deux_cavaliers_mat_h5_1_fr",
+  "langue": "fr",
+  "concept": "deux_cavaliers_mat_h5",
+  "sujet": "Échec du cavalier : tu fourches la dame, ou tu sacrifies ? 👇 10.Rh1?? Cg3+ !! 11.hxg3 Dh6+ 12.Dh5 Dxh5# Un piè",
+  "reseaux": {
+   "tiktok": "programmé 2026-12-12",
+   "instagram": "programmé 2026-12-12"
+  },
+  "statut": "programmé",
+  "test": null,
+  "variante": null,
+  "position_depart": "r1b1k2r/pppp1ppp/6q1/2bBP3/4nP2/8/PPP3PP/RNBQ1RK1 w",
+  "position_finale": "r1b1k2r/pppp1ppp/6q1/2bBP3/4nP2/8/PPP3PP/RNBQ1RK1 w",
+  "positions": [
+   "r1b1k2r/pppp1ppp/6q1/2bBP3/4nP2/8/PPP3PP/RNBQ1R1K b",
+   "r1b1k2r/pppp1ppp/6q1/2bBP3/4nP2/8/PPP3PP/RNBQ1RK1 w",
+   "r1b1k2r/pppp1ppp/6q1/2bBP3/5P2/6P1/PPP3P1/RNBQ1R1K b",
+   "r1b1k2r/pppp1ppp/6q1/2bBP3/5P2/6n1/PPP3PP/RNBQ1R1K w",
+   "r1b1k2r/pppp1ppp/7q/2bBP2Q/5P2/6P1/PPP3P1/RNB2R1K b",
+   "r1b1k2r/pppp1ppp/7q/2bBP3/5P2/6P1/PPP3P1/RNBQ1R1K w",
+   "r1b1k2r/pppp1ppp/8/2bBP2q/5P2/6P1/PPP3P1/RNB2R1K w"
+  ],
+  "ligne_uci": ""
+ },
+ {
   "nom": "deux_dames",
   "langue": "fr",
   "concept": "deux_dames",
@@ -1863,12 +1888,12 @@
   "concept": "evans_double_sacrifice_d8",
   "sujet": "His queen steps out: develop, or sacrifice? ♟️",
   "reseaux": {
-   "youtube": "programmé 2026-12-11",
-   "tiktok-en": "programmé 2026-12-11",
-   "facebook": "programmé 2026-12-11",
-   "threads": "programmé 2026-12-11"
+   "youtube": "publié 2026-12-11",
+   "tiktok-en": "publié 2026-12-11",
+   "facebook": "publié 2026-12-11",
+   "threads": "publié 2026-12-11"
   },
-  "statut": "programmé",
+  "statut": "publié",
   "test": null,
   "variante": null,
   "position_depart": "r1b1k1nr/ppp1qppp/1b6/4p3/2B1P3/BQP5/P4PPP/RN1R2K1 b",
@@ -2823,6 +2848,56 @@
   "ligne_uci": ""
  },
  {
+  "nom": "grec_mat_g6_1_fr",
+  "langue": "fr",
+  "concept": "grec_mat_g6",
+  "sujet": "Dame attaquée : tu recules, ou tu sacrifies ? 👇 11...Cf6?? 12.Fxh7+ !! Cxh7 13.Dxf7+ Rh8 14.Cg6# Un piège d'éc",
+  "reseaux": {
+   "tiktok": "programmé 2026-12-12",
+   "instagram": "programmé 2026-12-12"
+  },
+  "statut": "programmé",
+  "test": null,
+  "variante": null,
+  "position_depart": "r1bqr1k1/pppn1ppp/3b4/3pN2Q/3P1P2/2PB4/P1P3PP/R1B2RK1 b",
+  "position_finale": "r1bqr1k1/pppn1ppp/3b4/3pN2Q/3P1P2/2PB4/P1P3PP/R1B2RK1 b",
+  "positions": [
+   "r1bqr1k1/ppp2Qpn/3b4/3pN3/3P1P2/2P5/P1P3PP/R1B2RK1 b",
+   "r1bqr1k1/ppp2ppB/3b1n2/3pN2Q/3P1P2/2P5/P1P3PP/R1B2RK1 b",
+   "r1bqr1k1/ppp2ppn/3b4/3pN2Q/3P1P2/2P5/P1P3PP/R1B2RK1 w",
+   "r1bqr1k1/ppp2ppp/3b1n2/3pN2Q/3P1P2/2PB4/P1P3PP/R1B2RK1 w",
+   "r1bqr1k1/pppn1ppp/3b4/3pN2Q/3P1P2/2PB4/P1P3PP/R1B2RK1 b",
+   "r1bqr2k/ppp2Qpn/3b2N1/3p4/3P1P2/2P5/P1P3PP/R1B2RK1 b",
+   "r1bqr2k/ppp2Qpn/3b4/3pN3/3P1P2/2P5/P1P3PP/R1B2RK1 w"
+  ],
+  "ligne_uci": ""
+ },
+ {
+  "nom": "halosar_cavalier_c7_1",
+  "langue": "en",
+  "concept": "halosar_cavalier_c7",
+  "sujet": "His bishop attacks your queen: run, or jump? ♟️",
+  "reseaux": {
+   "youtube": "programmé 2026-12-12",
+   "tiktok-en": "programmé 2026-12-12",
+   "facebook": "programmé 2026-12-12",
+   "threads": "programmé 2026-12-12"
+  },
+  "statut": "programmé",
+  "test": null,
+  "variante": null,
+  "position_depart": "rnb1kb1r/ppp1pppp/5n2/8/1q6/2N1BQ2/PPP3PP/2KR1BNR b",
+  "position_finale": "rnb1kb1r/ppp1pppp/5n2/8/1q6/2N1BQ2/PPP3PP/2KR1BNR b",
+  "positions": [
+   "rn2kb1r/ppN1pppp/5n2/8/1q6/4Bb2/PPP3PP/2KR1BNR b",
+   "rn2kb1r/ppp1pppp/5n2/1N6/1q4b1/4BQ2/PPP3PP/2KR1BNR b",
+   "rn2kb1r/ppp1pppp/5n2/1N6/1q6/4Bb2/PPP3PP/2KR1BNR w",
+   "rn2kb1r/ppp1pppp/5n2/8/1q4b1/2N1BQ2/PPP3PP/2KR1BNR w",
+   "rnb1kb1r/ppp1pppp/5n2/8/1q6/2N1BQ2/PPP3PP/2KR1BNR b"
+  ],
+  "ligne_uci": ""
+ },
+ {
   "nom": "immortelle",
   "langue": "fr",
   "concept": "immortelle",
@@ -3317,12 +3392,12 @@
   "concept": "londres_dame_piegee_d8",
   "sujet": "A quiet pawn move: wait, or sacrifice? ♟️",
   "reseaux": {
-   "youtube": "programmé 2026-12-11",
-   "tiktok-en": "programmé 2026-12-11",
-   "facebook": "programmé 2026-12-11",
-   "threads": "programmé 2026-12-11"
+   "youtube": "publié 2026-12-11",
+   "tiktok-en": "publié 2026-12-11",
+   "facebook": "publié 2026-12-11",
+   "threads": "publié 2026-12-11"
   },
-  "statut": "programmé",
+  "statut": "publié",
   "test": null,
   "variante": null,
   "position_depart": "r1bqr1k1/pppnppbp/3p1np1/8/2BP1B2/2P1PN2/PP1N1PPP/R2Q1RK1 b",
@@ -3346,10 +3421,10 @@
   "concept": "londres_dame_piegee_d8",
   "sujet": "Un petit coup de pion : tu attends, ou tu sacrifies ? 👇 8...a6?? 9.Fxf7+ !! Rxf7 10.Cg5+ Rg8 11.Ce6 Cf8 12.Cxd",
   "reseaux": {
-   "tiktok": "programmé 2026-12-11",
-   "instagram": "programmé 2026-12-11"
+   "tiktok": "publié 2026-12-11",
+   "instagram": "publié 2026-12-11"
   },
-  "statut": "programmé",
+  "statut": "publié",
   "test": null,
   "variante": null,
   "position_depart": "r1bqr1k1/pppnppbp/3p1np1/8/2BP1B2/2P1PN2/PP1N1PPP/R2Q1RK1 b",
@@ -4614,6 +4689,31 @@
    "rnb1k2r/ppp2ppp/8/2bpN2q/5P2/3B2P1/PPPP2P1/RNB2R1K w"
   ],
   "ligne_uci": "e4g3 h2g3 f6h6 d1h5 h6h5"
+ },
+ {
+  "nom": "petrov_fourchette_e5_1",
+  "langue": "en",
+  "concept": "petrov_fourchette_e5",
+  "sujet": "Queen and bishop forked: run, or check? ♟️",
+  "reseaux": {
+   "youtube": "programmé 2026-12-12",
+   "tiktok-en": "programmé 2026-12-12",
+   "facebook": "programmé 2026-12-12",
+   "threads": "programmé 2026-12-12"
+  },
+  "statut": "programmé",
+  "test": null,
+  "variante": null,
+  "position_depart": "rnbq1b1r/ppp1k1pp/8/3B3Q/4n3/8/PPPP1PPP/RNB1K2R b",
+  "position_finale": "rnbq1b1r/ppp1k1pp/8/3B3Q/4n3/8/PPPP1PPP/RNB1K2R b",
+  "positions": [
+   "rn1q1b1r/ppp1k1pp/4Qn2/3B4/8/8/PPPP1PPP/RNB1K2R b",
+   "rn1q1b1r/ppp1k1pp/4bn2/3BQ3/8/8/PPPP1PPP/RNB1K2R w",
+   "rnbq1b1r/ppp1k1pp/5n2/3B3Q/8/8/PPPP1PPP/RNB1K2R w",
+   "rnbq1b1r/ppp1k1pp/5n2/3BQ3/8/8/PPPP1PPP/RNB1K2R b",
+   "rnbq1b1r/ppp1k1pp/8/3B3Q/4n3/8/PPPP1PPP/RNB1K2R b"
+  ],
+  "ligne_uci": ""
  },
  {
   "nom": "petrov_run_block_1",
@@ -7598,12 +7698,12 @@
   "concept": "busch_mat_f2",
   "sujet": "His knight runs away: chase it, or check? ♟️",
   "reseaux": {
-   "youtube": "programmé 2026-12-11",
-   "tiktok-en": "programmé 2026-12-11",
-   "facebook": "programmé 2026-12-11",
-   "threads": "programmé 2026-12-11"
+   "youtube": "publié 2026-12-11",
+   "tiktok-en": "publié 2026-12-11",
+   "facebook": "publié 2026-12-11",
+   "threads": "publié 2026-12-11"
   },
-  "statut": "programmé",
+  "statut": "publié",
   "test": null,
   "variante": null,
   "position_depart": "rnbq1rk1/pp3ppp/2p5/3NN3/2B1n3/8/PPPP2PP/R1BQ2KR w",
@@ -7747,6 +7847,33 @@
   "ligne_uci": ""
  },
  {
+  "nom": "stafford_dame_e4_1",
+  "langue": "en",
+  "concept": "stafford_dame_e4",
+  "sujet": "Knight pinned: save your queen, or grab a pawn? ♟️",
+  "reseaux": {
+   "youtube": "programmé 2026-12-12",
+   "tiktok-en": "programmé 2026-12-12",
+   "facebook": "programmé 2026-12-12",
+   "threads": "programmé 2026-12-12"
+  },
+  "statut": "programmé",
+  "test": null,
+  "variante": null,
+  "position_depart": "r1bqk2r/ppp2ppp/2p2n2/2b5/4P3/3P4/PPP2PPP/RNBQKB1R w",
+  "position_finale": "r1bqk2r/ppp2ppp/2p2n2/2b5/4P3/3P4/PPP2PPP/RNBQKB1R w",
+  "positions": [
+   "r1bBk2r/ppp2ppp/2p5/2b5/4n3/3P4/PPP2PPP/RN1QKB1R b",
+   "r1bBk2r/ppp2ppp/2p5/8/4n3/3P4/PPP1KbPP/RN1Q1B1R b",
+   "r1bBk2r/ppp2ppp/2p5/8/4n3/3P4/PPP2bPP/RN1QKB1R w",
+   "r1bqk2r/ppp2ppp/2p2n2/2b3B1/4P3/3P4/PPP2PPP/RN1QKB1R b",
+   "r1bqk2r/ppp2ppp/2p2n2/2b5/4P3/3P4/PPP2PPP/RNBQKB1R w",
+   "r1bqk2r/ppp2ppp/2p5/2b3B1/4n3/3P4/PPP2PPP/RN1QKB1R w",
+   "r2Bk2r/ppp2ppp/2p5/8/4n1b1/3P4/PPP1KbPP/RN1Q1B1R w"
+  ],
+  "ligne_uci": ""
+ },
+ {
   "nom": "tactique_clouage_1",
   "langue": "en",
   "concept": "tactique_clouage",
@@ -7773,6 +7900,33 @@
    "rnbqk2r/ppp2pbp/5np1/4p1B1/4P3/2N5/PPPQ1PPP/R3KBNR w"
   ],
   "ligne_uci": "d2d8 e8d8 c3d5 h7h6 g5f6 g7f6 d5f6"
+ },
+ {
+  "nom": "tennison_dame_d8_1",
+  "langue": "en",
+  "concept": "tennison_dame_d8",
+  "sujet": "Knight kicked: retreat, or sacrifice? ♟️",
+  "reseaux": {
+   "youtube": "programmé 2026-12-12",
+   "tiktok-en": "programmé 2026-12-12",
+   "facebook": "programmé 2026-12-12",
+   "threads": "programmé 2026-12-12"
+  },
+  "statut": "programmé",
+  "test": null,
+  "variante": null,
+  "position_depart": "rnbqkb1r/ppp1pppp/5n2/6N1/8/3B4/PPP2PPP/RNBQK2R b",
+  "position_finale": "rnbqkb1r/ppp1pppp/5n2/6N1/8/3B4/PPP2PPP/RNBQK2R b",
+  "positions": [
+   "rnbQ1b1r/ppp1p1p1/5nkp/8/8/8/PPP2PPP/RNB1K2R b",
+   "rnbq1b1r/ppp1p1p1/5nkp/8/8/8/PPP2PPP/RNBQK2R w",
+   "rnbq1b1r/ppp1pkp1/5n1p/8/8/3B4/PPP2PPP/RNBQK2R w",
+   "rnbq1b1r/ppp1pkp1/5nBp/8/8/8/PPP2PPP/RNBQK2R b",
+   "rnbqkb1r/ppp1pNp1/5n1p/8/8/3B4/PPP2PPP/RNBQK2R b",
+   "rnbqkb1r/ppp1ppp1/5n1p/6N1/8/3B4/PPP2PPP/RNBQK2R w",
+   "rnbqkb1r/ppp1pppp/5n2/6N1/8/3B4/PPP2PPP/RNBQK2R b"
+  ],
+  "ligne_uci": ""
  },
  {
   "nom": "test_albin_v1",
