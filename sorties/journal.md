@@ -2293,3 +2293,7 @@
     voix générée : 236 caractères
     silences coupés : voix 20.08 s -> 20.08 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/grec_mat_g6_1_fr.mp4 {"voix_brute_s": 20.1, "tempo": 1.0, "video_s": 20.1, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "investigations.mp3", "mots_transcrits": 42, "minutage": "8 phrases, 6 coups, 0 pauses"}
+### commandes/perso_halosar_cavalier_c7_1.json
+    voix générée : 167 caractères
+    silences coupés : voix 15.04 s -> 9.84 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/halosar_cavalier_c7_1.mp4 {"voix_brute_s": 9.8, "tempo": 1.0, "video_s": 9.9, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "kitty_down_the_stairs.mp3", "mots_transcrits": 29, "minutage": "9 phrases, 4 coups, 0 pauses"}

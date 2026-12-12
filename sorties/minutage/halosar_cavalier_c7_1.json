@@ -1,0 +1,129 @@
+{
+ "nom": "halosar_cavalier_c7_1",
+ "tempo": 1.0,
+ "duree_s": 9.96,
+ "hook": {
+  "texte": "His bishop attacks your queen:|run, or jump?",
+  "fin": 2.02
+ },
+ "question": {
+  "texte": "His bishop attacks your queen:|run, or jump?",
+  "t": 6.76
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "His bishop attacks your queen."
+  },
+  {
+   "t": 1.57,
+   "texte": "Run?"
+  },
+  {
+   "t": 2.02,
+   "texte": "No!"
+  },
+  {
+   "t": 2.55,
+   "texte": "Your knight jumps to the side."
+  },
+  {
+   "t": 4.14,
+   "texte": "Mate is coming!"
+  },
+  {
+   "t": 4.91,
+   "texte": "He takes your queen anyway."
+  },
+  {
+   "t": 6.16,
+   "texte": "Greedy!"
+  },
+  {
+   "t": 6.73,
+   "texte": "Knight takes checkmate!"
+  },
+  {
+   "t": 8.42,
+   "texte": "So never worry when"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "Bg4",
+   "badge": "gaffe"
+  },
+  {
+   "t": 2.93,
+   "coup": "Nb5",
+   "badge": "brillant"
+  },
+  {
+   "t": 5.25,
+   "coup": "Bxf3",
+   "badge": null
+  },
+  {
+   "t": 7.47,
+   "coup": "Nxc7#",
+   "badge": "mat"
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 0.82,
+   "type": "fleches"
+  },
+  {
+   "t": 2.55,
+   "type": "fleches"
+  },
+  {
+   "t": 2.93,
+   "type": "coup"
+  },
+  {
+   "t": 4.14,
+   "type": "fleches"
+  },
+  {
+   "t": 4.91,
+   "type": "sticker"
+  },
+  {
+   "t": 5.25,
+   "type": "coup"
+  },
+  {
+   "t": 6.73,
+   "type": "fleches"
+  },
+  {
+   "t": 7.47,
+   "type": "coup"
+  },
+  {
+   "t": 8.42,
+   "type": "sticker"
+  },
+  {
+   "t": 9.35,
+   "type": "position"
+  }
+ ],
+ "musique": "kitty_down_the_stairs.mp3"
+}
