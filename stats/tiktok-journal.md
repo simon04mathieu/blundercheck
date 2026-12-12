@@ -4013,3 +4013,4 @@ http.client.IncompleteRead: IncompleteRead(263 bytes read)
 ### 2026-12-12 00:18 publications/tiktok/grec_mat_g6_1_fr.json
 {"publish_id": "v_inbox_file~v2.7718204658334189590", "mode": "brouillon", "vie_privee": null, "legende": "Dame attaquée : tu recules, ou tu sacrifies ? 👇 11...Cf6?? 12.Fxh7+ !! Cxh7 13.Dxf7+ Rh8 14.Cg6# Un piège d'échecs par jour.\n\nTrop facile ? Abonne-toi et tente celui de demain.\n\n#echecs #chess #echecsfr #chesstok #puzzle\n\nMusic: \"Investigations\" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/"}
 {"compte": "BlunderCheck", "utilisateur": "blundercheckapp", "abonnes": 22, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
+{"compte": "BlunderCheck", "utilisateur": "blundercheckapp", "abonnes": 22, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
