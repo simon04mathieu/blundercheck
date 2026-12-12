@@ -386,3 +386,5 @@
 {"reseau": "facebook", "id": "1170497865909404", "ok": true}
 ### 2026-12-12 12:02 publications/facebook/stafford_dame_e4_1.json
 {"reseau": "facebook", "id": "1806545520568754", "ok": true}
+### 2026-12-12 15:01 publications/facebook/tennison_dame_d8_1.json
+{"reseau": "facebook", "id": "1833897674512727", "ok": true}
