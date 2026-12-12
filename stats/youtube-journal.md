@@ -4295,3 +4295,6 @@
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "208"}
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "208"}
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "208"}
+{"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "208"}
+### 2026-12-12 09:01 publications/youtube/petrov_fourchette_e5_1.json
+{"id": "Kmft_qQ4pRs", "url": "https://www.youtube.com/shorts/Kmft_qQ4pRs", "statut": "public", "publier_le": null}
