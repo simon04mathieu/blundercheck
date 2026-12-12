@@ -2318,3 +2318,7 @@
     voix générée : 202 caractères
     silences coupés : voix 17.84 s -> 15.23 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/grec_mat_g6_1_fr.mp4 {"voix_brute_s": 15.2, "tempo": 1.0, "video_s": 15.3, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "investigations.mp3", "mots_transcrits": 40, "minutage": "8 phrases, 6 coups, 0 pauses"}
+### commandes/perso_petrov_fourchette_e5_1.json
+    voix générée : 170 caractères
+    silences coupés : voix 13.76 s -> 9.36 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/petrov_fourchette_e5_1.mp4 {"voix_brute_s": 9.4, "tempo": 1.0, "video_s": 9.4, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "corny_candy.mp3", "mots_transcrits": 32, "minutage": "7 phrases, 4 coups, 0 pauses"}
