@@ -1,14 +1,14 @@
 {
  "nom": "deux_cavaliers_mat_h5_1_fr",
  "tempo": 1.0,
- "duree_s": 14.55,
+ "duree_s": 13.8,
  "hook": {
   "texte": "Échec du cavalier :|tu fourches la dame, ou tu sacrifies ?",
-  "fin": 2.53
+  "fin": 2.35
  },
  "question": {
   "texte": "Échec du cavalier :|tu fourches la dame, ou tu sacrifies ?",
-  "t": 11.35
+  "t": 10.6
  },
  "phrases": [
   {
@@ -16,36 +16,36 @@
    "texte": "Son roi se cache dans le coin."
   },
   {
-   "t": 1.63,
+   "t": 1.49,
    "texte": "Fourchette ?"
   },
   {
-   "t": 2.53,
+   "t": 2.35,
    "texte": "Non !"
   },
   {
-   "t": 3.0,
-   "texte": "Offre ton cavalier avec échec !"
+   "t": 2.76,
+   "texte": "Ton cavalier se sacrifie  échec !"
   },
   {
-   "t": 5.11,
-   "texte": "Son pion doit le prendre."
+   "t": 5.49,
+   "texte": "Son pion prend."
   },
   {
    "t": 6.52,
    "texte": "La colonne s'ouvre : échec !"
   },
   {
-   "t": 8.59,
-   "texte": "Seule sa dame peut bloquer."
+   "t": 8.79,
+   "texte": "Seule sa dame bloque."
   },
   {
-   "t": 10.15,
-   "texte": "Prends-la  échec et mat."
+   "t": 10.08,
+   "texte": "Prends-la  mat."
   },
   {
-   "t": 11.57,
-   "texte": "Alors ne te crois jamais en sécurité quand"
+   "t": 11.99,
+   "texte": "Alors méfie-toi quand"
   }
  ],
  "coups": [
@@ -55,27 +55,27 @@
    "badge": "gaffe"
   },
   {
-   "t": 4.14,
+   "t": 2.76,
    "coup": "Ng3+",
    "badge": "brillant"
   },
   {
-   "t": 5.77,
+   "t": 6.05,
    "coup": "hxg3",
    "badge": null
   },
   {
-   "t": 7.61,
+   "t": 7.63,
    "coup": "Qh6+",
    "badge": null
   },
   {
-   "t": 9.42,
+   "t": 9.63,
    "coup": "Qh5",
    "badge": null
   },
   {
-   "t": 10.64,
+   "t": 11.99,
    "coup": "Qxh5#",
    "badge": "mat"
   }
@@ -95,55 +95,55 @@
    "type": "zoom"
   },
   {
-   "t": 1.63,
+   "t": 1.49,
    "type": "fleches"
   },
   {
-   "t": 3.0,
+   "t": 2.35,
    "type": "fleches"
   },
   {
-   "t": 3.0,
+   "t": 2.76,
+   "type": "coup"
+  },
+  {
+   "t": 6.05,
+   "type": "coup"
+  },
+  {
+   "t": 6.52,
+   "type": "sticker"
+  },
+  {
+   "t": 6.52,
+   "type": "fleches"
+  },
+  {
+   "t": 6.52,
    "type": "zoom"
   },
   {
-   "t": 4.14,
+   "t": 7.63,
    "type": "coup"
   },
   {
-   "t": 5.77,
+   "t": 9.63,
    "type": "coup"
   },
   {
-   "t": 6.52,
-   "type": "sticker"
-  },
-  {
-   "t": 6.52,
+   "t": 10.08,
    "type": "fleches"
   },
   {
-   "t": 7.61,
+   "t": 11.99,
    "type": "coup"
   },
   {
-   "t": 9.42,
-   "type": "coup"
-  },
-  {
-   "t": 10.15,
-   "type": "fleches"
-  },
-  {
-   "t": 10.64,
-   "type": "coup"
-  },
-  {
-   "t": 11.57,
+   "t": 11.99,
    "type": "sticker"
   },
   {
-   "t": 13.88,
+   "t": 12.87,
    "type": "position"
   }
  ],

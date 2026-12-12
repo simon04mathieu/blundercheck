@@ -2309,3 +2309,8 @@
     voix générée : 175 caractères
     silences coupés : voix 16.00 s -> 10.60 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/tennison_dame_d8_1.mp4 {"voix_brute_s": 10.6, "tempo": 1.0, "video_s": 10.6, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "got_him_from_behind.mp3", "mots_transcrits": 33, "minutage": "9 phrases, 6 coups, 0 pauses"}
+## 2026-12-12 00:10 UTC · run 48903546825
+### commandes/perso_deux_cavaliers_mat_h5_1_fr.json
+    Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+    silences coupés : voix 16.96 s -> 13.64 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/deux_cavaliers_mat_h5_1_fr.mp4 {"voix_brute_s": 13.6, "tempo": 1.0, "video_s": 13.7, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "zoobeedoo.mp3", "mots_transcrits": 37, "minutage": "9 phrases, 6 coups, 0 pauses"}
