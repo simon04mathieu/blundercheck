@@ -1,14 +1,14 @@
 {
  "nom": "grec_mat_g6_1_fr",
  "tempo": 1.0,
- "duree_s": 15.41,
+ "duree_s": 15.33,
  "hook": {
   "texte": "Dame attaquée :|tu recules, ou tu sacrifies ?",
   "fin": 2.95
  },
  "question": {
   "texte": "Dame attaquée :|tu recules, ou tu sacrifies ?",
-  "t": 12.21
+  "t": 12.13
  },
  "phrases": [
   {
@@ -28,19 +28,19 @@
    "texte": "Ton fou se sacrifie  échec !"
   },
   {
-   "t": 6.4,
+   "t": 6.36,
    "texte": "Son cavalier le prend."
   },
   {
-   "t": 7.57,
+   "t": 7.51,
    "texte": "Ta dame fonce : échec !"
   },
   {
-   "t": 9.84,
+   "t": 9.78,
    "texte": "Il file dans le coin et ton cavalier mate."
   },
   {
-   "t": 12.61,
+   "t": 12.55,
    "texte": "Alors ne te relâche jamais quand"
   }
  ],
@@ -56,22 +56,22 @@
    "badge": "brillant"
   },
   {
-   "t": 7.08,
+   "t": 7.02,
    "coup": "Nxh7",
    "badge": null
   },
   {
-   "t": 8.01,
+   "t": 7.95,
    "coup": "Qxf7+",
    "badge": null
   },
   {
-   "t": 10.3,
+   "t": 10.24,
    "coup": "Kh8",
    "badge": null
   },
   {
-   "t": 12.08,
+   "t": 12.02,
    "coup": "Ng6#",
    "badge": "mat"
   }
@@ -107,39 +107,43 @@
    "type": "coup"
   },
   {
-   "t": 7.08,
-   "type": "coup"
-  },
-  {
-   "t": 7.57,
-   "type": "fleches"
-  },
-  {
-   "t": 8.01,
-   "type": "coup"
-  },
-  {
-   "t": 10.3,
-   "type": "coup"
-  },
-  {
-   "t": 10.84,
+   "t": 5.38,
    "type": "sticker"
   },
   {
-   "t": 10.84,
-   "type": "fleches"
-  },
-  {
-   "t": 12.08,
+   "t": 7.02,
    "type": "coup"
   },
   {
-   "t": 12.61,
+   "t": 7.51,
+   "type": "fleches"
+  },
+  {
+   "t": 7.95,
+   "type": "coup"
+  },
+  {
+   "t": 10.24,
+   "type": "coup"
+  },
+  {
+   "t": 10.78,
    "type": "sticker"
   },
   {
-   "t": 14.7,
+   "t": 10.78,
+   "type": "fleches"
+  },
+  {
+   "t": 12.02,
+   "type": "coup"
+  },
+  {
+   "t": 12.55,
+   "type": "sticker"
+  },
+  {
+   "t": 14.62,
    "type": "position"
   }
  ],
