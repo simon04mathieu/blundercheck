@@ -4007,3 +4007,8 @@ http.client.IncompleteRead: IncompleteRead(263 bytes read)
 {"compte": "BlunderCheck", "utilisateur": "blundercheckapp", "abonnes": 22, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
 {"compte": "BlunderCheck", "utilisateur": "blundercheckapp", "abonnes": 22, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
 {"compte": "BlunderCheck", "utilisateur": "blundercheckapp", "abonnes": 22, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
+{"compte": "BlunderCheck", "utilisateur": "blundercheckapp", "abonnes": 22, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
+### 2026-12-12 00:18 publications/tiktok/deux_cavaliers_mat_h5_1_fr.json
+{"publish_id": "v_inbox_file~v2.7718204543599462422", "mode": "brouillon", "vie_privee": null, "legende": "Échec du cavalier : tu fourches la dame, ou tu sacrifies ? 👇 10.Rh1?? Cg3+ !! 11.hxg3 Dh6+ 12.Dh5 Dxh5# Un piège d'échecs par jour.\n\nRaté ? Abonne-toi, tu auras le prochain.\n\n#echecs #chess #echecsfr #chesstok #puzzle"}
+### 2026-12-12 00:18 publications/tiktok/grec_mat_g6_1_fr.json
+{"publish_id": "v_inbox_file~v2.7718204658334189590", "mode": "brouillon", "vie_privee": null, "legende": "Dame attaquée : tu recules, ou tu sacrifies ? 👇 11...Cf6?? 12.Fxh7+ !! Cxh7 13.Dxf7+ Rh8 14.Cg6# Un piège d'échecs par jour.\n\nTrop facile ? Abonne-toi et tente celui de demain.\n\n#echecs #chess #echecsfr #chesstok #puzzle\n\nMusic: \"Investigations\" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/"}

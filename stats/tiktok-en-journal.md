@@ -4021,3 +4021,12 @@ Reference&#32;&#35;15&#46;d4f8da17&#46;1795791095&#46;12e17fb6
 {"compte": "BlunderCheck • Chess", "utilisateur": "blundercheck.ches", "abonnes": 92, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
 {"compte": "BlunderCheck • Chess", "utilisateur": "blundercheck.ches", "abonnes": 92, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
 {"compte": "BlunderCheck • Chess", "utilisateur": "blundercheck.ches", "abonnes": 92, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
+{"compte": "BlunderCheck • Chess", "utilisateur": "blundercheck.ches", "abonnes": 92, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
+### 2026-12-12 00:18 publications/tiktok-en/halosar_cavalier_c7_1.json
+{"publish_id": "v_inbox_file~v2.7718204947489097750", "mode": "brouillon", "vie_privee": null, "legende": "His bishop attacks your queen: run, or jump? 👇 7...Bg4?? 8.Nb5! Bxf3 9.Nxc7# (Blackmar-Diemer Gambit, Halosar Trap) One new trap every day.\n\nGot it in 3 seconds? Follow and prove it tomorrow.\n\n#chess #chesstactics #chesstraps #chesspuzzle #chesstok #chessgame"}
+### 2026-12-12 00:18 publications/tiktok-en/petrov_fourchette_e5_1.json
+{"publish_id": "v_inbox_file~v2.7718204880133097494", "mode": "brouillon", "vie_privee": null, "legende": "Queen and bishop forked: run, or check? 👇 10...Nf6?? 11.Qe5+ Be6 12.Qxe6# (Petrov Defense) One new trap every day.\n\nWrite your move in the comments, then follow for tomorrow's.\n\n#chess #chesstactics #chesstraps #chesspuzzle #chesstok #chessgame"}
+### 2026-12-12 00:18 publications/tiktok-en/stafford_dame_e4_1.json
+{"publish_id": "v_inbox_file~v2.7718204880133130262", "mode": "brouillon", "vie_privee": null, "legende": "Knight pinned: save your queen, or grab a pawn? 👇 6.Bg5?? Nxe4!! 7.Bxd8 Bxf2+ 8.Ke2 Bg4# (Stafford Gambit) One new trap every day.\n\nGot it in 3 seconds? Follow and prove it tomorrow.\n\n#chess #chesstactics #chesstraps #chesspuzzle #chesstok #chessgame"}
+### 2026-12-12 00:18 publications/tiktok-en/tennison_dame_d8_1.json
+{"publish_id": "v_inbox_file~v2.7718204658334255126", "mode": "brouillon", "vie_privee": null, "legende": "Knight kicked: retreat, or sacrifice? 👇 5...h6?? 6.Nxf7!! Kxf7 7.Bg6+!! Kxg6 8.Qxd8 (Tennison Gambit) Find your own blunders, free: https://blundercheck.app/try?src=tiktok-en One new trap every day.\n\nFound it? Follow, a new puzzle drops every day.\n\n#chess #chesstactics #chesstraps #chesspuzzle #chesstok #chessgame"}
