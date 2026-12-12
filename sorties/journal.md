@@ -2331,3 +2331,6 @@
     voix réutilisée (0 crédit)
     silences coupés : voix 17.84 s -> 15.15 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/grec_mat_g6_1_fr.mp4 {"voix_brute_s": 15.1, "tempo": 1.0, "video_s": 15.2, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "investigations.mp3", "mots_transcrits": 40, "minutage": "8 phrases, 6 coups, 0 pauses"}
+## 2026-12-12 00:18 UTC · pièges · run 48904660557
+### commandes/pieges/recherche_12_12.json
+    OK stock/pieges-candidats.md : 10 nouveaux pièges ajoutés, 56 en réserve ; écartés : {'export refusé': 3, 'déjà en réserve': 31, 'variété': 178, 'pas une faute': 1}

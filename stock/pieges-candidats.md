@@ -1,6 +1,6 @@
 # Pièges candidats (réserve du Scénariste)
 
-*Généré le 10/12/2026 par `outils/chercher_pieges.py` (puzzles Lichess, CC0) : pièges d'ouverture à mat où de vrais joueurs
+*Généré le 12/12/2026 par `outils/chercher_pieges.py` (puzzles Lichess, CC0) : pièges d'ouverture à mat où de vrais joueurs
 tombent souvent (puzzle classé 1400-2100, idéal ≈ 1750 ; mat en 3 à 5+ **ou gain d'une pièce**, 3 à 8 coups par camp ; réserve cumulée, jamais écrasée). Ligne vérifiée python-chess + Stockfish 1 s. « Déjà fait » = d'après `marketing/deja-fait.md`.
 **Variété (Simon, 31/10)** : au plus 1 piège par motif + pièce finale, au plus 1 sacrifice de dame par recherche (Simon, 3/11) ; le Scénariste ne répète pas le motif ni la pièce qui mate de la veille.
 Le Scénariste prend d'abord les « non » ; « fr » seul = jumeau EN possible, et inversement.*
@@ -53,3 +53,13 @@ Le Scénariste prend d'abord les « non » ; « fr » seul = jumeau EN possible,
 | 44 | Italian Game Evans Gambit | 2 | 1723 | gain | deflection | gain | non | blancs | Qf6?? (c5) | `fen:r1b1k1nr/ppp1qppp/1b6/4p3/2B1P3/BQP5/P4PPP/RN1R2K1_b_kq_-_3_12 Qf6 Bxf7+ Qxf7 Rd8+ Kxd8 Qxf7` | non |
 | 45 | French Defense La Bourdonnais Variation | 2 | 2001 | mat en 3 | autre | cavalier | non | blancs | Nf6?? (g6) | `fen:r1bqr1k1/pppn1ppp/2nb4/3pN2Q/3P1P2/2PB4/PP4PP/RNB2RK1_b_-_-_2_10 Nf6 Bxh7+ Nxh7 Qxf7+ Kh8 Ng6#` | non |
 | 46 | Kings Pawn Game Busch-Gass Gambit | 2 | 1834 | mat en 2 | fork | dame | non | noirs | Nf4?? (Ne3) | `fen:rnbq1rk1/pp3ppp/2p5/3NN3/2B1n3/8/PPPP2PP/R1BQ2KR_w_-_-_0_9 Nf4 Qd4+ Kf1 Qf2#` | non |
+| 47 | Caro-Kann Defense Hillbilly Attack | 5 | 1571 | gain | trappedPiece | gain | non | noirs | d3?? (Nc3) | `fen:rnbqkbnr/1p2pppp/8/p2p4/8/1B6/PPPP1PPP/RNBQK1NR_w_KQkq_-_0_5 d3 a4 Bxa4+ Rxa4` | non |
+| 48 | Sicilian Defense Old Sicilian | 3 | 1722 | gain | discoveredAttack | gain | non | blancs | Nxd4?? (Be7) | `fen:r1b1kb1r/pp3ppp/2n1pn2/3q4/3P4/3B1N2/PP3PPP/RNBQ1RK1_b_kq_-_0_8 Nxd4 Nxd4 Qxd4 Bb5+ Bd7 Qxd4` | non |
+| 49 | Benoni Defense Benoni Gambit Accepted | 3 | 1709 | gain | fork | gain | non | noirs | Bb5?? (a3) | `fen:r1bqk2r/pp3ppp/2n1pn2/2bp4/8/1P2PN2/PBP2PPP/RN1QKB1R_w_KQkq_-_2_7 Bb5 Qa5+ Nc3 Bb4` | non |
+| 50 | Sicilian Defense Smith-Morra Gambit Deferred | 3 | 1666 | gain | attraction | gain | non | blancs | O-O?? (Bd7) | `fen:r1bqk2r/pp2nppp/2n1p3/3pP3/1b1P4/2NB1N2/PP3PPP/R1BQK2R_b_KQkq_-_4_8 O-O Bxh7+ Kxh7 Ng5+` | non |
+| 51 | Scandinavian Defense Main Line | 3 | 1659 | gain | clearance | gain | non | blancs | Qa4?? (Qb6) | `fen:r1b1kbnr/ppp1pppp/n7/qN5Q/8/B7/P1PP1PPP/R3KBNR_b_KQkq_-_5_7 Qa4 Nd6+ exd6 Bb5+` | en/fr |
+| 52 | Sicilian Defense Alapin Variation | 2 | 1729 | gain | pin | gain | oui | blancs | Nbd7?? (Nxa4) | `fen:r2qkb1r/pp2pppp/1n1p4/3Pn3/B5b1/5N2/PP3PPP/RNBQK2R_b_KQkq_-_1_10 Nbd7 Nxe5 Bxd1 Bxd7+ Qxd7 Nxd7 Kxd7 Kxd1` | non |
+| 53 | Italian Game Two Knights Defense | 2 | 2076 | mat en 3 | autre | cavalier | non | noirs | Nf3?? (g3) | `fen:r1b2rk1/p1p3pp/2pb4/3p1p2/3Pn2q/3B4/PPPN1PPP/R1BQR1K1_w_-_-_2_11 Nf3 Bxh2+ Nxh2 Qxf2+ Kh1 Ng3#` | non |
+| 54 | Indian Defense Budapest Defense | 2 | 1753 | mat en 2 | autre | dame | non | noirs | Nxe4?? (Ke3) | `fen:rnb1k2r/pppp2pp/8/3Ppp2/2P1n2q/2N2K1P/PP2P1P1/R1BQ1BNR_w_kq_-_0_8 Nxe4 fxe4+ Ke3 Qf4#` | non |
+| 55 | Sicilian Defense Modern Variations | 2 | 1697 | mat en 2 | autre | fou | non | blancs | Kg7?? (Kxg6) | `fen:r1b2b1r/pp1nq2p/4QnPk/2p5/2BP4/8/PPP2PP1/RNB1K2R_b_KQ_-_0_12 Kg7 Bh6+ Kxg6 Bd3#` | non |
+| 56 | Catalan Opening Closed | 2 | 1692 | gain | deflection | gain | non | noirs | dxe6?? (Nh3) | `fen:rnbq1rk1/pp3ppp/4pn2/2bP4/8/6P1/PP2PPBP/RNBQK1NR_w_KQ_-_1_7 dxe6 Bxf2+ Kxf2 Qxd1` | non |
