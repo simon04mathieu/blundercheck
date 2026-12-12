@@ -401,3 +401,5 @@ jeton Threads renouvelé (valable 60 jours)
 {"reseau": "threads", "id": "18108120248354289"}
 ### 2026-12-12 09:02 publications/threads/petrov_fourchette_e5_1.json
 {"reseau": "threads", "id": "18121873556112506"}
+### 2026-12-12 12:02 publications/threads/stafford_dame_e4_1.json
+{"reseau": "threads", "id": "18113921516249620"}

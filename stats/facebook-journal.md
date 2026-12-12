@@ -384,3 +384,5 @@
 {"reseau": "facebook", "id": "1645672580372759", "ok": true}
 ### 2026-12-12 09:01 publications/facebook/petrov_fourchette_e5_1.json
 {"reseau": "facebook", "id": "1170497865909404", "ok": true}
+### 2026-12-12 12:02 publications/facebook/stafford_dame_e4_1.json
+{"reseau": "facebook", "id": "1806545520568754", "ok": true}
