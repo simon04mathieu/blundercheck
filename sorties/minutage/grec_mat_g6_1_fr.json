@@ -1,0 +1,151 @@
+{
+ "nom": "grec_mat_g6_1_fr",
+ "tempo": 1.0,
+ "duree_s": 20.28,
+ "hook": {
+  "texte": "Dame attaquée :|tu recules, ou tu sacrifies ?",
+  "fin": 2.3
+ },
+ "question": {
+  "texte": "Dame attaquée :|tu recules, ou tu sacrifies ?",
+  "t": 17.08
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "Son cavalier attaque ta dame."
+  },
+  {
+   "t": 1.4,
+   "texte": "Tu recules ?"
+  },
+  {
+   "t": 2.3,
+   "texte": "Non !"
+  },
+  {
+   "t": 3.1,
+   "texte": "Offre ton fou avec échec."
+  },
+  {
+   "t": 5.28,
+   "texte": "Son cavalier quitte son poste pour le prendre."
+  },
+  {
+   "t": 8.5,
+   "texte": "Ta dame fonce : échec !"
+  },
+  {
+   "t": 11.22,
+   "texte": "Il se cache dans le coin et ton cavalier conclut  mat."
+  },
+  {
+   "t": 16.08,
+   "texte": "Alors ne te relâche jamais quand"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "Nf6",
+   "badge": "gaffe"
+  },
+  {
+   "t": 4.06,
+   "coup": "Bxh7+",
+   "badge": "brillant"
+  },
+  {
+   "t": 6.98,
+   "coup": "Nxh7",
+   "badge": null
+  },
+  {
+   "t": 10.14,
+   "coup": "Qxf7+",
+   "badge": null
+  },
+  {
+   "t": 12.8,
+   "coup": "Kh8",
+   "badge": null
+  },
+  {
+   "t": 14.42,
+   "coup": "Ng6#",
+   "badge": "mat"
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 1.4,
+   "type": "fleches"
+  },
+  {
+   "t": 3.1,
+   "type": "fleches"
+  },
+  {
+   "t": 3.1,
+   "type": "zoom"
+  },
+  {
+   "t": 4.06,
+   "type": "coup"
+  },
+  {
+   "t": 6.98,
+   "type": "coup"
+  },
+  {
+   "t": 9.3,
+   "type": "fleches"
+  },
+  {
+   "t": 9.3,
+   "type": "zoom"
+  },
+  {
+   "t": 10.14,
+   "type": "coup"
+  },
+  {
+   "t": 12.8,
+   "type": "coup"
+  },
+  {
+   "t": 13.36,
+   "type": "sticker"
+  },
+  {
+   "t": 13.36,
+   "type": "fleches"
+  },
+  {
+   "t": 14.42,
+   "type": "coup"
+  },
+  {
+   "t": 16.08,
+   "type": "sticker"
+  },
+  {
+   "t": 19.51,
+   "type": "position"
+  }
+ ],
+ "musique": "investigations.mp3"
+}
