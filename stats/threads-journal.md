@@ -405,3 +405,6 @@ jeton Threads renouvelé (valable 60 jours)
 {"reseau": "threads", "id": "18113921516249620"}
 ### 2026-12-12 15:02 publications/threads/tennison_dame_d8_1.json
 {"reseau": "threads", "id": "18105715499407334"}
+### 2026-12-12 18:03 publications/threads/halosar_cavalier_c7_1.json
+jeton Threads renouvelé (valable 60 jours)
+{"reseau": "threads", "id": "18130079680920033"}
