@@ -2301,3 +2301,7 @@
     voix générée : 133 caractères
     silences coupés : voix 12.16 s -> 8.02 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/petrov_fourchette_e5_1.mp4 {"voix_brute_s": 8.0, "tempo": 1.0, "video_s": 8.1, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "corny_candy.mp3", "mots_transcrits": 25, "minutage": "7 phrases, 4 coups, 0 pauses"}
+### commandes/perso_stafford_dame_e4_1.json
+    voix générée : 191 caractères
+    silences coupés : voix 16.24 s -> 10.35 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/stafford_dame_e4_1.mp4 {"voix_brute_s": 10.3, "tempo": 1.0, "video_s": 10.4, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "sneaky_spelunking.mp3", "mots_transcrits": 34, "minutage": "10 phrases, 6 coups, 0 pauses"}

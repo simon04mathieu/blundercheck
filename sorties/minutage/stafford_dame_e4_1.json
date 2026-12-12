@@ -1,0 +1,151 @@
+{
+ "nom": "stafford_dame_e4_1",
+ "tempo": 1.0,
+ "duree_s": 10.49,
+ "hook": {
+  "texte": "Knight pinned:|save your queen, or grab a pawn?",
+  "fin": 2.32
+ },
+ "question": {
+  "texte": "Knight pinned:|save your queen, or grab a pawn?",
+  "t": 7.29
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "His bishop pins your knight."
+  },
+  {
+   "t": 1.57,
+   "texte": "Save your queen?"
+  },
+  {
+   "t": 2.32,
+   "texte": "No!"
+  },
+  {
+   "t": 2.8,
+   "texte": "Take a pawn!"
+  },
+  {
+   "t": 3.47,
+   "texte": "He grabs your queen."
+  },
+  {
+   "t": 4.44,
+   "texte": "Greedy!"
+  },
+  {
+   "t": 4.97,
+   "texte": "Your bishop takes with check."
+  },
+  {
+   "t": 6.42,
+   "texte": "His king steps up."
+  },
+  {
+   "t": 7.67,
+   "texte": "Your other bishop checkmate!"
+  },
+  {
+   "t": 9.07,
+   "texte": "So never panic when"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "Bg5",
+   "badge": "gaffe"
+  },
+  {
+   "t": 3.06,
+   "coup": "Nxe4",
+   "badge": "brillant"
+  },
+  {
+   "t": 3.86,
+   "coup": "Bxd8",
+   "badge": null
+  },
+  {
+   "t": 5.71,
+   "coup": "Bxf2+",
+   "badge": null
+  },
+  {
+   "t": 6.82,
+   "coup": "Ke2",
+   "badge": null
+  },
+  {
+   "t": 8.48,
+   "coup": "Bg4#",
+   "badge": "mat"
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 0.9,
+   "type": "fleches"
+  },
+  {
+   "t": 1.57,
+   "type": "sticker"
+  },
+  {
+   "t": 2.8,
+   "type": "fleches"
+  },
+  {
+   "t": 3.06,
+   "type": "coup"
+  },
+  {
+   "t": 3.86,
+   "type": "coup"
+  },
+  {
+   "t": 5.02,
+   "type": "fleches"
+  },
+  {
+   "t": 5.71,
+   "type": "coup"
+  },
+  {
+   "t": 6.82,
+   "type": "coup"
+  },
+  {
+   "t": 7.67,
+   "type": "fleches"
+  },
+  {
+   "t": 8.48,
+   "type": "coup"
+  },
+  {
+   "t": 9.07,
+   "type": "sticker"
+  },
+  {
+   "t": 9.8,
+   "type": "position"
+  }
+ ],
+ "musique": "sneaky_spelunking.mp3"
+}
