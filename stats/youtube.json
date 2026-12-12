@@ -1,5 +1,5 @@
 {
- "date": "2026-12-12T15:41:13.996341+00:00",
+ "date": "2026-12-12T15:51:13.354137+00:00",
  "chaine": {
   "id": "UCOeNkeulS5bvT5MQ9ZjhqmA",
   "nom": "BlunderCheck",
@@ -12,8 +12,8 @@
    "publiee": "2026-12-12T15:01:37Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 190,
-   "jaime": 3,
+   "vues": 294,
+   "jaime": 4,
    "commentaires": 0
   },
   "I8NJbfphh6c": {
@@ -21,7 +21,7 @@
    "publiee": "2026-12-12T12:01:44Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 1163,
+   "vues": 1175,
    "jaime": 3,
    "commentaires": 0
   },
@@ -30,8 +30,8 @@
    "publiee": "2026-12-12T09:01:33Z",
    "statut": "public",
    "duree": "PT10S",
-   "vues": 2287,
-   "jaime": 10,
+   "vues": 2320,
+   "jaime": 11,
    "commentaires": 0
   },
   "ObdYksYeNdQ": {
@@ -39,7 +39,7 @@
    "publiee": "2026-12-11T18:01:44Z",
    "statut": "public",
    "duree": "PT13S",
-   "vues": 3955,
+   "vues": 3994,
    "jaime": 13,
    "commentaires": 2
   },
@@ -75,7 +75,7 @@
    "publiee": "2026-12-10T18:01:58Z",
    "statut": "public",
    "duree": "PT13S",
-   "vues": 11954,
+   "vues": 11993,
    "jaime": 23,
    "commentaires": 0
   },
@@ -111,8 +111,8 @@
    "publiee": "2026-12-09T18:02:13Z",
    "statut": "public",
    "duree": "PT13S",
-   "vues": 22527,
-   "jaime": 35,
+   "vues": 22532,
+   "jaime": 36,
    "commentaires": 2
   },
   "Z83tBdS-q3c": {
@@ -156,7 +156,7 @@
    "publiee": "2026-12-08T15:01:48Z",
    "statut": "public",
    "duree": "PT14S",
-   "vues": 13203,
+   "vues": 13272,
    "jaime": 45,
    "commentaires": 0
   },
@@ -273,7 +273,7 @@
    "publiee": "2026-12-05T12:01:31Z",
    "statut": "public",
    "duree": "PT19S",
-   "vues": 24583,
+   "vues": 24584,
    "jaime": 80,
    "commentaires": 2
   },
@@ -858,7 +858,7 @@
    "publiee": "2026-11-19T10:06:37Z",
    "statut": "public",
    "duree": "PT17S",
-   "vues": 31263,
+   "vues": 31264,
    "jaime": 69,
    "commentaires": 0
   },
@@ -1101,7 +1101,7 @@
    "publiee": "2026-11-12T13:09:20Z",
    "statut": "public",
    "duree": "PT44S",
-   "vues": 5144,
+   "vues": 5142,
    "jaime": 68,
    "commentaires": 0
   },
