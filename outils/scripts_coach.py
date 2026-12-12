@@ -2856,3 +2856,25 @@ _P11 = {
 }
 PERSO.update({k: {"cote": c, "sous_titres": "phrase", "hook": h, "script": sc, "voix": _lu(sc)} for k, (c, h, sc) in _P11.items()})
 QUESTIONS.update({k: v[1] for k, v in _P11.items()})
+
+# 12/12 (Producteur) : file du Scénariste du 11/12 (Petrov, Stafford, Halosar ; E3 Mafia remplacé par Tennison EN : « Nf3 attaque la dame » faux et Qxf3+ perdait la dame) ; vérifiés python-chess + Stockfish 17.1
+P12 = "fen:rnbq1b1r/ppp1k1pp/8/3B3Q/4n3/8/PPPP1PPP/RNB1K2R_b_KQ_-_0_10"
+S12 = "fen:r1bqk2r/ppp2ppp/2p2n2/2b5/4P3/3P4/PPP2PPP/RNBQKB1R_w_KQkq_-_1_6"
+T12 = "fen:rnbqkb1r/ppp1pppp/5n2/6N1/8/3B4/PPP2PPP/RNBQK2R_b_KQkq_-_0_5"
+H12 = "fen:rnb1kb1r/ppp1pppp/5n2/8/1q6/2N1BQ2/PPP3PP/2KR1BNR_b_kq_-_3_7"
+_P12 = {
+"petrov_fourchette_e5_1": ("blancs", "Queen and bishop forked:|run, or check?",
+"""[p """ + P12 + """] [m Nf6 gaffe] [z f6 1.24 1.2] His knight forks [f !f6h5 !f6d5] your queen and bishop. Run? [h] No! [f h5e5] Queen to the middle: [m Qe5+ brillant] [x impact] check! He [m Be6] blocks. [f e5e6] You take the blocker: [m Qxe6# mat] [x impact] mate! [s tag e6 1.5 CHECKMATE] So stay calm [p """ + P12 + """] when"""),
+"stafford_dame_e4_1": ("noirs", "Knight pinned:|save your queen, or grab a pawn?",
+"""[p """ + S12 + """] [m Bg5 gaffe] [z f6 1.24 1.2] His bishop pins [f !g5d8] your knight. [s tag f6 1.0 PINNED] Save your queen? [h] No! [f f6e4] Take a [m Nxe4 brillant] [x impact] pawn! He grabs [m Bxd8] your queen. Greedy! [f c5f2] Your bishop takes, [m Bxf2+] with check. His king [m Ke2] steps up. [f c8g4] Your other bishop: [m Bg4# mat] [x impact] checkmate! [s tag g4 1.5 CHECKMATE] So never panic [p """ + S12 + """] when"""),
+"tennison_dame_d8_1": ("blancs", "Knight kicked:|retreat, or sacrifice?",
+"""[p """ + T12 + """] [m h6 gaffe] [z f6 1.24 1.2] He kicks [f !h6g5] your knight. Retreat? [h] No! [f g5f7] Crash [m Nxf7 brillant] [x impact] in, next to his king. He [m Kxf7] grabs it. [f d3g6] Now your bishop [m Bg6+ brillant] [x impact] checks, [f d1d8] and uncovers your queen! His king [m Kxg6] takes. Take [m Qxd8] [x impact] his queen! [s tag d8 1.5 QUEEN_WON] So never rush [p """ + T12 + """] when"""),
+"halosar_cavalier_c7_1": ("blancs", "His bishop attacks your queen:|run, or jump?",
+"""[p """ + H12 + """] [m Bg4 gaffe] [z e4 1.24 1.2] His bishop attacks [f !g4f3] your queen. Run? [h] No! [f c3b5] Your knight [m Nb5 brillant] [x impact] jumps to the side. [f !b5c7] Mate is coming! [s tag c7 1.2 MATE_THREAT] He takes [m Bxf3] your queen anyway. Greedy! [f b5c7] Knight takes: [m Nxc7# mat] [x impact] checkmate! [s tag c7 1.5 CHECKMATE] So never worry [p """ + H12 + """] when"""),
+"grec_mat_g6_1_fr": ("blancs", "Dame attaquée :|tu recules, ou tu sacrifies ?",
+"""[p """ + G8A + """] [m Nf6 gaffe] [z f6h5 1.24 1.2] Son cavalier attaque ta dame. [f !f6h5] Tu recules ? [h] Non ! [f d3h7] Offre ton [m Bxh7+ brillant] [x impact] fou, avec échec. Son cavalier [m Nxh7] quitte son poste pour le prendre. Ta [f h5f7] dame fonce : [m Qxf7+] échec ! Il se cache [m Kh8] dans le coin, [s tag h8 1.2 PIÉGÉ] [f e5g6] et ton cavalier [m Ng6# mat] [x impact] conclut : mat. [s tag g6 1.5 ÉCHEC_ET_MAT] Alors ne te relâche jamais [p """ + G8A + """] quand"""),
+"deux_cavaliers_mat_h5_1_fr": ("noirs", "Échec du cavalier :|tu fourches la dame, ou tu sacrifies ?",
+"""[p """ + D9A + """] [m Kh1 gaffe] [z f4g4 1.24 1.2] Son roi se cache dans le coin. [f !e4f2 !f1f2] Fourchette ? [h] Non ! [f e4g3] Offre ton cavalier, [m Ng3+ brillant] [x impact] avec échec ! Son pion [m hxg3] doit le prendre. [s tag g3 1.2 FORCÉ] [f g6h6] La colonne s'ouvre : [m Qh6+] échec ! Seule sa dame [m Qh5] peut bloquer. [f h6h5] Prends-la : [m Qxh5# mat] [x impact] échec et mat. [s tag h5 1.5 ÉCHEC_ET_MAT] Alors ne te crois jamais en sécurité [p """ + D9A + """] quand"""),
+}
+PERSO.update({k: {"cote": c, "sous_titres": "phrase", "hook": h, "script": sc, "voix": _lu(sc)} for k, (c, h, sc) in _P12.items()})
+QUESTIONS.update({k: v[1] for k, v in _P12.items()})
