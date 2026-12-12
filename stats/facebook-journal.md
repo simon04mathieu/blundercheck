@@ -382,3 +382,5 @@
 {"reseau": "facebook", "id": "1900871127766118", "ok": true}
 ### 2026-12-11 18:02 publications/facebook/evans_double_sacrifice_d8_1.json
 {"reseau": "facebook", "id": "1645672580372759", "ok": true}
+### 2026-12-12 09:01 publications/facebook/petrov_fourchette_e5_1.json
+{"reseau": "facebook", "id": "1170497865909404", "ok": true}
