@@ -1,5 +1,5 @@
 {
- "date": "2026-12-12T09:01:17.528211+00:00",
+ "date": "2026-12-12T09:11:14.552063+00:00",
  "chaine": {
   "id": "UCOeNkeulS5bvT5MQ9ZjhqmA",
   "nom": "BlunderCheck",
@@ -7,12 +7,21 @@
   "uploads": "UUOeNkeulS5bvT5MQ9ZjhqmA"
  },
  "videos": {
+  "Kmft_qQ4pRs": {
+   "titre": "Queen and bishop forked: run, or check? ♟️ #chess #shorts",
+   "publiee": "2026-12-12T09:01:33Z",
+   "statut": "public",
+   "duree": "PT10S",
+   "vues": 3,
+   "jaime": 0,
+   "commentaires": 0
+  },
   "ObdYksYeNdQ": {
    "titre": "His queen steps out: develop, or sacrifice? ♟️ #chess #shorts",
    "publiee": "2026-12-11T18:01:44Z",
    "statut": "public",
    "duree": "PT13S",
-   "vues": 2918,
+   "vues": 2944,
    "jaime": 11,
    "commentaires": 2
   },
@@ -39,7 +48,7 @@
    "publiee": "2026-12-11T09:01:57Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 4434,
+   "vues": 4452,
    "jaime": 17,
    "commentaires": 0
   },
@@ -48,7 +57,7 @@
    "publiee": "2026-12-10T18:01:58Z",
    "statut": "public",
    "duree": "PT13S",
-   "vues": 9967,
+   "vues": 10011,
    "jaime": 22,
    "commentaires": 0
   },
@@ -57,7 +66,7 @@
    "publiee": "2026-12-10T15:01:51Z",
    "statut": "public",
    "duree": "PT13S",
-   "vues": 16778,
+   "vues": 16881,
    "jaime": 32,
    "commentaires": 0
   },
@@ -489,7 +498,7 @@
    "publiee": "2026-11-28T15:01:34Z",
    "statut": "public",
    "duree": "PT15S",
-   "vues": 21143,
+   "vues": 21144,
    "jaime": 76,
    "commentaires": 12
   },
@@ -1797,15 +1806,6 @@
    "vues": 1054,
    "jaime": 26,
    "commentaires": 3
-  },
-  "3C3VYTd6Ajg": {
-   "titre": "2 dames en même temps aux échecs : c'est permis ? #Shorts",
-   "publiee": "2026-10-22T16:32:29Z",
-   "statut": "public",
-   "duree": "PT44S",
-   "vues": 1006,
-   "jaime": 13,
-   "commentaires": 0
   }
  }
 }
