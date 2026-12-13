@@ -394,3 +394,5 @@
 {"reseau": "facebook", "id": "1636686818476901", "ok": true}
 ### 2026-12-13 12:02 publications/facebook/catalane_fou_f2_1.json
 {"reseau": "facebook", "id": "4565675617083128", "ok": true}
+### 2026-12-13 15:01 publications/facebook/carokann_fou_enferme_a4_1.json
+{"reseau": "facebook", "id": "1696533952110784", "ok": true}
