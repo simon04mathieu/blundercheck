@@ -1,0 +1,133 @@
+{
+ "nom": "magnus_smith_fou_f7_1_fr",
+ "tempo": 1.0,
+ "duree_s": 14.6,
+ "hook": {
+  "texte": "Il prend ton pion :|tu reprends, ou tu sacrifies ?",
+  "fin": 2.8
+ },
+ "question": {
+  "texte": "Il prend ton pion :|tu reprends, ou tu sacrifies ?",
+  "t": 11.4
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "Il prend ton pion."
+  },
+  {
+   "t": 1.38,
+   "texte": "Tu reprends ?"
+  },
+  {
+   "t": 2.8,
+   "texte": "Non !"
+  },
+  {
+   "t": 3.92,
+   "texte": "Ton fou fonce juste à côté de son roi."
+  },
+  {
+   "t": 7.06,
+   "texte": "Échec !"
+  },
+  {
+   "t": 8.22,
+   "texte": "Seul le roi peut le prendre."
+  },
+  {
+   "t": 9.93,
+   "texte": "Et regarde  sa dame est toute seule."
+  },
+  {
+   "t": 11.47,
+   "texte": "Tu la prends !"
+  },
+  {
+   "t": 12.83,
+   "texte": "Alors garde l'œil ouvert quand"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "dxe5",
+   "badge": "gaffe"
+  },
+  {
+   "t": 4.38,
+   "coup": "Bxf7+",
+   "badge": "brillant"
+  },
+  {
+   "t": 9.26,
+   "coup": "Kxf7",
+   "badge": null
+  },
+  {
+   "t": 11.83,
+   "coup": "Qxd8",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 1.38,
+   "type": "fleches"
+  },
+  {
+   "t": 3.92,
+   "type": "fleches"
+  },
+  {
+   "t": 3.92,
+   "type": "zoom"
+  },
+  {
+   "t": 4.38,
+   "type": "coup"
+  },
+  {
+   "t": 7.06,
+   "type": "zoom"
+  },
+  {
+   "t": 9.26,
+   "type": "coup"
+  },
+  {
+   "t": 9.93,
+   "type": "sticker"
+  },
+  {
+   "t": 10.46,
+   "type": "fleches"
+  },
+  {
+   "t": 11.83,
+   "type": "coup"
+  },
+  {
+   "t": 12.83,
+   "type": "sticker"
+  },
+  {
+   "t": 14.03,
+   "type": "position"
+  }
+ ],
+ "musique": "corny_candy.mp3"
+}

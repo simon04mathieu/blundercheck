@@ -2351,3 +2351,7 @@
     voix générée : 239 caractères
     silences coupés : voix 19.36 s -> 14.77 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/elephant_fou_b4_1_fr.mp4 {"voix_brute_s": 14.8, "tempo": 1.0, "video_s": 14.8, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "losing_your_marbles.mp3", "mots_transcrits": 54, "minutage": "12 phrases, 8 coups, 0 pauses"}
+### commandes/perso_magnus_smith_fou_f7_1_fr.json
+    voix générée : 198 caractères
+    silences coupés : voix 15.76 s -> 14.32 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/magnus_smith_fou_f7_1_fr.mp4 {"voix_brute_s": 14.3, "tempo": 1.0, "video_s": 14.4, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "corny_candy.mp3", "mots_transcrits": 45, "minutage": "9 phrases, 4 coups, 0 pauses"}
