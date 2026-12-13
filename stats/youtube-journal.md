@@ -4474,3 +4474,4 @@
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "214"}
 ### 2026-12-13 12:01 publications/youtube/catalane_fou_f2_1.json
 {"id": "6XMQYmBLnjE", "url": "https://www.youtube.com/shorts/6XMQYmBLnjE", "statut": "public", "publier_le": null}
+{"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "214"}
