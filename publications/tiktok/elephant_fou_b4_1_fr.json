@@ -1,0 +1,33 @@
+{
+ "legende": "Cavalier cloué : tu restes, ou tu prends ? 👇 6.Cxd5?? Cxd5 !! 7.Fxd8 Fb4+ 8.Dd2 Fxd2+ 9.Rxd2 Rxd8 Un piège d'échecs par jour. #echecs #chess #echecsfr",
+ "envoyer_apres": "2026-12-13T00:00:00+01:00",
+ "heure_conseillee": "2026-12-13T19:00:00+01:00",
+ "repere": "19 h · elephant_fou_b4_1_fr · 11.7 s",
+ "ia": true,
+ "marque": true,
+ "fichier": "sorties/elephant_fou_b4_1_fr.mp4",
+ "concept": "elephant_fou_b4",
+ "format": "TACTIQUE",
+ "langue": "fr",
+ "duree": 11.7,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "clouage, pièce gagnée",
+  "langue": "fr",
+  "duree_s": 12,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "elephant_fou_b4",
+  "niveau": "1000-1400",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 28,
+  "look": "corail",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}

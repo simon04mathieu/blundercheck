@@ -1,0 +1,29 @@
+{
+ "legende": "His queen grabs your knight: develop, or check? 👇 9...Qxd4?? 10.Bb5+! Bd7 11.Qxd4 (Sicilian Defense) Find your own blunders, free: https://blundercheck.app/try?src=facebook-en\n\n#chess #chesstactics #chesstraps",
+ "envoyer_apres": "2026-12-13T10:00:00+01:00",
+ "fichier": "sorties/site_dame_decouverte_d4_1.mp4",
+ "concept": "site_dame_decouverte_d4",
+ "format": "TACTIQUE",
+ "langue": "en",
+ "duree": 9.4,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "échec à la découverte, gain de dame (valeur du site)",
+  "langue": "en",
+  "duree_s": 9,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "oui",
+  "fin": "boucle",
+  "motif": "site_dame_decouverte_d4",
+  "niveau": "1000-1400",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 26,
+  "look": "papier",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}

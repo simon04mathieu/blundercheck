@@ -1,0 +1,33 @@
+{
+ "legende": "He takes your pawn: take back, or sacrifice? 👇 7.dxe6?? Bxf2+!! 8.Kxf2 Qxd1 (Catalan Opening) One new trap every day. #chess #chesstactics #chesstraps",
+ "envoyer_apres": "2026-12-13T00:00:00+01:00",
+ "heure_conseillee": "2026-12-13T13:00:00+01:00",
+ "repere": "13 h · catalane_fou_f2_1 · 9.8 s",
+ "ia": true,
+ "marque": true,
+ "fichier": "sorties/catalane_fou_f2_1.mp4",
+ "concept": "catalane_fou_f2",
+ "format": "TACTIQUE",
+ "langue": "en",
+ "duree": 9.8,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "sacrifice de fou, dame gagnée",
+  "langue": "en",
+  "duree_s": 10,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "catalane_fou_f2",
+  "niveau": "1000-1400",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 29,
+  "look": "ardoise",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}

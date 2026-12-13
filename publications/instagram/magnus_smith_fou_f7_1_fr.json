@@ -1,0 +1,29 @@
+{
+ "legende": "Il prend ton pion : tu reprends, ou tu sacrifies ? 👇 8...dxe5?? 9.Fxf7+ !! Rxf7 10.Dxd8 Un piège d'échecs par jour.\n\n#echecs #chess #echecsfr",
+ "envoyer_apres": "2026-12-13T13:00:00+01:00",
+ "fichier": "sorties/magnus_smith_fou_f7_1_fr.mp4",
+ "concept": "magnus_smith_fou_f7",
+ "format": "TACTIQUE",
+ "langue": "fr",
+ "duree": 14.4,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "sacrifice de fou, dame gagnée",
+  "langue": "fr",
+  "duree_s": 14,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "magnus_smith_fou_f7",
+  "niveau": "1000-1400",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 26,
+  "look": "ardoise",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}

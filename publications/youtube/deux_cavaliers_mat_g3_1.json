@@ -1,0 +1,36 @@
+{
+ "titre": "Queen attacked: run, or sacrifice? ♟️ #chess #shorts",
+ "description": "Queen attacked: run, or sacrifice? 👇 11.Nf3?? Bxh2+!! 12.Nxh2 Qxf2+!! 13.Kh1 Ng3# (Two Knights Defense)\n\n#chess #shorts",
+ "tags": [
+  "chess",
+  "chess traps",
+  "chess openings",
+  "chess tactics"
+ ],
+ "envoyer_apres": "2026-12-13T19:00:00+01:00",
+ "fichier": "sorties/deux_cavaliers_mat_g3_1.mp4",
+ "concept": "deux_cavaliers_mat_g3",
+ "format": "TACTIQUE",
+ "langue": "en",
+ "duree": 11.6,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "double sacrifice, mat du cavalier",
+  "langue": "en",
+  "duree_s": 12,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "deux_cavaliers_mat_g3",
+  "niveau": "1500-2000",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "mater",
+  "pieces": 28,
+  "look": "papier",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "titre": "His bishop looks safe: develop, or push? ♟️ #chess #shorts",
+ "description": "His bishop looks safe: develop, or push? 👇 5.d3?? a4! 6.Bxa4+ Rxa4 (Caro-Kann Defense) Find your own blunders, free: https://blundercheck.app/try?src=youtube-en\n\n#chess #shorts",
+ "tags": [
+  "chess",
+  "chess traps",
+  "chess openings",
+  "chess tactics"
+ ],
+ "envoyer_apres": "2026-12-13T16:00:00+01:00",
+ "fichier": "sorties/carokann_fou_enferme_a4_1.mp4",
+ "concept": "carokann_fou_enferme_a4",
+ "format": "TACTIQUE",
+ "langue": "en",
+ "duree": 10.4,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "fou enfermé",
+  "langue": "en",
+  "duree_s": 10,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "oui",
+  "fin": "boucle",
+  "motif": "carokann_fou_enferme_a4",
+  "niveau": "900-1300",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 30,
+  "look": "emeraude",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}
