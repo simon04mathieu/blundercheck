@@ -2355,3 +2355,7 @@
     voix générée : 198 caractères
     silences coupés : voix 15.76 s -> 14.32 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/magnus_smith_fou_f7_1_fr.mp4 {"voix_brute_s": 14.3, "tempo": 1.0, "video_s": 14.4, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "corny_candy.mp3", "mots_transcrits": 45, "minutage": "9 phrases, 4 coups, 0 pauses"}
+### commandes/perso_site_dame_decouverte_d4_1.json
+    voix générée : 171 caractères
+    silences coupés : voix 14.24 s -> 9.13 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/site_dame_decouverte_d4_1.mp4 {"voix_brute_s": 9.1, "tempo": 1.0, "video_s": 9.2, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "investigations.mp3", "mots_transcrits": 30, "minutage": "9 phrases, 4 coups, 0 pauses"}
