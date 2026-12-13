@@ -2359,3 +2359,8 @@
     voix générée : 171 caractères
     silences coupés : voix 14.24 s -> 9.13 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/site_dame_decouverte_d4_1.mp4 {"voix_brute_s": 9.1, "tempo": 1.0, "video_s": 9.2, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "investigations.mp3", "mots_transcrits": 30, "minutage": "9 phrases, 4 coups, 0 pauses"}
+## 2026-12-13 00:10 UTC · run 49044097337
+### commandes/perso_carokann_fou_enferme_a4_1.json
+    Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+    silences coupés : voix 14.80 s -> 10.28 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/carokann_fou_enferme_a4_1.mp4 {"voix_brute_s": 10.3, "tempo": 1.0, "video_s": 10.3, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "zoobeedoo.mp3", "mots_transcrits": 33, "minutage": "9 phrases, 4 coups, 0 pauses"}
