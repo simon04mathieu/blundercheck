@@ -392,3 +392,5 @@
 {"reseau": "facebook", "id": "1174510451832313", "ok": true}
 ### 2026-12-13 09:01 publications/facebook/site_dame_decouverte_d4_1.json
 {"reseau": "facebook", "id": "1636686818476901", "ok": true}
+### 2026-12-13 12:02 publications/facebook/catalane_fou_f2_1.json
+{"reseau": "facebook", "id": "4565675617083128", "ok": true}

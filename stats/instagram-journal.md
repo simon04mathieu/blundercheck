@@ -221,3 +221,5 @@
 {"reseau": "instagram", "id": "18057568541818251"}
 ### 2026-12-12 18:02 publications/instagram/deux_cavaliers_mat_h5_1_fr.json
 {"reseau": "instagram", "id": "18156302296554345"}
+### 2026-12-13 12:01 publications/instagram/magnus_smith_fou_f7_1_fr.json
+{"reseau": "instagram", "id": "17925579483459463"}
