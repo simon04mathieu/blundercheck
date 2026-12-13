@@ -1,0 +1,151 @@
+{
+ "nom": "deux_cavaliers_mat_g3_1",
+ "tempo": 1.0,
+ "duree_s": 11.57,
+ "hook": {
+  "texte": "Queen attacked:|run, or sacrifice?",
+  "fin": 2.12
+ },
+ "question": {
+  "texte": "Queen attacked:|run, or sacrifice?",
+  "t": 8.37
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "His knight attacks your queen."
+  },
+  {
+   "t": 1.57,
+   "texte": "Run?"
+  },
+  {
+   "t": 2.12,
+   "texte": "No!"
+  },
+  {
+   "t": 2.63,
+   "texte": "Your bishop crashes in: check!"
+  },
+  {
+   "t": 4.39,
+   "texte": "His knight takes it."
+  },
+  {
+   "t": 5.54,
+   "texte": "Now your queen strikes: check!"
+  },
+  {
+   "t": 7.26,
+   "texte": "He has one square left."
+  },
+  {
+   "t": 8.59,
+   "texte": "Your knight finishes checkmate!"
+  },
+  {
+   "t": 10.07,
+   "texte": "So never panic when"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "Nf3",
+   "badge": "gaffe"
+  },
+  {
+   "t": 2.63,
+   "coup": "Bxh2+",
+   "badge": "brillant"
+  },
+  {
+   "t": 4.83,
+   "coup": "Nxh2",
+   "badge": null
+  },
+  {
+   "t": 6.75,
+   "coup": "Qxf2+",
+   "badge": "brillant"
+  },
+  {
+   "t": 7.76,
+   "coup": "Kh1",
+   "badge": null
+  },
+  {
+   "t": 9.48,
+   "coup": "Ng3#",
+   "badge": "mat"
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 0.84,
+   "type": "fleches"
+  },
+  {
+   "t": 2.12,
+   "type": "fleches"
+  },
+  {
+   "t": 2.63,
+   "type": "coup"
+  },
+  {
+   "t": 4.83,
+   "type": "coup"
+  },
+  {
+   "t": 5.54,
+   "type": "fleches"
+  },
+  {
+   "t": 5.54,
+   "type": "zoom"
+  },
+  {
+   "t": 6.75,
+   "type": "coup"
+  },
+  {
+   "t": 7.76,
+   "type": "coup"
+  },
+  {
+   "t": 8.59,
+   "type": "sticker"
+  },
+  {
+   "t": 8.59,
+   "type": "fleches"
+  },
+  {
+   "t": 9.48,
+   "type": "coup"
+  },
+  {
+   "t": 10.07,
+   "type": "sticker"
+  },
+  {
+   "t": 10.9,
+   "type": "position"
+  }
+ ],
+ "musique": "got_him_from_behind.mp3"
+}
