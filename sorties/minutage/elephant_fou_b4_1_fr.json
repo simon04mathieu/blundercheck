@@ -1,63 +1,59 @@
 {
  "nom": "elephant_fou_b4_1_fr",
  "tempo": 1.0,
- "duree_s": 15.05,
+ "duree_s": 11.73,
  "hook": {
   "texte": "Cavalier cloué :|tu restes, ou tu prends ?",
-  "fin": 3.48
+  "fin": 1.78
  },
  "question": {
   "texte": "Cavalier cloué :|tu restes, ou tu prends ?",
-  "t": 11.85
+  "t": 8.53
  },
  "phrases": [
   {
-   "t": 0.06,
+   "t": 0.0,
    "texte": "Il croque un pion."
   },
   {
-   "t": 1.03,
-   "texte": "Ton cavalier est cloué."
+   "t": 1.09,
+   "texte": "Cloué ?"
   },
   {
-   "t": 2.64,
-   "texte": "Tu prends ?"
+   "t": 1.78,
+   "texte": "Prends quand même !"
   },
   {
-   "t": 3.48,
-   "texte": "Oui !"
-  },
-  {
-   "t": 4.07,
+   "t": 2.92,
    "texte": "Donne-lui ta dame."
   },
   {
-   "t": 4.78,
+   "t": 3.65,
    "texte": "Il la prend."
   },
   {
-   "t": 5.53,
+   "t": 4.38,
    "texte": "Ton fou donne échec !"
   },
   {
-   "t": 7.39,
+   "t": 5.79,
    "texte": "Seule sa dame peut bloquer."
   },
   {
-   "t": 8.6,
+   "t": 7.14,
    "texte": "Tu la manges."
   },
   {
-   "t": 9.33,
+   "t": 7.89,
    "texte": "Son roi reprend."
   },
   {
-   "t": 10.48,
-   "texte": "Et le tien reprend ce fou."
+   "t": 9.04,
+   "texte": "Le tien aussi !"
   },
   {
-   "t": 12.03,
-   "texte": "Alors ne crois jamais au clouage quand"
+   "t": 9.91,
+   "texte": "Alors méfie-toi du clouage quand"
   }
  ],
  "coups": [
@@ -67,37 +63,37 @@
    "badge": "gaffe"
   },
   {
-   "t": 4.07,
+   "t": 2.92,
    "coup": "Nxd5",
    "badge": "brillant"
   },
   {
-   "t": 5.14,
+   "t": 3.99,
    "coup": "Bxd8",
    "badge": null
   },
   {
-   "t": 5.97,
+   "t": 4.8,
    "coup": "Bb4+",
    "badge": null
   },
   {
-   "t": 7.95,
+   "t": 6.41,
    "coup": "Qd2",
    "badge": null
   },
   {
-   "t": 8.8,
+   "t": 7.34,
    "coup": "Bxd2+",
    "badge": null
   },
   {
-   "t": 9.93,
+   "t": 8.43,
    "coup": "Kxd2",
    "badge": null
   },
   {
-   "t": 11.04,
+   "t": 9.48,
    "coup": "Kxd8",
    "badge": null
   }
@@ -117,67 +113,67 @@
    "type": "zoom"
   },
   {
-   "t": 1.03,
+   "t": 1.09,
    "type": "fleches"
   },
   {
-   "t": 2.64,
+   "t": 1.78,
    "type": "sticker"
   },
   {
-   "t": 2.64,
+   "t": 1.78,
    "type": "fleches"
   },
   {
-   "t": 4.07,
+   "t": 2.92,
    "type": "coup"
   },
   {
-   "t": 5.14,
+   "t": 3.99,
    "type": "coup"
   },
   {
-   "t": 5.53,
+   "t": 4.38,
    "type": "fleches"
   },
   {
-   "t": 5.97,
+   "t": 4.8,
    "type": "coup"
   },
   {
-   "t": 7.95,
+   "t": 6.41,
    "type": "coup"
   },
   {
-   "t": 8.6,
+   "t": 7.14,
    "type": "sticker"
   },
   {
-   "t": 8.8,
+   "t": 7.34,
    "type": "coup"
   },
   {
-   "t": 9.93,
+   "t": 8.43,
    "type": "coup"
   },
   {
-   "t": 10.48,
+   "t": 9.04,
    "type": "fleches"
   },
   {
-   "t": 10.48,
+   "t": 9.04,
    "type": "zoom"
   },
   {
-   "t": 11.04,
+   "t": 9.48,
    "type": "coup"
   },
   {
-   "t": 12.03,
+   "t": 9.91,
    "type": "sticker"
   },
   {
-   "t": 14.2,
+   "t": 11.3,
    "type": "position"
   }
  ],

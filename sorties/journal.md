@@ -2368,3 +2368,7 @@
     voix générée : 140 caractères
     silences coupés : voix 12.80 s -> 8.74 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/catalane_fou_f2_1.mp4 {"voix_brute_s": 8.7, "tempo": 1.0, "video_s": 8.8, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "losing_your_marbles.mp3", "mots_transcrits": 29, "minutage": "8 phrases, 4 coups, 0 pauses"}
+### commandes/perso_elephant_fou_b4_1_fr.json
+    voix générée : 208 caractères
+    silences coupés : voix 15.76 s -> 11.53 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/elephant_fou_b4_1_fr.mp4 {"voix_brute_s": 11.5, "tempo": 1.0, "video_s": 11.6, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "losing_your_marbles.mp3", "mots_transcrits": 39, "minutage": "11 phrases, 8 coups, 0 pauses"}
