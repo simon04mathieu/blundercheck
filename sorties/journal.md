@@ -2339,3 +2339,7 @@
     Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
     silences coupés : voix 12.32 s -> 8.87 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/carokann_fou_enferme_a4_1.mp4 {"voix_brute_s": 8.9, "tempo": 1.0, "video_s": 8.9, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "zoobeedoo.mp3", "mots_transcrits": 30, "minutage": "8 phrases, 4 coups, 0 pauses"}
+### commandes/perso_catalane_fou_f2_1.json
+    voix générée : 164 caractères
+    silences coupés : voix 15.04 s -> 10.52 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/catalane_fou_f2_1.mp4 {"voix_brute_s": 10.5, "tempo": 1.0, "video_s": 10.6, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "losing_your_marbles.mp3", "mots_transcrits": 33, "minutage": "9 phrases, 4 coups, 0 pauses"}
