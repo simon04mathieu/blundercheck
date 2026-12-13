@@ -1,5 +1,5 @@
 {
- "date": "2026-12-13T09:01:19.280164+00:00",
+ "date": "2026-12-13T09:11:21.223951+00:00",
  "chaine": {
   "id": "UCOeNkeulS5bvT5MQ9ZjhqmA",
   "nom": "BlunderCheck",
@@ -7,6 +7,15 @@
   "uploads": "UUOeNkeulS5bvT5MQ9ZjhqmA"
  },
  "videos": {
+  "_LOFRbTNhzg": {
+   "titre": "His queen grabs your knight: develop, or check? ♟️ #chess #shorts",
+   "publiee": "2026-12-13T09:01:40Z",
+   "statut": "public",
+   "duree": "PT10S",
+   "vues": 3,
+   "jaime": 0,
+   "commentaires": 0
+  },
   "Qs5mEzY3SDs": {
    "titre": "His bishop attacks your queen: run, or jump? ♟️ #chess #shorts",
    "publiee": "2026-12-12T18:01:35Z",
@@ -21,8 +30,8 @@
    "publiee": "2026-12-12T15:01:37Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 2854,
-   "jaime": 13,
+   "vues": 3363,
+   "jaime": 14,
    "commentaires": 0
   },
   "I8NJbfphh6c": {
@@ -30,7 +39,7 @@
    "publiee": "2026-12-12T12:01:44Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 24516,
+   "vues": 24941,
    "jaime": 42,
    "commentaires": 7
   },
@@ -57,7 +66,7 @@
    "publiee": "2026-12-11T15:01:45Z",
    "statut": "public",
    "duree": "PT12S",
-   "vues": 1626,
+   "vues": 1629,
    "jaime": 8,
    "commentaires": 0
   },
@@ -75,7 +84,7 @@
    "publiee": "2026-12-11T09:01:57Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 7848,
+   "vues": 7749,
    "jaime": 20,
    "commentaires": 2
   },
@@ -93,7 +102,7 @@
    "publiee": "2026-12-10T15:01:51Z",
    "statut": "public",
    "duree": "PT13S",
-   "vues": 23560,
+   "vues": 23553,
    "jaime": 36,
    "commentaires": 0
   },
@@ -111,7 +120,7 @@
    "publiee": "2026-12-10T09:01:48Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 2456,
+   "vues": 2450,
    "jaime": 15,
    "commentaires": 0
   },
@@ -138,7 +147,7 @@
    "publiee": "2026-12-09T12:01:38Z",
    "statut": "public",
    "duree": "PT13S",
-   "vues": 9518,
+   "vues": 9488,
    "jaime": 28,
    "commentaires": 0
   },
@@ -147,7 +156,7 @@
    "publiee": "2026-12-09T09:01:49Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 5083,
+   "vues": 5082,
    "jaime": 13,
    "commentaires": 3
   },
@@ -228,7 +237,7 @@
    "publiee": "2026-12-06T18:01:37Z",
    "statut": "public",
    "duree": "PT24S",
-   "vues": 4301,
+   "vues": 4300,
    "jaime": 34,
    "commentaires": 2
   },
@@ -1796,15 +1805,6 @@
    "duree": "PT1M8S",
    "vues": 219,
    "jaime": 6,
-   "commentaires": 0
-  },
-  "w2FFIgzf_wg": {
-   "titre": "Tu vois le mat en un qu'il n'a pas vu ? Deep Fritz – Kramnik 2006 #echecs #shorts",
-   "publiee": "2026-10-23T19:34:44Z",
-   "statut": "public",
-   "duree": "PT29S",
-   "vues": 1056,
-   "jaime": 13,
    "commentaires": 0
   }
  }
