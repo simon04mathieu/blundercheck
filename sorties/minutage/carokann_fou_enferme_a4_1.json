@@ -1,0 +1,129 @@
+{
+ "nom": "carokann_fou_enferme_a4_1",
+ "tempo": 1.0,
+ "duree_s": 8.97,
+ "hook": {
+  "texte": "His bishop looks safe:|develop, or push?",
+  "fin": 1.66
+ },
+ "question": {
+  "texte": "His bishop looks safe:|develop, or push?",
+  "t": 5.77
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "His bishop looks safe."
+  },
+  {
+   "t": 1.25,
+   "texte": "Develop?"
+  },
+  {
+   "t": 1.66,
+   "texte": "No!"
+  },
+  {
+   "t": 2.19,
+   "texte": "Push your side pawn."
+  },
+  {
+   "t": 3.42,
+   "texte": "Now it has nowhere to run."
+  },
+  {
+   "t": 4.77,
+   "texte": "He grabs the pawn, with check!"
+  },
+  {
+   "t": 6.56,
+   "texte": "Your rook takes him."
+  },
+  {
+   "t": 7.63,
+   "texte": "So think twice when"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "d3",
+   "badge": "gaffe"
+  },
+  {
+   "t": 2.19,
+   "coup": "a4",
+   "badge": null
+  },
+  {
+   "t": 5.21,
+   "coup": "Bxa4+",
+   "badge": null
+  },
+  {
+   "t": 6.9,
+   "coup": "Rxa4",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 1.25,
+   "type": "fleches"
+  },
+  {
+   "t": 1.66,
+   "type": "fleches"
+  },
+  {
+   "t": 2.19,
+   "type": "coup"
+  },
+  {
+   "t": 3.42,
+   "type": "fleches"
+  },
+  {
+   "t": 3.42,
+   "type": "zoom"
+  },
+  {
+   "t": 4.77,
+   "type": "sticker"
+  },
+  {
+   "t": 5.21,
+   "type": "coup"
+  },
+  {
+   "t": 6.56,
+   "type": "fleches"
+  },
+  {
+   "t": 6.9,
+   "type": "coup"
+  },
+  {
+   "t": 7.63,
+   "type": "sticker"
+  },
+  {
+   "t": 8.26,
+   "type": "position"
+  }
+ ],
+ "musique": "zoobeedoo.mp3"
+}

@@ -2334,3 +2334,8 @@
 ## 2026-12-12 00:18 UTC · pièges · run 48904660557
 ### commandes/pieges/recherche_12_12.json
     OK stock/pieges-candidats.md : 10 nouveaux pièges ajoutés, 56 en réserve ; écartés : {'export refusé': 3, 'déjà en réserve': 31, 'variété': 178, 'pas une faute': 1}
+## 2026-12-13 00:04 UTC · run 49043560086
+### commandes/perso_carokann_fou_enferme_a4_1.json
+    Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+    silences coupés : voix 12.32 s -> 8.87 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/carokann_fou_enferme_a4_1.mp4 {"voix_brute_s": 8.9, "tempo": 1.0, "video_s": 8.9, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "zoobeedoo.mp3", "mots_transcrits": 30, "minutage": "8 phrases, 4 coups, 0 pauses"}
