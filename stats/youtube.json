@@ -1,5 +1,5 @@
 {
- "date": "2026-12-13T18:01:24.554630+00:00",
+ "date": "2026-12-13T18:11:13.949039+00:00",
  "chaine": {
   "id": "UCOeNkeulS5bvT5MQ9ZjhqmA",
   "nom": "BlunderCheck",
@@ -7,12 +7,21 @@
   "uploads": "UUOeNkeulS5bvT5MQ9ZjhqmA"
  },
  "videos": {
+  "mXeD1HC4_1g": {
+   "titre": "Queen attacked: run, or sacrifice? ♟️ #chess #shorts",
+   "publiee": "2026-12-13T18:01:38Z",
+   "statut": "public",
+   "duree": "PT12S",
+   "vues": 17,
+   "jaime": 0,
+   "commentaires": 0
+  },
   "p510-_vTS98": {
    "titre": "His bishop looks safe: develop, or push? ♟️ #chess #shorts",
    "publiee": "2026-12-13T15:01:32Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 732,
+   "vues": 774,
    "jaime": 1,
    "commentaires": 0
   },
@@ -30,7 +39,7 @@
    "publiee": "2026-12-13T09:01:40Z",
    "statut": "public",
    "duree": "PT10S",
-   "vues": 2038,
+   "vues": 2084,
    "jaime": 8,
    "commentaires": 0
   },
@@ -39,7 +48,7 @@
    "publiee": "2026-12-12T18:01:35Z",
    "statut": "public",
    "duree": "PT10S",
-   "vues": 20011,
+   "vues": 20224,
    "jaime": 55,
    "commentaires": 12
   },
@@ -66,7 +75,7 @@
    "publiee": "2026-12-12T09:01:33Z",
    "statut": "public",
    "duree": "PT10S",
-   "vues": 12456,
+   "vues": 12598,
    "jaime": 23,
    "commentaires": 1
   },
@@ -75,7 +84,7 @@
    "publiee": "2026-12-11T18:01:44Z",
    "statut": "public",
    "duree": "PT13S",
-   "vues": 6010,
+   "vues": 6013,
    "jaime": 17,
    "commentaires": 3
   },
@@ -84,7 +93,7 @@
    "publiee": "2026-12-11T15:01:45Z",
    "statut": "public",
    "duree": "PT12S",
-   "vues": 1665,
+   "vues": 1666,
    "jaime": 7,
    "commentaires": 0
   },
@@ -93,7 +102,7 @@
    "publiee": "2026-12-11T12:01:42Z",
    "statut": "public",
    "duree": "PT15S",
-   "vues": 1872,
+   "vues": 1882,
    "jaime": 5,
    "commentaires": 0
   },
@@ -102,7 +111,7 @@
    "publiee": "2026-12-11T09:01:57Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 8381,
+   "vues": 8376,
    "jaime": 21,
    "commentaires": 2
   },
@@ -111,7 +120,7 @@
    "publiee": "2026-12-10T18:01:58Z",
    "statut": "public",
    "duree": "PT13S",
-   "vues": 14280,
+   "vues": 14289,
    "jaime": 27,
    "commentaires": 0
   },
@@ -120,7 +129,7 @@
    "publiee": "2026-12-10T15:01:51Z",
    "statut": "public",
    "duree": "PT13S",
-   "vues": 23566,
+   "vues": 23568,
    "jaime": 36,
    "commentaires": 0
   },
@@ -129,7 +138,7 @@
    "publiee": "2026-12-10T12:02:17Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 18967,
+   "vues": 18969,
    "jaime": 36,
    "commentaires": 0
   },
@@ -138,7 +147,7 @@
    "publiee": "2026-12-10T09:01:48Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 2477,
+   "vues": 2484,
    "jaime": 15,
    "commentaires": 0
   },
@@ -147,7 +156,7 @@
    "publiee": "2026-12-09T18:02:13Z",
    "statut": "public",
    "duree": "PT13S",
-   "vues": 22583,
+   "vues": 22584,
    "jaime": 35,
    "commentaires": 2
   },
@@ -174,7 +183,7 @@
    "publiee": "2026-12-09T09:01:49Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 5087,
+   "vues": 5088,
    "jaime": 13,
    "commentaires": 3
   },
@@ -1797,15 +1806,6 @@
    "vues": 1039,
    "jaime": 8,
    "commentaires": 1
-  },
-  "PVn1xPvydaA": {
-   "titre": "Mat en passant : légal ou pas ? (version courte) #echecs #shorts",
-   "publiee": "2026-10-24T15:29:49Z",
-   "statut": "public",
-   "duree": "PT38S",
-   "vues": 951,
-   "jaime": 7,
-   "commentaires": 0
   }
  }
 }
