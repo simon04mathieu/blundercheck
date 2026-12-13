@@ -1,8 +1,40 @@
 {
- "releve": "2026-12-12T08:27:35Z",
+ "releve": "2026-12-13T06:38:03Z",
  "compte": "blundercheckapp",
  "abonnes": 7,
  "publications": [
+  {
+   "id": "18156302296554345",
+   "caption": "Échec du cavalier : tu fourches la dame, ou tu sacrifies ? 👇 10.Rh1?? Cg3+ !! 11",
+   "comments_count": 0,
+   "like_count": 2,
+   "media_product_type": "REELS",
+   "permalink": "https://www.instagram.com/reel/Dg25mnFzoRa/",
+   "timestamp": "2026-12-12T18:02:04+0000",
+   "insights": {
+    "views": 190,
+    "reach": 114,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 2
+   }
+  },
+  {
+   "id": "18057568541818251",
+   "caption": "Dame attaquée : tu recules, ou tu sacrifies ? 👇 11...Cf6?? 12.Fxh7+ !! Cxh7 13.D",
+   "comments_count": 0,
+   "like_count": 2,
+   "media_product_type": "REELS",
+   "permalink": "https://www.instagram.com/reel/Dg2QXhrhB0H/",
+   "timestamp": "2026-12-12T12:01:50+0000",
+   "insights": {
+    "views": 176,
+    "reach": 125,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 2
+   }
+  },
   {
    "id": "18132759547861769",
    "caption": "Son cavalier s'enfuit : tu le chasses, ou échec ? 👇 9.Cf4?? Dd4+ 10.Rf1 Df2# (ga",
@@ -12,8 +44,8 @@
    "permalink": "https://www.instagram.com/reel/Dg0UyRGARWn/",
    "timestamp": "2026-12-11T18:01:57+0000",
    "insights": {
-    "views": 193,
-    "reach": 128,
+    "views": 196,
+    "reach": 130,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0
@@ -28,8 +60,8 @@
    "permalink": "https://www.instagram.com/reel/DgzrldZB382/",
    "timestamp": "2026-12-11T12:01:57+0000",
    "insights": {
-    "views": 158,
-    "reach": 114,
+    "views": 163,
+    "reach": 115,
     "shares": 0,
     "saved": 0,
     "total_interactions": 2
@@ -109,7 +141,7 @@
    "timestamp": "2026-12-08T18:01:59+0000",
    "insights": {
     "views": 204,
-    "reach": 127,
+    "reach": 128,
     "shares": 0,
     "saved": 0,
     "total_interactions": 1
@@ -449,38 +481,6 @@
     "shares": 0,
     "saved": 0,
     "total_interactions": 20
-   }
-  },
-  {
-   "id": "18062408033800828",
-   "caption": "Un cavalier attaqué deux fois. Qui prend ? 👇 1.Dxe3# fait mat. 1.Fxe3 ? Pat (pos",
-   "comments_count": 0,
-   "like_count": 0,
-   "media_product_type": "REELS",
-   "permalink": "https://www.instagram.com/reel/DgQRoqTNmid/",
-   "timestamp": "2026-11-27T18:01:48+0000",
-   "insights": {
-    "views": 184,
-    "reach": 112,
-    "shares": 0,
-    "saved": 0,
-    "total_interactions": 0
-   }
-  },
-  {
-   "id": "18173810788475683",
-   "caption": "Un cavalier chacun. Nulle, ou mat ? 👇 1.Cc7# ! Son propre cavalier enferme le ro",
-   "comments_count": 0,
-   "like_count": 10,
-   "media_product_type": "REELS",
-   "permalink": "https://www.instagram.com/reel/DgPocMZJpbb/",
-   "timestamp": "2026-11-27T12:01:48+0000",
-   "insights": {
-    "views": 1923,
-    "reach": 1196,
-    "shares": 0,
-    "saved": 0,
-    "total_interactions": 10
    }
   }
  ],
