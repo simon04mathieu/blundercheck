@@ -390,3 +390,5 @@
 {"reseau": "facebook", "id": "1833897674512727", "ok": true}
 ### 2026-12-12 18:02 publications/facebook/halosar_cavalier_c7_1.json
 {"reseau": "facebook", "id": "1174510451832313", "ok": true}
+### 2026-12-13 09:01 publications/facebook/site_dame_decouverte_d4_1.json
+{"reseau": "facebook", "id": "1636686818476901", "ok": true}
