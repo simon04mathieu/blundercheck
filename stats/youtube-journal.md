@@ -4513,3 +4513,6 @@
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "217"}
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "217"}
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "217"}
+{"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "217"}
+### 2026-12-13 18:01 publications/youtube/deux_cavaliers_mat_g3_1.json
+{"id": "mXeD1HC4_1g", "url": "https://www.youtube.com/shorts/mXeD1HC4_1g", "statut": "public", "publier_le": null}
