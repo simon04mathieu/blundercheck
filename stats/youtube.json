@@ -1,5 +1,5 @@
 {
- "date": "2026-12-13T15:01:16.687717+00:00",
+ "date": "2026-12-13T15:11:19.221877+00:00",
  "chaine": {
   "id": "UCOeNkeulS5bvT5MQ9ZjhqmA",
   "nom": "BlunderCheck",
@@ -7,12 +7,21 @@
   "uploads": "UUOeNkeulS5bvT5MQ9ZjhqmA"
  },
  "videos": {
+  "p510-_vTS98": {
+   "titre": "His bishop looks safe: develop, or push? ♟️ #chess #shorts",
+   "publiee": "2026-12-13T15:01:32Z",
+   "statut": "public",
+   "duree": "PT11S",
+   "vues": 4,
+   "jaime": 0,
+   "commentaires": 0
+  },
   "6XMQYmBLnjE": {
    "titre": "He takes your pawn: take back, or sacrifice? ♟️ #chess #shorts",
    "publiee": "2026-12-13T12:01:31Z",
    "statut": "public",
    "duree": "PT10S",
-   "vues": 887,
+   "vues": 916,
    "jaime": 4,
    "commentaires": 1
   },
@@ -21,7 +30,7 @@
    "publiee": "2026-12-13T09:01:40Z",
    "statut": "public",
    "duree": "PT10S",
-   "vues": 1712,
+   "vues": 1737,
    "jaime": 5,
    "commentaires": 0
   },
@@ -30,8 +39,8 @@
    "publiee": "2026-12-12T18:01:35Z",
    "statut": "public",
    "duree": "PT10S",
-   "vues": 18565,
-   "jaime": 54,
+   "vues": 18705,
+   "jaime": 55,
    "commentaires": 12
   },
   "pWtr402g-To": {
@@ -39,8 +48,8 @@
    "publiee": "2026-12-12T15:01:37Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 4007,
-   "jaime": 18,
+   "vues": 4649,
+   "jaime": 20,
    "commentaires": 0
   },
   "I8NJbfphh6c": {
@@ -48,7 +57,7 @@
    "publiee": "2026-12-12T12:01:44Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 27475,
+   "vues": 27524,
    "jaime": 45,
    "commentaires": 7
   },
@@ -57,7 +66,7 @@
    "publiee": "2026-12-12T09:01:33Z",
    "statut": "public",
    "duree": "PT10S",
-   "vues": 11675,
+   "vues": 11707,
    "jaime": 21,
    "commentaires": 0
   },
@@ -66,7 +75,7 @@
    "publiee": "2026-12-11T18:01:44Z",
    "statut": "public",
    "duree": "PT13S",
-   "vues": 5933,
+   "vues": 5956,
    "jaime": 17,
    "commentaires": 3
   },
@@ -75,7 +84,7 @@
    "publiee": "2026-12-11T15:01:45Z",
    "statut": "public",
    "duree": "PT12S",
-   "vues": 1640,
+   "vues": 1646,
    "jaime": 8,
    "commentaires": 0
   },
@@ -93,7 +102,7 @@
    "publiee": "2026-12-11T09:01:57Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 8302,
+   "vues": 8296,
    "jaime": 21,
    "commentaires": 2
   },
@@ -120,7 +129,7 @@
    "publiee": "2026-12-10T12:02:17Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 18963,
+   "vues": 18960,
    "jaime": 36,
    "commentaires": 0
   },
@@ -129,7 +138,7 @@
    "publiee": "2026-12-10T09:01:48Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 2476,
+   "vues": 2468,
    "jaime": 15,
    "commentaires": 0
   },
@@ -138,7 +147,7 @@
    "publiee": "2026-12-09T18:02:13Z",
    "statut": "public",
    "duree": "PT13S",
-   "vues": 22579,
+   "vues": 22577,
    "jaime": 35,
    "commentaires": 2
   },
@@ -147,7 +156,7 @@
    "publiee": "2026-12-09T15:01:59Z",
    "statut": "public",
    "duree": "PT13S",
-   "vues": 19153,
+   "vues": 19165,
    "jaime": 36,
    "commentaires": 2
   },
@@ -156,7 +165,7 @@
    "publiee": "2026-12-09T12:01:38Z",
    "statut": "public",
    "duree": "PT13S",
-   "vues": 9589,
+   "vues": 9585,
    "jaime": 28,
    "commentaires": 0
   },
@@ -174,7 +183,7 @@
    "publiee": "2026-12-08T18:01:38Z",
    "statut": "public",
    "duree": "PT13S",
-   "vues": 24629,
+   "vues": 24631,
    "jaime": 104,
    "commentaires": 2
   },
@@ -1796,15 +1805,6 @@
    "duree": "PT38S",
    "vues": 951,
    "jaime": 7,
-   "commentaires": 0
-  },
-  "gJJc-vOWfjE": {
-   "titre": "Le piège de Légal : mat en 7 coups 🐦 #echecs #shorts",
-   "publiee": "2026-10-24T12:36:05Z",
-   "statut": "public",
-   "duree": "PT26S",
-   "vues": 1298,
-   "jaime": 21,
    "commentaires": 0
   }
  }
