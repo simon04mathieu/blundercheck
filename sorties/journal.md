@@ -2376,3 +2376,8 @@
     voix générée : 168 caractères
     silences coupés : voix 14.16 s -> 14.13 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/magnus_smith_fou_f7_1_fr.mp4 {"voix_brute_s": 14.1, "tempo": 1.0, "video_s": 14.2, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "corny_candy.mp3", "mots_transcrits": 40, "minutage": "8 phrases, 4 coups, 0 pauses"}
+## 2026-12-13 00:15 UTC · run 49044480361
+### commandes/perso_catalane_fou_f2_1.json
+    Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+    silences coupés : voix 14.48 s -> 9.60 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/catalane_fou_f2_1.mp4 {"voix_brute_s": 9.6, "tempo": 1.0, "video_s": 9.6, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "losing_your_marbles.mp3", "mots_transcrits": 33, "minutage": "9 phrases, 4 coups, 0 pauses"}
