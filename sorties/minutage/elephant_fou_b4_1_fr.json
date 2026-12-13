@@ -1,0 +1,185 @@
+{
+ "nom": "elephant_fou_b4_1_fr",
+ "tempo": 1.0,
+ "duree_s": 15.05,
+ "hook": {
+  "texte": "Cavalier cloué :|tu restes, ou tu prends ?",
+  "fin": 3.48
+ },
+ "question": {
+  "texte": "Cavalier cloué :|tu restes, ou tu prends ?",
+  "t": 11.85
+ },
+ "phrases": [
+  {
+   "t": 0.06,
+   "texte": "Il croque un pion."
+  },
+  {
+   "t": 1.03,
+   "texte": "Ton cavalier est cloué."
+  },
+  {
+   "t": 2.64,
+   "texte": "Tu prends ?"
+  },
+  {
+   "t": 3.48,
+   "texte": "Oui !"
+  },
+  {
+   "t": 4.07,
+   "texte": "Donne-lui ta dame."
+  },
+  {
+   "t": 4.78,
+   "texte": "Il la prend."
+  },
+  {
+   "t": 5.53,
+   "texte": "Ton fou donne échec !"
+  },
+  {
+   "t": 7.39,
+   "texte": "Seule sa dame peut bloquer."
+  },
+  {
+   "t": 8.6,
+   "texte": "Tu la manges."
+  },
+  {
+   "t": 9.33,
+   "texte": "Son roi reprend."
+  },
+  {
+   "t": 10.48,
+   "texte": "Et le tien reprend ce fou."
+  },
+  {
+   "t": 12.03,
+   "texte": "Alors ne crois jamais au clouage quand"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "Nxd5",
+   "badge": "gaffe"
+  },
+  {
+   "t": 4.07,
+   "coup": "Nxd5",
+   "badge": "brillant"
+  },
+  {
+   "t": 5.14,
+   "coup": "Bxd8",
+   "badge": null
+  },
+  {
+   "t": 5.97,
+   "coup": "Bb4+",
+   "badge": null
+  },
+  {
+   "t": 7.95,
+   "coup": "Qd2",
+   "badge": null
+  },
+  {
+   "t": 8.8,
+   "coup": "Bxd2+",
+   "badge": null
+  },
+  {
+   "t": 9.93,
+   "coup": "Kxd2",
+   "badge": null
+  },
+  {
+   "t": 11.04,
+   "coup": "Kxd8",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 1.03,
+   "type": "fleches"
+  },
+  {
+   "t": 2.64,
+   "type": "sticker"
+  },
+  {
+   "t": 2.64,
+   "type": "fleches"
+  },
+  {
+   "t": 4.07,
+   "type": "coup"
+  },
+  {
+   "t": 5.14,
+   "type": "coup"
+  },
+  {
+   "t": 5.53,
+   "type": "fleches"
+  },
+  {
+   "t": 5.97,
+   "type": "coup"
+  },
+  {
+   "t": 7.95,
+   "type": "coup"
+  },
+  {
+   "t": 8.6,
+   "type": "sticker"
+  },
+  {
+   "t": 8.8,
+   "type": "coup"
+  },
+  {
+   "t": 9.93,
+   "type": "coup"
+  },
+  {
+   "t": 10.48,
+   "type": "fleches"
+  },
+  {
+   "t": 10.48,
+   "type": "zoom"
+  },
+  {
+   "t": 11.04,
+   "type": "coup"
+  },
+  {
+   "t": 12.03,
+   "type": "sticker"
+  },
+  {
+   "t": 14.2,
+   "type": "position"
+  }
+ ],
+ "musique": "losing_your_marbles.mp3"
+}

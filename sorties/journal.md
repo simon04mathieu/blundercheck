@@ -2347,3 +2347,7 @@
     voix générée : 199 caractères
     silences coupés : voix 18.64 s -> 11.47 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/deux_cavaliers_mat_g3_1.mp4 {"voix_brute_s": 11.5, "tempo": 1.0, "video_s": 11.5, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "got_him_from_behind.mp3", "mots_transcrits": 34, "minutage": "9 phrases, 6 coups, 0 pauses"}
+### commandes/perso_elephant_fou_b4_1_fr.json
+    voix générée : 239 caractères
+    silences coupés : voix 19.36 s -> 14.77 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/elephant_fou_b4_1_fr.mp4 {"voix_brute_s": 14.8, "tempo": 1.0, "video_s": 14.8, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "losing_your_marbles.mp3", "mots_transcrits": 54, "minutage": "12 phrases, 8 coups, 0 pauses"}
