@@ -396,3 +396,5 @@
 {"reseau": "facebook", "id": "4565675617083128", "ok": true}
 ### 2026-12-13 15:01 publications/facebook/carokann_fou_enferme_a4_1.json
 {"reseau": "facebook", "id": "1696533952110784", "ok": true}
+### 2026-12-13 18:02 publications/facebook/deux_cavaliers_mat_g3_1.json
+{"reseau": "facebook", "id": "1528166572708060", "ok": true}

@@ -414,3 +414,5 @@ jeton Threads renouvelé (valable 60 jours)
 {"reseau": "threads", "id": "18119566426865280"}
 ### 2026-12-13 15:01 publications/threads/carokann_fou_enferme_a4_1.json
 {"reseau": "threads", "id": "17917643103570027"}
+### 2026-12-13 18:03 publications/threads/deux_cavaliers_mat_g3_1.json
+{"reseau": "threads", "id": "18028850210950313"}

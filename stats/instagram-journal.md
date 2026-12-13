@@ -223,3 +223,5 @@
 {"reseau": "instagram", "id": "18156302296554345"}
 ### 2026-12-13 12:01 publications/instagram/magnus_smith_fou_f7_1_fr.json
 {"reseau": "instagram", "id": "17925579483459463"}
+### 2026-12-13 18:02 publications/instagram/elephant_fou_b4_1_fr.json
+{"reseau": "instagram", "id": "18104984822410124"}
