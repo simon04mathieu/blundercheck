@@ -1,14 +1,14 @@
 {
  "nom": "catalane_fou_f2_1",
  "tempo": 1.0,
- "duree_s": 10.7,
+ "duree_s": 8.88,
  "hook": {
   "texte": "He takes your pawn:|take back, or sacrifice?",
-  "fin": 1.88
+  "fin": 1.66
  },
  "question": {
   "texte": "He takes your pawn:|take back, or sacrifice?",
-  "t": 7.5
+  "t": 5.68
  },
  "phrases": [
   {
@@ -16,35 +16,31 @@
    "texte": "He takes your pawn."
   },
   {
-   "t": 1.03,
+   "t": 0.95,
    "texte": "Take back?"
   },
   {
-   "t": 1.88,
+   "t": 1.66,
    "texte": "No!"
   },
   {
-   "t": 2.31,
-   "texte": "Your bishop crashes in, right by his king."
+   "t": 2.13,
+   "texte": "Check, right by his king!"
   },
   {
-   "t": 4.88,
-   "texte": "Check!"
-  },
-  {
-   "t": 5.39,
+   "t": 3.45,
    "texte": "His king grabs it."
   },
   {
-   "t": 6.66,
+   "t": 4.62,
    "texte": "And now his queen is all alone."
   },
   {
-   "t": 8.35,
+   "t": 6.49,
    "texte": "Take her!"
   },
   {
-   "t": 8.98,
+   "t": 7.16,
    "texte": "So stay sharp when"
   }
  ],
@@ -55,17 +51,17 @@
    "badge": "gaffe"
   },
   {
-   "t": 2.31,
+   "t": 2.13,
    "coup": "Bxf2+",
    "badge": "brillant"
   },
   {
-   "t": 5.89,
+   "t": 3.89,
    "coup": "Kxf2",
    "badge": null
   },
   {
-   "t": 8.59,
+   "t": 6.75,
    "coup": "Qxd1",
    "badge": null
   }
@@ -85,39 +81,43 @@
    "type": "zoom"
   },
   {
-   "t": 1.03,
+   "t": 0.95,
    "type": "fleches"
   },
   {
-   "t": 1.88,
+   "t": 1.66,
    "type": "fleches"
   },
   {
-   "t": 2.31,
+   "t": 2.13,
    "type": "coup"
   },
   {
-   "t": 5.89,
-   "type": "coup"
-  },
-  {
-   "t": 6.66,
-   "type": "fleches"
-  },
-  {
-   "t": 6.66,
-   "type": "zoom"
-  },
-  {
-   "t": 8.59,
-   "type": "coup"
-  },
-  {
-   "t": 8.98,
+   "t": 3.45,
    "type": "sticker"
   },
   {
-   "t": 10.09,
+   "t": 3.89,
+   "type": "coup"
+  },
+  {
+   "t": 4.62,
+   "type": "fleches"
+  },
+  {
+   "t": 4.62,
+   "type": "zoom"
+  },
+  {
+   "t": 6.75,
+   "type": "coup"
+  },
+  {
+   "t": 7.16,
+   "type": "sticker"
+  },
+  {
+   "t": 8.27,
    "type": "position"
   }
  ],
