@@ -1,0 +1,33 @@
+{
+ "legende": "Son fou attaque ta dame : tu fuis, ou tu sautes ? 👇 7...Fg4?? 8.Cb5 !! Fxf3 9.Cxc7# Un piège d'échecs par jour. #echecs #chess #echecsfr",
+ "envoyer_apres": "2026-12-14T00:00:00+01:00",
+ "heure_conseillee": "2026-12-14T13:00:00+01:00",
+ "repere": "13 h · halosar_cavalier_c7_1_fr · 13.4 s",
+ "ia": true,
+ "marque": true,
+ "fichier": "sorties/halosar_cavalier_c7_1_fr.mp4",
+ "concept": "halosar_cavalier_c7",
+ "format": "TACTIQUE",
+ "langue": "fr",
+ "duree": 13.4,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "menace de mat, mat",
+  "langue": "fr",
+  "duree_s": 13,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "halosar_cavalier_c7",
+  "niveau": "1000-1400",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "mater",
+  "pieces": 28,
+  "look": "corail",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}

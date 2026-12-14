@@ -31,6 +31,35 @@
   "ligne_uci": "d7c6 f2f1q a3c5 a7a6 d8a8"
  },
  {
+  "nom": "alapin_clouage_d7_1",
+  "langue": "en",
+  "concept": "alapin_clouage_d7",
+  "sujet": "Knight pinned: protect your queen, or jump? ♟️",
+  "reseaux": {
+   "youtube": "programmé 2026-12-14",
+   "tiktok-en": "programmé 2026-12-14",
+   "facebook": "programmé 2026-12-14",
+   "threads": "programmé 2026-12-14"
+  },
+  "statut": "programmé",
+  "test": null,
+  "variante": null,
+  "position_depart": "r2qkb1r/pp2pppp/1n1p4/3Pn3/B5b1/5N2/PP3PPP/RNBQK2R b",
+  "position_finale": "r2qkb1r/pp2pppp/1n1p4/3Pn3/B5b1/5N2/PP3PPP/RNBQK2R b",
+  "positions": [
+   "r2qkb1r/pp1Bpppp/3p4/3PN3/8/8/PP3PPP/RNBbK2R b",
+   "r2qkb1r/pp1npppp/3p4/3PN3/B5b1/8/PP3PPP/RNBQK2R b",
+   "r2qkb1r/pp1npppp/3p4/3PN3/B7/8/PP3PPP/RNBbK2R w",
+   "r2qkb1r/pp1npppp/3p4/3Pn3/B5b1/5N2/PP3PPP/RNBQK2R w",
+   "r2qkb1r/pp2pppp/1n1p4/3Pn3/B5b1/5N2/PP3PPP/RNBQK2R b",
+   "r3kb1r/pp1Npppp/3p4/3P4/8/8/PP3PPP/RNBbK2R b",
+   "r3kb1r/pp1qpppp/3p4/3PN3/8/8/PP3PPP/RNBbK2R w",
+   "r4b1r/pp1kpppp/3p4/3P4/8/8/PP3PPP/RNBK3R b",
+   "r4b1r/pp1kpppp/3p4/3P4/8/8/PP3PPP/RNBbK2R w"
+  ],
+  "ligne_uci": ""
+ },
+ {
   "nom": "analyse_celebre_1",
   "langue": "fr",
   "concept": "analyse_celebre",
@@ -686,12 +715,12 @@
   "concept": "carokann_fou_enferme_a4",
   "sujet": "His bishop looks safe: develop, or push? ♟️",
   "reseaux": {
-   "youtube": "programmé 2026-12-13",
-   "tiktok-en": "programmé 2026-12-13",
-   "facebook": "programmé 2026-12-13",
-   "threads": "programmé 2026-12-13"
+   "youtube": "publié 2026-12-13",
+   "tiktok-en": "publié 2026-12-13",
+   "facebook": "publié 2026-12-13",
+   "threads": "publié 2026-12-13"
   },
-  "statut": "programmé",
+  "statut": "publié",
   "test": null,
   "variante": null,
   "position_depart": "rnbqkbnr/1p2pppp/8/p2p4/8/1B6/PPPP1PPP/RNBQK1NR w",
@@ -728,12 +757,12 @@
   "concept": "catalane_fou_f2",
   "sujet": "He takes your pawn: take back, or sacrifice? ♟️",
   "reseaux": {
-   "youtube": "programmé 2026-12-13",
-   "tiktok-en": "programmé 2026-12-13",
-   "facebook": "programmé 2026-12-13",
-   "threads": "programmé 2026-12-13"
+   "youtube": "publié 2026-12-13",
+   "tiktok-en": "publié 2026-12-13",
+   "facebook": "publié 2026-12-13",
+   "threads": "publié 2026-12-13"
   },
-  "statut": "programmé",
+  "statut": "publié",
   "test": null,
   "variante": null,
   "position_depart": "rnbq1rk1/pp3ppp/4pn2/2bP4/8/6P1/PP2PPBP/RNBQK1NR w",
@@ -1593,12 +1622,12 @@
   "concept": "deux_cavaliers_mat_g3",
   "sujet": "Queen attacked: run, or sacrifice? ♟️",
   "reseaux": {
-   "youtube": "programmé 2026-12-13",
-   "tiktok-en": "programmé 2026-12-13",
-   "facebook": "programmé 2026-12-13",
-   "threads": "programmé 2026-12-13"
+   "youtube": "publié 2026-12-13",
+   "tiktok-en": "publié 2026-12-13",
+   "facebook": "publié 2026-12-13",
+   "threads": "publié 2026-12-13"
   },
-  "statut": "programmé",
+  "statut": "publié",
   "test": null,
   "variante": null,
   "position_depart": "r1b2rk1/p1p3pp/2pb4/3p1p2/3Pn2q/3B4/PPPN1PPP/R1BQR1K1 w",
@@ -1886,10 +1915,10 @@
   "concept": "elephant_fou_b4",
   "sujet": "Cavalier cloué : tu restes, ou tu prends ? 👇 6.Cxd5?? Cxd5 !! 7.Fxd8 Fb4+ 8.Dd2 Fxd2+ 9.Rxd2 Rxd8 Un piège d'é",
   "reseaux": {
-   "tiktok": "programmé 2026-12-13",
-   "instagram": "programmé 2026-12-13"
+   "tiktok": "publié 2026-12-13",
+   "instagram": "publié 2026-12-13"
   },
-  "statut": "programmé",
+  "statut": "publié",
   "test": null,
   "variante": null,
   "position_depart": "r1bqkb1r/pppn1ppp/5n2/3p2B1/3P4/2N5/PP2PPPP/R2QKBNR w",
@@ -2793,6 +2822,33 @@
   "ligne_uci": ""
  },
  {
+  "nom": "gambit_dame_coin_f3_1",
+  "langue": "en",
+  "concept": "gambit_dame_coin_f3",
+  "sujet": "He grabs back a pawn: recapture, or aim at the corner? ♟️",
+  "reseaux": {
+   "youtube": "programmé 2026-12-14",
+   "tiktok-en": "programmé 2026-12-14",
+   "facebook": "programmé 2026-12-14",
+   "threads": "programmé 2026-12-14"
+  },
+  "statut": "programmé",
+  "test": null,
+  "variante": null,
+  "position_depart": "rnbqkbnr/p3pppp/2p5/1P6/2pP4/4P3/1P3PPP/RNBQKBNR b",
+  "position_finale": "rnbqkbnr/p3pppp/2p5/1P6/2pP4/4P3/1P3PPP/RNBQKBNR b",
+  "positions": [
+   "r1bqkbnr/p3pppp/2Q5/1p6/2pP4/4P3/1P3PPP/RNB1KBNR b",
+   "r1bqkbnr/p3pppp/2n5/1p6/2pP4/4PQ2/1P3PPP/RNB1KBNR w",
+   "r2qkbnr/p2bpppp/2Q5/1p6/2pP4/4P3/1P3PPP/RNB1KBNR w",
+   "r2qkbnr/p2bpppp/Q7/1p6/2pP4/4P3/1P3PPP/RNB1KBNR b",
+   "rnbqkbnr/p3pppp/2p5/1P6/2pP4/4P3/1P3PPP/RNBQKBNR b",
+   "rnbqkbnr/p3pppp/8/1p6/2pP4/4P3/1P3PPP/RNBQKBNR w",
+   "rnbqkbnr/p3pppp/8/1p6/2pP4/4PQ2/1P3PPP/RNB1KBNR b"
+  ],
+  "ligne_uci": ""
+ },
+ {
   "nom": "gambit_from_mat_g3_1",
   "langue": "en",
   "concept": "gambit_from_mat_g3",
@@ -2988,6 +3044,29 @@
    "threads": "publié 2026-12-12"
   },
   "statut": "publié",
+  "test": null,
+  "variante": null,
+  "position_depart": "rnb1kb1r/ppp1pppp/5n2/8/1q6/2N1BQ2/PPP3PP/2KR1BNR b",
+  "position_finale": "rnb1kb1r/ppp1pppp/5n2/8/1q6/2N1BQ2/PPP3PP/2KR1BNR b",
+  "positions": [
+   "rn2kb1r/ppN1pppp/5n2/8/1q6/4Bb2/PPP3PP/2KR1BNR b",
+   "rn2kb1r/ppp1pppp/5n2/1N6/1q4b1/4BQ2/PPP3PP/2KR1BNR b",
+   "rn2kb1r/ppp1pppp/5n2/1N6/1q6/4Bb2/PPP3PP/2KR1BNR w",
+   "rn2kb1r/ppp1pppp/5n2/8/1q4b1/2N1BQ2/PPP3PP/2KR1BNR w",
+   "rnb1kb1r/ppp1pppp/5n2/8/1q6/2N1BQ2/PPP3PP/2KR1BNR b"
+  ],
+  "ligne_uci": ""
+ },
+ {
+  "nom": "halosar_cavalier_c7_1_fr",
+  "langue": "fr",
+  "concept": "halosar_cavalier_c7",
+  "sujet": "Son fou attaque ta dame : tu fuis, ou tu sautes ? 👇 7...Fg4?? 8.Cb5 !! Fxf3 9.Cxc7# Un piège d'échecs par jour",
+  "reseaux": {
+   "tiktok": "programmé 2026-12-14",
+   "instagram": "programmé 2026-12-14"
+  },
+  "statut": "programmé",
   "test": null,
   "variante": null,
   "position_depart": "rnb1kb1r/ppp1pppp/5n2/8/1q6/2N1BQ2/PPP3PP/2KR1BNR b",
@@ -3594,10 +3673,10 @@
   "concept": "magnus_smith_fou_f7",
   "sujet": "Il prend ton pion : tu reprends, ou tu sacrifies ? 👇 8...dxe5?? 9.Fxf7+ !! Rxf7 10.Dxd8 Un piège d'échecs par ",
   "reseaux": {
-   "tiktok": "programmé 2026-12-13",
-   "instagram": "programmé 2026-12-13"
+   "tiktok": "publié 2026-12-13",
+   "instagram": "publié 2026-12-13"
   },
-  "statut": "programmé",
+  "statut": "publié",
   "test": null,
   "variante": null,
   "position_depart": "r1bqkb1r/p3pp1p/2pp1np1/4P3/2B5/2N5/PPP2PPP/R1BQK2R b",
@@ -4843,6 +4922,29 @@
   "ligne_uci": ""
  },
  {
+  "nom": "petrov_fourchette_e5_1_fr",
+  "langue": "fr",
+  "concept": "petrov_fourchette_e5",
+  "sujet": "Dame et fou en fourchette : tu fuis, ou échec ? 👇 10...Cf6?? 11.De5+ Fe6 12.Dxe6# Un piège d'échecs par jour.",
+  "reseaux": {
+   "tiktok": "programmé 2026-12-14",
+   "instagram": "programmé 2026-12-14"
+  },
+  "statut": "programmé",
+  "test": null,
+  "variante": null,
+  "position_depart": "rnbq1b1r/ppp1k1pp/8/3B3Q/4n3/8/PPPP1PPP/RNB1K2R b",
+  "position_finale": "rnbq1b1r/ppp1k1pp/8/3B3Q/4n3/8/PPPP1PPP/RNB1K2R b",
+  "positions": [
+   "rn1q1b1r/ppp1k1pp/4Qn2/3B4/8/8/PPPP1PPP/RNB1K2R b",
+   "rn1q1b1r/ppp1k1pp/4bn2/3BQ3/8/8/PPPP1PPP/RNB1K2R w",
+   "rnbq1b1r/ppp1k1pp/5n2/3B3Q/8/8/PPPP1PPP/RNB1K2R w",
+   "rnbq1b1r/ppp1k1pp/5n2/3BQ3/8/8/PPPP1PPP/RNB1K2R b",
+   "rnbq1b1r/ppp1k1pp/8/3B3Q/4n3/8/PPPP1PPP/RNB1K2R b"
+  ],
+  "ligne_uci": ""
+ },
+ {
   "nom": "petrov_run_block_1",
   "langue": "en",
   "concept": "petrov_run_block",
@@ -4870,6 +4972,31 @@
    "rnbqkb1r/pppp1ppp/5n2/4N3/8/8/PPPPQPPP/RNB1KB1R w",
    "rnbqkb1r/pppp1ppp/8/4N3/4n3/8/PPPP1PPP/RNBQKB1R w",
    "rnbqkb1r/pppp1ppp/8/4N3/4n3/8/PPPPQPPP/RNB1KB1R b"
+  ],
+  "ligne_uci": ""
+ },
+ {
+  "nom": "philidor_mat_f7_1",
+  "langue": "en",
+  "concept": "philidor_mat_f7",
+  "sujet": "He grabs your pawn: chase his knight, or aim at his king? ♟️",
+  "reseaux": {
+   "youtube": "programmé 2026-12-14",
+   "tiktok-en": "programmé 2026-12-14",
+   "facebook": "programmé 2026-12-14",
+   "threads": "programmé 2026-12-14"
+  },
+  "statut": "programmé",
+  "test": null,
+  "variante": null,
+  "position_depart": "r1bqkb1r/pppn1ppp/3p1n2/4P3/2B1P3/5N2/PPP2PPP/RNBQK2R b",
+  "position_finale": "r1bqkb1r/pppn1ppp/3p1n2/4P3/2B1P3/5N2/PPP2PPP/RNBQK2R b",
+  "positions": [
+   "r1bqkb1r/ppp2Qpp/3p4/2n1P3/2B1n3/5N2/PPP2PPP/RNB1K2R b",
+   "r1bqkb1r/ppp2ppp/3p4/2nQP3/2B1n3/5N2/PPP2PPP/RNB1K2R w",
+   "r1bqkb1r/pppn1ppp/3p1n2/4P3/2B1P3/5N2/PPP2PPP/RNBQK2R b",
+   "r1bqkb1r/pppn1ppp/3p4/3QP3/2B1n3/5N2/PPP2PPP/RNB1K2R b",
+   "r1bqkb1r/pppn1ppp/3p4/4P3/2B1n3/5N2/PPP2PPP/RNBQK2R w"
   ],
   "ligne_uci": ""
  },
@@ -7850,12 +7977,12 @@
   "concept": "site_dame_decouverte_d4",
   "sujet": "His queen grabs your knight: develop, or check? ♟️",
   "reseaux": {
-   "youtube": "programmé 2026-12-13",
-   "tiktok-en": "programmé 2026-12-13",
-   "facebook": "programmé 2026-12-13",
-   "threads": "programmé 2026-12-13"
+   "youtube": "publié 2026-12-13",
+   "tiktok-en": "publié 2026-12-13",
+   "facebook": "publié 2026-12-13",
+   "threads": "publié 2026-12-13"
   },
-  "statut": "programmé",
+  "statut": "publié",
   "test": null,
   "variante": null,
   "position_depart": "r1b1kb1r/pp3ppp/4pn2/3q4/3N4/3B4/PP3PPP/RNBQ1RK1 b",
@@ -7995,6 +8122,33 @@
    "5k2/1N6/3K1P2/4B3/8/8/8/8 b",
    "8/1q1P1k2/3K1P2/4B3/8/8/8/8 w",
    "8/q2P1k2/3K1P2/4B3/8/8/8/8 b"
+  ],
+  "ligne_uci": ""
+ },
+ {
+  "nom": "stafford_dame_d1_1",
+  "langue": "en",
+  "concept": "stafford_dame_d1",
+  "sujet": "He takes your knight: trade queens, or sacrifice? ♟️",
+  "reseaux": {
+   "youtube": "programmé 2026-12-14",
+   "tiktok-en": "programmé 2026-12-14",
+   "facebook": "programmé 2026-12-14",
+   "threads": "programmé 2026-12-14"
+  },
+  "statut": "programmé",
+  "test": null,
+  "variante": null,
+  "position_depart": "r1bqk2r/ppp2ppp/2p5/2b1P3/4n3/3P4/PPP2PPP/RNBQKB1R w",
+  "position_finale": "r1bqk2r/ppp2ppp/2p5/2b1P3/4n3/3P4/PPP2PPP/RNBQKB1R w",
+  "positions": [
+   "r1bqk2r/ppp2ppp/2p5/2b1P3/4P3/8/PPP2PPP/RNBQKB1R b",
+   "r1bqk2r/ppp2ppp/2p5/2b1P3/4n3/3P4/PPP2PPP/RNBQKB1R w",
+   "r1bqk2r/ppp2ppp/2p5/4P3/4P3/8/PPP1KbPP/RNBQ1B1R b",
+   "r1bqk2r/ppp2ppp/2p5/4P3/4P3/8/PPP2bPP/RNBQKB1R w",
+   "r2qk2r/ppp2ppp/2p5/4P3/4P1b1/8/PPP1KbPP/RNBQ1B1R w",
+   "r2qk2r/ppp2ppp/2p5/4P3/4P1b1/8/PPP2KPP/RNBQ1B1R b",
+   "r3k2r/ppp2ppp/2p5/4P3/4P1b1/8/PPP2KPP/RNBq1B1R w"
   ],
   "ligne_uci": ""
  },

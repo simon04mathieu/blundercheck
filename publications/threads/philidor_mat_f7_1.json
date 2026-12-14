@@ -1,0 +1,29 @@
+{
+ "legende": "He grabs your pawn: chase his knight, or aim at his king? 👇 5...Nxe4?? 6.Qd5! Ndc5 7.Qxf7# (Philidor Defense)\n\n#chess #chesstactics #chesstraps",
+ "envoyer_apres": "2026-12-14T10:00:00+01:00",
+ "fichier": "sorties/philidor_mat_f7_1.mp4",
+ "concept": "philidor_mat_f7",
+ "format": "TACTIQUE",
+ "langue": "en",
+ "duree": 10.0,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "deux menaces, mat",
+  "langue": "en",
+  "duree_s": 10,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "philidor_mat_f7",
+  "niveau": "900-1300",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "mater",
+  "pieces": 30,
+  "look": "ardoise",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}

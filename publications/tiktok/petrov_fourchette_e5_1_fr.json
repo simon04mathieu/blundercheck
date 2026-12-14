@@ -1,0 +1,33 @@
+{
+ "legende": "Dame et fou en fourchette : tu fuis, ou échec ? 👇 10...Cf6?? 11.De5+ Fe6 12.Dxe6# Un piège d'échecs par jour. #echecs #chess #echecsfr",
+ "envoyer_apres": "2026-12-14T00:00:00+01:00",
+ "heure_conseillee": "2026-12-14T19:00:00+01:00",
+ "repere": "19 h · petrov_fourchette_e5_1_fr · 10.7 s",
+ "ia": true,
+ "marque": true,
+ "fichier": "sorties/petrov_fourchette_e5_1_fr.mp4",
+ "concept": "petrov_fourchette_e5",
+ "format": "TACTIQUE",
+ "langue": "fr",
+ "duree": 10.7,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "fourchette ignorée, mat",
+  "langue": "fr",
+  "duree_s": 11,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "petrov_fourchette_e5",
+  "niveau": "1000-1400",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "mater",
+  "pieces": 27,
+  "look": "papier",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}
