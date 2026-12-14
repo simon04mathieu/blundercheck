@@ -1,14 +1,14 @@
 {
  "nom": "petrov_fourchette_e5_1_fr",
  "tempo": 1.0,
- "duree_s": 9.96,
+ "duree_s": 10.72,
  "hook": {
   "texte": "Dame et fou en fourchette :|tu fuis, ou échec ?",
-  "fin": 3.39
+  "fin": 3.41
  },
  "question": {
   "texte": "Dame et fou en fourchette :|tu fuis, ou échec ?",
-  "t": 6.76
+  "t": 7.52
  },
  "phrases": [
   {
@@ -20,23 +20,23 @@
    "texte": "Tu fuis ?"
   },
   {
-   "t": 3.39,
+   "t": 3.41,
    "texte": "Non !"
   },
   {
-   "t": 3.82,
+   "t": 4.39,
    "texte": "Échec en plein centre !"
   },
   {
-   "t": 5.41,
+   "t": 6.0,
    "texte": "Il bloque avec son fou."
   },
   {
-   "t": 6.86,
+   "t": 7.35,
    "texte": "Prends-le  échec et mat !"
   },
   {
-   "t": 8.36,
+   "t": 9.12,
    "texte": "Alors reste calme quand"
   }
  ],
@@ -47,17 +47,17 @@
    "badge": "gaffe"
   },
   {
-   "t": 3.82,
+   "t": 4.39,
    "coup": "Qe5+",
    "badge": "brillant"
   },
   {
-   "t": 5.75,
+   "t": 6.24,
    "coup": "Be6",
    "badge": null
   },
   {
-   "t": 7.39,
+   "t": 8.09,
    "coup": "Qxe6#",
    "badge": "mat"
   }
@@ -81,31 +81,35 @@
    "type": "fleches"
   },
   {
-   "t": 3.39,
+   "t": 3.41,
    "type": "fleches"
   },
   {
-   "t": 3.82,
+   "t": 4.39,
    "type": "coup"
   },
   {
-   "t": 5.75,
+   "t": 4.39,
+   "type": "zoom"
+  },
+  {
+   "t": 6.24,
    "type": "coup"
   },
   {
-   "t": 6.86,
+   "t": 7.35,
    "type": "fleches"
   },
   {
-   "t": 7.39,
+   "t": 8.09,
    "type": "coup"
   },
   {
-   "t": 8.36,
+   "t": 9.12,
    "type": "sticker"
   },
   {
-   "t": 9.37,
+   "t": 10.11,
    "type": "position"
   }
  ],
