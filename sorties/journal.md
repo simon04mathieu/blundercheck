@@ -2386,3 +2386,7 @@
     Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
     silences coupés : voix 22.72 s -> 14.39 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/alapin_clouage_d7_1.mp4 {"voix_brute_s": 14.4, "tempo": 1.0, "video_s": 14.4, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "baby_animals_playing.mp3", "mots_transcrits": 49, "minutage": "13 phrases, 8 coups, 0 pauses"}
+### commandes/perso_gambit_dame_coin_f3_1.json
+    voix générée : 223 caractères
+    silences coupés : voix 18.96 s -> 12.54 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/gambit_dame_coin_f3_1.mp4 {"voix_brute_s": 12.5, "tempo": 1.0, "video_s": 12.6, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "corny_candy.mp3", "mots_transcrits": 43, "minutage": "11 phrases, 6 coups, 0 pauses"}

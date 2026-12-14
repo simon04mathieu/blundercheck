@@ -1,0 +1,167 @@
+{
+ "nom": "gambit_dame_coin_f3_1",
+ "tempo": 1.0,
+ "duree_s": 12.82,
+ "hook": {
+  "texte": "He grabs back a pawn:|recapture, or aim at the corner?",
+  "fin": 2.32
+ },
+ "question": {
+  "texte": "He grabs back a pawn:|recapture, or aim at the corner?",
+  "t": 9.62
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "He grabs your pawn back."
+  },
+  {
+   "t": 1.37,
+   "texte": "Recapture too?"
+  },
+  {
+   "t": 2.32,
+   "texte": "No!"
+  },
+  {
+   "t": 2.91,
+   "texte": "Your queen jumps out."
+  },
+  {
+   "t": 4.04,
+   "texte": "His corner rook is hit!"
+  },
+  {
+   "t": 5.31,
+   "texte": "He blocks with his knight."
+  },
+  {
+   "t": 6.44,
+   "texte": "Take it with check!"
+  },
+  {
+   "t": 7.71,
+   "texte": "His bishop covers."
+  },
+  {
+   "t": 8.66,
+   "texte": "Your queen slips away."
+  },
+  {
+   "t": 10.01,
+   "texte": "You won a whole knight!"
+  },
+  {
+   "t": 11.16,
+   "texte": "So think twice when"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "cxb5",
+   "badge": "gaffe"
+  },
+  {
+   "t": 3.23,
+   "coup": "Qf3",
+   "badge": "brillant"
+  },
+  {
+   "t": 5.67,
+   "coup": "Nc6",
+   "badge": null
+  },
+  {
+   "t": 6.92,
+   "coup": "Qxc6+",
+   "badge": null
+  },
+  {
+   "t": 8.15,
+   "coup": "Bd7",
+   "badge": null
+  },
+  {
+   "t": 9.14,
+   "coup": "Qa6",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 1.37,
+   "type": "fleches"
+  },
+  {
+   "t": 2.32,
+   "type": "fleches"
+  },
+  {
+   "t": 3.23,
+   "type": "coup"
+  },
+  {
+   "t": 4.04,
+   "type": "fleches"
+  },
+  {
+   "t": 4.04,
+   "type": "zoom"
+  },
+  {
+   "t": 5.31,
+   "type": "sticker"
+  },
+  {
+   "t": 5.67,
+   "type": "coup"
+  },
+  {
+   "t": 6.44,
+   "type": "fleches"
+  },
+  {
+   "t": 6.44,
+   "type": "zoom"
+  },
+  {
+   "t": 6.92,
+   "type": "coup"
+  },
+  {
+   "t": 8.15,
+   "type": "coup"
+  },
+  {
+   "t": 8.66,
+   "type": "fleches"
+  },
+  {
+   "t": 9.14,
+   "type": "coup"
+  },
+  {
+   "t": 10.01,
+   "type": "sticker"
+  },
+  {
+   "t": 11.87,
+   "type": "position"
+  }
+ ],
+ "musique": "corny_candy.mp3"
+}
