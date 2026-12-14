@@ -1,5 +1,5 @@
 {
- "date": "2026-12-14T18:11:18.653444+00:00",
+ "date": "2026-12-14T18:21:18.232600+00:00",
  "chaine": {
   "id": "UCOeNkeulS5bvT5MQ9ZjhqmA",
   "nom": "BlunderCheck",
@@ -12,7 +12,7 @@
    "publiee": "2026-12-14T18:01:42Z",
    "statut": "public",
    "duree": "PT13S",
-   "vues": 0,
+   "vues": 7,
    "jaime": 0,
    "commentaires": 0
   },
@@ -21,8 +21,8 @@
    "publiee": "2026-12-14T15:01:50Z",
    "statut": "public",
    "duree": "PT13S",
-   "vues": 1209,
-   "jaime": 13,
+   "vues": 1282,
+   "jaime": 14,
    "commentaires": 0
   },
   "jVIICX8_4FI": {
@@ -30,7 +30,7 @@
    "publiee": "2026-12-14T12:01:35Z",
    "statut": "public",
    "duree": "PT15S",
-   "vues": 1351,
+   "vues": 1347,
    "jaime": 11,
    "commentaires": 0
   },
@@ -39,7 +39,7 @@
    "publiee": "2026-12-14T09:01:47Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 3346,
+   "vues": 3392,
    "jaime": 9,
    "commentaires": 1
   },
@@ -48,7 +48,7 @@
    "publiee": "2026-12-13T18:01:38Z",
    "statut": "public",
    "duree": "PT12S",
-   "vues": 13441,
+   "vues": 13477,
    "jaime": 35,
    "commentaires": 0
   },
@@ -57,7 +57,7 @@
    "publiee": "2026-12-13T15:01:32Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 2103,
+   "vues": 2134,
    "jaime": 3,
    "commentaires": 0
   },
@@ -66,7 +66,7 @@
    "publiee": "2026-12-13T12:01:31Z",
    "statut": "public",
    "duree": "PT10S",
-   "vues": 1864,
+   "vues": 1835,
    "jaime": 8,
    "commentaires": 1
   },
@@ -75,7 +75,7 @@
    "publiee": "2026-12-13T09:01:40Z",
    "statut": "public",
    "duree": "PT10S",
-   "vues": 7876,
+   "vues": 7920,
    "jaime": 12,
    "commentaires": 0
   },
@@ -84,16 +84,16 @@
    "publiee": "2026-12-12T18:01:35Z",
    "statut": "public",
    "duree": "PT10S",
-   "vues": 25783,
+   "vues": 25816,
    "jaime": 59,
-   "commentaires": 12
+   "commentaires": 13
   },
   "pWtr402g-To": {
    "titre": "Knight kicked: retreat, or sacrifice? ♟️ #chess #shorts",
    "publiee": "2026-12-12T15:01:37Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 7002,
+   "vues": 7032,
    "jaime": 31,
    "commentaires": 0
   },
@@ -102,7 +102,7 @@
    "publiee": "2026-12-12T12:01:44Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 30416,
+   "vues": 30410,
    "jaime": 46,
    "commentaires": 7
   },
@@ -120,7 +120,7 @@
    "publiee": "2026-12-11T18:01:44Z",
    "statut": "public",
    "duree": "PT13S",
-   "vues": 6714,
+   "vues": 6673,
    "jaime": 17,
    "commentaires": 3
   },
@@ -147,7 +147,7 @@
    "publiee": "2026-12-11T09:01:57Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 9063,
+   "vues": 9075,
    "jaime": 22,
    "commentaires": 2
   },
@@ -201,7 +201,7 @@
    "publiee": "2026-12-09T15:01:59Z",
    "statut": "public",
    "duree": "PT13S",
-   "vues": 19175,
+   "vues": 19174,
    "jaime": 36,
    "commentaires": 2
   },
@@ -1074,7 +1074,7 @@
    "publiee": "2026-11-15T12:51:28Z",
    "statut": "public",
    "duree": "PT19S",
-   "vues": 27782,
+   "vues": 27780,
    "jaime": 85,
    "commentaires": 9
   },
