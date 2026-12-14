@@ -2411,3 +2411,7 @@
     Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
     silences coupés : voix 22.72 s -> 14.39 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/alapin_clouage_d7_1.mp4 {"voix_brute_s": 14.4, "tempo": 1.0, "video_s": 14.4, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "baby_animals_playing.mp3", "mots_transcrits": 49, "minutage": "13 phrases, 8 coups, 0 pauses"}
+### commandes/perso_petrov_fourchette_e5_1_fr.json
+    voix générée : 155 caractères
+    silences coupés : voix 12.96 s -> 9.86 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/petrov_fourchette_e5_1_fr.mp4 {"voix_brute_s": 9.9, "tempo": 1.0, "video_s": 9.9, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "losing_your_marbles.mp3", "mots_transcrits": 30, "minutage": "7 phrases, 4 coups, 0 pauses"}
