@@ -227,3 +227,5 @@
 {"reseau": "instagram", "id": "18104984822410124"}
 ### 2026-12-14 12:01 publications/instagram/halosar_cavalier_c7_1_fr.json
 {"reseau": "instagram", "id": "18185878960428978"}
+### 2026-12-14 18:02 publications/instagram/petrov_fourchette_e5_1_fr.json
+{"reseau": "instagram", "id": "18391226104239113"}

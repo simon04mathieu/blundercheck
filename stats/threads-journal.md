@@ -422,3 +422,5 @@ jeton Threads renouvelé (valable 60 jours)
 {"reseau": "threads", "id": "18121059194105649"}
 ### 2026-12-14 15:02 publications/threads/gambit_dame_coin_f3_1.json
 {"reseau": "threads", "id": "18206382727388527"}
+### 2026-12-14 18:03 publications/threads/stafford_dame_d1_1.json
+{"reseau": "threads", "id": "18120814997161480"}

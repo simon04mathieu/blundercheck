@@ -404,3 +404,5 @@
 {"reseau": "facebook", "id": "1007355742032501", "ok": true}
 ### 2026-12-14 15:01 publications/facebook/gambit_dame_coin_f3_1.json
 {"reseau": "facebook", "id": "1839210780692236", "ok": true}
+### 2026-12-14 18:02 publications/facebook/stafford_dame_d1_1.json
+{"reseau": "facebook", "id": "1472127467832938", "ok": true}
