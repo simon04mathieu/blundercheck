@@ -1,0 +1,133 @@
+{
+ "nom": "halosar_cavalier_c7_1_fr",
+ "tempo": 1.0,
+ "duree_s": 13.45,
+ "hook": {
+  "texte": "Son fou attaque ta dame :|tu fuis, ou tu sautes ?",
+  "fin": 2.59
+ },
+ "question": {
+  "texte": "Son fou attaque ta dame :|tu fuis, ou tu sautes ?",
+  "t": 10.25
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "Son fou attaque ta dame."
+  },
+  {
+   "t": 1.39,
+   "texte": "Tu fuis ?"
+  },
+  {
+   "t": 2.59,
+   "texte": "Non !"
+  },
+  {
+   "t": 3.85,
+   "texte": "Ton cavalier saute sur le côté."
+  },
+  {
+   "t": 5.36,
+   "texte": "Mat en vue !"
+  },
+  {
+   "t": 6.52,
+   "texte": "Il prend quand même ta dame."
+  },
+  {
+   "t": 7.91,
+   "texte": "Gourmand !"
+  },
+  {
+   "t": 8.52,
+   "texte": "Le cavalier prend : échec et mat !"
+  },
+  {
+   "t": 11.29,
+   "texte": "Alors ne panique jamais quand"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "Bg4",
+   "badge": "gaffe"
+  },
+  {
+   "t": 4.53,
+   "coup": "Nb5",
+   "badge": "brillant"
+  },
+  {
+   "t": 6.86,
+   "coup": "Bxf3",
+   "badge": null
+  },
+  {
+   "t": 9.69,
+   "coup": "Nxc7#",
+   "badge": "mat"
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 0.88,
+   "type": "fleches"
+  },
+  {
+   "t": 3.85,
+   "type": "fleches"
+  },
+  {
+   "t": 3.85,
+   "type": "zoom"
+  },
+  {
+   "t": 4.53,
+   "type": "coup"
+  },
+  {
+   "t": 5.36,
+   "type": "fleches"
+  },
+  {
+   "t": 6.52,
+   "type": "sticker"
+  },
+  {
+   "t": 6.86,
+   "type": "coup"
+  },
+  {
+   "t": 8.52,
+   "type": "fleches"
+  },
+  {
+   "t": 9.69,
+   "type": "coup"
+  },
+  {
+   "t": 11.29,
+   "type": "sticker"
+  },
+  {
+   "t": 12.76,
+   "type": "position"
+  }
+ ],
+ "musique": "corny_candy.mp3"
+}
