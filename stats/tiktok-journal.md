@@ -4308,3 +4308,8 @@ http.client.IncompleteRead: IncompleteRead(263 bytes read)
 {"compte": "BlunderCheck", "utilisateur": "blundercheckapp", "abonnes": 21, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
 {"compte": "BlunderCheck", "utilisateur": "blundercheckapp", "abonnes": 21, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
 {"compte": "BlunderCheck", "utilisateur": "blundercheckapp", "abonnes": 21, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
+{"compte": "BlunderCheck", "utilisateur": "blundercheckapp", "abonnes": 21, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
+### 2026-12-14 00:15 publications/tiktok/halosar_cavalier_c7_1_fr.json
+{"publish_id": "v_inbox_file~v2.7718946484628391958", "mode": "brouillon", "vie_privee": null, "legende": "Son fou attaque ta dame : tu fuis, ou tu sautes ? 👇 7...Fg4?? 8.Cb5 !! Fxf3 9.Cxc7# Un piège d'échecs par jour.\n\nTrouvé en 3 secondes ? Abonne-toi et prouve-le demain.\n\n#echecs #chess #echecsfr #chesstok #puzzle"}
+### 2026-12-14 00:15 publications/tiktok/petrov_fourchette_e5_1_fr.json
+{"publish_id": "v_inbox_file~v2.7718946057073395734", "mode": "brouillon", "vie_privee": null, "legende": "Dame et fou en fourchette : tu fuis, ou échec ? 👇 10...Cf6?? 11.De5+ Fe6 12.Dxe6# Un piège d'échecs par jour.\n\nSeuls les vrais joueurs trouvent. Trouvé ? Abonne-toi.\n\n#echecs #chess #echecsfr #chesstok #puzzle"}
