@@ -1,0 +1,159 @@
+{
+ "nom": "stafford_dame_d1_1",
+ "tempo": 1.0,
+ "duree_s": 12.41,
+ "hook": {
+  "texte": "He takes your knight:|trade queens, or sacrifice?",
+  "fin": 1.8
+ },
+ "question": {
+  "texte": "He takes your knight:|trade queens, or sacrifice?",
+  "t": 9.21
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "He takes your knight."
+  },
+  {
+   "t": 1.11,
+   "texte": "Trade queens?"
+  },
+  {
+   "t": 1.8,
+   "texte": "No!"
+  },
+  {
+   "t": 2.35,
+   "texte": "Your bishop crashes in: check!"
+  },
+  {
+   "t": 4.07,
+   "texte": "His king steps aside."
+  },
+  {
+   "t": 5.44,
+   "texte": "Your other bishop check again!"
+  },
+  {
+   "t": 7.04,
+   "texte": "Now he must take the first one."
+  },
+  {
+   "t": 8.75,
+   "texte": "His queen is all alone."
+  },
+  {
+   "t": 10.14,
+   "texte": "Take her!"
+  },
+  {
+   "t": 10.83,
+   "texte": "So don't rush when"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "dxe4",
+   "badge": "gaffe"
+  },
+  {
+   "t": 2.77,
+   "coup": "Bxf2+",
+   "badge": "brillant"
+  },
+  {
+   "t": 4.53,
+   "coup": "Ke2",
+   "badge": null
+  },
+  {
+   "t": 6.27,
+   "coup": "Bg4+",
+   "badge": null
+  },
+  {
+   "t": 7.9,
+   "coup": "Kxf2",
+   "badge": null
+  },
+  {
+   "t": 10.42,
+   "coup": "Qxd1",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 1.11,
+   "type": "fleches"
+  },
+  {
+   "t": 1.8,
+   "type": "fleches"
+  },
+  {
+   "t": 2.77,
+   "type": "coup"
+  },
+  {
+   "t": 4.53,
+   "type": "coup"
+  },
+  {
+   "t": 5.44,
+   "type": "fleches"
+  },
+  {
+   "t": 5.44,
+   "type": "zoom"
+  },
+  {
+   "t": 6.27,
+   "type": "coup"
+  },
+  {
+   "t": 7.9,
+   "type": "coup"
+  },
+  {
+   "t": 8.75,
+   "type": "sticker"
+  },
+  {
+   "t": 8.75,
+   "type": "fleches"
+  },
+  {
+   "t": 8.75,
+   "type": "zoom"
+  },
+  {
+   "t": 10.42,
+   "type": "coup"
+  },
+  {
+   "t": 10.83,
+   "type": "sticker"
+  },
+  {
+   "t": 11.7,
+   "type": "position"
+  }
+ ],
+ "musique": "sneaky_spelunking.mp3"
+}

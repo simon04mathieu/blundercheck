@@ -2402,3 +2402,7 @@
     voix générée : 182 caractères
     silences coupés : voix 14.72 s -> 9.93 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/philidor_mat_f7_1.mp4 {"voix_brute_s": 9.9, "tempo": 1.0, "video_s": 10.0, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "baby_animals_playing.mp3", "mots_transcrits": 35, "minutage": "8 phrases, 4 coups, 0 pauses"}
+### commandes/perso_stafford_dame_d1_1.json
+    voix générée : 209 caractères
+    silences coupés : voix 18.72 s -> 12.29 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/stafford_dame_d1_1.mp4 {"voix_brute_s": 12.3, "tempo": 1.0, "video_s": 12.3, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "sneaky_spelunking.mp3", "mots_transcrits": 39, "minutage": "10 phrases, 6 coups, 0 pauses"}
