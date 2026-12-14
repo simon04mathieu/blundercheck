@@ -1,5 +1,5 @@
 {
- "date": "2026-12-14T09:01:31.067503+00:00",
+ "date": "2026-12-14T09:11:18.502136+00:00",
  "chaine": {
   "id": "UCOeNkeulS5bvT5MQ9ZjhqmA",
   "nom": "BlunderCheck",
@@ -7,13 +7,22 @@
   "uploads": "UUOeNkeulS5bvT5MQ9ZjhqmA"
  },
  "videos": {
+  "2dpRiF5JR3c": {
+   "titre": "He grabs your pawn: chase his knight, or aim at his king? ♟️ #chess #shorts",
+   "publiee": "2026-12-14T09:01:47Z",
+   "statut": "public",
+   "duree": "PT11S",
+   "vues": 1,
+   "jaime": 0,
+   "commentaires": 0
+  },
   "mXeD1HC4_1g": {
    "titre": "Queen attacked: run, or sacrifice? ♟️ #chess #shorts",
    "publiee": "2026-12-13T18:01:38Z",
    "statut": "public",
    "duree": "PT12S",
-   "vues": 9515,
-   "jaime": 30,
+   "vues": 9610,
+   "jaime": 31,
    "commentaires": 0
   },
   "p510-_vTS98": {
@@ -30,7 +39,7 @@
    "publiee": "2026-12-13T12:01:31Z",
    "statut": "public",
    "duree": "PT10S",
-   "vues": 1613,
+   "vues": 1657,
    "jaime": 8,
    "commentaires": 1
   },
@@ -39,7 +48,7 @@
    "publiee": "2026-12-13T09:01:40Z",
    "statut": "public",
    "duree": "PT10S",
-   "vues": 5300,
+   "vues": 5351,
    "jaime": 11,
    "commentaires": 0
   },
@@ -48,7 +57,7 @@
    "publiee": "2026-12-12T18:01:35Z",
    "statut": "public",
    "duree": "PT10S",
-   "vues": 24300,
+   "vues": 24326,
    "jaime": 58,
    "commentaires": 12
   },
@@ -66,7 +75,7 @@
    "publiee": "2026-12-12T12:01:44Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 30278,
+   "vues": 30307,
    "jaime": 46,
    "commentaires": 7
   },
@@ -75,7 +84,7 @@
    "publiee": "2026-12-12T09:01:33Z",
    "statut": "public",
    "duree": "PT10S",
-   "vues": 19077,
+   "vues": 19192,
    "jaime": 28,
    "commentaires": 1
   },
@@ -93,7 +102,7 @@
    "publiee": "2026-12-11T15:01:45Z",
    "statut": "public",
    "duree": "PT12S",
-   "vues": 1787,
+   "vues": 1830,
    "jaime": 7,
    "commentaires": 0
   },
@@ -120,7 +129,7 @@
    "publiee": "2026-12-10T18:01:58Z",
    "statut": "public",
    "duree": "PT13S",
-   "vues": 14386,
+   "vues": 14387,
    "jaime": 29,
    "commentaires": 0
   },
@@ -156,7 +165,7 @@
    "publiee": "2026-12-09T18:02:13Z",
    "statut": "public",
    "duree": "PT13S",
-   "vues": 22596,
+   "vues": 22597,
    "jaime": 35,
    "commentaires": 2
   },
@@ -1146,7 +1155,7 @@
    "publiee": "2026-11-12T13:09:20Z",
    "statut": "public",
    "duree": "PT44S",
-   "vues": 5148,
+   "vues": 5147,
    "jaime": 68,
    "commentaires": 0
   },
@@ -1796,15 +1805,6 @@
    "duree": "PT22S",
    "vues": 832,
    "jaime": 11,
-   "commentaires": 1
-  },
-  "wZ9nzOw-h24": {
-   "titre": "Le piège Kieninger (gambit Budapest) : mat en 8 coups 🐦 #echecs #shorts",
-   "publiee": "2026-10-24T18:32:00Z",
-   "statut": "public",
-   "duree": "PT23S",
-   "vues": 1039,
-   "jaime": 8,
    "commentaires": 1
   }
  }
