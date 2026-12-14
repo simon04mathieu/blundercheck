@@ -1,5 +1,5 @@
 {
- "date": "2026-12-14T12:31:22.359187+00:00",
+ "date": "2026-12-14T12:41:23.209594+00:00",
  "chaine": {
   "id": "UCOeNkeulS5bvT5MQ9ZjhqmA",
   "nom": "BlunderCheck",
@@ -12,8 +12,8 @@
    "publiee": "2026-12-14T12:01:35Z",
    "statut": "public",
    "duree": "PT15S",
-   "vues": 46,
-   "jaime": 0,
+   "vues": 73,
+   "jaime": 1,
    "commentaires": 0
   },
   "2dpRiF5JR3c": {
@@ -21,7 +21,7 @@
    "publiee": "2026-12-14T09:01:47Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 1377,
+   "vues": 1434,
    "jaime": 10,
    "commentaires": 0
   },
@@ -30,7 +30,7 @@
    "publiee": "2026-12-13T18:01:38Z",
    "statut": "public",
    "duree": "PT12S",
-   "vues": 11455,
+   "vues": 11534,
    "jaime": 32,
    "commentaires": 0
   },
@@ -48,7 +48,7 @@
    "publiee": "2026-12-13T12:01:31Z",
    "statut": "public",
    "duree": "PT10S",
-   "vues": 1728,
+   "vues": 1740,
    "jaime": 8,
    "commentaires": 1
   },
@@ -57,7 +57,7 @@
    "publiee": "2026-12-13T09:01:40Z",
    "statut": "public",
    "duree": "PT10S",
-   "vues": 6283,
+   "vues": 6336,
    "jaime": 12,
    "commentaires": 0
   },
@@ -75,7 +75,7 @@
    "publiee": "2026-12-12T15:01:37Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 6567,
+   "vues": 6575,
    "jaime": 26,
    "commentaires": 0
   },
@@ -93,7 +93,7 @@
    "publiee": "2026-12-12T09:01:33Z",
    "statut": "public",
    "duree": "PT10S",
-   "vues": 20637,
+   "vues": 20741,
    "jaime": 28,
    "commentaires": 2
   },
@@ -102,7 +102,7 @@
    "publiee": "2026-12-11T18:01:44Z",
    "statut": "public",
    "duree": "PT13S",
-   "vues": 6495,
+   "vues": 6619,
    "jaime": 17,
    "commentaires": 3
   },
@@ -129,7 +129,7 @@
    "publiee": "2026-12-11T09:01:57Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 8770,
+   "vues": 8785,
    "jaime": 22,
    "commentaires": 2
   },
@@ -165,7 +165,7 @@
    "publiee": "2026-12-10T09:01:48Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 2516,
+   "vues": 2520,
    "jaime": 15,
    "commentaires": 0
   },
