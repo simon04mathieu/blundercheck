@@ -2398,3 +2398,7 @@
     voix générée : 168 caractères
     silences coupés : voix 15.20 s -> 11.43 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/petrov_fourchette_e5_1_fr.mp4 {"voix_brute_s": 11.4, "tempo": 1.0, "video_s": 11.5, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "losing_your_marbles.mp3", "mots_transcrits": 34, "minutage": "7 phrases, 4 coups, 0 pauses"}
+### commandes/perso_philidor_mat_f7_1.json
+    voix générée : 182 caractères
+    silences coupés : voix 14.72 s -> 9.93 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/philidor_mat_f7_1.mp4 {"voix_brute_s": 9.9, "tempo": 1.0, "video_s": 10.0, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "baby_animals_playing.mp3", "mots_transcrits": 35, "minutage": "8 phrases, 4 coups, 0 pauses"}

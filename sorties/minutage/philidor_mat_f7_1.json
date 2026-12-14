@@ -1,0 +1,125 @@
+{
+ "nom": "philidor_mat_f7_1",
+ "tempo": 1.0,
+ "duree_s": 10.03,
+ "hook": {
+  "texte": "He grabs your pawn:|chase his knight, or aim at his king?",
+  "fin": 2.22
+ },
+ "question": {
+  "texte": "He grabs your pawn:|chase his knight, or aim at his king?",
+  "t": 6.83
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "He grabs your pawn."
+  },
+  {
+   "t": 1.13,
+   "texte": "Chase the knight away?"
+  },
+  {
+   "t": 2.22,
+   "texte": "No!"
+  },
+  {
+   "t": 2.67,
+   "texte": "Your queen steps up, right in the middle."
+  },
+  {
+   "t": 4.79,
+   "texte": "Two threats at once!"
+  },
+  {
+   "t": 5.9,
+   "texte": "He brings a knight back to help."
+  },
+  {
+   "t": 7.55,
+   "texte": "Too late checkmate!"
+  },
+  {
+   "t": 8.67,
+   "texte": "So look twice when"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "Nxe4",
+   "badge": "gaffe"
+  },
+  {
+   "t": 3.17,
+   "coup": "Qd5",
+   "badge": "brillant"
+  },
+  {
+   "t": 6.32,
+   "coup": "Ndc5",
+   "badge": null
+  },
+  {
+   "t": 8.1,
+   "coup": "Qxf7#",
+   "badge": "mat"
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 1.13,
+   "type": "fleches"
+  },
+  {
+   "t": 2.22,
+   "type": "fleches"
+  },
+  {
+   "t": 3.17,
+   "type": "coup"
+  },
+  {
+   "t": 4.79,
+   "type": "fleches"
+  },
+  {
+   "t": 4.79,
+   "type": "sticker"
+  },
+  {
+   "t": 6.32,
+   "type": "coup"
+  },
+  {
+   "t": 7.55,
+   "type": "fleches"
+  },
+  {
+   "t": 8.1,
+   "type": "coup"
+  },
+  {
+   "t": 8.67,
+   "type": "sticker"
+  },
+  {
+   "t": 9.34,
+   "type": "position"
+  }
+ ],
+ "musique": "baby_animals_playing.mp3"
+}
