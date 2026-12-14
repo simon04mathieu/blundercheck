@@ -2918,7 +2918,7 @@ _P14 = {
 "halosar_cavalier_c7_1_fr": ("blancs", "Son fou attaque ta dame :|tu fuis, ou tu sautes ?",
 """[p """ + H12 + """] [m Bg4 gaffe] [z e4 1.24 1.2] Son fou attaque [f !g4f3] ta dame. Tu fuis ? [h] Non ! [f c3b5] Ton cavalier [m Nb5 brillant] [x impact] saute sur le côté. [f !b5c7] Mat en vue ! [s tag c7 1.2 MENACE_DE_MAT] Il prend [m Bxf3] quand même ta dame. Gourmand ! [f b5c7] Le cavalier prend : [m Nxc7# mat] [x impact] échec et mat ! [s tag c7 1.5 ÉCHEC_ET_MAT] Alors ne panique jamais [p """ + H12 + """] quand"""),
 "petrov_fourchette_e5_1_fr": ("blancs", "Dame et fou en fourchette :|tu fuis, ou échec ?",
-"""[p """ + P12 + """] [m Nf6 gaffe] [z f6 1.24 1.2] Son cavalier fourche [f !f6h5 !f6d5] ta dame et ton fou. Tu fuis ? [h] [f h5e5] Non ! [m Qe5+ brillant] [x impact] Échec en plein centre ! Il [m Be6] bloque avec son fou. [f e5e6] Prends-le : [m Qxe6# mat] [x impact] échec et mat ! [s tag e6 1.5 ÉCHEC_ET_MAT] Alors reste calme [p """ + P12 + """] quand"""),
+"""[p """ + P12 + """] [m Nf6 gaffe] [z f6 1.24 1.2] Son cavalier fourche [f !f6h5 !f6d5] ta dame et ton fou. Tu fuis ? [h] [f h5e5] Non ! [m Qe5+ brillant] [x impact] [z e6 1.18 1.0] Échec en plein centre ! Il [m Be6] bloque avec son fou. [f e5e6] Prends-le : [m Qxe6# mat] [x impact] échec et mat ! [s tag e6 1.5 ÉCHEC_ET_MAT] Alors reste calme [p """ + P12 + """] quand"""),
 }
 PERSO.update({k: {"cote": c, "sous_titres": "phrase", "hook": h, "script": sc, "voix": _lu(sc)} for k, (c, h, sc) in _P14.items()})
 QUESTIONS.update({k: v[1] for k, v in _P14.items()})
