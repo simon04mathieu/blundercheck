@@ -1,0 +1,117 @@
+{
+ "nom": "petrov_fourchette_e5_1_fr",
+ "tempo": 1.0,
+ "duree_s": 11.59,
+ "hook": {
+  "texte": "Dame et fou en fourchette :|tu fuis, ou échec ?",
+  "fin": 4.33
+ },
+ "question": {
+  "texte": "Dame et fou en fourchette :|tu fuis, ou échec ?",
+  "t": 8.39
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "Son cavalier attaque ta dame et ton fou."
+  },
+  {
+   "t": 2.21,
+   "texte": "Tu fuis avec la dame ?"
+  },
+  {
+   "t": 4.33,
+   "texte": "Non !"
+  },
+  {
+   "t": 5.19,
+   "texte": "Échec en plein centre !"
+  },
+  {
+   "t": 6.4,
+   "texte": "Il bloque avec son fou."
+  },
+  {
+   "t": 7.69,
+   "texte": "Prends-le  échec et mat !"
+  },
+  {
+   "t": 9.43,
+   "texte": "Alors reste calme quand"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "Nf6",
+   "badge": "gaffe"
+  },
+  {
+   "t": 5.19,
+   "coup": "Qe5+",
+   "badge": "brillant"
+  },
+  {
+   "t": 6.6,
+   "coup": "Be6",
+   "badge": null
+  },
+  {
+   "t": 8.22,
+   "coup": "Qxe6#",
+   "badge": "mat"
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 0.98,
+   "type": "fleches"
+  },
+  {
+   "t": 4.33,
+   "type": "fleches"
+  },
+  {
+   "t": 4.33,
+   "type": "zoom"
+  },
+  {
+   "t": 5.19,
+   "type": "coup"
+  },
+  {
+   "t": 6.6,
+   "type": "coup"
+  },
+  {
+   "t": 7.69,
+   "type": "fleches"
+  },
+  {
+   "t": 8.22,
+   "type": "coup"
+  },
+  {
+   "t": 9.43,
+   "type": "sticker"
+  },
+  {
+   "t": 11.0,
+   "type": "position"
+  }
+ ],
+ "musique": "losing_your_marbles.mp3"
+}
