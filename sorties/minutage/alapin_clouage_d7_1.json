@@ -1,0 +1,197 @@
+{
+ "nom": "alapin_clouage_d7_1",
+ "tempo": 1.0,
+ "duree_s": 14.45,
+ "hook": {
+  "texte": "Knight pinned:|protect your queen, or jump?",
+  "fin": 1.84
+ },
+ "question": {
+  "texte": "Knight pinned:|protect your queen, or jump?",
+  "t": 11.25
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "Your knight is pinned."
+  },
+  {
+   "t": 1.21,
+   "texte": "Stay put?"
+  },
+  {
+   "t": 1.84,
+   "texte": "No!"
+  },
+  {
+   "t": 2.51,
+   "texte": "Jump into the middle."
+  },
+  {
+   "t": 3.48,
+   "texte": "He takes your queen."
+  },
+  {
+   "t": 4.47,
+   "texte": "Greedy!"
+  },
+  {
+   "t": 5.02,
+   "texte": "Your bishop strikes check!"
+  },
+  {
+   "t": 6.34,
+   "texte": "Only his queen can take it."
+  },
+  {
+   "t": 7.97,
+   "texte": "Your knight takes her."
+  },
+  {
+   "t": 9.1,
+   "texte": "His king takes back."
+  },
+  {
+   "t": 10.33,
+   "texte": "And your king grabs that bishop."
+  },
+  {
+   "t": 12.0,
+   "texte": "A piece up!"
+  },
+  {
+   "t": 12.77,
+   "texte": "So never fear a pin when"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "Nbd7",
+   "badge": "gaffe"
+  },
+  {
+   "t": 2.77,
+   "coup": "Nxe5",
+   "badge": "brillant"
+  },
+  {
+   "t": 3.86,
+   "coup": "Bxd1",
+   "badge": null
+  },
+  {
+   "t": 5.91,
+   "coup": "Bxd7+",
+   "badge": null
+  },
+  {
+   "t": 7.16,
+   "coup": "Qxd7",
+   "badge": null
+  },
+  {
+   "t": 8.39,
+   "coup": "Nxd7",
+   "badge": null
+  },
+  {
+   "t": 9.52,
+   "coup": "Kxd7",
+   "badge": null
+  },
+  {
+   "t": 10.93,
+   "coup": "Kxd1",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 1.21,
+   "type": "fleches"
+  },
+  {
+   "t": 1.21,
+   "type": "sticker"
+  },
+  {
+   "t": 1.84,
+   "type": "fleches"
+  },
+  {
+   "t": 2.77,
+   "type": "coup"
+  },
+  {
+   "t": 3.86,
+   "type": "coup"
+  },
+  {
+   "t": 5.02,
+   "type": "fleches"
+  },
+  {
+   "t": 5.02,
+   "type": "zoom"
+  },
+  {
+   "t": 5.91,
+   "type": "coup"
+  },
+  {
+   "t": 7.16,
+   "type": "coup"
+  },
+  {
+   "t": 7.97,
+   "type": "sticker"
+  },
+  {
+   "t": 7.97,
+   "type": "fleches"
+  },
+  {
+   "t": 7.97,
+   "type": "zoom"
+  },
+  {
+   "t": 8.39,
+   "type": "coup"
+  },
+  {
+   "t": 9.52,
+   "type": "coup"
+  },
+  {
+   "t": 10.33,
+   "type": "fleches"
+  },
+  {
+   "t": 10.93,
+   "type": "coup"
+  },
+  {
+   "t": 12.0,
+   "type": "sticker"
+  },
+  {
+   "t": 13.86,
+   "type": "position"
+  }
+ ],
+ "musique": "baby_animals_playing.mp3"
+}

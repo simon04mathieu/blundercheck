@@ -2381,3 +2381,8 @@
     Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
     silences coupés : voix 14.48 s -> 9.60 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/catalane_fou_f2_1.mp4 {"voix_brute_s": 9.6, "tempo": 1.0, "video_s": 9.6, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "losing_your_marbles.mp3", "mots_transcrits": 33, "minutage": "9 phrases, 4 coups, 0 pauses"}
+## 2026-12-14 00:04 UTC · run 49182427739
+### commandes/perso_alapin_clouage_d7_1.json
+    Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+    silences coupés : voix 22.72 s -> 14.39 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/alapin_clouage_d7_1.mp4 {"voix_brute_s": 14.4, "tempo": 1.0, "video_s": 14.4, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "baby_animals_playing.mp3", "mots_transcrits": 49, "minutage": "13 phrases, 8 coups, 0 pauses"}
