@@ -398,3 +398,5 @@
 {"reseau": "facebook", "id": "1696533952110784", "ok": true}
 ### 2026-12-13 18:02 publications/facebook/deux_cavaliers_mat_g3_1.json
 {"reseau": "facebook", "id": "1528166572708060", "ok": true}
+### 2026-12-14 09:01 publications/facebook/philidor_mat_f7_1.json
+{"reseau": "facebook", "id": "1170417515401065", "ok": true}
