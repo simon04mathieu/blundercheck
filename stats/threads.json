@@ -1,8 +1,68 @@
 {
- "releve": "2026-12-13T06:39:01Z",
+ "releve": "2026-12-14T06:48:33Z",
  "compte": "blundercheckapp",
  "abonnes": 2,
  "publications": [
+  {
+   "id": "18028850210950313",
+   "media_type": "VIDEO",
+   "permalink": "https://www.threads.com/@blundercheckapp/post/Dg5ef0ygZxY",
+   "text": "Queen attacked: run, or sacrifice? 👇 11.Nf3?? Bxh2+!! 12.Nxh2 Qxf2+!! 13.Kh1 Ng3",
+   "timestamp": "2026-12-13T18:03:00+0000",
+   "insights": {
+    "views": 0,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "17917643103570027",
+   "media_type": "VIDEO",
+   "permalink": "https://www.threads.com/@blundercheckapp/post/Dg5Jx0oi6b1",
+   "text": "His bishop looks safe: develop, or push? 👇 5.d3?? a4! 6.Bxa4+ Rxa4 (Caro-Kann De",
+   "timestamp": "2026-12-13T15:01:55+0000",
+   "insights": {
+    "views": 0,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18119566426865280",
+   "media_type": "VIDEO",
+   "permalink": "https://www.threads.com/@blundercheckapp/post/Dg41QTOBig8",
+   "text": "He takes your pawn: take back, or sacrifice? 👇 7.dxe6?? Bxf2+!! 8.Kxf2 Qxd1 (Cat",
+   "timestamp": "2026-12-13T12:02:37+0000",
+   "insights": {
+    "views": 21,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18165042694503202",
+   "media_type": "VIDEO",
+   "permalink": "https://www.threads.com/@blundercheckapp/post/Dg4gkxPSiMQ",
+   "text": "His queen grabs your knight: develop, or check? 👇 9...Qxd4?? 10.Bb5+! Bd7 11.Qxd",
+   "timestamp": "2026-12-13T09:01:53+0000",
+   "insights": {
+    "views": 3,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
   {
    "id": "18130079680920033",
    "media_type": "VIDEO",
@@ -10,7 +70,7 @@
    "text": "His bishop attacks your queen: run, or jump? 👇 7...Bg4?? 8.Nb5! Bxf3 9.Nxc7# (Bl",
    "timestamp": "2026-12-12T18:02:55+0000",
    "insights": {
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
@@ -384,66 +444,6 @@
    "permalink": "https://www.threads.com/@blundercheckapp/post/DgnIOa5iDSp",
    "text": "Free bishop: take it, or leave it? 👇 11.axb4!! Qxa1+ 12.Kd2 Qxh1 13.Qxc6+!! bxc6",
    "timestamp": "2026-12-06T15:02:02+0000",
-   "insights": {
-    "views": 1,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
-  },
-  {
-   "id": "18120059345034628",
-   "media_type": "VIDEO",
-   "permalink": "https://www.threads.com/@blundercheckapp/post/DgmzthGhean",
-   "text": "He just blundered. Can you see why? 👇 5...f6?? 6.Qh5+ g6 7.Nxg6! hxg6 8.Qxh8\n\nWr",
-   "timestamp": "2026-12-06T12:02:48+0000",
-   "insights": {
-    "views": 0,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
-  },
-  {
-   "id": "17920490772469001",
-   "media_type": "VIDEO",
-   "permalink": "https://www.threads.com/@blundercheckapp/post/DgmfCYEyF7k",
-   "text": "Free pawn: take it, or develop? 👇 7...Nxd4?? 8.Nxd4 Qxd4 9.Bb5+! wins the queen.",
-   "timestamp": "2026-12-06T09:02:08+0000",
-   "insights": {
-    "views": 1,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
-  },
-  {
-   "id": "18112982609360321",
-   "media_type": "VIDEO",
-   "permalink": "https://www.threads.com/@blundercheckapp/post/Dgk4G1mhy3i",
-   "text": "King's coming: side pawn, or middle pawn? 👇 2.b6!! axb6 3.c6! and the a-pawn que",
-   "timestamp": "2026-12-05T18:02:43+0000",
-   "insights": {
-    "views": 11,
-    "likes": 1,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
-  },
-  {
-   "id": "18081664547447287",
-   "media_type": "VIDEO",
-   "permalink": "https://www.threads.com/@blundercheckapp/post/DgkjbBOvbQT",
-   "text": "His queen steps in: push, or jump? 👇 10.Nd5! Qb7 11.Qxa6!! Qxa6 12.Nc7+. Find yo",
-   "timestamp": "2026-12-05T15:01:58+0000",
    "insights": {
     "views": 1,
     "likes": 0,

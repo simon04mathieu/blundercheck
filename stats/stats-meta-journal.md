@@ -200,3 +200,7 @@ threads OK : 2 abonnés, 30 publications, 0 statistiques refusées
 instagram OK : 7 abonnés, 30 publications, 0 statistiques refusées
 facebook OK : 0 abonnés, 30 publications, 30 statistiques refusées
 threads OK : 2 abonnés, 30 publications, 0 statistiques refusées
+### 2026-12-14 06:45 relevé
+instagram OK : 7 abonnés, 30 publications, 0 statistiques refusées
+facebook OK : 0 abonnés, 30 publications, 32 statistiques refusées
+threads OK : 2 abonnés, 30 publications, 0 statistiques refusées

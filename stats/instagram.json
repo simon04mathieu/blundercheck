@@ -1,8 +1,40 @@
 {
- "releve": "2026-12-13T06:38:03Z",
+ "releve": "2026-12-14T06:46:33Z",
  "compte": "blundercheckapp",
  "abonnes": 7,
  "publications": [
+  {
+   "id": "18104984822410124",
+   "caption": "Cavalier cloué : tu restes, ou tu prends ? 👇 6.Cxd5?? Cxd5 !! 7.Fxd8 Fb4+ 8.Dd2 ",
+   "comments_count": 0,
+   "like_count": 1,
+   "media_product_type": "REELS",
+   "permalink": "https://www.instagram.com/reel/Dg5eZMwBrlH/",
+   "timestamp": "2026-12-13T18:02:09+0000",
+   "insights": {
+    "views": 223,
+    "reach": 137,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 1
+   }
+  },
+  {
+   "id": "17925579483459463",
+   "caption": "Il prend ton pion : tu reprends, ou tu sacrifies ? 👇 8...dxe5?? 9.Fxf7+ !! Rxf7 ",
+   "comments_count": 0,
+   "like_count": 1,
+   "media_product_type": "REELS",
+   "permalink": "https://www.instagram.com/reel/Dg41KY_hVeM/",
+   "timestamp": "2026-12-13T12:01:51+0000",
+   "insights": {
+    "views": 301,
+    "reach": 193,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 1
+   }
+  },
   {
    "id": "18156302296554345",
    "caption": "Échec du cavalier : tu fourches la dame, ou tu sacrifies ? 👇 10.Rh1?? Cg3+ !! 11",
@@ -188,8 +220,8 @@
    "permalink": "https://www.instagram.com/reel/DgpYYaxtaju/",
    "timestamp": "2026-12-07T12:01:45+0000",
    "insights": {
-    "views": 135,
-    "reach": 115,
+    "views": 139,
+    "reach": 116,
     "shares": 0,
     "saved": 0,
     "total_interactions": 1
@@ -205,7 +237,7 @@
    "timestamp": "2026-12-06T18:01:57+0000",
    "insights": {
     "views": 144,
-    "reach": 114,
+    "reach": 115,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0
@@ -449,38 +481,6 @@
     "shares": 0,
     "saved": 0,
     "total_interactions": 1
-   }
-  },
-  {
-   "id": "18069210065795642",
-   "caption": "Tour offerte en g3. Tu prends ? 👇 1.Dc6+ ! mate en deux. 1.Dxg3 ?? f1=D perd (po",
-   "comments_count": 0,
-   "like_count": 2,
-   "media_product_type": "REELS",
-   "permalink": "https://www.instagram.com/reel/DgS2bDdKSi8/",
-   "timestamp": "2026-11-28T18:01:42+0000",
-   "insights": {
-    "views": 212,
-    "reach": 140,
-    "shares": 0,
-    "saved": 0,
-    "total_interactions": 2
-   }
-  },
-  {
-   "id": "18122401747778290",
-   "caption": "Son pion va faire dame. Tu le prends ? 👇 1.Th4 mat gagne. 1.Txa2 ?? pat (positio",
-   "comments_count": 0,
-   "like_count": 20,
-   "media_product_type": "REELS",
-   "permalink": "https://www.instagram.com/reel/DgSNPCFh65d/",
-   "timestamp": "2026-11-28T12:01:48+0000",
-   "insights": {
-    "views": 2077,
-    "reach": 1216,
-    "shares": 0,
-    "saved": 0,
-    "total_interactions": 20
    }
   }
  ],
