@@ -1,51 +1,51 @@
 {
  "nom": "englund_tour_a1_1_fr",
  "tempo": 1.0,
- "duree_s": 14.48,
+ "duree_s": 12.69,
  "hook": {
   "texte": "Tour dans le coin :|tu prends, ou échec d'abord ?",
-  "fin": 2.73
+  "fin": 2.29
  },
  "question": {
   "texte": "Tour dans le coin :|tu prends, ou échec d'abord ?",
-  "t": 11.28
+  "t": 9.49
  },
  "phrases": [
   {
    "t": 0.0,
-   "texte": "Son cavalier quitte la maison."
+   "texte": "Son cavalier sort."
   },
   {
-   "t": 1.53,
+   "t": 1.01,
    "texte": "Tu prends la tour ?"
   },
   {
-   "t": 2.73,
+   "t": 2.29,
    "texte": "Pas encore !"
   },
   {
-   "t": 3.65,
-   "texte": "D'abord, échec du fou."
+   "t": 3.41,
+   "texte": "Échec du fou !"
   },
   {
-   "t": 4.94,
+   "t": 4.51,
    "texte": "Son cavalier le prend."
   },
   {
-   "t": 6.13,
+   "t": 5.62,
    "texte": "Ta dame donne échec, et vise le coin."
   },
   {
-   "t": 8.3,
+   "t": 7.77,
    "texte": "Seule sa dame peut bloquer."
   },
   {
-   "t": 9.87,
+   "t": 9.16,
    "texte": "Prends la tour avec échec !"
   },
   {
-   "t": 12.17,
-   "texte": "Alors ne te précipite pas quand"
+   "t": 11.25,
+   "texte": "Alors pas si vite quand"
   }
  ],
  "coups": [
@@ -55,27 +55,27 @@
    "badge": "gaffe"
   },
   {
-   "t": 4.39,
+   "t": 3.41,
    "coup": "Bb4+",
    "badge": "brillant"
   },
   {
-   "t": 5.64,
+   "t": 5.15,
    "coup": "Nxb4",
    "badge": null
   },
   {
-   "t": 6.53,
+   "t": 5.98,
    "coup": "Qc3+",
    "badge": null
   },
   {
-   "t": 9.12,
+   "t": 8.47,
    "coup": "Qd2",
    "badge": null
   },
   {
-   "t": 10.81,
+   "t": 9.7,
    "coup": "Qxa1+",
    "badge": null
   }
@@ -95,63 +95,63 @@
    "type": "zoom"
   },
   {
-   "t": 1.53,
+   "t": 1.01,
    "type": "fleches"
   },
   {
-   "t": 3.65,
+   "t": 2.29,
    "type": "fleches"
   },
   {
-   "t": 4.39,
+   "t": 3.41,
    "type": "coup"
   },
   {
-   "t": 5.64,
+   "t": 5.15,
    "type": "coup"
   },
   {
-   "t": 6.13,
+   "t": 5.62,
    "type": "fleches"
   },
   {
-   "t": 6.13,
+   "t": 5.62,
    "type": "zoom"
   },
   {
-   "t": 6.53,
+   "t": 5.98,
    "type": "coup"
   },
   {
-   "t": 7.23,
+   "t": 6.8,
    "type": "fleches"
   },
   {
-   "t": 8.3,
+   "t": 7.77,
    "type": "sticker"
   },
   {
-   "t": 9.12,
+   "t": 8.47,
    "type": "coup"
   },
   {
-   "t": 9.87,
+   "t": 9.16,
    "type": "fleches"
   },
   {
-   "t": 9.87,
+   "t": 9.16,
    "type": "zoom"
   },
   {
-   "t": 10.81,
+   "t": 9.7,
    "type": "coup"
   },
   {
-   "t": 12.17,
+   "t": 11.25,
    "type": "sticker"
   },
   {
-   "t": 13.89,
+   "t": 11.96,
    "type": "position"
   }
  ],
