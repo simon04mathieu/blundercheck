@@ -4458,3 +4458,8 @@ http.client.IncompleteRead: IncompleteRead(263 bytes read)
 {"compte": "BlunderCheck", "utilisateur": "blundercheckapp", "abonnes": 21, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
 {"compte": "BlunderCheck", "utilisateur": "blundercheckapp", "abonnes": 21, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
 {"compte": "BlunderCheck", "utilisateur": "blundercheckapp", "abonnes": 21, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
+{"compte": "BlunderCheck", "utilisateur": "blundercheckapp", "abonnes": 21, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
+### 2026-12-15 00:12 publications/tiktok/deux_cavaliers_mat_g3_1_fr.json
+{"publish_id": "v_inbox_file~v2.7719316512292538390", "mode": "brouillon", "vie_privee": null, "legende": "Dame attaquée : tu fuis, ou tu sacrifies ? 👇 11.Cf3?? Fxh2+ !! 12.Cxh2 Dxf2+ 13.Rh1 Cg3# Un piège d'échecs par jour.\n\nRaté ? Abonne-toi, tu auras le prochain.\n\n#echecs #chess #echecsfr #chesstok #puzzle"}
+### 2026-12-15 00:12 publications/tiktok/englund_tour_a1_1_fr.json
+{"publish_id": "v_inbox_file~v2.7719316553409415190", "mode": "brouillon", "vie_privee": null, "legende": "Tour dans le coin : tu prends, ou échec d'abord ? 👇 8.Cd5?? Fb4+ ! 9.Cxb4 Dc3+ 10.Dd2 Dxa1+ Un piège d'échecs par jour.\n\nTrouvé ? Abonne-toi, un nouveau défi chaque jour.\n\n#echecs #chess #echecsfr #chesstok #puzzle"}
