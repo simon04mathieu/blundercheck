@@ -1,5 +1,5 @@
 {
- "date": "2026-12-15T09:01:35.412643+00:00",
+ "date": "2026-12-15T09:11:25.484834+00:00",
  "chaine": {
   "id": "UCOeNkeulS5bvT5MQ9ZjhqmA",
   "nom": "BlunderCheck",
@@ -7,12 +7,21 @@
   "uploads": "UUOeNkeulS5bvT5MQ9ZjhqmA"
  },
  "videos": {
+  "bXHcuqESTUY": {
+   "titre": "Queen attacked: trade queens, or ignore it? ♟️ #chess #shorts",
+   "publiee": "2026-12-15T09:01:56Z",
+   "statut": "public",
+   "duree": "PT11S",
+   "vues": 3,
+   "jaime": 0,
+   "commentaires": 0
+  },
   "2rBsWkYrOc8": {
    "titre": "He takes your knight: trade queens, or sacrifice? ♟️ #chess #shorts",
    "publiee": "2026-12-14T18:01:42Z",
    "statut": "public",
    "duree": "PT13S",
-   "vues": 1480,
+   "vues": 1479,
    "jaime": 9,
    "commentaires": 0
   },
@@ -21,7 +30,7 @@
    "publiee": "2026-12-14T15:01:50Z",
    "statut": "public",
    "duree": "PT13S",
-   "vues": 7588,
+   "vues": 7654,
    "jaime": 33,
    "commentaires": 2
   },
@@ -39,7 +48,7 @@
    "publiee": "2026-12-14T09:01:47Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 6194,
+   "vues": 6210,
    "jaime": 10,
    "commentaires": 1
   },
@@ -48,7 +57,7 @@
    "publiee": "2026-12-13T18:01:38Z",
    "statut": "public",
    "duree": "PT12S",
-   "vues": 15263,
+   "vues": 15265,
    "jaime": 36,
    "commentaires": 0
   },
@@ -57,7 +66,7 @@
    "publiee": "2026-12-13T15:01:32Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 3867,
+   "vues": 3863,
    "jaime": 4,
    "commentaires": 0
   },
@@ -66,7 +75,7 @@
    "publiee": "2026-12-13T12:01:31Z",
    "statut": "public",
    "duree": "PT10S",
-   "vues": 2305,
+   "vues": 2303,
    "jaime": 8,
    "commentaires": 1
   },
@@ -75,7 +84,7 @@
    "publiee": "2026-12-13T09:01:40Z",
    "statut": "public",
    "duree": "PT10S",
-   "vues": 10432,
+   "vues": 10443,
    "jaime": 13,
    "commentaires": 0
   },
@@ -84,7 +93,7 @@
    "publiee": "2026-12-12T18:01:35Z",
    "statut": "public",
    "duree": "PT10S",
-   "vues": 26806,
+   "vues": 26808,
    "jaime": 59,
    "commentaires": 13
   },
@@ -102,7 +111,7 @@
    "publiee": "2026-12-12T12:01:44Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 30431,
+   "vues": 30434,
    "jaime": 46,
    "commentaires": 7
   },
@@ -120,7 +129,7 @@
    "publiee": "2026-12-11T18:01:44Z",
    "statut": "public",
    "duree": "PT13S",
-   "vues": 6837,
+   "vues": 6848,
    "jaime": 18,
    "commentaires": 3
   },
@@ -129,7 +138,7 @@
    "publiee": "2026-12-11T15:01:45Z",
    "statut": "public",
    "duree": "PT12S",
-   "vues": 1938,
+   "vues": 1944,
    "jaime": 7,
    "commentaires": 0
   },
@@ -138,7 +147,7 @@
    "publiee": "2026-12-11T12:01:42Z",
    "statut": "public",
    "duree": "PT15S",
-   "vues": 2077,
+   "vues": 2079,
    "jaime": 7,
    "commentaires": 0
   },
@@ -147,7 +156,7 @@
    "publiee": "2026-12-11T09:01:57Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 9300,
+   "vues": 9307,
    "jaime": 22,
    "commentaires": 2
   },
@@ -1797,15 +1806,6 @@
    "vues": 951,
    "jaime": 7,
    "commentaires": 1
-  },
-  "KSGU7-Vt67A": {
-   "titre": "Opéra, 1858 : il mange tout… et il est mat 🎭 #echecs #shorts",
-   "publiee": "2026-10-25T19:28:37Z",
-   "statut": "public",
-   "duree": "PT36S",
-   "vues": 824,
-   "jaime": 6,
-   "commentaires": 0
   }
  }
 }
