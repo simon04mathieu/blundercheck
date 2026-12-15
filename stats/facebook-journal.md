@@ -410,3 +410,5 @@
 {"reseau": "facebook", "id": "1750082473401426", "ok": true}
 ### 2026-12-15 12:02 publications/facebook/philidor_intermediaire_e7_1.json
 {"reseau": "facebook", "id": "1172354851854598", "ok": true}
+### 2026-12-15 15:01 publications/facebook/mortimer_fourchette_e5_1.json
+{"reseau": "facebook", "id": "2340700329832956", "ok": true}
