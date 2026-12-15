@@ -2441,3 +2441,7 @@
     voix générée : 201 caractères
     silences coupés : voix 17.52 s -> 11.24 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/philidor_intermediaire_e7_1.mp4 {"voix_brute_s": 11.2, "tempo": 1.0, "video_s": 11.3, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "zoobeedoo.mp3", "mots_transcrits": 39, "minutage": "11 phrases, 6 coups, 0 pauses"}
+### commandes/perso_russe_fourchette_pion_b5_1.json
+    voix générée : 228 caractères
+    silences coupés : voix 20.00 s -> 12.68 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/russe_fourchette_pion_b5_1.mp4 {"voix_brute_s": 12.7, "tempo": 1.0, "video_s": 12.7, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "fluffing_a_duck.mp3", "mots_transcrits": 42, "minutage": "12 phrases, 8 coups, 0 pauses"}

@@ -1,0 +1,193 @@
+{
+ "nom": "russe_fourchette_pion_b5_1",
+ "tempo": 1.0,
+ "duree_s": 12.76,
+ "hook": {
+  "texte": "His knight hits your bishop:|retreat, or strike?",
+  "fin": 1.98
+ },
+ "question": {
+  "texte": "His knight hits your bishop:|retreat, or strike?",
+  "t": 9.56
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "His knight attacks your bishop."
+  },
+  {
+   "t": 1.47,
+   "texte": "Retreat?"
+  },
+  {
+   "t": 1.98,
+   "texte": "No!"
+  },
+  {
+   "t": 2.37,
+   "texte": "Take a knight with check!"
+  },
+  {
+   "t": 3.68,
+   "texte": "His queen takes back."
+  },
+  {
+   "t": 4.89,
+   "texte": "Trade bishops too."
+  },
+  {
+   "t": 6.02,
+   "texte": "His pawn takes back."
+  },
+  {
+   "t": 7.25,
+   "texte": "Now push your pawn: a fork!"
+  },
+  {
+   "t": 8.85,
+   "texte": "His bishop runs."
+  },
+  {
+   "t": 9.74,
+   "texte": "Grab the knight!"
+  },
+  {
+   "t": 10.55,
+   "texte": "A piece up!"
+  },
+  {
+   "t": 11.28,
+   "texte": "So strike first when"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "Na4",
+   "badge": "gaffe"
+  },
+  {
+   "t": 2.53,
+   "coup": "Nxf3+",
+   "badge": "brillant"
+  },
+  {
+   "t": 4.12,
+   "coup": "Qxf3",
+   "badge": null
+  },
+  {
+   "t": 5.19,
+   "coup": "Bxe3",
+   "badge": null
+  },
+  {
+   "t": 6.42,
+   "coup": "fxe3",
+   "badge": null
+  },
+  {
+   "t": 7.67,
+   "coup": "b5",
+   "badge": "brillant"
+  },
+  {
+   "t": 9.23,
+   "coup": "Bb3",
+   "badge": null
+  },
+  {
+   "t": 10.03,
+   "coup": "bxa4",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 0.8,
+   "type": "fleches"
+  },
+  {
+   "t": 1.98,
+   "type": "fleches"
+  },
+  {
+   "t": 2.53,
+   "type": "coup"
+  },
+  {
+   "t": 4.12,
+   "type": "coup"
+  },
+  {
+   "t": 4.89,
+   "type": "fleches"
+  },
+  {
+   "t": 4.89,
+   "type": "zoom"
+  },
+  {
+   "t": 5.19,
+   "type": "coup"
+  },
+  {
+   "t": 6.42,
+   "type": "coup"
+  },
+  {
+   "t": 7.25,
+   "type": "fleches"
+  },
+  {
+   "t": 7.25,
+   "type": "zoom"
+  },
+  {
+   "t": 7.67,
+   "type": "coup"
+  },
+  {
+   "t": 8.32,
+   "type": "fleches"
+  },
+  {
+   "t": 8.32,
+   "type": "sticker"
+  },
+  {
+   "t": 9.23,
+   "type": "coup"
+  },
+  {
+   "t": 9.74,
+   "type": "fleches"
+  },
+  {
+   "t": 10.03,
+   "type": "coup"
+  },
+  {
+   "t": 10.64,
+   "type": "sticker"
+  },
+  {
+   "t": 12.16,
+   "type": "position"
+  }
+ ],
+ "musique": "fluffing_a_duck.mp3"
+}
