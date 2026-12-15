@@ -1,5 +1,5 @@
 {
- "date": "2026-12-15T15:01:27.106571+00:00",
+ "date": "2026-12-15T15:11:36.371238+00:00",
  "chaine": {
   "id": "UCOeNkeulS5bvT5MQ9ZjhqmA",
   "nom": "BlunderCheck",
@@ -7,13 +7,22 @@
   "uploads": "UUOeNkeulS5bvT5MQ9ZjhqmA"
  },
  "videos": {
+  "6r8WYU1MSas": {
+   "titre": "He takes your pawn: attack his knight, or his bishop? ♟️ #chess #shorts",
+   "publiee": "2026-12-15T15:01:44Z",
+   "statut": "public",
+   "duree": "PT12S",
+   "vues": 2,
+   "jaime": 0,
+   "commentaires": 0
+  },
   "lhV9fUqWF64": {
    "titre": "His knight takes your pawn: take back, or grab his bishop? ♟️ #chess #shorts",
    "publiee": "2026-12-15T12:01:43Z",
    "statut": "public",
    "duree": "PT12S",
    "vues": 830,
-   "jaime": 4,
+   "jaime": 3,
    "commentaires": 0
   },
   "bXHcuqESTUY": {
@@ -21,8 +30,8 @@
    "publiee": "2026-12-15T09:01:56Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 4573,
-   "jaime": 28,
+   "vues": 4647,
+   "jaime": 27,
    "commentaires": 3
   },
   "2rBsWkYrOc8": {
@@ -30,8 +39,8 @@
    "publiee": "2026-12-14T18:01:42Z",
    "statut": "public",
    "duree": "PT13S",
-   "vues": 1767,
-   "jaime": 16,
+   "vues": 1794,
+   "jaime": 17,
    "commentaires": 0
   },
   "Vs-1AKCNVfk": {
@@ -39,7 +48,7 @@
    "publiee": "2026-12-14T15:01:50Z",
    "statut": "public",
    "duree": "PT13S",
-   "vues": 10463,
+   "vues": 10567,
    "jaime": 37,
    "commentaires": 2
   },
@@ -48,7 +57,7 @@
    "publiee": "2026-12-14T12:01:35Z",
    "statut": "public",
    "duree": "PT15S",
-   "vues": 3580,
+   "vues": 3619,
    "jaime": 22,
    "commentaires": 1
   },
@@ -897,15 +906,6 @@
    "vues": 4123,
    "jaime": 17,
    "commentaires": 3
-  },
-  "6tY6lhN0BOg": {
-   "titre": "A pawn steps in and hits two. Which takes? ♟️ #chess #shorts",
-   "publiee": "2026-11-20T18:31:20Z",
-   "statut": "public",
-   "duree": "PT20S",
-   "vues": 4230,
-   "jaime": 14,
-   "commentaires": 1
   },
   "1pcVhKYkXFI": {
    "titre": "He attacks two pawns at once. Which takes? ♟️ #chess #shorts",
@@ -1797,15 +1797,6 @@
    "vues": 4,
    "jaime": 0,
    "commentaires": 0
-  },
-  "MN6aHqkl5_s": {
-   "titre": "Le piège de la défense Philidor : mat en 8 coups 🐦 #echecs #shorts",
-   "publiee": "2026-10-26T14:46:54Z",
-   "statut": "public",
-   "duree": "PT23S",
-   "vues": 989,
-   "jaime": 7,
-   "commentaires": 1
   }
  }
 }
