@@ -4782,3 +4782,6 @@
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "221"}
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "221"}
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "222"}
+{"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "223"}
+### 2026-12-15 12:01 publications/youtube/philidor_intermediaire_e7_1.json
+{"id": "lhV9fUqWF64", "url": "https://www.youtube.com/shorts/lhV9fUqWF64", "statut": "public", "publier_le": null}
