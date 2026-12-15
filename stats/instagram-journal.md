@@ -229,3 +229,5 @@
 {"reseau": "instagram", "id": "18185878960428978"}
 ### 2026-12-14 18:02 publications/instagram/petrov_fourchette_e5_1_fr.json
 {"reseau": "instagram", "id": "18391226104239113"}
+### 2026-12-15 12:02 publications/instagram/deux_cavaliers_mat_g3_1_fr.json
+{"reseau": "instagram", "id": "18057261491810533"}

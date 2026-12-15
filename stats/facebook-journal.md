@@ -408,3 +408,5 @@
 {"reseau": "facebook", "id": "1472127467832938", "ok": true}
 ### 2026-12-15 09:01 publications/facebook/sicilienne_deux_fous_d3_1.json
 {"reseau": "facebook", "id": "1750082473401426", "ok": true}
+### 2026-12-15 12:02 publications/facebook/philidor_intermediaire_e7_1.json
+{"reseau": "facebook", "id": "1172354851854598", "ok": true}

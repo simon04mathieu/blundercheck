@@ -386,3 +386,5 @@ jeton Instagram EN renouvelé (valable 60 jours)
 {"reseau": "instagram-en", "id": "17897418381618522"}
 ### 2026-12-15 09:03 publications/instagram-en/sicilienne_deux_fous_d3_1.json
 {"reseau": "instagram-en", "id": "18131886928919841"}
+### 2026-12-15 12:04 publications/instagram-en/philidor_intermediaire_e7_1.json
+{"reseau": "instagram-en", "id": "18066481130797243"}
