@@ -412,3 +412,5 @@
 {"reseau": "facebook", "id": "1172354851854598", "ok": true}
 ### 2026-12-15 15:01 publications/facebook/mortimer_fourchette_e5_1.json
 {"reseau": "facebook", "id": "2340700329832956", "ok": true}
+### 2026-12-15 18:02 publications/facebook/russe_fourchette_pion_b5_1.json
+{"reseau": "facebook", "id": "1481901937425331", "ok": true}

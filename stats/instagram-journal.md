@@ -231,3 +231,5 @@
 {"reseau": "instagram", "id": "18391226104239113"}
 ### 2026-12-15 12:02 publications/instagram/deux_cavaliers_mat_g3_1_fr.json
 {"reseau": "instagram", "id": "18057261491810533"}
+### 2026-12-15 18:02 publications/instagram/englund_tour_a1_1_fr.json
+{"reseau": "instagram", "id": "17943391140181566"}
