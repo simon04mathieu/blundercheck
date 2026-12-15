@@ -1,0 +1,151 @@
+{
+ "nom": "deux_cavaliers_mat_g3_1_fr",
+ "tempo": 1.0,
+ "duree_s": 14.84,
+ "hook": {
+  "texte": "Dame attaquée :|tu fuis, ou tu sacrifies ?",
+  "fin": 2.87
+ },
+ "question": {
+  "texte": "Dame attaquée :|tu fuis, ou tu sacrifies ?",
+  "t": 11.64
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "Son cavalier attaque ta dame."
+  },
+  {
+   "t": 1.77,
+   "texte": "Tu fuis ?"
+  },
+  {
+   "t": 2.87,
+   "texte": "Non !"
+  },
+  {
+   "t": 3.5,
+   "texte": "Ton fou fonce : échec !"
+  },
+  {
+   "t": 5.76,
+   "texte": "Son cavalier le prend."
+  },
+  {
+   "t": 6.93,
+   "texte": "Ta dame frappe : échec !"
+  },
+  {
+   "t": 9.27,
+   "texte": "Il n'a plus qu'une case."
+  },
+  {
+   "t": 10.46,
+   "texte": "Ton cavalier termine : échec et mat !"
+  },
+  {
+   "t": 12.66,
+   "texte": "Alors ne panique jamais quand"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "Nf3",
+   "badge": "gaffe"
+  },
+  {
+   "t": 3.5,
+   "coup": "Bxh2+",
+   "badge": "brillant"
+  },
+  {
+   "t": 6.46,
+   "coup": "Nxh2",
+   "badge": null
+  },
+  {
+   "t": 8.39,
+   "coup": "Qxf2+",
+   "badge": "brillant"
+  },
+  {
+   "t": 9.81,
+   "coup": "Kh1",
+   "badge": null
+  },
+  {
+   "t": 11.69,
+   "coup": "Ng3#",
+   "badge": "mat"
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 1.2,
+   "type": "fleches"
+  },
+  {
+   "t": 2.87,
+   "type": "fleches"
+  },
+  {
+   "t": 2.87,
+   "type": "zoom"
+  },
+  {
+   "t": 3.5,
+   "type": "coup"
+  },
+  {
+   "t": 6.46,
+   "type": "coup"
+  },
+  {
+   "t": 6.93,
+   "type": "fleches"
+  },
+  {
+   "t": 8.39,
+   "type": "coup"
+  },
+  {
+   "t": 9.81,
+   "type": "coup"
+  },
+  {
+   "t": 10.46,
+   "type": "sticker"
+  },
+  {
+   "t": 10.46,
+   "type": "fleches"
+  },
+  {
+   "t": 11.69,
+   "type": "coup"
+  },
+  {
+   "t": 12.66,
+   "type": "sticker"
+  },
+  {
+   "t": 14.11,
+   "type": "position"
+  }
+ ],
+ "musique": "losing_your_marbles.mp3"
+}

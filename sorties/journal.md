@@ -2424,3 +2424,8 @@
     Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
     silences coupés : voix 12.96 s -> 10.60 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/petrov_fourchette_e5_1_fr.mp4 {"voix_brute_s": 10.6, "tempo": 1.0, "video_s": 10.6, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "losing_your_marbles.mp3", "mots_transcrits": 32, "minutage": "7 phrases, 4 coups, 0 pauses"}
+## 2026-12-15 00:03 UTC · run 49425281025
+### commandes/perso_deux_cavaliers_mat_g3_1_fr.json
+    Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+    silences coupés : voix 18.80 s -> 14.70 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/deux_cavaliers_mat_g3_1_fr.mp4 {"voix_brute_s": 14.7, "tempo": 1.0, "video_s": 14.7, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "losing_your_marbles.mp3", "mots_transcrits": 43, "minutage": "9 phrases, 6 coups, 0 pauses"}
