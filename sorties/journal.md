@@ -2449,3 +2449,8 @@
     voix générée : 148 caractères
     silences coupés : voix 13.92 s -> 8.74 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/sicilienne_deux_fous_d3_1.mp4 {"voix_brute_s": 8.7, "tempo": 1.0, "video_s": 8.8, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "sneaky_spelunking.mp3", "mots_transcrits": 26, "minutage": "8 phrases, 4 coups, 0 pauses"}
+## 2026-12-15 00:09 UTC · run 49426124949
+### commandes/perso_deux_cavaliers_mat_g3_1_fr.json
+    Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+    silences coupés : voix 18.80 s -> 14.24 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/deux_cavaliers_mat_g3_1_fr.mp4 {"voix_brute_s": 14.2, "tempo": 1.0, "video_s": 14.3, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "losing_your_marbles.mp3", "mots_transcrits": 41, "minutage": "9 phrases, 6 coups, 0 pauses"}

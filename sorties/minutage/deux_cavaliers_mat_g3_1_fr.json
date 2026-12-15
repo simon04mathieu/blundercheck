@@ -1,14 +1,14 @@
 {
  "nom": "deux_cavaliers_mat_g3_1_fr",
  "tempo": 1.0,
- "duree_s": 14.84,
+ "duree_s": 14.38,
  "hook": {
   "texte": "Dame attaquée :|tu fuis, ou tu sacrifies ?",
-  "fin": 2.87
+  "fin": 2.99
  },
  "question": {
   "texte": "Dame attaquée :|tu fuis, ou tu sacrifies ?",
-  "t": 11.64
+  "t": 11.18
  },
  "phrases": [
   {
@@ -16,35 +16,35 @@
    "texte": "Son cavalier attaque ta dame."
   },
   {
-   "t": 1.77,
+   "t": 1.87,
    "texte": "Tu fuis ?"
   },
   {
-   "t": 2.87,
+   "t": 2.99,
    "texte": "Non !"
   },
   {
-   "t": 3.5,
+   "t": 3.62,
    "texte": "Ton fou fonce : échec !"
   },
   {
-   "t": 5.76,
+   "t": 5.67,
    "texte": "Son cavalier le prend."
   },
   {
-   "t": 6.93,
+   "t": 6.84,
    "texte": "Ta dame frappe : échec !"
   },
   {
-   "t": 9.27,
+   "t": 8.81,
    "texte": "Il n'a plus qu'une case."
   },
   {
-   "t": 10.46,
+   "t": 10.0,
    "texte": "Ton cavalier termine : échec et mat !"
   },
   {
-   "t": 12.66,
+   "t": 12.18,
    "texte": "Alors ne panique jamais quand"
   }
  ],
@@ -55,27 +55,27 @@
    "badge": "gaffe"
   },
   {
-   "t": 3.5,
+   "t": 3.62,
    "coup": "Bxh2+",
    "badge": "brillant"
   },
   {
-   "t": 6.46,
+   "t": 5.67,
    "coup": "Nxh2",
    "badge": null
   },
   {
-   "t": 8.39,
+   "t": 7.93,
    "coup": "Qxf2+",
    "badge": "brillant"
   },
   {
-   "t": 9.81,
+   "t": 9.35,
    "coup": "Kh1",
    "badge": null
   },
   {
-   "t": 11.69,
+   "t": 11.23,
    "coup": "Ng3#",
    "badge": "mat"
   }
@@ -99,51 +99,51 @@
    "type": "fleches"
   },
   {
-   "t": 2.87,
+   "t": 2.99,
    "type": "fleches"
   },
   {
-   "t": 2.87,
+   "t": 3.62,
+   "type": "coup"
+  },
+  {
+   "t": 5.67,
    "type": "zoom"
   },
   {
-   "t": 3.5,
+   "t": 5.67,
    "type": "coup"
   },
   {
-   "t": 6.46,
-   "type": "coup"
-  },
-  {
-   "t": 6.93,
+   "t": 6.84,
    "type": "fleches"
   },
   {
-   "t": 8.39,
+   "t": 7.93,
    "type": "coup"
   },
   {
-   "t": 9.81,
+   "t": 9.35,
    "type": "coup"
   },
   {
-   "t": 10.46,
+   "t": 10.0,
    "type": "sticker"
   },
   {
-   "t": 10.46,
+   "t": 10.0,
    "type": "fleches"
   },
   {
-   "t": 11.69,
+   "t": 11.23,
    "type": "coup"
   },
   {
-   "t": 12.66,
+   "t": 12.18,
    "type": "sticker"
   },
   {
-   "t": 14.11,
+   "t": 13.65,
    "type": "position"
   }
  ],
