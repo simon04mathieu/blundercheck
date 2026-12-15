@@ -1,8 +1,56 @@
 {
- "releve": "2026-12-14T06:46:33Z",
+ "releve": "2026-12-15T13:01:29Z",
  "compte": "blundercheckapp",
  "abonnes": 7,
  "publications": [
+  {
+   "id": "18057261491810533",
+   "caption": "Dame attaquée : tu fuis, ou tu sacrifies ? 👇 11.Cf3?? Fxh2+ !! 12.Cxh2 Dxf2+ 13.",
+   "comments_count": 0,
+   "like_count": 3,
+   "media_product_type": "REELS",
+   "permalink": "https://www.instagram.com/reel/Dg9-x62M4n4/",
+   "timestamp": "2026-12-15T12:02:05+0000",
+   "insights": {
+    "views": 194,
+    "reach": 98,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 3
+   }
+  },
+  {
+   "id": "18391226104239113",
+   "caption": "Dame et fou en fourchette : tu fuis, ou échec ? 👇 10...Cf6?? 11.De5+ Fe6 12.Dxe6",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "REELS",
+   "permalink": "https://www.instagram.com/reel/Dg8DRBuTb9U/",
+   "timestamp": "2026-12-14T18:02:43+0000",
+   "insights": {
+    "views": 201,
+    "reach": 121,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0
+   }
+  },
+  {
+   "id": "18185878960428978",
+   "caption": "Son fou attaque ta dame : tu fuis, ou tu sautes ? 👇 7...Fg4?? 8.Cb5 !! Fxf3 9.Cx",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "REELS",
+   "permalink": "https://www.instagram.com/reel/Dg7Z9Q7BhpE/",
+   "timestamp": "2026-12-14T12:01:51+0000",
+   "insights": {
+    "views": 205,
+    "reach": 111,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0
+   }
+  },
   {
    "id": "18104984822410124",
    "caption": "Cavalier cloué : tu restes, ou tu prends ? 👇 6.Cxd5?? Cxd5 !! 7.Fxd8 Fb4+ 8.Dd2 ",
@@ -433,54 +481,6 @@
     "shares": 0,
     "saved": 0,
     "total_interactions": 3
-   }
-  },
-  {
-   "id": "18040209656899623",
-   "caption": "Dame gratuite. Tu la prends ? 👇 1.Te8# ! 1.Dxc5 ?? et c'est toi qui es mat (posi",
-   "comments_count": 0,
-   "like_count": 8,
-   "media_product_type": "REELS",
-   "permalink": "https://www.instagram.com/reel/DgXW81WN4yD/",
-   "timestamp": "2026-11-30T12:02:59+0000",
-   "insights": {
-    "views": 1902,
-    "reach": 1221,
-    "shares": 0,
-    "saved": 0,
-    "total_interactions": 8
-   }
-  },
-  {
-   "id": "17922516822465145",
-   "caption": "Un cavalier contre un pion. Nulle, ou mat ? 👇 1.Rc2 ! mate en trois. 1.Cc1+ ?? s",
-   "comments_count": 0,
-   "like_count": 4,
-   "media_product_type": "REELS",
-   "permalink": "https://www.instagram.com/reel/DgVbOGTMtOa/",
-   "timestamp": "2026-11-29T18:01:45+0000",
-   "insights": {
-    "views": 185,
-    "reach": 134,
-    "shares": 0,
-    "saved": 0,
-    "total_interactions": 4
-   }
-  },
-  {
-   "id": "17957171268296689",
-   "caption": "Sa dame est attaquée deux fois. Tu prends avec quoi ? 👇 1.Fxb4+ ! gagne. 1.Dxb4+",
-   "comments_count": 0,
-   "like_count": 1,
-   "media_product_type": "REELS",
-   "permalink": "https://www.instagram.com/reel/DgUyB_iiL8b/",
-   "timestamp": "2026-11-29T12:01:48+0000",
-   "insights": {
-    "views": 215,
-    "reach": 130,
-    "shares": 0,
-    "saved": 0,
-    "total_interactions": 1
    }
   }
  ],
