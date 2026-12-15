@@ -1,5 +1,5 @@
 {
- "date": "2026-12-15T18:01:41.024820+00:00",
+ "date": "2026-12-15T18:11:21.871231+00:00",
  "chaine": {
   "id": "UCOeNkeulS5bvT5MQ9ZjhqmA",
   "nom": "BlunderCheck",
@@ -7,12 +7,21 @@
   "uploads": "UUOeNkeulS5bvT5MQ9ZjhqmA"
  },
  "videos": {
+  "PPCfD2r__UU": {
+   "titre": "His knight hits your bishop: retreat, or strike? ♟️ #chess #shorts",
+   "publiee": "2026-12-15T18:02:04Z",
+   "statut": "public",
+   "duree": "PT13S",
+   "vues": 0,
+   "jaime": 0,
+   "commentaires": 0
+  },
   "6r8WYU1MSas": {
    "titre": "He takes your pawn: attack his knight, or his bishop? ♟️ #chess #shorts",
    "publiee": "2026-12-15T15:01:44Z",
    "statut": "public",
    "duree": "PT12S",
-   "vues": 1125,
+   "vues": 1158,
    "jaime": 8,
    "commentaires": 0
   },
@@ -30,7 +39,7 @@
    "publiee": "2026-12-15T09:01:56Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 6862,
+   "vues": 7108,
    "jaime": 33,
    "commentaires": 3
   },
@@ -39,7 +48,7 @@
    "publiee": "2026-12-14T18:01:42Z",
    "statut": "public",
    "duree": "PT13S",
-   "vues": 2269,
+   "vues": 2306,
    "jaime": 19,
    "commentaires": 0
   },
@@ -48,7 +57,7 @@
    "publiee": "2026-12-14T15:01:50Z",
    "statut": "public",
    "duree": "PT13S",
-   "vues": 12031,
+   "vues": 12105,
    "jaime": 37,
    "commentaires": 2
   },
@@ -57,7 +66,7 @@
    "publiee": "2026-12-14T12:01:35Z",
    "statut": "public",
    "duree": "PT15S",
-   "vues": 4293,
+   "vues": 4324,
    "jaime": 26,
    "commentaires": 4
   },
@@ -93,7 +102,7 @@
    "publiee": "2026-12-13T12:01:31Z",
    "statut": "public",
    "duree": "PT10S",
-   "vues": 2381,
+   "vues": 2401,
    "jaime": 8,
    "commentaires": 1
   },
@@ -906,6 +915,15 @@
    "vues": 4123,
    "jaime": 17,
    "commentaires": 3
+  },
+  "6tY6lhN0BOg": {
+   "titre": "A pawn steps in and hits two. Which takes? ♟️ #chess #shorts",
+   "publiee": "2026-11-20T18:31:20Z",
+   "statut": "public",
+   "duree": "PT20S",
+   "vues": 4230,
+   "jaime": 14,
+   "commentaires": 1
   },
   "1pcVhKYkXFI": {
    "titre": "He attacks two pawns at once. Which takes? ♟️ #chess #shorts",
@@ -1787,15 +1805,6 @@
    "duree": "PT25S",
    "vues": 326,
    "jaime": 5,
-   "commentaires": 0
-  },
-  "9ugWBVisImo": {
-   "titre": "Une tour clouée peut-elle faire mat ? Légal ou pas ♟️ #echecs #shorts",
-   "publiee": "2026-10-26T16:04:24Z",
-   "statut": "public",
-   "duree": "PT1M10S",
-   "vues": 4,
-   "jaime": 0,
    "commentaires": 0
   }
  }
