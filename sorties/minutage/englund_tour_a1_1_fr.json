@@ -1,0 +1,159 @@
+{
+ "nom": "englund_tour_a1_1_fr",
+ "tempo": 1.0,
+ "duree_s": 14.48,
+ "hook": {
+  "texte": "Tour dans le coin :|tu prends, ou échec d'abord ?",
+  "fin": 2.73
+ },
+ "question": {
+  "texte": "Tour dans le coin :|tu prends, ou échec d'abord ?",
+  "t": 11.28
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "Son cavalier quitte la maison."
+  },
+  {
+   "t": 1.53,
+   "texte": "Tu prends la tour ?"
+  },
+  {
+   "t": 2.73,
+   "texte": "Pas encore !"
+  },
+  {
+   "t": 3.65,
+   "texte": "D'abord, échec du fou."
+  },
+  {
+   "t": 4.94,
+   "texte": "Son cavalier le prend."
+  },
+  {
+   "t": 6.13,
+   "texte": "Ta dame donne échec, et vise le coin."
+  },
+  {
+   "t": 8.3,
+   "texte": "Seule sa dame peut bloquer."
+  },
+  {
+   "t": 9.87,
+   "texte": "Prends la tour avec échec !"
+  },
+  {
+   "t": 12.17,
+   "texte": "Alors ne te précipite pas quand"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "Nd5",
+   "badge": "gaffe"
+  },
+  {
+   "t": 4.39,
+   "coup": "Bb4+",
+   "badge": "brillant"
+  },
+  {
+   "t": 5.64,
+   "coup": "Nxb4",
+   "badge": null
+  },
+  {
+   "t": 6.53,
+   "coup": "Qc3+",
+   "badge": null
+  },
+  {
+   "t": 9.12,
+   "coup": "Qd2",
+   "badge": null
+  },
+  {
+   "t": 10.81,
+   "coup": "Qxa1+",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 1.53,
+   "type": "fleches"
+  },
+  {
+   "t": 3.65,
+   "type": "fleches"
+  },
+  {
+   "t": 4.39,
+   "type": "coup"
+  },
+  {
+   "t": 5.64,
+   "type": "coup"
+  },
+  {
+   "t": 6.13,
+   "type": "fleches"
+  },
+  {
+   "t": 6.13,
+   "type": "zoom"
+  },
+  {
+   "t": 6.53,
+   "type": "coup"
+  },
+  {
+   "t": 7.23,
+   "type": "fleches"
+  },
+  {
+   "t": 8.3,
+   "type": "sticker"
+  },
+  {
+   "t": 9.12,
+   "type": "coup"
+  },
+  {
+   "t": 9.87,
+   "type": "fleches"
+  },
+  {
+   "t": 9.87,
+   "type": "zoom"
+  },
+  {
+   "t": 10.81,
+   "type": "coup"
+  },
+  {
+   "t": 12.17,
+   "type": "sticker"
+  },
+  {
+   "t": 13.89,
+   "type": "position"
+  }
+ ],
+ "musique": "sneaky_spelunking.mp3"
+}
