@@ -1,0 +1,29 @@
+{
+ "legende": "Tour dans le coin : tu prends, ou échec d'abord ? 👇 8.Cd5?? Fb4+ ! 9.Cxb4 Dc3+ 10.Dd2 Dxa1+ Un piège d'échecs par jour.\n\n#echecs #chess #echecsfr",
+ "envoyer_apres": "2026-12-15T19:00:00+01:00",
+ "fichier": "sorties/englund_tour_a1_1_fr.mp4",
+ "concept": "englund_tour_a1",
+ "format": "TACTIQUE",
+ "langue": "fr",
+ "duree": 12.7,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "échec d'abord, tour du coin gagnée",
+  "langue": "fr",
+  "duree_s": 13,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "englund_tour_a1",
+  "niveau": "1000-1400",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 24,
+  "look": "emeraude",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "legende": "He takes your pawn: attack his knight, or his bishop? 👇 5.Nxe5?? c6 6.Bc4 Qa5+ 7.Nc3 Qxe5 (Mortimer Trap) Find your own blunders, free: https://blundercheck.app/try?src=threads-en\n\n#chess #chesstactics #chesstraps",
+ "envoyer_apres": "2026-12-15T16:00:00+01:00",
+ "fichier": "sorties/mortimer_fourchette_e5_1.mp4",
+ "concept": "mortimer_fourchette_e5",
+ "format": "TACTIQUE",
+ "langue": "en",
+ "duree": 11.2,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "piège, fourchette de dame",
+  "langue": "en",
+  "duree_s": 11,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "mortimer_fourchette_e5",
+  "niveau": "900-1300",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 30,
+  "look": "emeraude",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}

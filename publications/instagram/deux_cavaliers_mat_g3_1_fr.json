@@ -1,0 +1,29 @@
+{
+ "legende": "Dame attaquée : tu fuis, ou tu sacrifies ? 👇 11.Cf3?? Fxh2+ !! 12.Cxh2 Dxf2+ 13.Rh1 Cg3# Un piège d'échecs par jour.\n\n#echecs #chess #echecsfr",
+ "envoyer_apres": "2026-12-15T13:00:00+01:00",
+ "fichier": "sorties/deux_cavaliers_mat_g3_1_fr.mp4",
+ "concept": "deux_cavaliers_mat_g3",
+ "format": "TACTIQUE",
+ "langue": "fr",
+ "duree": 14.4,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "dame attaquée, sacrifice, mat",
+  "langue": "fr",
+  "duree_s": 14,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "deux_cavaliers_mat_g3",
+  "niveau": "1000-1400",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "mater",
+  "pieces": 25,
+  "look": "papier",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}

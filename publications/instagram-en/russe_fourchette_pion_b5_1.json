@@ -1,0 +1,29 @@
+{
+ "legende": "His knight hits your bishop: retreat, or strike? 👇 10.Na4?? Nxf3+ 11.Qxf3 Bxe3 12.fxe3 b5 13.Bb3 bxa4 (Russian Game) One new trap every day.\n\n#chess #chesstactics #chesstraps",
+ "envoyer_apres": "2026-12-15T19:00:00+01:00",
+ "fichier": "sorties/russe_fourchette_pion_b5_1.mp4",
+ "concept": "russe_fourchette_pion_b5",
+ "format": "TACTIQUE",
+ "langue": "en",
+ "duree": 12.8,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "pièce attaquée, échanges puis fourchette de pion",
+  "langue": "en",
+  "duree_s": 13,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "russe_fourchette_pion_b5",
+  "niveau": "1100-1500",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 27,
+  "look": "ardoise",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}
