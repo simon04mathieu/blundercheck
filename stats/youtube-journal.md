@@ -4827,3 +4827,4 @@
 ### 2026-12-15 18:01 publications/youtube/russe_fourchette_pion_b5_1.json
 {"id": "PPCfD2r__UU", "url": "https://www.youtube.com/shorts/PPCfD2r__UU", "statut": "public", "publier_le": null}
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "224"}
+{"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "224"}
