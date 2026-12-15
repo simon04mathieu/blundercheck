@@ -1,14 +1,14 @@
 {
  "nom": "sicilienne_deux_fous_d3_1",
  "tempo": 1.0,
- "duree_s": 8.8,
+ "duree_s": 10.41,
  "hook": {
   "texte": "Queen attacked:|trade queens, or ignore it?",
   "fin": 2.26
  },
  "question": {
   "texte": "Queen attacked:|trade queens, or ignore it?",
-  "t": 5.6
+  "t": 7.21
  },
  "phrases": [
   {
@@ -16,7 +16,7 @@
    "texte": "Your queen is attacked."
   },
   {
-   "t": 1.31,
+   "t": 1.33,
    "texte": "Trade queens?"
   },
   {
@@ -24,23 +24,27 @@
    "texte": "No!"
   },
   {
-   "t": 2.75,
-   "texte": "Leave her."
+   "t": 2.81,
+   "texte": "Leave her there."
   },
   {
-   "t": 3.32,
+   "t": 3.52,
    "texte": "Bishop check!"
   },
   {
-   "t": 4.11,
-   "texte": "His king must take the pawn."
+   "t": 4.25,
+   "texte": "His king has to take the pawn."
   },
   {
-   "t": 5.6,
+   "t": 5.8,
    "texte": "Now your other bishop: checkmate!"
   },
   {
-   "t": 7.3,
+   "t": 7.58,
+   "texte": "Queen still hanging!"
+  },
+  {
+   "t": 8.77,
    "texte": "So look twice when"
   }
  ],
@@ -51,17 +55,17 @@
    "badge": null
   },
   {
-   "t": 3.32,
+   "t": 3.52,
    "coup": "Bh6+",
    "badge": "brillant"
   },
   {
-   "t": 4.81,
+   "t": 5.01,
    "coup": "Kxg6",
    "badge": null
   },
   {
-   "t": 6.67,
+   "t": 6.99,
    "coup": "Bd3#",
    "badge": "mat"
   }
@@ -81,7 +85,7 @@
    "type": "zoom"
   },
   {
-   "t": 1.31,
+   "t": 1.33,
    "type": "fleches"
   },
   {
@@ -89,31 +93,35 @@
    "type": "fleches"
   },
   {
-   "t": 3.32,
+   "t": 3.52,
    "type": "coup"
   },
   {
-   "t": 4.81,
+   "t": 4.25,
+   "type": "zoom"
+  },
+  {
+   "t": 5.01,
    "type": "coup"
   },
   {
-   "t": 5.6,
+   "t": 5.8,
    "type": "sticker"
   },
   {
-   "t": 5.6,
+   "t": 5.8,
    "type": "fleches"
   },
   {
-   "t": 6.67,
+   "t": 6.99,
    "type": "coup"
   },
   {
-   "t": 7.3,
+   "t": 7.58,
    "type": "sticker"
   },
   {
-   "t": 8.05,
+   "t": 9.56,
    "type": "position"
   }
  ],

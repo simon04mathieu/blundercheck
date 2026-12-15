@@ -2458,3 +2458,7 @@
     voix générée : 208 caractères
     silences coupés : voix 15.20 s -> 12.41 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/englund_tour_a1_1_fr.mp4 {"voix_brute_s": 12.4, "tempo": 1.0, "video_s": 12.5, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "sneaky_spelunking.mp3", "mots_transcrits": 44, "minutage": "9 phrases, 6 coups, 0 pauses"}
+### commandes/perso_sicilienne_deux_fous_d3_1.json
+    voix générée : 177 caractères
+    silences coupés : voix 15.04 s -> 10.13 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/sicilienne_deux_fous_d3_1.mp4 {"voix_brute_s": 10.1, "tempo": 1.0, "video_s": 10.2, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "sneaky_spelunking.mp3", "mots_transcrits": 31, "minutage": "9 phrases, 4 coups, 0 pauses"}
