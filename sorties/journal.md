@@ -2462,3 +2462,6 @@
     voix générée : 177 caractères
     silences coupés : voix 15.04 s -> 10.13 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/sicilienne_deux_fous_d3_1.mp4 {"voix_brute_s": 10.1, "tempo": 1.0, "video_s": 10.2, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "sneaky_spelunking.mp3", "mots_transcrits": 31, "minutage": "9 phrases, 4 coups, 0 pauses"}
+## 2026-12-15 21:35 UTC · pièges · run 49653101080
+### commandes/pieges/recherche_15_12.json
+    OK stock/pieges-candidats.md : 8 nouveaux pièges ajoutés, 64 en réserve ; écartés : {'export refusé': 3, 'déjà en réserve': 41, 'variété': 169, 'gain < 3 pions': 1, 'pas une faute': 1}

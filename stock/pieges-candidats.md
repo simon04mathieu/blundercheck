@@ -1,6 +1,6 @@
 # Pièges candidats (réserve du Scénariste)
 
-*Généré le 12/12/2026 par `outils/chercher_pieges.py` (puzzles Lichess, CC0) : pièges d'ouverture à mat où de vrais joueurs
+*Généré le 15/12/2026 par `outils/chercher_pieges.py` (puzzles Lichess, CC0) : pièges d'ouverture à mat où de vrais joueurs
 tombent souvent (puzzle classé 1400-2100, idéal ≈ 1750 ; mat en 3 à 5+ **ou gain d'une pièce**, 3 à 8 coups par camp ; réserve cumulée, jamais écrasée). Ligne vérifiée python-chess + Stockfish 1 s. « Déjà fait » = d'après `marketing/deja-fait.md`.
 **Variété (Simon, 31/10)** : au plus 1 piège par motif + pièce finale, au plus 1 sacrifice de dame par recherche (Simon, 3/11) ; le Scénariste ne répète pas le motif ni la pièce qui mate de la veille.
 Le Scénariste prend d'abord les « non » ; « fr » seul = jumeau EN possible, et inversement.*
@@ -63,3 +63,11 @@ Le Scénariste prend d'abord les « non » ; « fr » seul = jumeau EN possible,
 | 54 | Indian Defense Budapest Defense | 2 | 1753 | mat en 2 | autre | dame | non | noirs | Nxe4?? (Ke3) | `fen:rnb1k2r/pppp2pp/8/3Ppp2/2P1n2q/2N2K1P/PP2P1P1/R1BQ1BNR_w_kq_-_0_8 Nxe4 fxe4+ Ke3 Qf4#` | non |
 | 55 | Sicilian Defense Modern Variations | 2 | 1697 | mat en 2 | autre | fou | non | blancs | Kg7?? (Kxg6) | `fen:r1b2b1r/pp1nq2p/4QnPk/2p5/2BP4/8/PPP2PP1/RNB1K2R_b_KQ_-_0_12 Kg7 Bh6+ Kxg6 Bd3#` | non |
 | 56 | Catalan Opening Closed | 2 | 1692 | gain | deflection | gain | non | noirs | dxe6?? (Nh3) | `fen:rnbq1rk1/pp3ppp/4pn2/2bP4/8/6P1/PP2PPBP/RNBQK1NR_w_KQ_-_1_7 dxe6 Bxf2+ Kxf2 Qxd1` | non |
+| 57 | Zukertort Opening Black Mustang Defense | 3 | 1939 | gain | trappedPiece | gain | non | noirs | Re1?? (c3) | `fen:r1bq1rk1/ppp2ppp/2n1pn2/2bp4/8/3P1NP1/PPPNPPBP/R1BQ1RK1_w_-_-_4_7 Re1 Bxf2+ Kxf2 Ng4+ Kg1 Ne3 c4 Nxd1` | non |
+| 58 | Italian Game Giuoco Pianissimo | 3 | 1709 | gain | discoveredAttack | gain | non | blancs | Na5?? (Bxd5) | `fen:r2qk2r/ppp2pp1/2npbn1p/2bNp3/2B1P3/P2P1N1P/1PP2PP1/R1BQK2R_b_KQkq_-_0_8 Na5 Nxf6+ Qxf6 Bxe6 Qxe6 b4` | non |
+| 59 | Queens Indian Defense Spassky System | 3 | 1708 | gain | fork | gain | non | blancs | Bb4?? (Bd6) | `fen:rn1qkb1r/pbp2ppp/1p3n2/3p4/3P4/2N1PN2/PP2BPPP/R1BQK2R_b_KQkq_-_1_7 Bb4 Qa4+ Nc6 Bb5 Bxc3+ bxc3` | non |
+| 60 | Queens Pawn Game London System | 3 | 1835 | gain | attraction | gain | non | blancs | Nh5?? (c4) | `fen:r1b2rk1/ppqn1ppp/3bpn2/2ppN3/3P1B2/2PBPN2/PP3PPP/R2QK2R_b_KQ_-_4_9 Nh5 Bxh7+ Kxh7 Ng5+` | non |
+| 61 | Blackmar-Diemer Gambit Netherlands Variation | 2 | 1693 | gain | deflection | gain | oui | blancs | Nd5?? (Bg4) | `fen:r1bqkb1r/ppp1p1pp/2n2n2/1N6/3PpB2/8/PPP3PP/R2QKBNR_b_KQkq_-_1_7 Nd5 Qh5+ g6 Qxd5 Qxd5 Nxc7+ Kf7 Nxd5` | non |
+| 62 | Ruy Lopez Schliemann Defense | 2 | 1644 | gain | clearance | gain | non | noirs | Nc4?? (Qc4+) | `fen:r1bq1rk1/ppp3pp/2pb1n2/4Np2/4P3/2N5/PPPPQPPP/R1B2RK1_w_-_-_3_9 Nc4 Bxh2+ Kxh2 Ng4+ Kg1 Qh4` | non |
+| 63 | French Defense Winawer Variation | 2 | 1923 | gain | pin | gain | non | noirs | Bb5+?? (axb4) | `fen:rn2k1nr/pp3ppp/4b3/q7/1b1p4/P1NB4/1PP2PPP/R1BQK1NR_w_KQkq_-_0_8 Bb5+ Qxb5 axb4 dxc3` | non |
+| 64 | Englund Gambit Other variations | 2 | 1788 | mat en 2 | autre | dame | non | noirs | Na4?? (e3) | `fen:rnb1k1nr/pp1p1ppp/1qp5/2b1P3/8/2N2N2/PPP1PPPP/R1BQKB1R_w_KQkq_-_4_5 Na4 Bxf2+ Kd2 Qe3#` | non |
