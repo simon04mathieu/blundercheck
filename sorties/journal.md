@@ -2437,3 +2437,7 @@
     voix générée : 199 caractères
     silences coupés : voix 17.12 s -> 11.19 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/mortimer_fourchette_e5_1.mp4 {"voix_brute_s": 11.2, "tempo": 1.0, "video_s": 11.2, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "baby_animals_playing.mp3", "mots_transcrits": 38, "minutage": "11 phrases, 6 coups, 0 pauses"}
+### commandes/perso_philidor_intermediaire_e7_1.json
+    voix générée : 201 caractères
+    silences coupés : voix 17.52 s -> 11.24 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/philidor_intermediaire_e7_1.mp4 {"voix_brute_s": 11.2, "tempo": 1.0, "video_s": 11.3, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "zoobeedoo.mp3", "mots_transcrits": 39, "minutage": "11 phrases, 6 coups, 0 pauses"}

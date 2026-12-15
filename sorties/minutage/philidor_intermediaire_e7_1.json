@@ -1,0 +1,163 @@
+{
+ "nom": "philidor_intermediaire_e7_1",
+ "tempo": 1.0,
+ "duree_s": 11.52,
+ "hook": {
+  "texte": "His knight takes your pawn:|take back, or grab his bishop?",
+  "fin": 2.28
+ },
+ "question": {
+  "texte": "His knight takes your pawn:|take back, or grab his bishop?",
+  "t": 8.32
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "His knight jumps into the center."
+  },
+  {
+   "t": 1.71,
+   "texte": "Take it?"
+  },
+  {
+   "t": 2.28,
+   "texte": "No!"
+  },
+  {
+   "t": 2.79,
+   "texte": "Grab his bishop first."
+  },
+  {
+   "t": 3.98,
+   "texte": "Now he hits your queen."
+  },
+  {
+   "t": 5.15,
+   "texte": "Save her?"
+  },
+  {
+   "t": 5.8,
+   "texte": "No, check!"
+  },
+  {
+   "t": 6.51,
+   "texte": "His other knight takes."
+  },
+  {
+   "t": 7.58,
+   "texte": "Then your pawn takes his knight."
+  },
+  {
+   "t": 9.13,
+   "texte": "A piece up!"
+  },
+  {
+   "t": 9.92,
+   "texte": "So keep calm when"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "Nxe4",
+   "badge": "gaffe"
+  },
+  {
+   "t": 2.99,
+   "coup": "Nxg6",
+   "badge": "brillant"
+  },
+  {
+   "t": 4.36,
+   "coup": "Nxc3",
+   "badge": null
+  },
+  {
+   "t": 6.16,
+   "coup": "Nxe7+",
+   "badge": "brillant"
+  },
+  {
+   "t": 7.15,
+   "coup": "Nxe7",
+   "badge": null
+  },
+  {
+   "t": 8.18,
+   "coup": "bxc3",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 1.71,
+   "type": "fleches"
+  },
+  {
+   "t": 2.28,
+   "type": "fleches"
+  },
+  {
+   "t": 2.99,
+   "type": "coup"
+  },
+  {
+   "t": 4.36,
+   "type": "coup"
+  },
+  {
+   "t": 5.15,
+   "type": "fleches"
+  },
+  {
+   "t": 5.15,
+   "type": "zoom"
+  },
+  {
+   "t": 5.8,
+   "type": "fleches"
+  },
+  {
+   "t": 6.16,
+   "type": "coup"
+  },
+  {
+   "t": 7.15,
+   "type": "coup"
+  },
+  {
+   "t": 7.58,
+   "type": "fleches"
+  },
+  {
+   "t": 7.58,
+   "type": "zoom"
+  },
+  {
+   "t": 8.18,
+   "type": "coup"
+  },
+  {
+   "t": 9.13,
+   "type": "sticker"
+  },
+  {
+   "t": 10.79,
+   "type": "position"
+  }
+ ],
+ "musique": "zoobeedoo.mp3"
+}
