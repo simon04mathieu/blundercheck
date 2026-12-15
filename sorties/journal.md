@@ -2433,3 +2433,7 @@
     voix générée : 236 caractères
     silences coupés : voix 17.60 s -> 14.30 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/englund_tour_a1_1_fr.mp4 {"voix_brute_s": 14.3, "tempo": 1.0, "video_s": 14.3, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "sneaky_spelunking.mp3", "mots_transcrits": 48, "minutage": "9 phrases, 6 coups, 0 pauses"}
+### commandes/perso_mortimer_fourchette_e5_1.json
+    voix générée : 199 caractères
+    silences coupés : voix 17.12 s -> 11.19 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/mortimer_fourchette_e5_1.mp4 {"voix_brute_s": 11.2, "tempo": 1.0, "video_s": 11.2, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "baby_animals_playing.mp3", "mots_transcrits": 38, "minutage": "11 phrases, 6 coups, 0 pauses"}
