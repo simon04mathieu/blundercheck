@@ -2445,3 +2445,7 @@
     voix générée : 228 caractères
     silences coupés : voix 20.00 s -> 12.68 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/russe_fourchette_pion_b5_1.mp4 {"voix_brute_s": 12.7, "tempo": 1.0, "video_s": 12.7, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "fluffing_a_duck.mp3", "mots_transcrits": 42, "minutage": "12 phrases, 8 coups, 0 pauses"}
+### commandes/perso_sicilienne_deux_fous_d3_1.json
+    voix générée : 148 caractères
+    silences coupés : voix 13.92 s -> 8.74 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/sicilienne_deux_fous_d3_1.mp4 {"voix_brute_s": 8.7, "tempo": 1.0, "video_s": 8.8, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "sneaky_spelunking.mp3", "mots_transcrits": 26, "minutage": "8 phrases, 4 coups, 0 pauses"}

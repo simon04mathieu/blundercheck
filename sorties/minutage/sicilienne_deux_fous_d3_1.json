@@ -1,0 +1,121 @@
+{
+ "nom": "sicilienne_deux_fous_d3_1",
+ "tempo": 1.0,
+ "duree_s": 8.8,
+ "hook": {
+  "texte": "Queen attacked:|trade queens, or ignore it?",
+  "fin": 2.26
+ },
+ "question": {
+  "texte": "Queen attacked:|trade queens, or ignore it?",
+  "t": 5.6
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "Your queen is attacked."
+  },
+  {
+   "t": 1.31,
+   "texte": "Trade queens?"
+  },
+  {
+   "t": 2.26,
+   "texte": "No!"
+  },
+  {
+   "t": 2.75,
+   "texte": "Leave her."
+  },
+  {
+   "t": 3.32,
+   "texte": "Bishop check!"
+  },
+  {
+   "t": 4.11,
+   "texte": "His king must take the pawn."
+  },
+  {
+   "t": 5.6,
+   "texte": "Now your other bishop: checkmate!"
+  },
+  {
+   "t": 7.3,
+   "texte": "So look twice when"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "Kg7",
+   "badge": null
+  },
+  {
+   "t": 3.32,
+   "coup": "Bh6+",
+   "badge": "brillant"
+  },
+  {
+   "t": 4.81,
+   "coup": "Kxg6",
+   "badge": null
+  },
+  {
+   "t": 6.67,
+   "coup": "Bd3#",
+   "badge": "mat"
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 1.31,
+   "type": "fleches"
+  },
+  {
+   "t": 2.26,
+   "type": "fleches"
+  },
+  {
+   "t": 3.32,
+   "type": "coup"
+  },
+  {
+   "t": 4.81,
+   "type": "coup"
+  },
+  {
+   "t": 5.6,
+   "type": "sticker"
+  },
+  {
+   "t": 5.6,
+   "type": "fleches"
+  },
+  {
+   "t": 6.67,
+   "type": "coup"
+  },
+  {
+   "t": 7.3,
+   "type": "sticker"
+  },
+  {
+   "t": 8.05,
+   "type": "position"
+  }
+ ],
+ "musique": "sneaky_spelunking.mp3"
+}
