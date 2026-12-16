@@ -1,0 +1,129 @@
+{
+ "nom": "philidor_mat_f7_1_fr",
+ "tempo": 1.0,
+ "duree_s": 12.08,
+ "hook": {
+  "texte": "Il prend ton pion :|tu chasses son cavalier, ou tu vises son roi ?",
+  "fin": 3.47
+ },
+ "question": {
+  "texte": "Il prend ton pion :|tu chasses son cavalier, ou tu vises son roi ?",
+  "t": 8.88
+ },
+ "phrases": [
+  {
+   "t": 0.2,
+   "texte": "Il prend ton pion."
+  },
+  {
+   "t": 1.11,
+   "texte": "Tu chasses son cavalier ?"
+  },
+  {
+   "t": 3.47,
+   "texte": "Non !"
+  },
+  {
+   "t": 4.39,
+   "texte": "Ta dame monte au centre."
+  },
+  {
+   "t": 5.66,
+   "texte": "Deux menaces d'un coup !"
+  },
+  {
+   "t": 7.05,
+   "texte": "Il ramène un cavalier pour aider."
+  },
+  {
+   "t": 8.64,
+   "texte": "Trop tard  échec et mat !"
+  },
+  {
+   "t": 10.42,
+   "texte": "Alors regarde bien quand"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "Nxe4",
+   "badge": "gaffe"
+  },
+  {
+   "t": 4.73,
+   "coup": "Qd5",
+   "badge": "brillant"
+  },
+  {
+   "t": 7.53,
+   "coup": "Ndc5",
+   "badge": null
+  },
+  {
+   "t": 9.31,
+   "coup": "Qxf7#",
+   "badge": "mat"
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 1.11,
+   "type": "fleches"
+  },
+  {
+   "t": 3.47,
+   "type": "fleches"
+  },
+  {
+   "t": 4.73,
+   "type": "coup"
+  },
+  {
+   "t": 5.66,
+   "type": "fleches"
+  },
+  {
+   "t": 5.66,
+   "type": "zoom"
+  },
+  {
+   "t": 5.66,
+   "type": "sticker"
+  },
+  {
+   "t": 7.53,
+   "type": "coup"
+  },
+  {
+   "t": 8.64,
+   "type": "fleches"
+  },
+  {
+   "t": 9.31,
+   "type": "coup"
+  },
+  {
+   "t": 10.42,
+   "type": "sticker"
+  },
+  {
+   "t": 11.37,
+   "type": "position"
+  }
+ ],
+ "musique": "sneaky_spelunking.mp3"
+}

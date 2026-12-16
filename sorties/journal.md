@@ -2486,3 +2486,7 @@
     voix générée : 217 caractères
     silences coupés : voix 18.96 s -> 12.66 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/mustang_dame_d1_1.mp4 {"voix_brute_s": 12.7, "tempo": 1.0, "video_s": 12.7, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "investigations.mp3", "mots_transcrits": 43, "minutage": "11 phrases, 8 coups, 0 pauses"}
+### commandes/perso_philidor_mat_f7_1_fr.json
+    voix générée : 186 caractères
+    silences coupés : voix 16.40 s -> 11.92 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/philidor_mat_f7_1_fr.mp4 {"voix_brute_s": 11.9, "tempo": 1.0, "video_s": 12.0, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "sneaky_spelunking.mp3", "mots_transcrits": 45, "minutage": "8 phrases, 4 coups, 0 pauses"}
