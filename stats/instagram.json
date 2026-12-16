@@ -1,8 +1,24 @@
 {
- "releve": "2026-12-15T13:01:29Z",
+ "releve": "2026-12-16T07:47:48Z",
  "compte": "blundercheckapp",
  "abonnes": 7,
  "publications": [
+  {
+   "id": "17943391140181566",
+   "caption": "Tour dans le coin : tu prends, ou échec d'abord ? 👇 8.Cd5?? Fb4+ ! 9.Cxb4 Dc3+ 1",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "REELS",
+   "permalink": "https://www.instagram.com/reel/Dg-n95IKq66/",
+   "timestamp": "2026-12-15T18:01:57+0000",
+   "insights": {
+    "views": 215,
+    "reach": 133,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0
+   }
+  },
   {
    "id": "18057261491810533",
    "caption": "Dame attaquée : tu fuis, ou tu sacrifies ? 👇 11.Cf3?? Fxh2+ !! 12.Cxh2 Dxf2+ 13.",
@@ -12,8 +28,8 @@
    "permalink": "https://www.instagram.com/reel/Dg9-x62M4n4/",
    "timestamp": "2026-12-15T12:02:05+0000",
    "insights": {
-    "views": 194,
-    "reach": 98,
+    "views": 201,
+    "reach": 119,
     "shares": 0,
     "saved": 0,
     "total_interactions": 3
@@ -28,8 +44,8 @@
    "permalink": "https://www.instagram.com/reel/Dg8DRBuTb9U/",
    "timestamp": "2026-12-14T18:02:43+0000",
    "insights": {
-    "views": 201,
-    "reach": 121,
+    "views": 205,
+    "reach": 122,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0
@@ -465,22 +481,6 @@
     "shares": 0,
     "saved": 0,
     "total_interactions": 0
-   }
-  },
-  {
-   "id": "17989341708102403",
-   "caption": "Tour gratuite en f7. Tu la prends ? 👇 1.Tb8+ ! puis 2.Tb7 ! gagne. 1.Txf7 ?? pat",
-   "comments_count": 0,
-   "like_count": 3,
-   "media_product_type": "REELS",
-   "permalink": "https://www.instagram.com/reel/DgYAEKjBW40/",
-   "timestamp": "2026-11-30T18:02:09+0000",
-   "insights": {
-    "views": 223,
-    "reach": 130,
-    "shares": 0,
-    "saved": 0,
-    "total_interactions": 3
    }
   }
  ],

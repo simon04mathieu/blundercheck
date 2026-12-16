@@ -1,8 +1,38 @@
 {
- "releve": "2026-12-15T13:03:28Z",
+ "releve": "2026-12-16T07:48:57Z",
  "compte": "blundercheckapp",
  "abonnes": 2,
  "publications": [
+  {
+   "id": "18070253594548515",
+   "media_type": "VIDEO",
+   "permalink": "https://www.threads.com/@blundercheckapp/post/Dg-oDy0syLh",
+   "text": "His knight hits your bishop: retreat, or strike? 👇 10.Na4?? Nxf3+ 11.Qxf3 Bxe3 1",
+   "timestamp": "2026-12-15T18:02:44+0000",
+   "insights": {
+    "views": 13,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18136239172686427",
+   "media_type": "VIDEO",
+   "permalink": "https://www.threads.com/@blundercheckapp/post/Dg-T2tzoNJ_",
+   "text": "He takes your pawn: attack his knight, or his bishop? 👇 5.Nxe5?? c6 6.Bc4 Qa5+ 7",
+   "timestamp": "2026-12-15T15:06:11+0000",
+   "insights": {
+    "views": 1,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
   {
    "id": "18080510282467002",
    "media_type": "VIDEO",
@@ -145,7 +175,7 @@
    "text": "His queen grabs your knight: develop, or check? 👇 9...Qxd4?? 10.Bb5+! Bd7 11.Qxd",
    "timestamp": "2026-12-13T09:01:53+0000",
    "insights": {
-    "views": 3,
+    "views": 4,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
@@ -416,36 +446,6 @@
    "timestamp": "2026-12-08T15:02:04+0000",
    "insights": {
     "views": 6,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
-  },
-  {
-   "id": "17959573110344886",
-   "media_type": "VIDEO",
-   "permalink": "https://www.threads.com/@blundercheckapp/post/Dgr9S57x5ge",
-   "text": "He just blundered: take, or avoid? 👇 7...Ba6?? 8.Bxa6 Nxa6 9.Qa4+ wins the knigh",
-   "timestamp": "2026-12-08T12:02:44+0000",
-   "insights": {
-    "views": 4,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
-  },
-  {
-   "id": "17902556634397357",
-   "media_type": "VIDEO",
-   "permalink": "https://www.threads.com/@blundercheckapp/post/Dgrom7dv9Iv",
-   "text": "Two pieces attacked: run, or strike? 👇 8.Na4?? Bf2+! 9.Kd2 Qe3# (French Defence)",
-   "timestamp": "2026-12-08T09:01:59+0000",
-   "insights": {
-    "views": 1,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
