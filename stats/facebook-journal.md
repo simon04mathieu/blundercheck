@@ -420,3 +420,5 @@
 {"reseau": "facebook", "id": "1478534701053700", "ok": true}
 ### 2026-12-16 15:01 publications/facebook/italienne_fourchette_pion_b4_1.json
 {"reseau": "facebook", "id": "1652641029996480", "ok": true}
+### 2026-12-16 18:02 publications/facebook/blackmar_dame_donnee_d5_1.json
+{"reseau": "facebook", "id": "2344481036313505", "ok": true}
