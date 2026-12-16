@@ -416,3 +416,5 @@
 {"reseau": "facebook", "id": "1481901937425331", "ok": true}
 ### 2026-12-16 09:01 publications/facebook/englund_mat_e3_1.json
 {"reseau": "facebook", "id": "1761041765355709", "ok": true}
+### 2026-12-16 12:02 publications/facebook/mustang_dame_d1_1.json
+{"reseau": "facebook", "id": "1478534701053700", "ok": true}
