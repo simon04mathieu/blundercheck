@@ -2495,3 +2495,7 @@
     Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
     silences coupés : voix 14.00 s -> 9.32 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/englund_mat_e3_1.mp4 {"voix_brute_s": 9.3, "tempo": 1.0, "video_s": 9.4, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "losing_your_marbles.mp3", "mots_transcrits": 29, "minutage": "7 phrases, 4 coups, 0 pauses"}
+### commandes/perso_gambit_dame_coin_f3_1_fr.json
+    voix générée : 213 caractères
+    silences coupés : voix 20.40 s -> 18.58 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/gambit_dame_coin_f3_1_fr.mp4 {"voix_brute_s": 18.6, "tempo": 1.0, "video_s": 18.6, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "investigations.mp3", "mots_transcrits": 52, "minutage": "11 phrases, 6 coups, 0 pauses"}

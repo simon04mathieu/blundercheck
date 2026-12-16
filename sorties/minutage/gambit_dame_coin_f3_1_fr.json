@@ -1,14 +1,14 @@
 {
  "nom": "gambit_dame_coin_f3_1_fr",
  "tempo": 1.0,
- "duree_s": 15.5,
+ "duree_s": 18.76,
  "hook": {
   "texte": "Il reprend un pion :|tu reprends, ou tu vises le coin ?",
-  "fin": 2.53
+  "fin": 3.15
  },
  "question": {
   "texte": "Il reprend un pion :|tu reprends, ou tu vises le coin ?",
-  "t": 12.3
+  "t": 15.56
  },
  "phrases": [
   {
@@ -16,44 +16,44 @@
    "texte": "Il reprend ton pion."
   },
   {
-   "t": 1.15,
-   "texte": "Tu reprends aussi ?"
+   "t": 1.13,
+   "texte": "Tu reprends ?"
   },
   {
-   "t": 2.53,
+   "t": 3.15,
    "texte": "Non !"
   },
   {
-   "t": 3.37,
+   "t": 3.99,
    "texte": "Ta dame bondit."
   },
   {
-   "t": 4.45,
+   "t": 5.37,
    "texte": "Elle vise la tour du coin !"
   },
   {
-   "t": 6.07,
+   "t": 7.85,
    "texte": "Il bloque avec son cavalier."
   },
   {
-   "t": 7.35,
+   "t": 9.52,
    "texte": "Prends-le, avec échec !"
   },
   {
-   "t": 9.33,
+   "t": 12.4,
    "texte": "Son fou couvre."
   },
   {
-   "t": 10.41,
+   "t": 13.65,
    "texte": "Ta dame s'échappe."
   },
   {
-   "t": 12.05,
-   "texte": "Un cavalier de gagné !"
+   "t": 14.84,
+   "texte": "Un cavalier gagné !"
   },
   {
-   "t": 13.8,
-   "texte": "Alors réfléchis bien quand"
+   "t": 16.7,
+   "texte": "Réfléchis bien quand"
   }
  ],
  "coups": [
@@ -63,27 +63,27 @@
    "badge": "gaffe"
   },
   {
-   "t": 3.67,
+   "t": 3.99,
    "coup": "Qf3",
    "badge": "brillant"
   },
   {
-   "t": 6.47,
+   "t": 8.39,
    "coup": "Nc6",
    "badge": null
   },
   {
-   "t": 8.09,
+   "t": 10.14,
    "coup": "Qxc6+",
    "badge": null
   },
   {
-   "t": 9.89,
+   "t": 12.98,
    "coup": "Bd7",
    "badge": null
   },
   {
-   "t": 11.5,
+   "t": 14.44,
    "coup": "Qa6",
    "badge": null
   }
@@ -103,63 +103,67 @@
    "type": "zoom"
   },
   {
-   "t": 1.15,
+   "t": 1.13,
    "type": "fleches"
   },
   {
-   "t": 2.53,
+   "t": 3.15,
    "type": "fleches"
   },
   {
-   "t": 3.67,
+   "t": 3.99,
    "type": "coup"
   },
   {
-   "t": 4.45,
+   "t": 5.37,
    "type": "fleches"
   },
   {
-   "t": 4.45,
+   "t": 5.37,
    "type": "zoom"
   },
   {
-   "t": 6.07,
+   "t": 7.85,
    "type": "sticker"
   },
   {
-   "t": 6.47,
+   "t": 8.39,
    "type": "coup"
   },
   {
-   "t": 7.35,
+   "t": 9.52,
    "type": "fleches"
   },
   {
-   "t": 7.35,
+   "t": 9.52,
    "type": "zoom"
   },
   {
-   "t": 8.09,
+   "t": 10.14,
    "type": "coup"
   },
   {
-   "t": 9.89,
+   "t": 12.98,
    "type": "coup"
   },
   {
-   "t": 10.41,
+   "t": 13.65,
    "type": "fleches"
   },
   {
-   "t": 11.5,
+   "t": 13.65,
+   "type": "zoom"
+  },
+  {
+   "t": 14.44,
    "type": "coup"
   },
   {
-   "t": 12.05,
+   "t": 14.84,
    "type": "sticker"
   },
   {
-   "t": 14.81,
+   "t": 18.07,
    "type": "position"
   }
  ],
