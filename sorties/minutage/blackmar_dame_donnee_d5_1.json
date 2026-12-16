@@ -1,0 +1,189 @@
+{
+ "nom": "blackmar_dame_donnee_d5_1",
+ "tempo": 1.0,
+ "duree_s": 11.41,
+ "hook": {
+  "texte": "Retreat your bishop,|or give your queen?",
+  "fin": 1.98
+ },
+ "question": {
+  "texte": "Retreat your bishop,|or give your queen?",
+  "t": 8.21
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "Your bishop is under attack."
+  },
+  {
+   "t": 1.43,
+   "texte": "Retreat?"
+  },
+  {
+   "t": 1.98,
+   "texte": "No!"
+  },
+  {
+   "t": 2.45,
+   "texte": "Check with your queen."
+  },
+  {
+   "t": 3.52,
+   "texte": "He blocks."
+  },
+  {
+   "t": 4.01,
+   "texte": "Now take the knight, with your queen!"
+  },
+  {
+   "t": 6.06,
+   "texte": "He grabs her."
+  },
+  {
+   "t": 6.95,
+   "texte": "But your knight jumps: check!"
+  },
+  {
+   "t": 8.43,
+   "texte": "It forks them!"
+  },
+  {
+   "t": 9.3,
+   "texte": "Take her back."
+  },
+  {
+   "t": 10.03,
+   "texte": "So go big when"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "Nd5",
+   "badge": "gaffe"
+  },
+  {
+   "t": 2.73,
+   "coup": "Qh5+",
+   "badge": null
+  },
+  {
+   "t": 3.64,
+   "coup": "g6",
+   "badge": null
+  },
+  {
+   "t": 4.93,
+   "coup": "Qxd5",
+   "badge": "brillant"
+  },
+  {
+   "t": 6.5,
+   "coup": "Qxd5",
+   "badge": null
+  },
+  {
+   "t": 7.47,
+   "coup": "Nxc7+",
+   "badge": "brillant"
+  },
+  {
+   "t": 9.3,
+   "coup": "Kf7",
+   "badge": null
+  },
+  {
+   "t": 10.1,
+   "coup": "Nxd5",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 0.9,
+   "type": "fleches"
+  },
+  {
+   "t": 1.98,
+   "type": "fleches"
+  },
+  {
+   "t": 2.73,
+   "type": "coup"
+  },
+  {
+   "t": 3.64,
+   "type": "coup"
+  },
+  {
+   "t": 4.01,
+   "type": "fleches"
+  },
+  {
+   "t": 4.01,
+   "type": "zoom"
+  },
+  {
+   "t": 4.93,
+   "type": "coup"
+  },
+  {
+   "t": 6.5,
+   "type": "coup"
+  },
+  {
+   "t": 6.95,
+   "type": "fleches"
+  },
+  {
+   "t": 6.95,
+   "type": "zoom"
+  },
+  {
+   "t": 7.47,
+   "type": "coup"
+  },
+  {
+   "t": 8.43,
+   "type": "fleches"
+  },
+  {
+   "t": 8.43,
+   "type": "sticker"
+  },
+  {
+   "t": 9.3,
+   "type": "coup"
+  },
+  {
+   "t": 9.3,
+   "type": "fleches"
+  },
+  {
+   "t": 10.1,
+   "type": "coup"
+  },
+  {
+   "t": 10.49,
+   "type": "sticker"
+  },
+  {
+   "t": 11.08,
+   "type": "position"
+  }
+ ],
+ "musique": "kitty_down_the_stairs.mp3"
+}

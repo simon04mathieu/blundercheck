@@ -2465,3 +2465,8 @@
 ## 2026-12-15 21:35 UTC · pièges · run 49653101080
 ### commandes/pieges/recherche_15_12.json
     OK stock/pieges-candidats.md : 8 nouveaux pièges ajoutés, 64 en réserve ; écartés : {'export refusé': 3, 'déjà en réserve': 41, 'variété': 169, 'gain < 3 pions': 1, 'pas une faute': 1}
+## 2026-12-16 00:03 UTC · run 49679574708
+### commandes/perso_blackmar_dame_donnee_d5_1.json
+    Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+    silences coupés : voix 17.36 s -> 11.17 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/blackmar_dame_donnee_d5_1.mp4 {"voix_brute_s": 11.2, "tempo": 1.0, "video_s": 11.2, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "kitty_down_the_stairs.mp3", "mots_transcrits": 38, "minutage": "11 phrases, 8 coups, 0 pauses"}
