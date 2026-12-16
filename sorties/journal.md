@@ -2478,3 +2478,7 @@
     voix générée : 228 caractères
     silences coupés : voix 16.08 s -> 15.22 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/gambit_dame_coin_f3_1_fr.mp4 {"voix_brute_s": 15.2, "tempo": 1.0, "video_s": 15.3, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "investigations.mp3", "mots_transcrits": 49, "minutage": "11 phrases, 6 coups, 0 pauses"}
+### commandes/perso_italienne_fourchette_pion_b4_1.json
+    voix générée : 215 caractères
+    silences coupés : voix 19.76 s -> 12.82 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/italienne_fourchette_pion_b4_1.mp4 {"voix_brute_s": 12.8, "tempo": 1.0, "video_s": 12.9, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "chicago.mp3", "mots_transcrits": 39, "minutage": "11 phrases, 8 coups, 0 pauses"}
