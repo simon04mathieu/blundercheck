@@ -1,5 +1,5 @@
 {
- "date": "2026-12-16T18:01:28.793623+00:00",
+ "date": "2026-12-16T18:04:14.230597+00:00",
  "chaine": {
   "id": "UCOeNkeulS5bvT5MQ9ZjhqmA",
   "nom": "BlunderCheck",
@@ -7,12 +7,21 @@
   "uploads": "UUOeNkeulS5bvT5MQ9ZjhqmA"
  },
  "videos": {
+  "iZJuoOjAK60": {
+   "titre": "Retreat your bishop, or give your queen? ♟️ #chess #shorts",
+   "publiee": "2026-12-16T18:01:41Z",
+   "statut": "public",
+   "duree": "PT12S",
+   "vues": 0,
+   "jaime": 0,
+   "commentaires": 0
+  },
   "W3uSYg9p4xM": {
    "titre": "Save your bishop, or trade first? ♟️ #chess #shorts",
    "publiee": "2026-12-16T15:01:51Z",
    "statut": "public",
    "duree": "PT13S",
-   "vues": 679,
+   "vues": 686,
    "jaime": 5,
    "commentaires": 0
   },
@@ -21,7 +30,7 @@
    "publiee": "2026-12-16T12:01:48Z",
    "statut": "public",
    "duree": "PT13S",
-   "vues": 4881,
+   "vues": 4908,
    "jaime": 14,
    "commentaires": 0
   },
@@ -30,7 +39,7 @@
    "publiee": "2026-12-16T09:01:48Z",
    "statut": "public",
    "duree": "PT10S",
-   "vues": 1560,
+   "vues": 1573,
    "jaime": 8,
    "commentaires": 0
   },
@@ -39,7 +48,7 @@
    "publiee": "2026-12-15T18:02:04Z",
    "statut": "public",
    "duree": "PT13S",
-   "vues": 1585,
+   "vues": 1577,
    "jaime": 8,
    "commentaires": 0
   },
@@ -48,7 +57,7 @@
    "publiee": "2026-12-15T15:01:44Z",
    "statut": "public",
    "duree": "PT12S",
-   "vues": 3269,
+   "vues": 3279,
    "jaime": 16,
    "commentaires": 0
   },
@@ -57,7 +66,7 @@
    "publiee": "2026-12-15T12:01:43Z",
    "statut": "public",
    "duree": "PT12S",
-   "vues": 1396,
+   "vues": 1380,
    "jaime": 4,
    "commentaires": 0
   },
@@ -66,7 +75,7 @@
    "publiee": "2026-12-15T09:01:56Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 13447,
+   "vues": 13466,
    "jaime": 39,
    "commentaires": 3
   },
@@ -84,7 +93,7 @@
    "publiee": "2026-12-14T15:01:50Z",
    "statut": "public",
    "duree": "PT13S",
-   "vues": 16580,
+   "vues": 16601,
    "jaime": 40,
    "commentaires": 2
   },
@@ -102,7 +111,7 @@
    "publiee": "2026-12-14T09:01:47Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 7875,
+   "vues": 7836,
    "jaime": 13,
    "commentaires": 2
   },
@@ -120,7 +129,7 @@
    "publiee": "2026-12-13T15:01:32Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 4417,
+   "vues": 4414,
    "jaime": 7,
    "commentaires": 0
   },
@@ -138,7 +147,7 @@
    "publiee": "2026-12-13T09:01:40Z",
    "statut": "public",
    "duree": "PT10S",
-   "vues": 11422,
+   "vues": 11458,
    "jaime": 14,
    "commentaires": 0
   },
@@ -147,7 +156,7 @@
    "publiee": "2026-12-12T18:01:35Z",
    "statut": "public",
    "duree": "PT10S",
-   "vues": 26960,
+   "vues": 26965,
    "jaime": 59,
    "commentaires": 12
   },
@@ -264,7 +273,7 @@
    "publiee": "2026-12-09T15:01:59Z",
    "statut": "public",
    "duree": "PT13S",
-   "vues": 19183,
+   "vues": 19185,
    "jaime": 36,
    "commentaires": 2
   },
@@ -1797,15 +1806,6 @@
    "vues": 513,
    "jaime": 6,
    "commentaires": 0
-  },
-  "C_cVscc2QuA": {
-   "titre": "Traxler Counterattack trap: he eats your rook, you mate him 🐦 #chess #shorts",
-   "publiee": "2026-10-27T16:48:22Z",
-   "statut": "public",
-   "duree": "PT22S",
-   "vues": 1031,
-   "jaime": 13,
-   "commentaires": 1
   }
  }
 }
