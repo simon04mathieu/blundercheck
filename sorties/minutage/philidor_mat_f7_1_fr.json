@@ -1,46 +1,46 @@
 {
  "nom": "philidor_mat_f7_1_fr",
  "tempo": 1.0,
- "duree_s": 12.08,
+ "duree_s": 10.55,
  "hook": {
   "texte": "Il prend ton pion :|tu chasses son cavalier, ou tu vises son roi ?",
-  "fin": 3.47
+  "fin": 2.31
  },
  "question": {
   "texte": "Il prend ton pion :|tu chasses son cavalier, ou tu vises son roi ?",
-  "t": 8.88
+  "t": 7.35
  },
  "phrases": [
   {
-   "t": 0.2,
+   "t": 0.0,
    "texte": "Il prend ton pion."
   },
   {
-   "t": 1.11,
-   "texte": "Tu chasses son cavalier ?"
+   "t": 1.03,
+   "texte": "Tu le chasses ?"
   },
   {
-   "t": 3.47,
+   "t": 2.31,
    "texte": "Non !"
   },
   {
-   "t": 4.39,
+   "t": 3.35,
    "texte": "Ta dame monte au centre."
   },
   {
-   "t": 5.66,
+   "t": 4.84,
    "texte": "Deux menaces d'un coup !"
   },
   {
-   "t": 7.05,
+   "t": 5.79,
    "texte": "Il ramène un cavalier pour aider."
   },
   {
-   "t": 8.64,
+   "t": 7.34,
    "texte": "Trop tard  échec et mat !"
   },
   {
-   "t": 10.42,
+   "t": 8.7,
    "texte": "Alors regarde bien quand"
   }
  ],
@@ -51,17 +51,17 @@
    "badge": "gaffe"
   },
   {
-   "t": 4.73,
+   "t": 3.35,
    "coup": "Qd5",
    "badge": "brillant"
   },
   {
-   "t": 7.53,
+   "t": 6.27,
    "coup": "Ndc5",
    "badge": null
   },
   {
-   "t": 9.31,
+   "t": 7.99,
    "coup": "Qxf7#",
    "badge": "mat"
   }
@@ -81,47 +81,47 @@
    "type": "zoom"
   },
   {
-   "t": 1.11,
+   "t": 1.03,
    "type": "fleches"
   },
   {
-   "t": 3.47,
+   "t": 2.31,
    "type": "fleches"
   },
   {
-   "t": 4.73,
+   "t": 3.35,
    "type": "coup"
   },
   {
-   "t": 5.66,
+   "t": 4.84,
    "type": "fleches"
   },
   {
-   "t": 5.66,
+   "t": 4.84,
    "type": "zoom"
   },
   {
-   "t": 5.66,
+   "t": 4.84,
    "type": "sticker"
   },
   {
-   "t": 7.53,
+   "t": 6.27,
    "type": "coup"
   },
   {
-   "t": 8.64,
+   "t": 7.34,
    "type": "fleches"
   },
   {
-   "t": 9.31,
+   "t": 7.99,
    "type": "coup"
   },
   {
-   "t": 10.42,
+   "t": 8.7,
    "type": "sticker"
   },
   {
-   "t": 11.37,
+   "t": 9.88,
    "type": "position"
   }
  ],

@@ -2499,3 +2499,7 @@
     voix générée : 213 caractères
     silences coupés : voix 20.40 s -> 18.58 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/gambit_dame_coin_f3_1_fr.mp4 {"voix_brute_s": 18.6, "tempo": 1.0, "video_s": 18.6, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "investigations.mp3", "mots_transcrits": 52, "minutage": "11 phrases, 6 coups, 0 pauses"}
+### commandes/perso_philidor_mat_f7_1_fr.json
+    voix générée : 176 caractères
+    silences coupés : voix 14.08 s -> 10.35 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/philidor_mat_f7_1_fr.mp4 {"voix_brute_s": 10.3, "tempo": 1.0, "video_s": 10.4, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "sneaky_spelunking.mp3", "mots_transcrits": 33, "minutage": "8 phrases, 4 coups, 0 pauses"}
