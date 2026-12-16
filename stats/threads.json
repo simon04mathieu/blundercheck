@@ -1,8 +1,68 @@
 {
- "releve": "2026-12-16T07:48:57Z",
+ "releve": "2026-12-16T23:17:34Z",
  "compte": "blundercheckapp",
  "abonnes": 2,
  "publications": [
+  {
+   "id": "18177792247456893",
+   "media_type": "VIDEO",
+   "permalink": "https://www.threads.com/@blundercheckapp/post/DhBM5vwsbyX",
+   "text": "Retreat your bishop, or give your queen? 👇 7...Nd5?? 8.Qh5+ g6 9.Qxd5!! Qxd5 10.",
+   "timestamp": "2026-12-16T18:03:10+0000",
+   "insights": {
+    "views": 1,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18145972330622933",
+   "media_type": "VIDEO",
+   "permalink": "https://www.threads.com/@blundercheckapp/post/DhA4LJFBVt3",
+   "text": "Save your bishop, or trade first? 👇 8...Na5?? 9.Nxf6+ Qxf6 10.Bxe6 Qxe6 11.b4 Nc",
+   "timestamp": "2026-12-16T15:02:02+0000",
+   "insights": {
+    "views": 0,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18108772082382384",
+   "media_type": "VIDEO",
+   "permalink": "https://www.threads.com/@blundercheckapp/post/DhAjp-PvJJQ",
+   "text": "He moves his rook: push your pawn, or sacrifice? 👇 7.Re1?? Bxf2+!! 8.Kxf2 Ng4+ 9",
+   "timestamp": "2026-12-16T12:02:45+0000",
+   "insights": {
+    "views": 13,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "17974303821246476",
+   "media_type": "VIDEO",
+   "permalink": "https://www.threads.com/@blundercheckapp/post/DhAO-S6RJVt",
+   "text": "His knight attacks your queen: run, or strike? 👇 5.Na4?? Bxf2+!! 6.Kd2 Qe3# (Eng",
+   "timestamp": "2026-12-16T09:02:01+0000",
+   "insights": {
+    "views": 3,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
   {
    "id": "18070253594548515",
    "media_type": "VIDEO",
@@ -160,7 +220,7 @@
    "text": "He takes your pawn: take back, or sacrifice? 👇 7.dxe6?? Bxf2+!! 8.Kxf2 Qxd1 (Cat",
    "timestamp": "2026-12-13T12:02:37+0000",
    "insights": {
-    "views": 21,
+    "views": 22,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
@@ -386,66 +446,6 @@
    "timestamp": "2026-12-09T15:02:05+0000",
    "insights": {
     "views": 2,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
-  },
-  {
-   "id": "17991241464132888",
-   "media_type": "VIDEO",
-   "permalink": "https://www.threads.com/@blundercheckapp/post/DguiDvwsvw2",
-   "text": "He just blundered: push, or jump? 👇 11...Nh5?? 12.Nd5! Nf4 13.Nc7+ Qxc7 14.Qxc7 ",
-   "timestamp": "2026-12-09T12:02:29+0000",
-   "insights": {
-    "views": 1,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
-  },
-  {
-   "id": "18200660491399780",
-   "media_type": "VIDEO",
-   "permalink": "https://www.threads.com/@blundercheckapp/post/DguNbvkt-j3",
-   "text": "Take the bishop, or the pawn? 👇 9.axb4?? Qxf2+! 10.Kd1 Qxf1# (9...Qxh6?? loses t",
-   "timestamp": "2026-12-09T09:02:15+0000",
-   "insights": {
-    "views": 1,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
-  },
-  {
-   "id": "18138694745497073",
-   "media_type": "VIDEO",
-   "permalink": "https://www.threads.com/@blundercheckapp/post/DgsmgODu-At",
-   "text": "Queen attacked: retreat, or sacrifice? 👇 11...Nf6?? 12.Bxh7+!! Nxh7 13.Qxf7+ Kh8",
-   "timestamp": "2026-12-08T18:02:50+0000",
-   "insights": {
-    "views": 3,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
-  },
-  {
-   "id": "18152730196583276",
-   "media_type": "VIDEO",
-   "permalink": "https://www.threads.com/@blundercheckapp/post/DgsR0YNSotj",
-   "text": "Bishop attacked: retreat, or trade? 👇 10.Na4?? Nxf3+ 11.Qxf3 Bxe3 12.Qxe3 b5! fo",
-   "timestamp": "2026-12-08T15:02:04+0000",
-   "insights": {
-    "views": 6,
     "likes": 0,
     "replies": 0,
     "reposts": 0,

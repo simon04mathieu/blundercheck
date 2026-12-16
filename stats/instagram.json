@@ -1,8 +1,40 @@
 {
- "releve": "2026-12-16T07:47:48Z",
+ "releve": "2026-12-16T23:15:54Z",
  "compte": "blundercheckapp",
  "abonnes": 7,
  "publications": [
+  {
+   "id": "18122032799065075",
+   "caption": "Il prend ton pion : tu chasses son cavalier, ou tu vises son roi ? 👇 5...Cxe4?? ",
+   "comments_count": 0,
+   "like_count": 2,
+   "media_product_type": "REELS",
+   "permalink": "https://www.instagram.com/reel/DhBMxacxb0t/",
+   "timestamp": "2026-12-16T18:02:20+0000",
+   "insights": {
+    "views": 162,
+    "reach": 105,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 2
+   }
+  },
+  {
+   "id": "17959865235290743",
+   "caption": "Il reprend un pion : tu reprends, ou tu vises le coin ? 👇 5...cxb5?? 6.Df3! Cc6 ",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "REELS",
+   "permalink": "https://www.instagram.com/reel/DhAjjndh0Zb/",
+   "timestamp": "2026-12-16T12:01:56+0000",
+   "insights": {
+    "views": 179,
+    "reach": 110,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0
+   }
+  },
   {
    "id": "17943391140181566",
    "caption": "Tour dans le coin : tu prends, ou échec d'abord ? 👇 8.Cd5?? Fb4+ ! 9.Cxb4 Dc3+ 1",
@@ -449,38 +481,6 @@
     "shares": 0,
     "saved": 0,
     "total_interactions": 1
-   }
-  },
-  {
-   "id": "17932150212427554",
-   "caption": "Il va faire dame. Nulle, ou mat ? 👇 1.Rb6 !! et c'est un pion qui mate (position",
-   "comments_count": 0,
-   "like_count": 1,
-   "media_product_type": "REELS",
-   "permalink": "https://www.instagram.com/reel/Dgakzucxu8h/",
-   "timestamp": "2026-12-01T18:01:43+0000",
-   "insights": {
-    "views": 158,
-    "reach": 110,
-    "shares": 0,
-    "saved": 0,
-    "total_interactions": 1
-   }
-  },
-  {
-   "id": "18100965773134002",
-   "caption": "Cavalier ou fou : qui prend ? 👇 1.Fxe5+ ! gagne les deux tours. 1.Cxe5 ?? mat en",
-   "comments_count": 0,
-   "like_count": 0,
-   "media_product_type": "REELS",
-   "permalink": "https://www.instagram.com/reel/DgZ7pPvz3KC/",
-   "timestamp": "2026-12-01T12:02:02+0000",
-   "insights": {
-    "views": 256,
-    "reach": 186,
-    "shares": 0,
-    "saved": 0,
-    "total_interactions": 0
    }
   }
  ],
