@@ -1,0 +1,167 @@
+{
+ "nom": "gambit_dame_coin_f3_1_fr",
+ "tempo": 1.0,
+ "duree_s": 15.5,
+ "hook": {
+  "texte": "Il reprend un pion :|tu reprends, ou tu vises le coin ?",
+  "fin": 2.53
+ },
+ "question": {
+  "texte": "Il reprend un pion :|tu reprends, ou tu vises le coin ?",
+  "t": 12.3
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "Il reprend ton pion."
+  },
+  {
+   "t": 1.15,
+   "texte": "Tu reprends aussi ?"
+  },
+  {
+   "t": 2.53,
+   "texte": "Non !"
+  },
+  {
+   "t": 3.37,
+   "texte": "Ta dame bondit."
+  },
+  {
+   "t": 4.45,
+   "texte": "Elle vise la tour du coin !"
+  },
+  {
+   "t": 6.07,
+   "texte": "Il bloque avec son cavalier."
+  },
+  {
+   "t": 7.35,
+   "texte": "Prends-le, avec échec !"
+  },
+  {
+   "t": 9.33,
+   "texte": "Son fou couvre."
+  },
+  {
+   "t": 10.41,
+   "texte": "Ta dame s'échappe."
+  },
+  {
+   "t": 12.05,
+   "texte": "Un cavalier de gagné !"
+  },
+  {
+   "t": 13.8,
+   "texte": "Alors réfléchis bien quand"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "cxb5",
+   "badge": "gaffe"
+  },
+  {
+   "t": 3.67,
+   "coup": "Qf3",
+   "badge": "brillant"
+  },
+  {
+   "t": 6.47,
+   "coup": "Nc6",
+   "badge": null
+  },
+  {
+   "t": 8.09,
+   "coup": "Qxc6+",
+   "badge": null
+  },
+  {
+   "t": 9.89,
+   "coup": "Bd7",
+   "badge": null
+  },
+  {
+   "t": 11.5,
+   "coup": "Qa6",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 1.15,
+   "type": "fleches"
+  },
+  {
+   "t": 2.53,
+   "type": "fleches"
+  },
+  {
+   "t": 3.67,
+   "type": "coup"
+  },
+  {
+   "t": 4.45,
+   "type": "fleches"
+  },
+  {
+   "t": 4.45,
+   "type": "zoom"
+  },
+  {
+   "t": 6.07,
+   "type": "sticker"
+  },
+  {
+   "t": 6.47,
+   "type": "coup"
+  },
+  {
+   "t": 7.35,
+   "type": "fleches"
+  },
+  {
+   "t": 7.35,
+   "type": "zoom"
+  },
+  {
+   "t": 8.09,
+   "type": "coup"
+  },
+  {
+   "t": 9.89,
+   "type": "coup"
+  },
+  {
+   "t": 10.41,
+   "type": "fleches"
+  },
+  {
+   "t": 11.5,
+   "type": "coup"
+  },
+  {
+   "t": 12.05,
+   "type": "sticker"
+  },
+  {
+   "t": 14.81,
+   "type": "position"
+  }
+ ],
+ "musique": "investigations.mp3"
+}
