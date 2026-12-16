@@ -4959,3 +4959,6 @@
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "224"}
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "225"}
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "225"}
+{"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "225"}
+### 2026-12-16 15:01 publications/youtube/italienne_fourchette_pion_b4_1.json
+{"id": "W3uSYg9p4xM", "url": "https://www.youtube.com/shorts/W3uSYg9p4xM", "statut": "public", "publier_le": null}
