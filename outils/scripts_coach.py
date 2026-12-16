@@ -2944,3 +2944,25 @@ _P15 = {
 }
 PERSO.update({k: {"cote": c, "sous_titres": "phrase", "hook": h, "script": sc, "voix": _lu(sc)} for k, (c, h, sc) in _P15.items()})
 QUESTIONS.update({k: v[1] for k, v in _P15.items()})
+
+# 16/12 (Producteur) : file du Scénariste du 15/12 (Englund mat, Zukertort dame enfermée, Italienne fourchette de pion, Blackmar dame donnée ; FR jumeaux gambit dame coin et Philidor mat) ; vérifiés python-chess + Stockfish 16
+EN16 = "fen:rnb1k1nr/pp1p1ppp/1qp5/2b1P3/8/2N2N2/PPP1PPPP/R1BQKB1R_w_KQkq_-_4_5"
+MU16 = "fen:r1bq1rk1/ppp2ppp/2n1pn2/2bp4/8/3P1NP1/PPPNPPBP/R1BQ1RK1_w_-_-_4_7"
+IT16 = "fen:r2qk2r/ppp2pp1/2npbn1p/2bNp3/2B1P3/P2P1N1P/1PP2PP1/R1BQK2R_b_KQkq_-_0_8"
+BL16 = "fen:r1bqkb1r/ppp1p1pp/2n2n2/1N6/3PpB2/8/PPP3PP/R2QKBNR_b_KQkq_-_1_7"
+_P16 = {
+"englund_mat_e3_1": ("noirs", "His knight attacks your queen:|run, or strike?",
+"""[p """ + EN16 + """] [m Na4 gaffe] [z c3 1.24 1.2] His knight attacks [f !a4b6] your queen. Run away? [h] [f c5f2] No! Your bishop [m Bxf2+ brillant] [x impact] strikes first: check! His king [m Kd2] has one square. [s tag d2 1.0 FORCED] [f b6e3] Now your queen drops in: [m Qe3# mat] [x impact] mate! [s tag e3 1.5 CHECKMATE] So take a breath [p """ + EN16 + """] when"""),
+"mustang_dame_d1_1": ("noirs", "He moves his rook:|push your pawn, or sacrifice?",
+"""[p """ + MU16 + """] [m Re1 gaffe] [z e3 1.24 1.2] He moves his rook away. [f !e6e5] Push your pawn? [h] [f c5f2] No! Give [m Bxf2+ brillant] [x impact] your bishop: check! His king [m Kxf2] takes it. [f f6g4] Your knight [m Ng4+] jumps in: check! He steps [m Kg1] back. [f g4e3] Jump again: [m Ne3 brillant] [x impact] [f !e3d1] his queen is stuck! [s tag d1 1.2 TRAPPED] She has [m c4] no square. [f e3d1] Grab [m Nxd1] [x impact] her! [s tag d1 1.5 QUEEN_WON] So look at his king [p """ + MU16 + """] when"""),
+"italienne_fourchette_pion_b4_1": ("blancs", "Save your bishop,|or trade first?",
+"""[p """ + IT16 + """] [m Na5 gaffe] [z c5 1.24 1.2] His knight attacks [f !a5c4] your bishop. Save it? [h] [f d5f6] No! Take [m Nxf6+ brillant] [x impact] a knight first, with check! His queen [m Qxf6] takes back. [f c4e6] Trade [m Bxe6] bishops. His queen [m Qxe6] takes. [f b2b4] Now one pawn [m b4 brillant] [x impact] hits [f !b4a5 !b4c5] two pieces! [s tag b4 1.2 FORK] His knight [m Nc6] runs. [f b4c5] Grab [m bxc5] [x impact] the bishop! [s tag c5 1.5 +1_PIECE] So trade first [p """ + IT16 + """] when"""),
+"blackmar_dame_donnee_d5_1": ("blancs", "Retreat your bishop,|or give your queen?",
+"""[p """ + BL16 + """] [m Nd5 gaffe] [z e5 1.24 1.2] Your bishop is under [f !d5f4] attack. Retreat? [h] [f d1h5] No! Check [m Qh5+] [x impact] with your queen. He [m g6] blocks. [f h5d5] Now take the knight, [m Qxd5 brillant] [x impact] with your queen! He grabs [m Qxd5] her. [f b5c7] But your knight [m Nxc7+ brillant] [x impact] jumps: check! [f !c7e8 !c7d5] [s tag c7 1.2 FORK] It forks them! [m Kf7] [f c7d5] Take her [m Nxd5] [x impact] back. [s tag d5 1.5 QUEEN_BACK] So go big [p """ + BL16 + """] when"""),
+"gambit_dame_coin_f3_1_fr": ("blancs", "Il reprend un pion :|tu reprends, ou tu vises le coin ?",
+"""[p """ + GD14 + """] [m cxb5 gaffe] [z d5 1.24 1.2] Il reprend ton pion. [f !f1c4] Tu reprends aussi ? [h] [f d1f3] Non ! Ta dame [m Qf3 brillant] [x impact] bondit. [f !f3a8] Elle vise la tour du coin ! [s tag a8 1.0 EN_PRISE] Il bloque [m Nc6] avec son cavalier. [f f3c6] Prends-le, [m Qxc6+] [x impact] avec échec ! Son fou [m Bd7] couvre. [f c6a6] Ta dame [m Qa6] s'échappe. [s tag a6 1.5 +1_PIÈCE] Un cavalier de gagné ! Alors réfléchis bien [p """ + GD14 + """] quand"""),
+"philidor_mat_f7_1_fr": ("blancs", "Il prend ton pion :|tu chasses son cavalier, ou tu vises son roi ?",
+"""[p """ + PH14 + """] [m Nxe4 gaffe] [z e6 1.24 1.2] Il prend ton pion. [f !d1e2] Tu chasses son cavalier ? [h] [f d1d5] Non ! Ta dame [m Qd5 brillant] [x impact] monte au centre. [f !d5f7 !d5e4] [z e6 1.18 1.0] [s tag f7 1.2 DEUX_MENACES] Deux menaces d'un coup ! Il ramène [m Ndc5] un cavalier pour aider. [f d5f7] Trop tard : [m Qxf7# mat] [x impact] échec et mat ! [s tag f7 1.5 ÉCHEC_ET_MAT] Alors regarde bien [p """ + PH14 + """] quand"""),
+}
+PERSO.update({k: {"cote": c, "sous_titres": "phrase", "hook": h, "script": sc, "voix": _lu(sc)} for k, (c, h, sc) in _P16.items()})
+QUESTIONS.update({k: v[1] for k, v in _P16.items()})
