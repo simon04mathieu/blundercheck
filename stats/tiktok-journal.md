@@ -4613,3 +4613,4 @@ http.client.IncompleteRead: IncompleteRead(263 bytes read)
 ### 2026-12-16 00:13 publications/tiktok/philidor_mat_f7_1_fr.json
 {"publish_id": "v_inbox_file~v2.7719687807781963798", "mode": "brouillon", "vie_privee": null, "legende": "Il prend ton pion : tu chasses son cavalier, ou tu vises son roi ? 👇 5...Cxe4?? 6.Dd5! Cdc5 7.Dxf7# Un piège d'échecs par jour.\n\nÉcris ton coup en commentaire, puis abonne-toi pour celui de demain.\n\n#echecs #chess #echecsfr #chesstok #puzzle"}
 {"compte": "BlunderCheck", "utilisateur": "blundercheckapp", "abonnes": 21, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
+{"compte": "BlunderCheck", "utilisateur": "blundercheckapp", "abonnes": 21, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
