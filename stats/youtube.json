@@ -1,5 +1,5 @@
 {
- "date": "2026-12-16T09:01:28.856026+00:00",
+ "date": "2026-12-16T09:11:29.595759+00:00",
  "chaine": {
   "id": "UCOeNkeulS5bvT5MQ9ZjhqmA",
   "nom": "BlunderCheck",
@@ -7,6 +7,15 @@
   "uploads": "UUOeNkeulS5bvT5MQ9ZjhqmA"
  },
  "videos": {
+  "GWv8nVx7Y3s": {
+   "titre": "His knight attacks your queen: run, or strike? ♟️ #chess #shorts",
+   "publiee": "2026-12-16T09:01:48Z",
+   "statut": "public",
+   "duree": "PT10S",
+   "vues": 2,
+   "jaime": 0,
+   "commentaires": 0
+  },
   "PPCfD2r__UU": {
    "titre": "His knight hits your bishop: retreat, or strike? ♟️ #chess #shorts",
    "publiee": "2026-12-15T18:02:04Z",
@@ -21,8 +30,8 @@
    "publiee": "2026-12-15T15:01:44Z",
    "statut": "public",
    "duree": "PT12S",
-   "vues": 2602,
-   "jaime": 15,
+   "vues": 2723,
+   "jaime": 16,
    "commentaires": 0
   },
   "lhV9fUqWF64": {
@@ -39,7 +48,7 @@
    "publiee": "2026-12-15T09:01:56Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 12746,
+   "vues": 12754,
    "jaime": 39,
    "commentaires": 3
   },
@@ -57,7 +66,7 @@
    "publiee": "2026-12-14T15:01:50Z",
    "statut": "public",
    "duree": "PT13S",
-   "vues": 15044,
+   "vues": 15081,
    "jaime": 38,
    "commentaires": 2
   },
@@ -66,7 +75,7 @@
    "publiee": "2026-12-14T12:01:35Z",
    "statut": "public",
    "duree": "PT15S",
-   "vues": 23688,
+   "vues": 23734,
    "jaime": 48,
    "commentaires": 6
   },
@@ -93,7 +102,7 @@
    "publiee": "2026-12-13T15:01:32Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 4360,
+   "vues": 4362,
    "jaime": 7,
    "commentaires": 0
   },
@@ -849,7 +858,7 @@
    "publiee": "2026-11-22T15:01:36Z",
    "statut": "public",
    "duree": "PT13S",
-   "vues": 5758,
+   "vues": 5756,
    "jaime": 19,
    "commentaires": 1
   },
@@ -1796,15 +1805,6 @@
    "duree": "PT22S",
    "vues": 1121,
    "jaime": 9,
-   "commentaires": 0
-  },
-  "JtIIHvkqiP8": {
-   "titre": "Le mat de Boden : donne ta dame, il est mat 🐦 #echecs #shorts",
-   "publiee": "2026-10-26T19:42:30Z",
-   "statut": "public",
-   "duree": "PT25S",
-   "vues": 327,
-   "jaime": 5,
    "commentaires": 0
   }
  }
