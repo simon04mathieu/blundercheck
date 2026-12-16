@@ -1,0 +1,29 @@
+{
+ "legende": "Il reprend un pion : tu reprends, ou tu vises le coin ? 👇 5...cxb5?? 6.Df3! Cc6 7.Dxc6+ Fd7 8.Da6 Un piège d'échecs par jour.\n\n#echecs #chess #echecsfr",
+ "envoyer_apres": "2026-12-16T13:00:00+01:00",
+ "fichier": "sorties/gambit_dame_coin_f3_1_fr.mp4",
+ "concept": "gambit_dame_coin_f3",
+ "format": "TACTIQUE",
+ "langue": "fr",
+ "duree": 12.3,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "attaque de la tour du coin, pièce gagnée",
+  "langue": "fr",
+  "duree_s": 12,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "gambit_dame_coin_f3",
+  "niveau": "1000-1400",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 30,
+  "look": "corail",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}

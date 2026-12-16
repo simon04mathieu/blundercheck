@@ -1,0 +1,33 @@
+{
+ "legende": "His knight attacks your queen: run, or strike? 👇 5.Na4?? Bxf2+!! 6.Kd2 Qe3# (Englund Gambit) One new trap every day. #chess #chesstactics #chesstraps",
+ "envoyer_apres": "2026-12-16T00:00:00+01:00",
+ "heure_conseillee": "2026-12-16T10:00:00+01:00",
+ "repere": "10 h · englund_mat_e3_1 · 9.5 s",
+ "ia": true,
+ "marque": true,
+ "fichier": "sorties/englund_mat_e3_1.mp4",
+ "concept": "englund_mat_e3",
+ "format": "TACTIQUE",
+ "langue": "en",
+ "duree": 9.5,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "dame attaquée, échec puis mat",
+  "langue": "en",
+  "duree_s": 10,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "englund_mat_e3",
+  "niveau": "1000-1400",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "mater",
+  "pieces": 31,
+  "look": "ardoise",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}

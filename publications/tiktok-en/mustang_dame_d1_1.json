@@ -1,0 +1,33 @@
+{
+ "legende": "He moves his rook: push your pawn, or sacrifice? 👇 7.Re1?? Bxf2+!! 8.Kxf2 Ng4+ 9.Kg1 Ne3 10.c4 Nxd1 One new trap every day. #chess #chesstactics #chesstraps",
+ "envoyer_apres": "2026-12-16T00:00:00+01:00",
+ "heure_conseillee": "2026-12-16T13:00:00+01:00",
+ "repere": "13 h · mustang_dame_d1_1 · 12.7 s",
+ "ia": true,
+ "marque": true,
+ "fichier": "sorties/mustang_dame_d1_1.mp4",
+ "concept": "mustang_dame_d1",
+ "format": "TACTIQUE",
+ "langue": "en",
+ "duree": 12.7,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "sacrifice sur le roi, dame enfermée",
+  "langue": "en",
+  "duree_s": 13,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "mustang_dame_d1",
+  "niveau": "1300-1700",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 32,
+  "look": "papier",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}

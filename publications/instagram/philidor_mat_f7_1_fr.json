@@ -1,0 +1,29 @@
+{
+ "legende": "Il prend ton pion : tu chasses son cavalier, ou tu vises son roi ? 👇 5...Cxe4?? 6.Dd5! Cdc5 7.Dxf7# Un piège d'échecs par jour.\n\n#echecs #chess #echecsfr",
+ "envoyer_apres": "2026-12-16T19:00:00+01:00",
+ "fichier": "sorties/philidor_mat_f7_1_fr.mp4",
+ "concept": "philidor_mat_f7",
+ "format": "TACTIQUE",
+ "langue": "fr",
+ "duree": 10.6,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "deux menaces, mat",
+  "langue": "fr",
+  "duree_s": 11,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "philidor_mat_f7",
+  "niveau": "900-1300",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "mater",
+  "pieces": 31,
+  "look": "ardoise",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}
