@@ -2508,3 +2508,6 @@
     Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
     silences coupés : voix 18.40 s -> 12.18 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/gambit_dame_coin_f3_1_fr.mp4 {"voix_brute_s": 12.2, "tempo": 1.0, "video_s": 12.2, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "investigations.mp3", "mots_transcrits": 37, "minutage": "11 phrases, 6 coups, 0 pauses"}
+## 2026-12-16 21:34 UTC · pièges · run 49910497407
+### commandes/pieges/recherche_16_12.json
+    OK stock/pieges-candidats.md : 8 nouveaux pièges ajoutés, 72 en réserve ; écartés : {'export refusé': 3, 'déjà en réserve': 49, 'variété': 161, 'gain < 3 pions': 1, 'pas une faute': 1}

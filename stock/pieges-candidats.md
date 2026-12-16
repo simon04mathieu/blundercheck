@@ -1,6 +1,6 @@
 # Pièges candidats (réserve du Scénariste)
 
-*Généré le 15/12/2026 par `outils/chercher_pieges.py` (puzzles Lichess, CC0) : pièges d'ouverture à mat où de vrais joueurs
+*Généré le 16/12/2026 par `outils/chercher_pieges.py` (puzzles Lichess, CC0) : pièges d'ouverture à mat où de vrais joueurs
 tombent souvent (puzzle classé 1400-2100, idéal ≈ 1750 ; mat en 3 à 5+ **ou gain d'une pièce**, 3 à 8 coups par camp ; réserve cumulée, jamais écrasée). Ligne vérifiée python-chess + Stockfish 1 s. « Déjà fait » = d'après `marketing/deja-fait.md`.
 **Variété (Simon, 31/10)** : au plus 1 piège par motif + pièce finale, au plus 1 sacrifice de dame par recherche (Simon, 3/11) ; le Scénariste ne répète pas le motif ni la pièce qui mate de la veille.
 Le Scénariste prend d'abord les « non » ; « fr » seul = jumeau EN possible, et inversement.*
@@ -71,3 +71,11 @@ Le Scénariste prend d'abord les « non » ; « fr » seul = jumeau EN possible,
 | 62 | Ruy Lopez Schliemann Defense | 2 | 1644 | gain | clearance | gain | non | noirs | Nc4?? (Qc4+) | `fen:r1bq1rk1/ppp3pp/2pb1n2/4Np2/4P3/2N5/PPPPQPPP/R1B2RK1_w_-_-_3_9 Nc4 Bxh2+ Kxh2 Ng4+ Kg1 Qh4` | non |
 | 63 | French Defense Winawer Variation | 2 | 1923 | gain | pin | gain | non | noirs | Bb5+?? (axb4) | `fen:rn2k1nr/pp3ppp/4b3/q7/1b1p4/P1NB4/1PP2PPP/R1BQK1NR_w_KQkq_-_0_8 Bb5+ Qxb5 axb4 dxc3` | non |
 | 64 | Englund Gambit Other variations | 2 | 1788 | mat en 2 | autre | dame | non | noirs | Na4?? (e3) | `fen:rnb1k1nr/pp1p1ppp/1qp5/2b1P3/8/2N2N2/PPP1PPPP/R1BQKB1R_w_KQkq_-_4_5 Na4 Bxf2+ Kd2 Qe3#` | non |
+| 65 | Kings Gambit Declined Queens Knight Defense | 3 | 1698 | gain | fork | gain | non | noirs | h3?? (d3) | `fen:r2qkb1r/ppp2pp1/2n2n1p/4p3/2B1P1b1/2N2N2/PPPP2PP/R1BQ1RK1_w_kq_-_4_8 h3 Bxf3 Qxf3 Qd4+ Qf2 Qxc4` | non |
+| 66 | Scandinavian Defense Main Line | 3 | 1731 | gain | trappedPiece | gain | non | blancs | Qb6?? (Bxf3) | `fen:2kr1b1r/ppp1pppp/2n2n2/q7/3P2b1/2N2N2/PPPBBPPP/R2Q1RK1_b_-_-_2_8 Qb6 Na4 Qxd4 Nxd4` | non |
+| 67 | Kings Indian Defense Accelerated Averbakh Variation | 3 | 1868 | gain | discoveredAttack | gain | non | blancs | e5?? (h6) | `fen:rnbqk2r/ppp1ppbp/3p1np1/6B1/2PPP3/2N5/PP3PPP/R2QKBNR_b_KQkq_-_2_5 e5 dxe5 dxe5 Qxd8+` | non |
+| 68 | French Defense Winawer Variation | 3 | 1579 | gain | attraction | gain | non | blancs | O-O?? (c4) | `fen:r1b1k2r/ppq1nppp/2n1p3/2ppP3/3P4/P1PB1N2/2P2PPP/R1BQ1RK1_b_kq_-_5_9 O-O Bxh7+ Kxh7 Ng5+` | non |
+| 69 | Sicilian Defense Bowdler Attack | 2 | 1761 | gain | pin | gain | oui | blancs | Nfd7?? (Ned7) | `fen:r2qkb1r/pp2pppp/3p1n2/1Bp1n3/4P1b1/P1PP1N2/1P3PPP/RNBQK2R_b_KQkq_-_4_7 Nfd7 Nxe5 Bxd1 Bxd7+ Qxd7 Nxd7` | non |
+| 70 | Queens Pawn Game Other variations | 2 | 1624 | gain | clearance | gain | non | noirs | Bb5+?? (c3) | `fen:rnbqk1nr/ppp1ppbp/3p2p1/6B1/3P4/4P3/PPP2PPP/RN1QKBNR_w_KQkq_-_1_4 Bb5+ c6 Be2 Qa5+ Qd2 Qxg5` | non |
+| 71 | French Defense Classical Variation | 2 | 1700 | mat en 2 | autre | dame | non | noirs | Na4?? (Bb5+) | `fen:rnb1k2r/pp3ppp/1q2p3/2bpP3/5P2/2N2N2/PPP3PP/R2QKB1R_w_KQkq_-_2_10 Na4 Bf2+ Kd2 Qe3#` | non |
+| 72 | French Defense Advance Variation | 2 | 1682 | gain | deflection | gain | non | noirs | a3?? (Nc3) | `fen:2rqkb1r/pp1bnppp/4p3/3pP3/1n1P4/3B1N2/PP3PPP/RNBQR1K1_w_k_-_3_10 a3 Rxc1 Qxc1 Nxd3` | non |
