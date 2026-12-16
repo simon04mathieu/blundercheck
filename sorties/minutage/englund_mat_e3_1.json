@@ -1,0 +1,117 @@
+{
+ "nom": "englund_mat_e3_1",
+ "tempo": 1.0,
+ "duree_s": 9.52,
+ "hook": {
+  "texte": "His knight attacks your queen:|run, or strike?",
+  "fin": 2.34
+ },
+ "question": {
+  "texte": "His knight attacks your queen:|run, or strike?",
+  "t": 6.32
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "His knight attacks your queen."
+  },
+  {
+   "t": 1.57,
+   "texte": "Run away?"
+  },
+  {
+   "t": 2.34,
+   "texte": "No!"
+  },
+  {
+   "t": 2.83,
+   "texte": "Your bishop strikes first: check!"
+  },
+  {
+   "t": 4.53,
+   "texte": "His king has one square."
+  },
+  {
+   "t": 6.06,
+   "texte": "Now your queen drops in mate!"
+  },
+  {
+   "t": 7.92,
+   "texte": "So take a breath when"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "Na4",
+   "badge": "gaffe"
+  },
+  {
+   "t": 3.17,
+   "coup": "Bxf2+",
+   "badge": "brillant"
+  },
+  {
+   "t": 5.07,
+   "coup": "Kd2",
+   "badge": null
+  },
+  {
+   "t": 7.51,
+   "coup": "Qe3#",
+   "badge": "mat"
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 0.78,
+   "type": "fleches"
+  },
+  {
+   "t": 2.34,
+   "type": "fleches"
+  },
+  {
+   "t": 3.17,
+   "type": "coup"
+  },
+  {
+   "t": 5.07,
+   "type": "coup"
+  },
+  {
+   "t": 6.06,
+   "type": "sticker"
+  },
+  {
+   "t": 6.06,
+   "type": "fleches"
+  },
+  {
+   "t": 7.51,
+   "type": "coup"
+  },
+  {
+   "t": 7.92,
+   "type": "sticker"
+  },
+  {
+   "t": 8.85,
+   "type": "position"
+  }
+ ],
+ "musique": "losing_your_marbles.mp3"
+}

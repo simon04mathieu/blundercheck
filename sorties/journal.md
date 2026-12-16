@@ -2470,3 +2470,7 @@
     Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
     silences coupés : voix 17.36 s -> 11.17 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/blackmar_dame_donnee_d5_1.mp4 {"voix_brute_s": 11.2, "tempo": 1.0, "video_s": 11.2, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "kitty_down_the_stairs.mp3", "mots_transcrits": 38, "minutage": "11 phrases, 8 coups, 0 pauses"}
+### commandes/perso_englund_mat_e3_1.json
+    voix générée : 156 caractères
+    silences coupés : voix 14.00 s -> 9.38 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/englund_mat_e3_1.mp4 {"voix_brute_s": 9.4, "tempo": 1.0, "video_s": 9.4, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "losing_your_marbles.mp3", "mots_transcrits": 29, "minutage": "7 phrases, 4 coups, 0 pauses"}
