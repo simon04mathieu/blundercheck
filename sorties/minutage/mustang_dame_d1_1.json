@@ -1,0 +1,189 @@
+{
+ "nom": "mustang_dame_d1_1",
+ "tempo": 1.0,
+ "duree_s": 12.74,
+ "hook": {
+  "texte": "He moves his rook:|push your pawn, or sacrifice?",
+  "fin": 2.32
+ },
+ "question": {
+  "texte": "He moves his rook:|push your pawn, or sacrifice?",
+  "t": 9.54
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "He moves his rook away."
+  },
+  {
+   "t": 1.43,
+   "texte": "Push your pawn?"
+  },
+  {
+   "t": 2.32,
+   "texte": "No!"
+  },
+  {
+   "t": 2.75,
+   "texte": "Give your bishop check!"
+  },
+  {
+   "t": 3.83,
+   "texte": "His king takes it."
+  },
+  {
+   "t": 4.96,
+   "texte": "Your knight jumps in: check!"
+  },
+  {
+   "t": 6.6,
+   "texte": "He steps back."
+  },
+  {
+   "t": 7.45,
+   "texte": "Jump again his queen is stuck!"
+  },
+  {
+   "t": 9.17,
+   "texte": "She has no square."
+  },
+  {
+   "t": 9.93,
+   "texte": "Grab her!"
+  },
+  {
+   "t": 11.16,
+   "texte": "So look at his king when"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "Re1",
+   "badge": "gaffe"
+  },
+  {
+   "t": 2.79,
+   "coup": "Bxf2+",
+   "badge": "brillant"
+  },
+  {
+   "t": 4.27,
+   "coup": "Kxf2",
+   "badge": null
+  },
+  {
+   "t": 5.4,
+   "coup": "Ng4+",
+   "badge": null
+  },
+  {
+   "t": 6.96,
+   "coup": "Kg1",
+   "badge": null
+  },
+  {
+   "t": 8.14,
+   "coup": "Ne3",
+   "badge": "brillant"
+  },
+  {
+   "t": 9.45,
+   "coup": "c4",
+   "badge": null
+  },
+  {
+   "t": 10.65,
+   "coup": "Nxd1",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 1.43,
+   "type": "fleches"
+  },
+  {
+   "t": 2.32,
+   "type": "fleches"
+  },
+  {
+   "t": 2.79,
+   "type": "coup"
+  },
+  {
+   "t": 4.27,
+   "type": "coup"
+  },
+  {
+   "t": 4.96,
+   "type": "fleches"
+  },
+  {
+   "t": 4.96,
+   "type": "zoom"
+  },
+  {
+   "t": 5.4,
+   "type": "coup"
+  },
+  {
+   "t": 6.96,
+   "type": "coup"
+  },
+  {
+   "t": 7.45,
+   "type": "fleches"
+  },
+  {
+   "t": 7.45,
+   "type": "zoom"
+  },
+  {
+   "t": 8.14,
+   "type": "coup"
+  },
+  {
+   "t": 8.14,
+   "type": "fleches"
+  },
+  {
+   "t": 9.17,
+   "type": "sticker"
+  },
+  {
+   "t": 9.45,
+   "type": "coup"
+  },
+  {
+   "t": 9.93,
+   "type": "fleches"
+  },
+  {
+   "t": 10.65,
+   "type": "coup"
+  },
+  {
+   "t": 11.16,
+   "type": "sticker"
+  },
+  {
+   "t": 12.15,
+   "type": "position"
+  }
+ ],
+ "musique": "investigations.mp3"
+}
