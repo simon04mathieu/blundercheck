@@ -396,3 +396,5 @@ jeton Instagram EN renouvelé (valable 60 jours)
 {"reseau": "instagram-en", "id": "18024952799951923"}
 ### 2026-12-16 12:04 publications/instagram-en/mustang_dame_d1_1.json
 {"reseau": "instagram-en", "id": "18032201597698621"}
+### 2026-12-16 15:02 publications/instagram-en/italienne_fourchette_pion_b4_1.json
+{"reseau": "instagram-en", "id": "17981189742157973"}

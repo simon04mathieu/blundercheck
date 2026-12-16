@@ -418,3 +418,5 @@
 {"reseau": "facebook", "id": "1761041765355709", "ok": true}
 ### 2026-12-16 12:02 publications/facebook/mustang_dame_d1_1.json
 {"reseau": "facebook", "id": "1478534701053700", "ok": true}
+### 2026-12-16 15:01 publications/facebook/italienne_fourchette_pion_b4_1.json
+{"reseau": "facebook", "id": "1652641029996480", "ok": true}
