@@ -1,14 +1,14 @@
 {
  "nom": "englund_mat_e3_1",
  "tempo": 1.0,
- "duree_s": 9.52,
+ "duree_s": 9.46,
  "hook": {
   "texte": "His knight attacks your queen:|run, or strike?",
   "fin": 2.34
  },
  "question": {
   "texte": "His knight attacks your queen:|run, or strike?",
-  "t": 6.32
+  "t": 6.26
  },
  "phrases": [
   {
@@ -28,15 +28,15 @@
    "texte": "Your bishop strikes first: check!"
   },
   {
-   "t": 4.53,
+   "t": 4.51,
    "texte": "His king has one square."
   },
   {
-   "t": 6.06,
+   "t": 6.02,
    "texte": "Now your queen drops in mate!"
   },
   {
-   "t": 7.92,
+   "t": 7.86,
    "texte": "So take a breath when"
   }
  ],
@@ -52,12 +52,12 @@
    "badge": "brillant"
   },
   {
-   "t": 5.07,
+   "t": 5.03,
    "coup": "Kd2",
    "badge": null
   },
   {
-   "t": 7.51,
+   "t": 7.45,
    "coup": "Qe3#",
    "badge": "mat"
   }
@@ -89,27 +89,31 @@
    "type": "coup"
   },
   {
-   "t": 5.07,
+   "t": 5.03,
    "type": "coup"
   },
   {
-   "t": 6.06,
+   "t": 6.02,
+   "type": "zoom"
+  },
+  {
+   "t": 6.02,
    "type": "sticker"
   },
   {
-   "t": 6.06,
+   "t": 6.02,
    "type": "fleches"
   },
   {
-   "t": 7.51,
+   "t": 7.45,
    "type": "coup"
   },
   {
-   "t": 7.92,
+   "t": 7.86,
    "type": "sticker"
   },
   {
-   "t": 8.85,
+   "t": 8.79,
    "type": "position"
   }
  ],

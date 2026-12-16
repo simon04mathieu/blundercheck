@@ -2490,3 +2490,8 @@
     voix générée : 186 caractères
     silences coupés : voix 16.40 s -> 11.92 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/philidor_mat_f7_1_fr.mp4 {"voix_brute_s": 11.9, "tempo": 1.0, "video_s": 12.0, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "sneaky_spelunking.mp3", "mots_transcrits": 45, "minutage": "8 phrases, 4 coups, 0 pauses"}
+## 2026-12-16 00:08 UTC · run 49680389957
+### commandes/perso_englund_mat_e3_1.json
+    Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+    silences coupés : voix 14.00 s -> 9.32 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/englund_mat_e3_1.mp4 {"voix_brute_s": 9.3, "tempo": 1.0, "video_s": 9.4, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "losing_your_marbles.mp3", "mots_transcrits": 29, "minutage": "7 phrases, 4 coups, 0 pauses"}
