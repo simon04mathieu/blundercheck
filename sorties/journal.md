@@ -2503,3 +2503,8 @@
     voix générée : 176 caractères
     silences coupés : voix 14.08 s -> 10.35 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/philidor_mat_f7_1_fr.mp4 {"voix_brute_s": 10.3, "tempo": 1.0, "video_s": 10.4, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "sneaky_spelunking.mp3", "mots_transcrits": 33, "minutage": "8 phrases, 4 coups, 0 pauses"}
+## 2026-12-16 00:12 UTC · run 49680915845
+### commandes/perso_gambit_dame_coin_f3_1_fr.json
+    Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+    silences coupés : voix 18.40 s -> 12.18 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/gambit_dame_coin_f3_1_fr.mp4 {"voix_brute_s": 12.2, "tempo": 1.0, "video_s": 12.2, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "investigations.mp3", "mots_transcrits": 37, "minutage": "11 phrases, 6 coups, 0 pauses"}
