@@ -1,0 +1,197 @@
+{
+ "nom": "alapin_clouage_d7_1_fr",
+ "tempo": 1.0,
+ "duree_s": 14.79,
+ "hook": {
+  "texte": "Cavalier cloué :|tu protèges ta dame, ou tu sautes ?",
+  "fin": 2.42
+ },
+ "question": {
+  "texte": "Cavalier cloué :|tu protèges ta dame, ou tu sautes ?",
+  "t": 11.59
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "Ton cavalier est cloué."
+  },
+  {
+   "t": 1.33,
+   "texte": "Tu restes sage ?"
+  },
+  {
+   "t": 2.42,
+   "texte": "Non !"
+  },
+  {
+   "t": 3.11,
+   "texte": "Saute au centre !"
+  },
+  {
+   "t": 3.82,
+   "texte": "Il prend ta dame."
+  },
+  {
+   "t": 4.71,
+   "texte": "Gourmand !"
+  },
+  {
+   "t": 5.26,
+   "texte": "Ton fou frappe : échec !"
+  },
+  {
+   "t": 7.2,
+   "texte": "Seule sa dame peut prendre."
+  },
+  {
+   "t": 8.45,
+   "texte": "Ton cavalier la croque."
+  },
+  {
+   "t": 9.8,
+   "texte": "Le roi reprend."
+  },
+  {
+   "t": 10.71,
+   "texte": "Ton roi prend le fou."
+  },
+  {
+   "t": 12.1,
+   "texte": "Une pièce de plus !"
+  },
+  {
+   "t": 13.11,
+   "texte": "Alors n'aie pas peur quand"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "Nbd7",
+   "badge": "gaffe"
+  },
+  {
+   "t": 3.19,
+   "coup": "Nxe5",
+   "badge": "brillant"
+  },
+  {
+   "t": 4.1,
+   "coup": "Bxd1",
+   "badge": null
+  },
+  {
+   "t": 6.43,
+   "coup": "Bxd7+",
+   "badge": null
+  },
+  {
+   "t": 7.78,
+   "coup": "Qxd7",
+   "badge": null
+  },
+  {
+   "t": 9.11,
+   "coup": "Nxd7",
+   "badge": null
+  },
+  {
+   "t": 10.16,
+   "coup": "Kxd7",
+   "badge": null
+  },
+  {
+   "t": 11.37,
+   "coup": "Kxd1",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 1.33,
+   "type": "fleches"
+  },
+  {
+   "t": 1.33,
+   "type": "sticker"
+  },
+  {
+   "t": 2.42,
+   "type": "fleches"
+  },
+  {
+   "t": 3.19,
+   "type": "coup"
+  },
+  {
+   "t": 4.1,
+   "type": "coup"
+  },
+  {
+   "t": 5.26,
+   "type": "fleches"
+  },
+  {
+   "t": 5.26,
+   "type": "zoom"
+  },
+  {
+   "t": 6.43,
+   "type": "coup"
+  },
+  {
+   "t": 7.78,
+   "type": "coup"
+  },
+  {
+   "t": 8.45,
+   "type": "sticker"
+  },
+  {
+   "t": 8.45,
+   "type": "fleches"
+  },
+  {
+   "t": 8.45,
+   "type": "zoom"
+  },
+  {
+   "t": 9.11,
+   "type": "coup"
+  },
+  {
+   "t": 10.16,
+   "type": "coup"
+  },
+  {
+   "t": 10.71,
+   "type": "fleches"
+  },
+  {
+   "t": 11.37,
+   "type": "coup"
+  },
+  {
+   "t": 12.1,
+   "type": "sticker"
+  },
+  {
+   "t": 14.2,
+   "type": "position"
+  }
+ ],
+ "musique": "got_him_from_behind.mp3"
+}
