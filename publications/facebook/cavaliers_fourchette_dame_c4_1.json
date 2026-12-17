@@ -1,0 +1,29 @@
+{
+ "legende": "Retreat your bishop, or take his knight? 👇 8.h3?? Bxf3 9.Qxf3 Qd4+! 10.Qf2 Qxc4 (King's Gambit Declined) Find your own blunders, free: https://blundercheck.app/try?src=facebook-en\n\n#chess #chesstactics #chesstraps",
+ "envoyer_apres": "2026-12-17T16:00:00+01:00",
+ "fichier": "sorties/cavaliers_fourchette_dame_c4_1.mp4",
+ "concept": "cavaliers_fourchette_dame_c4",
+ "format": "TACTIQUE",
+ "langue": "en",
+ "duree": 11.9,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "pièce attaquée, échange puis fourchette de dame",
+  "langue": "en",
+  "duree_s": 12,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "cavaliers_fourchette_dame_c4",
+  "niveau": "1100-1500",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 30,
+  "look": "bois",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}

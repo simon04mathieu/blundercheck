@@ -1,0 +1,36 @@
+{
+ "titre": "Your knight is pinned: play it safe, or jump? ♟️ #chess #shorts",
+ "description": "Your knight is pinned: play it safe, or jump? 👇 7...Nfd7?? 8.Nxe5!! Bxd1 9.Bxd7+ Qxd7 10.Nxd7 (Sicilian Defense)\n\n#chess #shorts",
+ "tags": [
+  "chess",
+  "chess traps",
+  "chess openings",
+  "chess tactics"
+ ],
+ "envoyer_apres": "2026-12-17T13:00:00+01:00",
+ "fichier": "sorties/sicilienne_clouage_saut_d7_1.mp4",
+ "concept": "sicilienne_clouage_saut_d7",
+ "format": "TACTIQUE",
+ "langue": "en",
+ "duree": 13.0,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "cavalier cloué, dame offerte",
+  "langue": "en",
+  "duree_s": 13,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "sicilienne_clouage_saut_d7",
+  "niveau": "1200-1500",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 32,
+  "look": "papier",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "titre": "Bishop check: block it, or take it with your queen? ♟️ #chess #shorts",
+ "description": "Bishop check: block it, or take it with your queen? 👇 8.Bb5+?? Qxb5!! 9.axb4 dxc3 (French Winawer)\n\n#chess #shorts",
+ "tags": [
+  "chess",
+  "chess traps",
+  "chess openings",
+  "chess tactics"
+ ],
+ "envoyer_apres": "2026-12-17T19:00:00+01:00",
+ "fichier": "sorties/winawer_dame_prend_b5_1.mp4",
+ "concept": "winawer_dame_prend_b5",
+ "format": "TACTIQUE",
+ "langue": "en",
+ "duree": 10.6,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "échec, dame qui prend grâce à un clouage",
+  "langue": "en",
+  "duree_s": 11,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "winawer_dame_prend_b5",
+  "niveau": "1200-1600",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 28,
+  "look": "emeraude",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "legende": "Dame attaquée : tu échanges, ou tu l'ignores ? 👇 12...Rg7 13.Fh6+!! Rxg6 14.Fd3# Un piège d'échecs par jour. #echecs #chess #echecsfr",
+ "envoyer_apres": "2026-12-17T00:00:00+01:00",
+ "heure_conseillee": "2026-12-17T13:00:00+01:00",
+ "repere": "13 h · sicilienne_deux_fous_d3_1_fr · 9.6 s",
+ "ia": true,
+ "marque": true,
+ "fichier": "sorties/sicilienne_deux_fous_d3_1_fr.mp4",
+ "concept": "sicilienne_deux_fous_d3",
+ "format": "TACTIQUE",
+ "langue": "fr",
+ "duree": 9.6,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "dame attaquée, mat des deux fous",
+  "langue": "fr",
+  "duree_s": 10,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "sicilienne_deux_fous_d3",
+  "niveau": "1000-1400",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "mater",
+  "pieces": 26,
+  "look": "corail",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}

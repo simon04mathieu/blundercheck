@@ -1,0 +1,33 @@
+{
+ "legende": "His queen eyes your pawn: defend it, or hunt her? 👇 8...Qb6?? 9.Na4! Qxd4 10.Nxd4 (Scandinavian Defense) One new trap every day. #chess #chesstactics #chesstraps",
+ "envoyer_apres": "2026-12-17T00:00:00+01:00",
+ "heure_conseillee": "2026-12-17T10:00:00+01:00",
+ "repere": "10 h · scandinave_dame_piegee_a4_1 · 9.9 s",
+ "ia": true,
+ "marque": true,
+ "fichier": "sorties/scandinave_dame_piegee_a4_1.mp4",
+ "concept": "scandinave_dame_piegee_a4",
+ "format": "TACTIQUE",
+ "langue": "en",
+ "duree": 9.9,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "dame piégée",
+  "langue": "en",
+  "duree_s": 10,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "scandinave_dame_piegee_a4",
+  "niveau": "1200-1500",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 30,
+  "look": "ardoise",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "legende": "Cavalier cloué : tu protèges ta dame, ou tu sautes ? 👇 10...Cbd7?? 11.Cxe5!! Fxd1 12.Fxd7+ Dxd7 13.Cxd7 Rxd7 14.Rxd1 Un piège d'échecs par jour.\n\n#echecs #chess #echecsfr",
+ "envoyer_apres": "2026-12-17T19:00:00+01:00",
+ "fichier": "sorties/alapin_clouage_d7_1_fr.mp4",
+ "concept": "alapin_clouage_d7",
+ "format": "TACTIQUE",
+ "langue": "fr",
+ "duree": 14.7,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "cavalier cloué, dame offerte",
+  "langue": "fr",
+  "duree_s": 15,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "alapin_clouage_d7",
+  "niveau": "1000-1400",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 29,
+  "look": "mono",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}

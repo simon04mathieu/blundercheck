@@ -60,6 +60,33 @@
   "ligne_uci": ""
  },
  {
+  "nom": "alapin_clouage_d7_1_fr",
+  "langue": "fr",
+  "concept": "alapin_clouage_d7",
+  "sujet": "Cavalier cloué : tu protèges ta dame, ou tu sautes ? 👇 10...Cbd7?? 11.Cxe5!! Fxd1 12.Fxd7+ Dxd7 13.Cxd7 Rxd7 1",
+  "reseaux": {
+   "tiktok": "programmé 2026-12-17",
+   "instagram": "programmé 2026-12-17"
+  },
+  "statut": "programmé",
+  "test": null,
+  "variante": null,
+  "position_depart": "r2qkb1r/pp2pppp/1n1p4/3Pn3/B5b1/5N2/PP3PPP/RNBQK2R b",
+  "position_finale": "r2qkb1r/pp2pppp/1n1p4/3Pn3/B5b1/5N2/PP3PPP/RNBQK2R b",
+  "positions": [
+   "r2qkb1r/pp1Bpppp/3p4/3PN3/8/8/PP3PPP/RNBbK2R b",
+   "r2qkb1r/pp1npppp/3p4/3PN3/B5b1/8/PP3PPP/RNBQK2R b",
+   "r2qkb1r/pp1npppp/3p4/3PN3/B7/8/PP3PPP/RNBbK2R w",
+   "r2qkb1r/pp1npppp/3p4/3Pn3/B5b1/5N2/PP3PPP/RNBQK2R w",
+   "r2qkb1r/pp2pppp/1n1p4/3Pn3/B5b1/5N2/PP3PPP/RNBQK2R b",
+   "r3kb1r/pp1Npppp/3p4/3P4/8/8/PP3PPP/RNBbK2R b",
+   "r3kb1r/pp1qpppp/3p4/3PN3/8/8/PP3PPP/RNBbK2R w",
+   "r4b1r/pp1kpppp/3p4/3P4/8/8/PP3PPP/RNBK3R b",
+   "r4b1r/pp1kpppp/3p4/3P4/8/8/PP3PPP/RNBbK2R w"
+  ],
+  "ligne_uci": ""
+ },
+ {
   "nom": "analyse_celebre_1",
   "langue": "fr",
   "concept": "analyse_celebre",
@@ -896,6 +923,33 @@
    "3b1rrk/p5pp/6N1/8/8/7Q/6PP/7K b",
    "3b2Nk/p5pp/8/8/8/7Q/6PP/5r1K w",
    "5rrk/p1b1N1pp/8/8/8/7Q/6PP/7K b"
+  ],
+  "ligne_uci": ""
+ },
+ {
+  "nom": "cavaliers_fourchette_dame_c4_1",
+  "langue": "en",
+  "concept": "cavaliers_fourchette_dame_c4",
+  "sujet": "Retreat your bishop, or take his knight? ♟️",
+  "reseaux": {
+   "youtube": "programmé 2026-12-17",
+   "tiktok-en": "programmé 2026-12-17",
+   "facebook": "programmé 2026-12-17",
+   "threads": "programmé 2026-12-17"
+  },
+  "statut": "programmé",
+  "test": null,
+  "variante": null,
+  "position_depart": "r2qkb1r/ppp2pp1/2n2n1p/4p3/2B1P1b1/2N2N2/PPPP2PP/R1BQ1RK1 w",
+  "position_finale": "r2qkb1r/ppp2pp1/2n2n1p/4p3/2B1P1b1/2N2N2/PPPP2PP/R1BQ1RK1 w",
+  "positions": [
+   "r2qkb1r/ppp2pp1/2n2n1p/4p3/2B1P1b1/2N2N1P/PPPP2P1/R1BQ1RK1 b",
+   "r2qkb1r/ppp2pp1/2n2n1p/4p3/2B1P1b1/2N2N2/PPPP2PP/R1BQ1RK1 w",
+   "r2qkb1r/ppp2pp1/2n2n1p/4p3/2B1P3/2N2Q1P/PPPP2P1/R1B2RK1 b",
+   "r2qkb1r/ppp2pp1/2n2n1p/4p3/2B1P3/2N2b1P/PPPP2P1/R1BQ1RK1 w",
+   "r3kb1r/ppp2pp1/2n2n1p/4p3/2BqP3/2N2Q1P/PPPP2P1/R1B2RK1 w",
+   "r3kb1r/ppp2pp1/2n2n1p/4p3/2BqP3/2N4P/PPPP1QP1/R1B2RK1 b",
+   "r3kb1r/ppp2pp1/2n2n1p/4p3/2q1P3/2N4P/PPPP1QP1/R1B2RK1 w"
   ],
   "ligne_uci": ""
  },
@@ -8095,6 +8149,31 @@
   "ligne_uci": "a5a4 b5d6 e7d6 f1b5 a4b5 h5b5"
  },
  {
+  "nom": "scandinave_dame_piegee_a4_1",
+  "langue": "en",
+  "concept": "scandinave_dame_piegee_a4",
+  "sujet": "His queen eyes your pawn: defend it, or hunt her? ♟️",
+  "reseaux": {
+   "youtube": "programmé 2026-12-17",
+   "tiktok-en": "programmé 2026-12-17",
+   "facebook": "programmé 2026-12-17",
+   "threads": "programmé 2026-12-17"
+  },
+  "statut": "programmé",
+  "test": null,
+  "variante": null,
+  "position_depart": "2kr1b1r/ppp1pppp/2n2n2/q7/3P2b1/2N2N2/PPPBBPPP/R2Q1RK1 b",
+  "position_finale": "2kr1b1r/ppp1pppp/2n2n2/q7/3P2b1/2N2N2/PPPBBPPP/R2Q1RK1 b",
+  "positions": [
+   "2kr1b1r/ppp1pppp/1qn2n2/8/3P2b1/2N2N2/PPPBBPPP/R2Q1RK1 w",
+   "2kr1b1r/ppp1pppp/1qn2n2/8/N2P2b1/5N2/PPPBBPPP/R2Q1RK1 b",
+   "2kr1b1r/ppp1pppp/2n2n2/8/N2N2b1/8/PPPBBPPP/R2Q1RK1 b",
+   "2kr1b1r/ppp1pppp/2n2n2/8/N2q2b1/5N2/PPPBBPPP/R2Q1RK1 w",
+   "2kr1b1r/ppp1pppp/2n2n2/q7/3P2b1/2N2N2/PPPBBPPP/R2Q1RK1 b"
+  ],
+  "ligne_uci": ""
+ },
+ {
   "nom": "short_timman_1",
   "langue": "en",
   "concept": "short_timman",
@@ -8182,6 +8261,33 @@
   "ligne_uci": ""
  },
  {
+  "nom": "sicilienne_clouage_saut_d7_1",
+  "langue": "en",
+  "concept": "sicilienne_clouage_saut_d7",
+  "sujet": "Your knight is pinned: play it safe, or jump? ♟️",
+  "reseaux": {
+   "youtube": "programmé 2026-12-17",
+   "tiktok-en": "programmé 2026-12-17",
+   "facebook": "programmé 2026-12-17",
+   "threads": "programmé 2026-12-17"
+  },
+  "statut": "programmé",
+  "test": null,
+  "variante": null,
+  "position_depart": "r2qkb1r/pp2pppp/3p1n2/1Bp1n3/4P1b1/P1PP1N2/1P3PPP/RNBQK2R b",
+  "position_finale": "r2qkb1r/pp2pppp/3p1n2/1Bp1n3/4P1b1/P1PP1N2/1P3PPP/RNBQK2R b",
+  "positions": [
+   "r2qkb1r/pp1Bpppp/3p4/2p1N3/4P3/P1PP4/1P3PPP/RNBbK2R b",
+   "r2qkb1r/pp1npppp/3p4/1Bp1N3/4P1b1/P1PP4/1P3PPP/RNBQK2R b",
+   "r2qkb1r/pp1npppp/3p4/1Bp1N3/4P3/P1PP4/1P3PPP/RNBbK2R w",
+   "r2qkb1r/pp1npppp/3p4/1Bp1n3/4P1b1/P1PP1N2/1P3PPP/RNBQK2R w",
+   "r2qkb1r/pp2pppp/3p1n2/1Bp1n3/4P1b1/P1PP1N2/1P3PPP/RNBQK2R b",
+   "r3kb1r/pp1Npppp/3p4/2p5/4P3/P1PP4/1P3PPP/RNBbK2R b",
+   "r3kb1r/pp1qpppp/3p4/2p1N3/4P3/P1PP4/1P3PPP/RNBbK2R w"
+  ],
+  "ligne_uci": ""
+ },
+ {
   "nom": "sicilienne_dame_1",
   "langue": "en",
   "concept": "sicilienne_dame",
@@ -8222,6 +8328,29 @@
    "threads": "publié 2026-12-15"
   },
   "statut": "publié",
+  "test": null,
+  "variante": null,
+  "position_depart": "r1b2b1r/pp1nq2p/4QnPk/2p5/2BP4/8/PPP2PP1/RNB1K2R b",
+  "position_finale": "r1b2b1r/pp1nq2p/4QnPk/2p5/2BP4/8/PPP2PP1/RNB1K2R b",
+  "positions": [
+   "r1b2b1r/pp1nq1kp/4QnP1/2p5/2BP4/8/PPP2PP1/RNB1K2R w",
+   "r1b2b1r/pp1nq1kp/4QnPB/2p5/2BP4/8/PPP2PP1/RN2K2R b",
+   "r1b2b1r/pp1nq2p/4QnPk/2p5/2BP4/8/PPP2PP1/RNB1K2R b",
+   "r1b2b1r/pp1nq2p/4QnkB/2p5/2BP4/8/PPP2PP1/RN2K2R w",
+   "r1b2b1r/pp1nq2p/4QnkB/2p5/3P4/3B4/PPP2PP1/RN2K2R b"
+  ],
+  "ligne_uci": ""
+ },
+ {
+  "nom": "sicilienne_deux_fous_d3_1_fr",
+  "langue": "fr",
+  "concept": "sicilienne_deux_fous_d3",
+  "sujet": "Dame attaquée : tu échanges, ou tu l'ignores ? 👇 12...Rg7 13.Fh6+!! Rxg6 14.Fd3# Un piège d'échecs par jour.",
+  "reseaux": {
+   "tiktok": "programmé 2026-12-17",
+   "instagram": "programmé 2026-12-17"
+  },
+  "statut": "programmé",
   "test": null,
   "variante": null,
   "position_depart": "r1b2b1r/pp1nq2p/4QnPk/2p5/2BP4/8/PPP2PP1/RNB1K2R b",
@@ -10559,5 +10688,30 @@
    "r1b1k1nr/pppp1pQ1/8/2bNp2p/2BnP2q/7N/PPPP2PP/R1BK3R w"
   ],
   "ligne_uci": "g7h8 h4g4 d1e1 d4c2 e1f1 g4d1"
+ },
+ {
+  "nom": "winawer_dame_prend_b5_1",
+  "langue": "en",
+  "concept": "winawer_dame_prend_b5",
+  "sujet": "Bishop check: block it, or take it with your queen? ♟️",
+  "reseaux": {
+   "youtube": "programmé 2026-12-17",
+   "tiktok-en": "programmé 2026-12-17",
+   "facebook": "programmé 2026-12-17",
+   "threads": "programmé 2026-12-17"
+  },
+  "statut": "programmé",
+  "test": null,
+  "variante": null,
+  "position_depart": "rn2k1nr/pp3ppp/4b3/q7/1b1p4/P1NB4/1PP2PPP/R1BQK1NR w",
+  "position_finale": "rn2k1nr/pp3ppp/4b3/q7/1b1p4/P1NB4/1PP2PPP/R1BQK1NR w",
+  "positions": [
+   "rn2k1nr/pp3ppp/4b3/1q6/1P1p4/2N5/1PP2PPP/R1BQK1NR b",
+   "rn2k1nr/pp3ppp/4b3/1q6/1P6/2p5/1PP2PPP/R1BQK1NR w",
+   "rn2k1nr/pp3ppp/4b3/1q6/1b1p4/P1N5/1PP2PPP/R1BQK1NR w",
+   "rn2k1nr/pp3ppp/4b3/q7/1b1p4/P1NB4/1PP2PPP/R1BQK1NR w",
+   "rn2k1nr/pp3ppp/4b3/qB6/1b1p4/P1N5/1PP2PPP/R1BQK1NR b"
+  ],
+  "ligne_uci": ""
  }
 ]
