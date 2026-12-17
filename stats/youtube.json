@@ -1,5 +1,5 @@
 {
- "date": "2026-12-17T15:01:20.817321+00:00",
+ "date": "2026-12-17T15:11:32.167453+00:00",
  "chaine": {
   "id": "UCOeNkeulS5bvT5MQ9ZjhqmA",
   "nom": "BlunderCheck",
@@ -7,12 +7,21 @@
   "uploads": "UUOeNkeulS5bvT5MQ9ZjhqmA"
  },
  "videos": {
+  "BXtP4JwSIfc": {
+   "titre": "Retreat your bishop, or take his knight? ♟️ #chess #shorts",
+   "publiee": "2026-12-17T15:01:35Z",
+   "statut": "public",
+   "duree": "PT12S",
+   "vues": 0,
+   "jaime": 0,
+   "commentaires": 0
+  },
   "cs_uk4aEAzE": {
    "titre": "Your knight is pinned: play it safe, or jump? ♟️ #chess #shorts",
    "publiee": "2026-12-17T12:01:43Z",
    "statut": "public",
    "duree": "PT14S",
-   "vues": 906,
+   "vues": 923,
    "jaime": 8,
    "commentaires": 0
   },
@@ -21,7 +30,7 @@
    "publiee": "2026-12-17T09:01:41Z",
    "statut": "public",
    "duree": "PT10S",
-   "vues": 3012,
+   "vues": 3041,
    "jaime": 7,
    "commentaires": 0
   },
@@ -39,7 +48,7 @@
    "publiee": "2026-12-16T15:01:51Z",
    "statut": "public",
    "duree": "PT13S",
-   "vues": 2833,
+   "vues": 3009,
    "jaime": 8,
    "commentaires": 2
   },
@@ -93,7 +102,7 @@
    "publiee": "2026-12-15T09:01:56Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 14807,
+   "vues": 14817,
    "jaime": 40,
    "commentaires": 3
   },
@@ -120,7 +129,7 @@
    "publiee": "2026-12-14T12:01:35Z",
    "statut": "public",
    "duree": "PT15S",
-   "vues": 25761,
+   "vues": 25768,
    "jaime": 56,
    "commentaires": 6
   },
@@ -129,7 +138,7 @@
    "publiee": "2026-12-14T09:01:47Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 8174,
+   "vues": 8209,
    "jaime": 13,
    "commentaires": 2
   },
@@ -1797,15 +1806,6 @@
    "vues": 1241,
    "jaime": 11,
    "commentaires": 1
-  },
-  "kLr6H397LrQ": {
-   "titre": "Il mange ton poney, tu lui mets mat : piège de la partie viennoise 🐦 #echecs #shorts",
-   "publiee": "2026-10-28T13:58:43Z",
-   "statut": "public",
-   "duree": "PT23S",
-   "vues": 455,
-   "jaime": 3,
-   "commentaires": 0
   }
  }
 }
