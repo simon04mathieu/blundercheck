@@ -4758,3 +4758,8 @@ http.client.IncompleteRead: IncompleteRead(263 bytes read)
 {"compte": "BlunderCheck", "utilisateur": "blundercheckapp", "abonnes": 21, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
 {"compte": "BlunderCheck", "utilisateur": "blundercheckapp", "abonnes": 21, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
 {"compte": "BlunderCheck", "utilisateur": "blundercheckapp", "abonnes": 21, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
+{"compte": "BlunderCheck", "utilisateur": "blundercheckapp", "abonnes": 21, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
+### 2026-12-17 00:08 publications/tiktok/alapin_clouage_d7_1_fr.json
+{"publish_id": "v_inbox_file~v2.7720057760007882774", "mode": "brouillon", "vie_privee": null, "legende": "Cavalier cloué : tu protèges ta dame, ou tu sautes ? 👇 10...Cbd7?? 11.Cxe5!! Fxd1 12.Fxd7+ Dxd7 13.Cxd7 Rxd7 14.Rxd1 Un piège d'échecs par jour.\n\nTrouvé ? Abonne-toi, un nouveau défi chaque jour.\n\n#echecs #chess #echecsfr #chesstok #puzzle"}
+### 2026-12-17 00:08 publications/tiktok/sicilienne_deux_fous_d3_1_fr.json
+{"publish_id": "v_inbox_file~v2.7720057877708146690", "mode": "brouillon", "vie_privee": null, "legende": "Dame attaquée : tu échanges, ou tu l'ignores ? 👇 12...Rg7 13.Fh6+!! Rxg6 14.Fd3# Un piège d'échecs par jour.\n\nÉcris ton coup en commentaire, puis abonne-toi pour celui de demain.\n\n#echecs #chess #echecsfr #chesstok #puzzle"}
