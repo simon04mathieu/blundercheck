@@ -1,0 +1,129 @@
+{
+ "nom": "scandinave_dame_piegee_a4_1",
+ "tempo": 1.0,
+ "duree_s": 10.0,
+ "hook": {
+  "texte": "His queen eyes your pawn:|defend it, or hunt her?",
+  "fin": 2.38
+ },
+ "question": {
+  "texte": "His queen eyes your pawn:|defend it, or hunt her?",
+  "t": 6.8
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "His queen eyes your pawn."
+  },
+  {
+   "t": 1.67,
+   "texte": "Defend it?"
+  },
+  {
+   "t": 2.38,
+   "texte": "No!"
+  },
+  {
+   "t": 2.93,
+   "texte": "Hit her with your knight!"
+  },
+  {
+   "t": 3.88,
+   "texte": "She has no way out."
+  },
+  {
+   "t": 4.95,
+   "texte": "She grabs the pawn anyway."
+  },
+  {
+   "t": 6.32,
+   "texte": "Your other knight takes her."
+  },
+  {
+   "t": 7.65,
+   "texte": "Queen gone!"
+  },
+  {
+   "t": 8.44,
+   "texte": "So never feel safe when"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "Qb6",
+   "badge": "gaffe"
+  },
+  {
+   "t": 3.05,
+   "coup": "Na4",
+   "badge": null
+  },
+  {
+   "t": 5.43,
+   "coup": "Qxd4",
+   "badge": null
+  },
+  {
+   "t": 6.96,
+   "coup": "Nxd4",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 0.96,
+   "type": "fleches"
+  },
+  {
+   "t": 2.38,
+   "type": "fleches"
+  },
+  {
+   "t": 3.05,
+   "type": "coup"
+  },
+  {
+   "t": 3.88,
+   "type": "sticker"
+  },
+  {
+   "t": 5.43,
+   "type": "coup"
+  },
+  {
+   "t": 6.32,
+   "type": "fleches"
+  },
+  {
+   "t": 6.32,
+   "type": "zoom"
+  },
+  {
+   "t": 6.96,
+   "type": "coup"
+  },
+  {
+   "t": 7.65,
+   "type": "sticker"
+  },
+  {
+   "t": 9.41,
+   "type": "position"
+  }
+ ],
+ "musique": "kitty_down_the_stairs.mp3"
+}

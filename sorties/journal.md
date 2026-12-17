@@ -2520,3 +2520,7 @@
     voix générée : 207 caractères
     silences coupés : voix 18.88 s -> 11.85 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/cavaliers_fourchette_dame_c4_1.mp4 {"voix_brute_s": 11.8, "tempo": 1.0, "video_s": 11.9, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "losing_your_marbles.mp3", "mots_transcrits": 39, "minutage": "11 phrases, 6 coups, 0 pauses"}
+### commandes/perso_scandinave_dame_piegee_a4_1.json
+    voix générée : 178 caractères
+    silences coupés : voix 14.72 s -> 9.84 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/scandinave_dame_piegee_a4_1.mp4 {"voix_brute_s": 9.8, "tempo": 1.0, "video_s": 9.9, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "kitty_down_the_stairs.mp3", "mots_transcrits": 34, "minutage": "9 phrases, 4 coups, 0 pauses"}
