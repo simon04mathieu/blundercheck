@@ -1,5 +1,5 @@
 {
- "date": "2026-12-17T09:01:24.084158+00:00",
+ "date": "2026-12-17T09:11:22.014266+00:00",
  "chaine": {
   "id": "UCOeNkeulS5bvT5MQ9ZjhqmA",
   "nom": "BlunderCheck",
@@ -7,12 +7,21 @@
   "uploads": "UUOeNkeulS5bvT5MQ9ZjhqmA"
  },
  "videos": {
+  "gMNshtoLUdo": {
+   "titre": "His queen eyes your pawn: defend it, or hunt her? ♟️ #chess #shorts",
+   "publiee": "2026-12-17T09:01:41Z",
+   "statut": "public",
+   "duree": "PT10S",
+   "vues": 0,
+   "jaime": 0,
+   "commentaires": 0
+  },
   "iZJuoOjAK60": {
    "titre": "Retreat your bishop, or give your queen? ♟️ #chess #shorts",
    "publiee": "2026-12-16T18:01:41Z",
    "statut": "public",
    "duree": "PT12S",
-   "vues": 1374,
+   "vues": 1552,
    "jaime": 8,
    "commentaires": 0
   },
@@ -1797,15 +1806,6 @@
    "vues": 1247,
    "jaime": 6,
    "commentaires": 2
-  },
-  "_73Apn88-y8": {
-   "titre": "Le piège Traxler : il mange ta tour, tu mates 🐦 #echecs #shorts",
-   "publiee": "2026-10-27T19:40:53Z",
-   "statut": "public",
-   "duree": "PT23S",
-   "vues": 513,
-   "jaime": 6,
-   "commentaires": 0
   }
  }
 }
