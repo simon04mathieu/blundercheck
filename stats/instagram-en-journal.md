@@ -404,3 +404,5 @@ jeton Instagram EN renouvelé (valable 60 jours)
 {"reseau": "instagram-en", "id": "17925286776240748"}
 ### 2026-12-17 12:03 publications/instagram-en/sicilienne_clouage_saut_d7_1.json
 {"reseau": "instagram-en", "id": "18090329051711073"}
+### 2026-12-17 15:02 publications/instagram-en/cavaliers_fourchette_dame_c4_1.json
+{"reseau": "instagram-en", "id": "18650781508065140"}

@@ -426,3 +426,5 @@
 {"reseau": "facebook", "id": "1203550415934811", "ok": true}
 ### 2026-12-17 12:02 publications/facebook/sicilienne_clouage_saut_d7_1.json
 {"reseau": "facebook", "id": "1905549807108363", "ok": true}
+### 2026-12-17 15:01 publications/facebook/cavaliers_fourchette_dame_c4_1.json
+{"reseau": "facebook", "id": "1192201766578348", "ok": true}
