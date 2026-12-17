@@ -1,0 +1,171 @@
+{
+ "nom": "sicilienne_clouage_saut_d7_1",
+ "tempo": 1.0,
+ "duree_s": 13.02,
+ "hook": {
+  "texte": "Your knight is pinned:|play it safe, or jump?",
+  "fin": 2.85
+ },
+ "question": {
+  "texte": "Your knight is pinned:|play it safe, or jump?",
+  "t": 9.82
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "He blocks your check."
+  },
+  {
+   "t": 1.09,
+   "texte": "Your knight is pinned!"
+  },
+  {
+   "t": 2.18,
+   "texte": "Play safe?"
+  },
+  {
+   "t": 2.85,
+   "texte": "No!"
+  },
+  {
+   "t": 3.3,
+   "texte": "Jump and take his knight!"
+  },
+  {
+   "t": 4.57,
+   "texte": "He grabs your queen."
+  },
+  {
+   "t": 5.64,
+   "texte": "Greedy!"
+  },
+  {
+   "t": 6.31,
+   "texte": "Your bishop strikes check!"
+  },
+  {
+   "t": 7.93,
+   "texte": "Only his queen can take."
+  },
+  {
+   "t": 9.48,
+   "texte": "Your knight takes her!"
+  },
+  {
+   "t": 10.61,
+   "texte": "A piece up!"
+  },
+  {
+   "t": 11.4,
+   "texte": "So don't fear a pin when"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "Nfd7",
+   "badge": "gaffe"
+  },
+  {
+   "t": 3.56,
+   "coup": "Nxe5",
+   "badge": "brillant"
+  },
+  {
+   "t": 4.93,
+   "coup": "Bxd1",
+   "badge": null
+  },
+  {
+   "t": 7.26,
+   "coup": "Bxd7+",
+   "badge": null
+  },
+  {
+   "t": 8.77,
+   "coup": "Qxd7",
+   "badge": null
+  },
+  {
+   "t": 9.9,
+   "coup": "Nxd7",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 1.09,
+   "type": "fleches"
+  },
+  {
+   "t": 1.09,
+   "type": "sticker"
+  },
+  {
+   "t": 2.85,
+   "type": "fleches"
+  },
+  {
+   "t": 2.85,
+   "type": "zoom"
+  },
+  {
+   "t": 3.56,
+   "type": "coup"
+  },
+  {
+   "t": 4.93,
+   "type": "coup"
+  },
+  {
+   "t": 6.31,
+   "type": "fleches"
+  },
+  {
+   "t": 6.31,
+   "type": "zoom"
+  },
+  {
+   "t": 7.26,
+   "type": "coup"
+  },
+  {
+   "t": 8.77,
+   "type": "coup"
+  },
+  {
+   "t": 9.48,
+   "type": "sticker"
+  },
+  {
+   "t": 9.48,
+   "type": "fleches"
+  },
+  {
+   "t": 9.9,
+   "type": "coup"
+  },
+  {
+   "t": 10.61,
+   "type": "sticker"
+  },
+  {
+   "t": 12.41,
+   "type": "position"
+  }
+ ],
+ "musique": "sneaky_spelunking.mp3"
+}
