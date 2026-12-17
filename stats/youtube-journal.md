@@ -5077,3 +5077,6 @@
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "226"}
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "226"}
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "226"}
+{"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "226"}
+### 2026-12-17 09:01 publications/youtube/scandinave_dame_piegee_a4_1.json
+{"id": "gMNshtoLUdo", "url": "https://www.youtube.com/shorts/gMNshtoLUdo", "statut": "public", "publier_le": null}
