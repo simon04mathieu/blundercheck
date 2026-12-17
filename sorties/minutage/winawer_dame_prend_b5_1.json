@@ -1,0 +1,129 @@
+{
+ "nom": "winawer_dame_prend_b5_1",
+ "tempo": 1.0,
+ "duree_s": 10.65,
+ "hook": {
+  "texte": "Bishop check:|block it, or take it with your queen?",
+  "fin": 2.14
+ },
+ "question": {
+  "texte": "Bishop check:|block it, or take it with your queen?",
+  "t": 7.45
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "His bishop gives check."
+  },
+  {
+   "t": 1.35,
+   "texte": "Just block?"
+  },
+  {
+   "t": 2.14,
+   "texte": "No!"
+  },
+  {
+   "t": 2.73,
+   "texte": "Take it with your queen!"
+  },
+  {
+   "t": 3.7,
+   "texte": "His knight can't touch her it's pinned!"
+  },
+  {
+   "t": 5.72,
+   "texte": "His pawn takes your bishop."
+  },
+  {
+   "t": 7.17,
+   "texte": "Your pawn takes his knight."
+  },
+  {
+   "t": 8.6,
+   "texte": "A piece up!"
+  },
+  {
+   "t": 9.35,
+   "texte": "So look again when"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "Bb5+",
+   "badge": "gaffe"
+  },
+  {
+   "t": 2.95,
+   "coup": "Qxb5",
+   "badge": "brillant"
+  },
+  {
+   "t": 6.14,
+   "coup": "axb4",
+   "badge": null
+  },
+  {
+   "t": 7.59,
+   "coup": "dxc3",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 2.14,
+   "type": "fleches"
+  },
+  {
+   "t": 2.95,
+   "type": "coup"
+  },
+  {
+   "t": 3.7,
+   "type": "fleches"
+  },
+  {
+   "t": 3.7,
+   "type": "zoom"
+  },
+  {
+   "t": 5.11,
+   "type": "sticker"
+  },
+  {
+   "t": 6.14,
+   "type": "coup"
+  },
+  {
+   "t": 7.17,
+   "type": "fleches"
+  },
+  {
+   "t": 7.59,
+   "type": "coup"
+  },
+  {
+   "t": 8.6,
+   "type": "sticker"
+  },
+  {
+   "t": 10.06,
+   "type": "position"
+  }
+ ],
+ "musique": "fluffing_a_duck.mp3"
+}
