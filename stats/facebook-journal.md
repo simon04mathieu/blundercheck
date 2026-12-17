@@ -428,3 +428,5 @@
 {"reseau": "facebook", "id": "1905549807108363", "ok": true}
 ### 2026-12-17 15:01 publications/facebook/cavaliers_fourchette_dame_c4_1.json
 {"reseau": "facebook", "id": "1192201766578348", "ok": true}
+### 2026-12-17 18:02 publications/facebook/winawer_dame_prend_b5_1.json
+{"reseau": "facebook", "id": "978487122013744", "ok": true}
