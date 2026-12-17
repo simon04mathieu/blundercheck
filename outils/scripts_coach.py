@@ -2966,3 +2966,25 @@ _P16 = {
 }
 PERSO.update({k: {"cote": c, "sous_titres": "phrase", "hook": h, "script": sc, "voix": _lu(sc)} for k, (c, h, sc) in _P16.items()})
 QUESTIONS.update({k: v[1] for k, v in _P16.items()})
+
+# 17/12 (Producteur) : file du Scénariste du 16/12 (Scandinave dame piégée, Sicilienne clouage-saut, Quatre cavaliers fourchette de dame, Winawer dame qui prend ; FR jumeaux deux fous et Alapin) ; vérifiés python-chess + Stockfish 16
+SC17 = "fen:2kr1b1r/ppp1pppp/2n2n2/q7/3P2b1/2N2N2/PPPBBPPP/R2Q1RK1_b_-_-_2_8"
+CL17 = "fen:r2qkb1r/pp2pppp/3p1n2/1Bp1n3/4P1b1/P1PP1N2/1P3PPP/RNBQK2R_b_KQkq_-_4_7"
+CA17 = "fen:r2qkb1r/ppp2pp1/2n2n1p/4p3/2B1P1b1/2N2N2/PPPP2PP/R1BQ1RK1_w_kq_-_4_8"
+WI17 = "fen:rn2k1nr/pp3ppp/4b3/q7/1b1p4/P1NB4/1PP2PPP/R1BQK1NR_w_KQkq_-_0_8"
+_P17 = {
+"scandinave_dame_piegee_a4_1": ("blancs", "His queen eyes your pawn:|defend it, or hunt her?",
+"""[p """ + SC17 + """] [m Qb6 gaffe] [z c6 1.24 1.2] His queen eyes [f !b6d4] your pawn. Defend it? [h] [f c3a4] No! Hit [m Na4] [x impact] her with your knight! [s tag b6 1.2 TRAPPED] She has no way out. She grabs [m Qxd4] the pawn anyway. [f f3d4] Your other knight [m Nxd4] [x impact] takes her. [s tag d4 1.5 QUEEN_WON] Queen gone! So never feel safe [p """ + SC17 + """] when"""),
+"sicilienne_clouage_saut_d7_1": ("blancs", "Your knight is pinned:|play it safe, or jump?",
+"""[p """ + CL17 + """] [m Nfd7 gaffe] [z d6 1.24 1.2] He blocks your check. [f !g4d1] [s tag f3 1.0 PINNED] Your knight is pinned! Play safe? [h] [f f3e5] No! Jump [m Nxe5 brillant] [x impact] and take his knight! He grabs [m Bxd1] your queen. Greedy! [f b5d7] Your bishop strikes: [m Bxd7+] check! Only his queen [m Qxd7] can take. [s tag d7 1.0 FORCED] [f e5d7] Your knight [m Nxd7] [x impact] takes her! [s tag d7 1.5 +1_PIECE] A piece up! So don't fear a pin [p """ + CL17 + """] when"""),
+"cavaliers_fourchette_dame_c4_1": ("noirs", "Retreat your bishop,|or take his knight?",
+"""[p """ + CA17 + """] [m h3 gaffe] [z f3 1.24 1.2] His pawn attacks [f !h3g4] your bishop. Retreat? [h] [f g4f3] No! Take [m Bxf3] [x impact] his knight! His queen [m Qxf3] takes back. [f d8d4] Now yours jumps [m Qd4+] [x impact] to the center: check! [f !d4g1 !d4c4] [s tag d4 1.2 FORK] It hits two things at once. He [m Qf2] covers. [f d4c4] Grab [m Qxc4] [x impact] his bishop! [s tag c4 1.5 +1_PIECE] A piece up! So think twice [p """ + CA17 + """] when"""),
+"winawer_dame_prend_b5_1": ("noirs", "Bishop check:|block it, or take it with your queen?",
+"""[p """ + WI17 + """] [m Bb5+ gaffe] [z d6 1.24 1.2] His bishop gives check. Just block? [h] [f a5b5] No! Take it [m Qxb5 brillant] [x impact] with your queen! [f !b4e1] His knight can't touch her: [s tag c3 1.2 PINNED] it's pinned! His pawn [m axb4] takes your bishop. [f d4c3] Your pawn [m dxc3] [x impact] takes his knight. [s tag c3 1.5 +1_PIECE] A piece up! So look again [p """ + WI17 + """] when"""),
+"sicilienne_deux_fous_d3_1_fr": ("blancs", "Dame attaquée :|tu échanges, ou tu l'ignores ?",
+"""[p """ + SI15 + """] [m Kg7] [z e6 1.24 1.2] Ta dame est attaquée. [f !e7e6] Tu échanges ? [h] [f c1h6] Non ! [m Bh6+ brillant] [x impact] Laisse-la : échec du fou ! [z g6 1.18 1.0] Son roi doit [m Kxg6] prendre le pion. [s tag g6 1.0 FORCÉ] [f c4d3] L'autre fou : [m Bd3# mat] [x impact] échec et mat ! [s tag d3 1.5 ÉCHEC_ET_MAT] La dame est toujours là ! Alors regarde deux fois [p """ + SI15 + """] quand"""),
+"alapin_clouage_d7_1_fr": ("blancs", "Cavalier cloué :|tu protèges ta dame, ou tu sautes ?",
+"""[p """ + AL14 + """] [m Nbd7 gaffe] [z d4d5 1.24 1.2] Ton cavalier est cloué. [f !g4d1] [s tag f3 1.0 CLOUÉ] Tu restes sage ? [h] [f f3e5] Non ! Saute [m Nxe5 brillant] [x impact] au centre ! Il prend [m Bxd1] ta dame. Gourmand ! [f a4d7] Ton fou frappe : [m Bxd7+] échec ! Seule sa dame [m Qxd7] peut prendre. [s tag d7 1.0 FORCÉ] [f e5d7] Ton cavalier [m Nxd7] [x impact] la croque. Le roi [m Kxd7] reprend. [f e1d1] Ton roi [m Kxd1] [x impact] prend le fou. [s tag d1 1.5 +1_PIÈCE] Une pièce de plus ! Alors n'aie pas peur [p """ + AL14 + """] quand"""),
+}
+PERSO.update({k: {"cote": c, "sous_titres": "phrase", "hook": h, "script": sc, "voix": _lu(sc)} for k, (c, h, sc) in _P17.items()})
+QUESTIONS.update({k: v[1] for k, v in _P17.items()})

@@ -151,6 +151,10 @@ def verifier(texte, base):
         connues = {v["position_finale"], v["position_depart"]} - {None}
         commun = [p for p in vues[1:] if p in connues] or ([vues[0]] if vues[0] in connues and not toks else [])
         if v["position_finale"] and v["position_finale"] == vues[-1]: commun = [vues[-1]]
+        # 17/12 : les vidéos en boucle finissent par [p départ], leur « position finale » est donc le départ ; on compare aussi la vraie fin
+        # de ligne à toutes les positions montrées, et une position de départ déjà utilisée (hors position initiale du jeu).
+        if toks and vues[-1] in v.get("positions", []): commun = [vues[-1]]
+        if vues[0] == v["position_depart"] and vues[0] != cle(chess.Board()): commun = [vues[0]]
         if commun:
             touches.append(v)
     if not touches:
