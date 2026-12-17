@@ -424,3 +424,5 @@
 {"reseau": "facebook", "id": "2344481036313505", "ok": true}
 ### 2026-12-17 09:01 publications/facebook/scandinave_dame_piegee_a4_1.json
 {"reseau": "facebook", "id": "1203550415934811", "ok": true}
+### 2026-12-17 12:02 publications/facebook/sicilienne_clouage_saut_d7_1.json
+{"reseau": "facebook", "id": "1905549807108363", "ok": true}

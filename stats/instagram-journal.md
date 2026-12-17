@@ -237,3 +237,5 @@
 {"reseau": "instagram", "id": "17959865235290743"}
 ### 2026-12-16 18:02 publications/instagram/philidor_mat_f7_1_fr.json
 {"reseau": "instagram", "id": "18122032799065075"}
+### 2026-12-17 12:02 publications/instagram/sicilienne_deux_fous_d3_1_fr.json
+{"reseau": "instagram", "id": "17948999277400847"}
