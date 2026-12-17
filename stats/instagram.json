@@ -1,8 +1,40 @@
 {
- "releve": "2026-12-16T23:15:54Z",
+ "releve": "2026-12-17T20:47:29Z",
  "compte": "blundercheckapp",
  "abonnes": 7,
  "publications": [
+  {
+   "id": "18122248328012091",
+   "caption": "Cavalier cloué : tu protèges ta dame, ou tu sautes ? 👇 10...Cbd7?? 11.Cxe5!! Fxd",
+   "comments_count": 1,
+   "like_count": 0,
+   "media_product_type": "REELS",
+   "permalink": "https://www.instagram.com/reel/DhDxjAcNqJU/",
+   "timestamp": "2026-12-17T18:01:56+0000",
+   "insights": {
+    "views": 199,
+    "reach": 121,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 1
+   }
+  },
+  {
+   "id": "17948999277400847",
+   "caption": "Dame attaquée : tu échanges, ou tu l'ignores ? 👇 12...Rg7 13.Fh6+!! Rxg6 14.Fd3#",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "REELS",
+   "permalink": "https://www.instagram.com/reel/DhDIWo1SGaU/",
+   "timestamp": "2026-12-17T12:01:57+0000",
+   "insights": {
+    "views": 194,
+    "reach": 114,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0
+   }
+  },
   {
    "id": "18122032799065075",
    "caption": "Il prend ton pion : tu chasses son cavalier, ou tu vises son roi ? 👇 5...Cxe4?? ",
@@ -12,8 +44,8 @@
    "permalink": "https://www.instagram.com/reel/DhBMxacxb0t/",
    "timestamp": "2026-12-16T18:02:20+0000",
    "insights": {
-    "views": 162,
-    "reach": 105,
+    "views": 165,
+    "reach": 106,
     "shares": 0,
     "saved": 0,
     "total_interactions": 2
@@ -28,8 +60,8 @@
    "permalink": "https://www.instagram.com/reel/DhAjjndh0Zb/",
    "timestamp": "2026-12-16T12:01:56+0000",
    "insights": {
-    "views": 179,
-    "reach": 110,
+    "views": 181,
+    "reach": 111,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0
@@ -220,8 +252,8 @@
    "permalink": "https://www.instagram.com/reel/DgxG-AUK_2H/",
    "timestamp": "2026-12-10T12:03:34+0000",
    "insights": {
-    "views": 178,
-    "reach": 120,
+    "views": 182,
+    "reach": 121,
     "shares": 0,
     "saved": 0,
     "total_interactions": 1
@@ -423,7 +455,7 @@
    "id": "18081990269738036",
    "caption": "Ton fou est attaqué : reculer, ou échec ? 👇 Fh4+ et mat en trois. (contre-gambit",
    "comments_count": 0,
-   "like_count": 2,
+   "like_count": 1,
    "media_product_type": "REELS",
    "permalink": "https://www.instagram.com/reel/DgfudieRCyz/",
    "timestamp": "2026-12-03T18:02:20+0000",
@@ -432,7 +464,7 @@
     "reach": 155,
     "shares": 0,
     "saved": 0,
-    "total_interactions": 2
+    "total_interactions": 1
    }
   },
   {
@@ -449,38 +481,6 @@
     "shares": 0,
     "saved": 0,
     "total_interactions": 2
-   }
-  },
-  {
-   "id": "18026164658927461",
-   "caption": "Deux dames en prise : tu prends, ou échec ? 👇 1.Cf6+ ! fourchette roi-dame. 1.Dx",
-   "comments_count": 0,
-   "like_count": 3,
-   "media_product_type": "REELS",
-   "permalink": "https://www.instagram.com/reel/DgdJnxLoNJ9/",
-   "timestamp": "2026-12-02T18:01:52+0000",
-   "insights": {
-    "views": 163,
-    "reach": 123,
-    "shares": 0,
-    "saved": 0,
-    "total_interactions": 3
-   }
-  },
-  {
-   "id": "17917391175561049",
-   "caption": "Tour gratuite : tu la prends, ou pas ? 👇 1.De8# est mat. 1.Dxb2 ?? Td1# (positio",
-   "comments_count": 0,
-   "like_count": 1,
-   "media_product_type": "REELS",
-   "permalink": "https://www.instagram.com/reel/DgcgcKPMPgW/",
-   "timestamp": "2026-12-02T12:02:07+0000",
-   "insights": {
-    "views": 165,
-    "reach": 133,
-    "shares": 0,
-    "saved": 0,
-    "total_interactions": 1
    }
   }
  ],
