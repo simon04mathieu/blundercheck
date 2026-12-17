@@ -1,5 +1,5 @@
 {
- "date": "2026-12-17T12:01:27.033898+00:00",
+ "date": "2026-12-17T12:11:12.113607+00:00",
  "chaine": {
   "id": "UCOeNkeulS5bvT5MQ9ZjhqmA",
   "nom": "BlunderCheck",
@@ -7,12 +7,21 @@
   "uploads": "UUOeNkeulS5bvT5MQ9ZjhqmA"
  },
  "videos": {
+  "cs_uk4aEAzE": {
+   "titre": "Your knight is pinned: play it safe, or jump? ♟️ #chess #shorts",
+   "publiee": "2026-12-17T12:01:43Z",
+   "statut": "public",
+   "duree": "PT14S",
+   "vues": 6,
+   "jaime": 0,
+   "commentaires": 0
+  },
   "gMNshtoLUdo": {
    "titre": "His queen eyes your pawn: defend it, or hunt her? ♟️ #chess #shorts",
    "publiee": "2026-12-17T09:01:41Z",
    "statut": "public",
    "duree": "PT10S",
-   "vues": 1376,
+   "vues": 1483,
    "jaime": 6,
    "commentaires": 0
   },
@@ -21,7 +30,7 @@
    "publiee": "2026-12-16T18:01:41Z",
    "statut": "public",
    "duree": "PT12S",
-   "vues": 1552,
+   "vues": 1554,
    "jaime": 8,
    "commentaires": 0
   },
@@ -30,7 +39,7 @@
    "publiee": "2026-12-16T15:01:51Z",
    "statut": "public",
    "duree": "PT13S",
-   "vues": 1559,
+   "vues": 1598,
    "jaime": 8,
    "commentaires": 0
   },
@@ -39,7 +48,7 @@
    "publiee": "2026-12-16T12:01:48Z",
    "statut": "public",
    "duree": "PT13S",
-   "vues": 6887,
+   "vues": 7090,
    "jaime": 18,
    "commentaires": 0
   },
@@ -48,7 +57,7 @@
    "publiee": "2026-12-16T09:01:48Z",
    "statut": "public",
    "duree": "PT10S",
-   "vues": 2216,
+   "vues": 2095,
    "jaime": 12,
    "commentaires": 0
   },
@@ -57,7 +66,7 @@
    "publiee": "2026-12-15T18:02:04Z",
    "statut": "public",
    "duree": "PT13S",
-   "vues": 1719,
+   "vues": 1727,
    "jaime": 8,
    "commentaires": 0
   },
@@ -66,7 +75,7 @@
    "publiee": "2026-12-15T15:01:44Z",
    "statut": "public",
    "duree": "PT12S",
-   "vues": 3614,
+   "vues": 3618,
    "jaime": 16,
    "commentaires": 0
   },
@@ -75,7 +84,7 @@
    "publiee": "2026-12-15T12:01:43Z",
    "statut": "public",
    "duree": "PT12S",
-   "vues": 1651,
+   "vues": 1653,
    "jaime": 5,
    "commentaires": 0
   },
@@ -84,7 +93,7 @@
    "publiee": "2026-12-15T09:01:56Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 14533,
+   "vues": 14547,
    "jaime": 39,
    "commentaires": 3
   },
@@ -93,7 +102,7 @@
    "publiee": "2026-12-14T18:01:42Z",
    "statut": "public",
    "duree": "PT13S",
-   "vues": 5297,
+   "vues": 5286,
    "jaime": 22,
    "commentaires": 0
   },
@@ -102,7 +111,7 @@
    "publiee": "2026-12-14T15:01:50Z",
    "statut": "public",
    "duree": "PT13S",
-   "vues": 17428,
+   "vues": 17449,
    "jaime": 40,
    "commentaires": 2
   },
@@ -120,7 +129,7 @@
    "publiee": "2026-12-14T09:01:47Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 8174,
+   "vues": 8165,
    "jaime": 13,
    "commentaires": 2
   },
@@ -156,7 +165,7 @@
    "publiee": "2026-12-13T09:01:40Z",
    "statut": "public",
    "duree": "PT10S",
-   "vues": 11674,
+   "vues": 11672,
    "jaime": 14,
    "commentaires": 0
   },
@@ -696,7 +705,7 @@
    "publiee": "2026-11-28T09:01:28Z",
    "statut": "public",
    "duree": "PT13S",
-   "vues": 21819,
+   "vues": 21817,
    "jaime": 42,
    "commentaires": 6
   },
@@ -1797,15 +1806,6 @@
    "vues": 455,
    "jaime": 3,
    "commentaires": 0
-  },
-  "lE6_RINx-wI": {
-   "titre": "He eats your pony, you checkmate him: Vienna Game trap 🐦 #chess #shorts",
-   "publiee": "2026-10-28T10:46:09Z",
-   "statut": "public",
-   "duree": "PT23S",
-   "vues": 1247,
-   "jaime": 6,
-   "commentaires": 2
   }
  }
 }
