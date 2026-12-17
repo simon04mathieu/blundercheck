@@ -1,0 +1,163 @@
+{
+ "nom": "cavaliers_fourchette_dame_c4_1",
+ "tempo": 1.0,
+ "duree_s": 11.91,
+ "hook": {
+  "texte": "Retreat your bishop,|or take his knight?",
+  "fin": 2.14
+ },
+ "question": {
+  "texte": "Retreat your bishop,|or take his knight?",
+  "t": 8.71
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "His pawn attacks your bishop."
+  },
+  {
+   "t": 1.61,
+   "texte": "Retreat?"
+  },
+  {
+   "t": 2.14,
+   "texte": "No!"
+  },
+  {
+   "t": 2.59,
+   "texte": "Take his knight!"
+  },
+  {
+   "t": 3.34,
+   "texte": "His queen takes back."
+  },
+  {
+   "t": 4.65,
+   "texte": "Now yours jumps to the center check!"
+  },
+  {
+   "t": 6.69,
+   "texte": "It hits two things at once."
+  },
+  {
+   "t": 8.2,
+   "texte": "He covers."
+  },
+  {
+   "t": 8.75,
+   "texte": "Grab his bishop!"
+  },
+  {
+   "t": 9.74,
+   "texte": "A piece up!"
+  },
+  {
+   "t": 10.49,
+   "texte": "So think twice when"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "h3",
+   "badge": "gaffe"
+  },
+  {
+   "t": 2.79,
+   "coup": "Bxf3",
+   "badge": null
+  },
+  {
+   "t": 3.82,
+   "coup": "Qxf3",
+   "badge": null
+  },
+  {
+   "t": 5.51,
+   "coup": "Qd4+",
+   "badge": null
+  },
+  {
+   "t": 8.32,
+   "coup": "Qf2",
+   "badge": null
+  },
+  {
+   "t": 9.12,
+   "coup": "Qxc4",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 0.86,
+   "type": "fleches"
+  },
+  {
+   "t": 2.14,
+   "type": "fleches"
+  },
+  {
+   "t": 2.79,
+   "type": "coup"
+  },
+  {
+   "t": 3.82,
+   "type": "coup"
+  },
+  {
+   "t": 4.65,
+   "type": "fleches"
+  },
+  {
+   "t": 5.51,
+   "type": "coup"
+  },
+  {
+   "t": 6.69,
+   "type": "fleches"
+  },
+  {
+   "t": 6.69,
+   "type": "sticker"
+  },
+  {
+   "t": 6.69,
+   "type": "zoom"
+  },
+  {
+   "t": 8.32,
+   "type": "coup"
+  },
+  {
+   "t": 8.75,
+   "type": "fleches"
+  },
+  {
+   "t": 9.12,
+   "type": "coup"
+  },
+  {
+   "t": 9.81,
+   "type": "sticker"
+  },
+  {
+   "t": 11.27,
+   "type": "position"
+  }
+ ],
+ "musique": "losing_your_marbles.mp3"
+}
