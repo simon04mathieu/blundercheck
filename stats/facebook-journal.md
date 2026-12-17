@@ -422,3 +422,5 @@
 {"reseau": "facebook", "id": "1652641029996480", "ok": true}
 ### 2026-12-16 18:02 publications/facebook/blackmar_dame_donnee_d5_1.json
 {"reseau": "facebook", "id": "2344481036313505", "ok": true}
+### 2026-12-17 09:01 publications/facebook/scandinave_dame_piegee_a4_1.json
+{"reseau": "facebook", "id": "1203550415934811", "ok": true}
