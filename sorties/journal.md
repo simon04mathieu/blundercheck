@@ -2528,3 +2528,7 @@
     voix générée : 227 caractères
     silences coupés : voix 20.32 s -> 12.96 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/sicilienne_clouage_saut_d7_1.mp4 {"voix_brute_s": 13.0, "tempo": 1.0, "video_s": 13.0, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "sneaky_spelunking.mp3", "mots_transcrits": 43, "minutage": "12 phrases, 6 coups, 0 pauses"}
+### commandes/perso_sicilienne_deux_fous_d3_1_fr.json
+    voix générée : 183 caractères
+    silences coupés : voix 10.96 s -> 9.52 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/sicilienne_deux_fous_d3_1_fr.mp4 {"voix_brute_s": 9.5, "tempo": 1.0, "video_s": 9.6, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "kitty_down_the_stairs.mp3", "mots_transcrits": 34, "minutage": "8 phrases, 4 coups, 0 pauses"}

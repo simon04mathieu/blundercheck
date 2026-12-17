@@ -1,0 +1,125 @@
+{
+ "nom": "sicilienne_deux_fous_d3_1_fr",
+ "tempo": 1.0,
+ "duree_s": 9.72,
+ "hook": {
+  "texte": "Dame attaquée :|tu échanges, ou tu l'ignores ?",
+  "fin": 1.74
+ },
+ "question": {
+  "texte": "Dame attaquée :|tu échanges, ou tu l'ignores ?",
+  "t": 6.52
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "Ta dame est attaquée."
+  },
+  {
+   "t": 0.88,
+   "texte": "Tu échanges ?"
+  },
+  {
+   "t": 1.74,
+   "texte": "Non !"
+  },
+  {
+   "t": 2.26,
+   "texte": "Laisse-la  échec du fou !"
+  },
+  {
+   "t": 3.33,
+   "texte": "Son roi doit prendre le pion."
+  },
+  {
+   "t": 5.12,
+   "texte": "L'autre fou  échec et mat !"
+  },
+  {
+   "t": 6.68,
+   "texte": "La dame est toujours là !"
+  },
+  {
+   "t": 7.95,
+   "texte": "Alors regarde deux fois quand"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "Kg7",
+   "badge": null
+  },
+  {
+   "t": 2.26,
+   "coup": "Bh6+",
+   "badge": "brillant"
+  },
+  {
+   "t": 4.11,
+   "coup": "Kxg6",
+   "badge": null
+  },
+  {
+   "t": 5.93,
+   "coup": "Bd3#",
+   "badge": "mat"
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 0.88,
+   "type": "fleches"
+  },
+  {
+   "t": 1.74,
+   "type": "fleches"
+  },
+  {
+   "t": 2.26,
+   "type": "coup"
+  },
+  {
+   "t": 3.33,
+   "type": "zoom"
+  },
+  {
+   "t": 4.11,
+   "type": "coup"
+  },
+  {
+   "t": 5.12,
+   "type": "sticker"
+  },
+  {
+   "t": 5.12,
+   "type": "fleches"
+  },
+  {
+   "t": 5.93,
+   "type": "coup"
+  },
+  {
+   "t": 6.68,
+   "type": "sticker"
+  },
+  {
+   "t": 9.21,
+   "type": "position"
+  }
+ ],
+ "musique": "kitty_down_the_stairs.mp3"
+}
