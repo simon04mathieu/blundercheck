@@ -1,0 +1,151 @@
+{
+ "nom": "francaise_grec_mat_h7_1",
+ "tempo": 1.0,
+ "duree_s": 11.12,
+ "hook": {
+  "texte": "His knight hits your queen:|run, or sacrifice?",
+  "fin": 2.06
+ },
+ "question": {
+  "texte": "His knight hits your queen:|run, or sacrifice?",
+  "t": 7.92
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "His knight hits your queen."
+  },
+  {
+   "t": 1.49,
+   "texte": "Run?"
+  },
+  {
+   "t": 2.06,
+   "texte": "No!"
+  },
+  {
+   "t": 2.75,
+   "texte": "Give your bishop!"
+  },
+  {
+   "t": 3.44,
+   "texte": "He takes it."
+  },
+  {
+   "t": 4.17,
+   "texte": "Your queen takes with check."
+  },
+  {
+   "t": 5.98,
+   "texte": "His king steps aside."
+  },
+  {
+   "t": 7.33,
+   "texte": "Knight jumps mate!"
+  },
+  {
+   "t": 8.43,
+   "texte": "BlunderCheck finds these."
+  },
+  {
+   "t": 9.82,
+   "texte": "So don't run when"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "Nf6",
+   "badge": "gaffe"
+  },
+  {
+   "t": 2.83,
+   "coup": "Bxh7+",
+   "badge": "brillant"
+  },
+  {
+   "t": 3.63,
+   "coup": "Nxh7",
+   "badge": null
+  },
+  {
+   "t": 4.67,
+   "coup": "Qxf7+",
+   "badge": null
+  },
+  {
+   "t": 6.38,
+   "coup": "Kh8",
+   "badge": null
+  },
+  {
+   "t": 8.06,
+   "coup": "Ng6#",
+   "badge": "mat"
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 0.8,
+   "type": "fleches"
+  },
+  {
+   "t": 2.06,
+   "type": "fleches"
+  },
+  {
+   "t": 2.83,
+   "type": "coup"
+  },
+  {
+   "t": 3.63,
+   "type": "coup"
+  },
+  {
+   "t": 4.26,
+   "type": "fleches"
+  },
+  {
+   "t": 4.26,
+   "type": "zoom"
+  },
+  {
+   "t": 4.67,
+   "type": "coup"
+  },
+  {
+   "t": 6.38,
+   "type": "coup"
+  },
+  {
+   "t": 7.33,
+   "type": "fleches"
+  },
+  {
+   "t": 8.06,
+   "type": "coup"
+  },
+  {
+   "t": 8.43,
+   "type": "sticker"
+  },
+  {
+   "t": 10.51,
+   "type": "position"
+  }
+ ],
+ "musique": "zoobeedoo.mp3"
+}

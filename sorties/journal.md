@@ -2536,3 +2536,8 @@
     voix générée : 192 caractères
     silences coupés : voix 16.24 s -> 10.55 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/winawer_dame_prend_b5_1.mp4 {"voix_brute_s": 10.5, "tempo": 1.0, "video_s": 10.6, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "fluffing_a_duck.mp3", "mots_transcrits": 36, "minutage": "9 phrases, 4 coups, 0 pauses"}
+## 2026-12-18 00:05 UTC · run 50188927701
+### commandes/perso_francaise_grec_mat_h7_1.json
+    Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+    silences coupés : voix 16.64 s -> 11.02 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/francaise_grec_mat_h7_1.mp4 {"voix_brute_s": 11.0, "tempo": 1.0, "video_s": 11.1, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "zoobeedoo.mp3", "mots_transcrits": 32, "minutage": "10 phrases, 6 coups, 0 pauses"}
