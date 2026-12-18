@@ -450,3 +450,5 @@ jeton Threads renouvelé (valable 60 jours)
 {"reseau": "threads", "id": "18115395443282026"}
 ### 2026-12-18 09:02 publications/threads/francaise_grec_mat_h7_1.json
 {"reseau": "threads", "id": "18140952691638112"}
+### 2026-12-18 12:02 publications/threads/italienne_echec_intermediaire_e7_1.json
+{"reseau": "threads", "id": "17876891802643006"}

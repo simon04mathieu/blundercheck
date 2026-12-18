@@ -241,3 +241,5 @@
 {"reseau": "instagram", "id": "17948999277400847"}
 ### 2026-12-17 18:02 publications/instagram/alapin_clouage_d7_1_fr.json
 {"reseau": "instagram", "id": "18122248328012091"}
+### 2026-12-18 12:02 publications/instagram/mustang_dame_d1_1_fr.json
+{"reseau": "instagram", "id": "17946820737406133"}

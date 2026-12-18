@@ -432,3 +432,5 @@
 {"reseau": "facebook", "id": "978487122013744", "ok": true}
 ### 2026-12-18 09:01 publications/facebook/francaise_grec_mat_h7_1.json
 {"reseau": "facebook", "id": "1076533218809607", "ok": true}
+### 2026-12-18 12:02 publications/facebook/italienne_echec_intermediaire_e7_1.json
+{"reseau": "facebook", "id": "1754945916351116", "ok": true}
