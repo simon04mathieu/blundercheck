@@ -454,3 +454,5 @@ jeton Threads renouvelé (valable 60 jours)
 {"reseau": "threads", "id": "17876891802643006"}
 ### 2026-12-18 15:02 publications/threads/queens_pawn_fourchette_dame_a5_1.json
 {"reseau": "threads", "id": "18071883008516969"}
+### 2026-12-18 18:02 publications/threads/francaise_tour_donnee_c1_1.json
+{"reseau": "threads", "id": "17971823229210609"}

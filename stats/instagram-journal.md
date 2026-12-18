@@ -243,3 +243,5 @@
 {"reseau": "instagram", "id": "18122248328012091"}
 ### 2026-12-18 12:02 publications/instagram/mustang_dame_d1_1_fr.json
 {"reseau": "instagram", "id": "17946820737406133"}
+### 2026-12-18 18:02 publications/instagram/italienne_fourchette_b5_1_fr.json
+{"reseau": "instagram", "id": "18484406449137876"}

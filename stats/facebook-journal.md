@@ -436,3 +436,5 @@
 {"reseau": "facebook", "id": "1754945916351116", "ok": true}
 ### 2026-12-18 15:01 publications/facebook/queens_pawn_fourchette_dame_a5_1.json
 {"reseau": "facebook", "id": "2528172837988593", "ok": true}
+### 2026-12-18 18:02 publications/facebook/francaise_tour_donnee_c1_1.json
+{"reseau": "facebook", "id": "1488511323404675", "ok": true}
