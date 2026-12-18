@@ -1,0 +1,167 @@
+{
+ "nom": "queens_pawn_fourchette_dame_a5_1",
+ "tempo": 1.0,
+ "duree_s": 16.26,
+ "hook": {
+  "texte": "Bishop check:|block with a pawn, or a knight?",
+  "fin": 2.6
+ },
+ "question": {
+  "texte": "Bishop check:|block with a pawn, or a knight?",
+  "t": 13.06
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "Bishop check."
+  },
+  {
+   "t": 0.74,
+   "texte": "Block with a pawn?"
+  },
+  {
+   "t": 2.6,
+   "texte": "Yes!"
+  },
+  {
+   "t": 3.82,
+   "texte": "Kick him."
+  },
+  {
+   "t": 4.6,
+   "texte": "He retreats."
+  },
+  {
+   "t": 6.04,
+   "texte": "Now your queen checks!"
+  },
+  {
+   "t": 7.64,
+   "texte": "It forks his king and bishop."
+  },
+  {
+   "t": 9.76,
+   "texte": "He blocks."
+  },
+  {
+   "t": 11.02,
+   "texte": "Take the bishop!"
+  },
+  {
+   "t": 12.58,
+   "texte": "A piece up!"
+  },
+  {
+   "t": 14.0,
+   "texte": "So never fear a"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "Bb5+",
+   "badge": "gaffe"
+  },
+  {
+   "t": 3.82,
+   "coup": "c6",
+   "badge": null
+  },
+  {
+   "t": 5.4,
+   "coup": "Be2",
+   "badge": null
+  },
+  {
+   "t": 7.24,
+   "coup": "Qa5+",
+   "badge": null
+  },
+  {
+   "t": 10.62,
+   "coup": "Qd2",
+   "badge": null
+  },
+  {
+   "t": 12.04,
+   "coup": "Qxg5",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 0.74,
+   "type": "fleches"
+  },
+  {
+   "t": 2.6,
+   "type": "fleches"
+  },
+  {
+   "t": 3.82,
+   "type": "coup"
+  },
+  {
+   "t": 5.4,
+   "type": "coup"
+  },
+  {
+   "t": 6.04,
+   "type": "fleches"
+  },
+  {
+   "t": 7.24,
+   "type": "coup"
+  },
+  {
+   "t": 7.64,
+   "type": "fleches"
+  },
+  {
+   "t": 7.64,
+   "type": "sticker"
+  },
+  {
+   "t": 7.64,
+   "type": "zoom"
+  },
+  {
+   "t": 10.62,
+   "type": "coup"
+  },
+  {
+   "t": 11.02,
+   "type": "fleches"
+  },
+  {
+   "t": 11.02,
+   "type": "zoom"
+  },
+  {
+   "t": 12.04,
+   "type": "coup"
+  },
+  {
+   "t": 12.58,
+   "type": "sticker"
+  },
+  {
+   "t": 15.69,
+   "type": "position"
+  }
+ ],
+ "musique": "chicago.mp3"
+}
