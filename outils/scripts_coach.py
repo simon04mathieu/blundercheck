@@ -2988,3 +2988,26 @@ _P17 = {
 }
 PERSO.update({k: {"cote": c, "sous_titres": "phrase", "hook": h, "script": sc, "voix": _lu(sc)} for k, (c, h, sc) in _P17.items()})
 QUESTIONS.update({k: v[1] for k, v in _P17.items()})
+
+# 18/12 (Producteur) : file du Scénariste du 17/12 (Française mat grec site=oui, pion dame fourchette a5 ; FR jumeaux Mustang et Italienne) ;
+# E2 (même finale que site_dame_decouverte_d4_1) et E4 (pigeon_en_19) étaient des doublons EN → remplacés par les n° 43 et 72 de la réserve ; vérifiés python-chess + Stockfish 16
+FR18 = "fen:r1bqr1k1/pppn1ppp/2nb4/3pN2Q/3P1P2/2PB4/PP4PP/RNB2RK1_b_-_-_2_10"
+IT18 = "fen:r2q1rk1/ppp1bppp/2np1nb1/4p3/2B1P2N/2PP2NP/PP3PP1/R1BQK2R_b_KQ_-_8_10"
+PD18 = "fen:rnbqk1nr/ppp1ppbp/3p2p1/6B1/3P4/4P3/PPP2PPP/RN1QKBNR_w_KQkq_-_1_4"
+AV18 = "fen:2rqkb1r/pp1bnppp/4p3/3pP3/1n1P4/3B1N2/PP3PPP/RNBQR1K1_w_k_-_3_10"
+_P18 = {
+"francaise_grec_mat_h7_1": ("blancs", "His knight hits your queen:|run, or sacrifice?",
+"""[p """ + FR18 + """] [m Nf6 gaffe] [z g6 1.24 1.2] His knight hits [f !f6h5] your queen. Run? [h] [f d3h7] No! Give [m Bxh7+ brillant] [x impact] your bishop! He [m Nxh7] takes it. [f h5f7] Your queen [m Qxf7+] takes, with check. His king [m Kh8] steps aside. [f e5g6] Knight jumps: [m Ng6# mat] [x impact] mate! [s tag g6 1.5 CHECKMATE] BlunderCheck finds these. So don't run [p """ + FR18 + """] when"""),
+"italienne_echec_intermediaire_e7_1": ("blancs", "He grabs your pawn:|take his knight, or his bishop?",
+"""[p """ + IT18 + """] [m Nxe4 gaffe] [z f5 1.24 1.2] He grabs your pawn. [f !d3e4] Take his knight? [h] [f h4g6] No! Take [m Nxg6] [x impact] his bishop! He grabs [m Nxg3] your other knight. [f !f2g3] Take back now? [f g6e7] Not yet! [m Nxe7+] [x impact] Check first! [s tag e7 1.2 IN_BETWEEN] His queen [m Qxe7] takes. [f f2g3] Now take [m fxg3] [x impact] his knight! [s tag g3 1.5 +1_PIECE] A piece up! So look twice [p """ + IT18 + """] when"""),
+"queens_pawn_fourchette_dame_a5_1": ("noirs", "Bishop check:|block with a pawn, or a knight?",
+"""[p """ + PD18 + """] [m Bb5+ gaffe] [z c5 1.24 1.2] Bishop check. [f !b5e8] Block with a pawn? [h] [f c7c6] Yes! [m c6] Kick him. He [m Be2] retreats. [f d8a5] Now your queen [m Qa5+] [x impact] checks! [f !a5e1 !a5g5] [s tag a5 1.2 FORK] It forks his king and bishop. He [m Qd2] blocks. [f a5g5] Take [m Qxg5] [x impact] the bishop! [s tag g5 1.5 +1_PIECE] A piece up! So never fear [p """ + PD18 + """] a"""),
+"francaise_tour_donnee_c1_1": ("noirs", "His pawn hits your knight:|retreat, or give your rook?",
+"""[p """ + AV18 + """] [m a3 gaffe] [z c3 1.24 1.2] His pawn hits [f !a3b4] your knight. Retreat? [h] [f c8c1] No! Give [m Rxc1 brillant] [x impact] your rook! His queen [m Qxc1] takes it. [f b4d3] Now your knight [m Nxd3] [x impact] jumps in! [f !d3c1 !d3e1] [s tag d3 1.2 FORK] Queen and rook, forked! She [m Qd2] runs. [f d3e1] Take [m Nxe1] [x impact] the rook! [s tag e1 1.5 +1_PIECE] A piece up! So look deeper [p """ + AV18 + """] when"""),
+"mustang_dame_d1_1_fr": ("noirs", "Il bouge sa tour :|tu pousses ton pion, ou tu sacrifies ?",
+"""[p """ + MU16 + """] [m Re1 gaffe] [z e3 1.24 1.2] Il bouge sa tour. [f !e6e5] Tu pousses ton pion ? [h] [f c5f2] Non ! Donne [m Bxf2+ brillant] [x impact] ton fou : échec ! Son roi [m Kxf2] le prend. [f f6g4] Ton cavalier [m Ng4+] saute : échec ! Il [m Kg1] recule. [f g4e3] Saute encore : [m Ne3] [x impact] [f !e3d1] sa dame est coincée ! [s tag d1 1.2 COINCÉE] Elle n'a [m c4] aucune case. [f e3d1] Prends-la ! [m Nxd1] [x impact] [s tag d1 1.5 DAME_GAGNÉE] Alors regarde son roi [p """ + MU16 + """] quand"""),
+"italienne_fourchette_b5_1_fr": ("noirs", "Fou attaqué :|tu recules, ou tu échanges ?",
+"""[p """ + I8A + """] [m Na4 gaffe] [z b5c5 1.24 1.2] Il attaque ton fou. [f !a4c5] Tu recules ? [h] [f d4f3] Non, échange ! [m Nxf3+] [x impact] Le cavalier prend, avec échec. Il [m Qxf3] reprend. Fou [m Bxe3] prend, dame [m Qxe3] prend. [f b7b5] Pousse [m b5] [x impact] le petit pion : [f !b5a4 !b5c4] deux pièces [s tag b5 1.2 FOURCHETTE] fourchées. Il n'en sauve [m Nc3] qu'une, [f b5c4] et tu prends [m bxc4] [x impact] l'autre. [s tag c4 1.5 +1_PIÈCE] Alors fais attention [p """ + I8A + """] quand"""),
+}
+PERSO.update({k: {"cote": c, "sous_titres": "phrase", "hook": h, "script": sc, "voix": _lu(sc)} for k, (c, h, sc) in _P18.items()})
+QUESTIONS.update({k: v[1] for k, v in _P18.items()})
