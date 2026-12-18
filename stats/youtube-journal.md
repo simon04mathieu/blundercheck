@@ -5264,3 +5264,4 @@
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "226"}
 ### 2026-12-18 12:01 publications/youtube/italienne_echec_intermediaire_e7_1.json
 {"id": "eKtTMVFIIeA", "url": "https://www.youtube.com/shorts/eKtTMVFIIeA", "statut": "public", "publier_le": null}
+{"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "226"}
