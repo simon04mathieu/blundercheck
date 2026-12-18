@@ -4913,3 +4913,8 @@ http.client.IncompleteRead: IncompleteRead(263 bytes read)
 {"compte": "BlunderCheck", "utilisateur": "blundercheckapp", "abonnes": 21, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
 {"compte": "BlunderCheck", "utilisateur": "blundercheckapp", "abonnes": 21, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
 {"compte": "BlunderCheck", "utilisateur": "blundercheckapp", "abonnes": 21, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
+{"compte": "BlunderCheck", "utilisateur": "blundercheckapp", "abonnes": 21, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
+### 2026-12-18 00:16 publications/tiktok/italienne_fourchette_b5_1_fr.json
+{"publish_id": "v_inbox_file~v2.7720430496094095362", "mode": "brouillon", "vie_privee": null, "legende": "Fou attaqué : tu recules, ou tu échanges ? 👇 10.Ca4?? Cxf3+ 11.Dxf3 Fxe3 12.Dxe3 b5! 13.Cc3 bxc4 Un piège d'échecs par jour.\n\nTrouvé en 3 secondes ? Abonne-toi et prouve-le demain.\n\n#echecs #chess #echecsfr #chesstok #puzzle"}
+### 2026-12-18 00:16 publications/tiktok/mustang_dame_d1_1_fr.json
+{"publish_id": "v_inbox_file~v2.7720430840727210006", "mode": "brouillon", "vie_privee": null, "legende": "Il bouge sa tour : tu pousses ton pion, ou tu sacrifies ? 👇 7.Te1?? Fxf2+!! 8.Rxf2 Cg4+ 9.Rg1 Ce3 10.c4 Cxd1 Un piège d'échecs par jour.\n\nSeuls les vrais joueurs trouvent. Trouvé ? Abonne-toi.\n\n#echecs #chess #echecsfr #chesstok #puzzle\n\nMusic: \"Investigations\" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/"}
