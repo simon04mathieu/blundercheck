@@ -5240,3 +5240,6 @@
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "226"}
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "226"}
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "226"}
+{"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "226"}
+### 2026-12-18 09:01 publications/youtube/francaise_grec_mat_h7_1.json
+{"id": "0QrWOL6zARI", "url": "https://www.youtube.com/shorts/0QrWOL6zARI", "statut": "public", "publier_le": null}
