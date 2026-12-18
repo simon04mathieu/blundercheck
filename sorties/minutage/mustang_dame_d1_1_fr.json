@@ -63,12 +63,12 @@
    "badge": "gaffe"
   },
   {
-   "t": 3.64,
+   "t": 3.44,
    "coup": "Bxf2+",
    "badge": "brillant"
   },
   {
-   "t": 6.25,
+   "t": 5.69,
    "coup": "Kxf2",
    "badge": null
   },
@@ -125,20 +125,24 @@
    "type": "zoom"
   },
   {
-   "t": 3.64,
+   "t": 3.44,
    "type": "coup"
   },
   {
-   "t": 6.25,
+   "t": 5.31,
+   "type": "fleches"
+  },
+  {
+   "t": 5.31,
+   "type": "zoom"
+  },
+  {
+   "t": 5.69,
    "type": "coup"
   },
   {
    "t": 6.74,
    "type": "fleches"
-  },
-  {
-   "t": 6.74,
-   "type": "zoom"
   },
   {
    "t": 7.32,

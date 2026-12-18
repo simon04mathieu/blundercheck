@@ -2566,3 +2566,7 @@
     Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
     silences coupés : voix 22.64 s -> 15.91 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/italienne_fourchette_b5_1_fr.mp4 {"voix_brute_s": 15.9, "tempo": 1.0, "video_s": 16.0, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "sneaky_spelunking.mp3", "mots_transcrits": 49, "minutage": "9 phrases, 8 coups, 0 pauses"}
+### commandes/perso_mustang_dame_d1_1_fr.json
+    voix réutilisée (0 crédit)
+    silences coupés : voix 18.16 s -> 14.64 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/mustang_dame_d1_1_fr.mp4 {"voix_brute_s": 14.6, "tempo": 1.0, "video_s": 14.7, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "investigations.mp3", "mots_transcrits": 53, "minutage": "11 phrases, 8 coups, 0 pauses"}
