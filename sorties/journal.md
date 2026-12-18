@@ -2541,3 +2541,7 @@
     Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
     silences coupés : voix 16.64 s -> 11.02 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/francaise_grec_mat_h7_1.mp4 {"voix_brute_s": 11.0, "tempo": 1.0, "video_s": 11.1, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "zoobeedoo.mp3", "mots_transcrits": 32, "minutage": "10 phrases, 6 coups, 0 pauses"}
+### commandes/perso_francaise_tour_donnee_c1_1.json
+    voix générée : 182 caractères
+    silences coupés : voix 15.68 s -> 10.49 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/francaise_tour_donnee_c1_1.mp4 {"voix_brute_s": 10.5, "tempo": 1.0, "video_s": 10.5, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "sneaky_spelunking.mp3", "mots_transcrits": 35, "minutage": "11 phrases, 6 coups, 0 pauses"}

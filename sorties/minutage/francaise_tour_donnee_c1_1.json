@@ -1,0 +1,163 @@
+{
+ "nom": "francaise_tour_donnee_c1_1",
+ "tempo": 1.0,
+ "duree_s": 10.55,
+ "hook": {
+  "texte": "His pawn hits your knight:|retreat, or give your rook?",
+  "fin": 1.92
+ },
+ "question": {
+  "texte": "His pawn hits your knight:|retreat, or give your rook?",
+  "t": 7.35
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "His pawn hits your knight."
+  },
+  {
+   "t": 1.45,
+   "texte": "Retreat?"
+  },
+  {
+   "t": 1.92,
+   "texte": "No!"
+  },
+  {
+   "t": 2.31,
+   "texte": "Give your rook!"
+  },
+  {
+   "t": 2.98,
+   "texte": "His queen takes it."
+  },
+  {
+   "t": 4.09,
+   "texte": "Now your knight jumps in!"
+  },
+  {
+   "t": 5.5,
+   "texte": "Queen and rook forked!"
+  },
+  {
+   "t": 7.12,
+   "texte": "She runs."
+  },
+  {
+   "t": 7.71,
+   "texte": "Take the rook!"
+  },
+  {
+   "t": 8.48,
+   "texte": "A piece up!"
+  },
+  {
+   "t": 9.23,
+   "texte": "So look deeper when"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "a3",
+   "badge": "gaffe"
+  },
+  {
+   "t": 2.39,
+   "coup": "Rxc1",
+   "badge": "brillant"
+  },
+  {
+   "t": 3.38,
+   "coup": "Qxc1",
+   "badge": null
+  },
+  {
+   "t": 4.73,
+   "coup": "Nxd3",
+   "badge": null
+  },
+  {
+   "t": 7.26,
+   "coup": "Qd2",
+   "badge": null
+  },
+  {
+   "t": 8.06,
+   "coup": "Nxe1",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 0.86,
+   "type": "fleches"
+  },
+  {
+   "t": 1.92,
+   "type": "fleches"
+  },
+  {
+   "t": 2.39,
+   "type": "coup"
+  },
+  {
+   "t": 3.38,
+   "type": "coup"
+  },
+  {
+   "t": 4.09,
+   "type": "fleches"
+  },
+  {
+   "t": 4.09,
+   "type": "zoom"
+  },
+  {
+   "t": 4.73,
+   "type": "coup"
+  },
+  {
+   "t": 5.5,
+   "type": "fleches"
+  },
+  {
+   "t": 5.5,
+   "type": "sticker"
+  },
+  {
+   "t": 7.26,
+   "type": "coup"
+  },
+  {
+   "t": 7.71,
+   "type": "fleches"
+  },
+  {
+   "t": 8.06,
+   "type": "coup"
+  },
+  {
+   "t": 8.67,
+   "type": "sticker"
+  },
+  {
+   "t": 10.09,
+   "type": "position"
+  }
+ ],
+ "musique": "sneaky_spelunking.mp3"
+}
