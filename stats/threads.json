@@ -1,8 +1,68 @@
 {
- "releve": "2026-12-17T20:48:37Z",
+ "releve": "2026-12-18T20:51:25Z",
  "compte": "blundercheckapp",
  "abonnes": 2,
  "publications": [
+  {
+   "id": "17971823229210609",
+   "media_type": "VIDEO",
+   "permalink": "https://www.threads.com/@blundercheckapp/post/DhGWclSgsJu",
+   "text": "His pawn hits your knight: retreat, or give your rook? 👇 10.a3?? Rxc1!! 11.Qxc1 ",
+   "timestamp": "2026-12-18T18:02:46+0000",
+   "insights": {
+    "views": 4,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18071883008516969",
+   "media_type": "VIDEO",
+   "permalink": "https://www.threads.com/@blundercheckapp/post/DhGBwcQTa5f",
+   "text": "Bishop check: block with a pawn, or a knight? 👇 4.Bb5+?? c6 5.Be2 Qa5+! 6.Qd2 Qx",
+   "timestamp": "2026-12-18T15:01:59+0000",
+   "insights": {
+    "views": 2,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "17876891802643006",
+   "media_type": "VIDEO",
+   "permalink": "https://www.threads.com/@blundercheckapp/post/DhFtP2pqtqE",
+   "text": "He grabs your pawn: take his knight, or his bishop? 👇 10...Nxe4?? 11.Nxg6! Nxg3 ",
+   "timestamp": "2026-12-18T12:02:45+0000",
+   "insights": {
+    "views": 2,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18140952691638112",
+   "media_type": "VIDEO",
+   "permalink": "https://www.threads.com/@blundercheckapp/post/DhFYj7IBJU6",
+   "text": "His knight hits your queen: run, or sacrifice? 👇 10...Nf6?? 11.Bxh7+!! Nxh7 12.Q",
+   "timestamp": "2026-12-18T09:02:01+0000",
+   "insights": {
+    "views": 1,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
   {
    "id": "18115395443282026",
    "media_type": "VIDEO",
@@ -25,7 +85,7 @@
    "text": "Retreat your bishop, or take his knight? 👇 8.h3?? Bxf3 9.Qxf3 Qd4+! 10.Qf2 Qxc4 ",
    "timestamp": "2026-12-17T15:02:17+0000",
    "insights": {
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
@@ -386,66 +446,6 @@
    "timestamp": "2026-12-11T15:02:05+0000",
    "insights": {
     "views": 1,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
-  },
-  {
-   "id": "17959622463031862",
-   "media_type": "VIDEO",
-   "permalink": "https://www.threads.com/@blundercheckapp/post/DgzrsErTXnR",
-   "text": "A quiet pawn move: wait, or sacrifice? 👇 8...a6?? 9.Bxf7+!! Kxf7 10.Ng5+ Kg8 11.",
-   "timestamp": "2026-12-11T12:02:47+0000",
-   "insights": {
-    "views": 1,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
-  },
-  {
-   "id": "18148708963614057",
-   "media_type": "VIDEO",
-   "permalink": "https://www.threads.com/@blundercheckapp/post/DgzXAKNNPjS",
-   "text": "His knight runs away: chase it, or check? 👇 9.Nf4?? Qd4+ 10.Kf1 Qf2# (Busch-Gass",
-   "timestamp": "2026-12-11T09:02:04+0000",
-   "insights": {
-    "views": 3,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
-  },
-  {
-   "id": "18459856804121870",
-   "media_type": "VIDEO",
-   "permalink": "https://www.threads.com/@blundercheckapp/post/DgxwGw2MYqU",
-   "text": "Pawn pushed: develop, or sacrifice? 👇 6.g3?? Nxf2!! 7.Kxf2 Bxg3+ 8.Kxg3 Qxd1 (Fa",
-   "timestamp": "2026-12-10T18:02:55+0000",
-   "insights": {
-    "views": 11,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
-  },
-  {
-   "id": "18137052049773519",
-   "media_type": "VIDEO",
-   "permalink": "https://www.threads.com/@blundercheckapp/post/DgxbbAPIv3d",
-   "text": "Knight pinned: stay, or take? 👇 6.Nxd5?? Nxd5!! 7.Bxd8 Bb4+ 8.Qd2 Bxd2+ 9.Kxd2 K",
-   "timestamp": "2026-12-10T15:02:12+0000",
-   "insights": {
-    "views": 0,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
