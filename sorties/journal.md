@@ -2549,3 +2549,7 @@
     voix générée : 191 caractères
     silences coupés : voix 17.68 s -> 10.81 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/italienne_echec_intermediaire_e7_1.mp4 {"voix_brute_s": 10.8, "tempo": 1.0, "video_s": 10.9, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "got_him_from_behind.mp3", "mots_transcrits": 37, "minutage": "12 phrases, 6 coups, 0 pauses"}
+### commandes/perso_italienne_fourchette_b5_1_fr.json
+    voix générée : 230 caractères
+    silences coupés : voix 22.64 s -> 15.91 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/italienne_fourchette_b5_1_fr.mp4 {"voix_brute_s": 15.9, "tempo": 1.0, "video_s": 16.0, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "sneaky_spelunking.mp3", "mots_transcrits": 49, "minutage": "9 phrases, 8 coups, 0 pauses"}

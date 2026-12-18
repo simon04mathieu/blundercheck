@@ -1,0 +1,177 @@
+{
+ "nom": "italienne_fourchette_b5_1_fr",
+ "tempo": 1.0,
+ "duree_s": 16.09,
+ "hook": {
+  "texte": "Fou attaqué :|tu recules, ou tu échanges ?",
+  "fin": 2.23
+ },
+ "question": {
+  "texte": "Fou attaqué :|tu recules, ou tu échanges ?",
+  "t": 12.89
+ },
+ "phrases": [
+  {
+   "t": 0.08,
+   "texte": "Il attaque ton fou."
+  },
+  {
+   "t": 1.27,
+   "texte": "Tu recules ?"
+  },
+  {
+   "t": 2.23,
+   "texte": "Non, échange !"
+  },
+  {
+   "t": 4.24,
+   "texte": "Le cavalier prend avec échec."
+  },
+  {
+   "t": 6.63,
+   "texte": "Il reprend."
+  },
+  {
+   "t": 7.76,
+   "texte": "Fou prend dame prend."
+  },
+  {
+   "t": 9.38,
+   "texte": "Pousse le petit pion  deux pièces fourchées."
+  },
+  {
+   "t": 11.5,
+   "texte": "Il n'en sauve qu'une, et tu prends l'autre."
+  },
+  {
+   "t": 13.81,
+   "texte": "Alors fais attention quand"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "Na4",
+   "badge": "gaffe"
+  },
+  {
+   "t": 4.24,
+   "coup": "Nxf3+",
+   "badge": null
+  },
+  {
+   "t": 7.13,
+   "coup": "Qxf3",
+   "badge": null
+  },
+  {
+   "t": 8.28,
+   "coup": "Bxe3",
+   "badge": null
+  },
+  {
+   "t": 9.08,
+   "coup": "Qxe3",
+   "badge": null
+  },
+  {
+   "t": 9.88,
+   "coup": "b5",
+   "badge": null
+  },
+  {
+   "t": 12.08,
+   "coup": "Nc3",
+   "badge": null
+  },
+  {
+   "t": 13.3,
+   "coup": "bxc4",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 1.27,
+   "type": "fleches"
+  },
+  {
+   "t": 2.23,
+   "type": "fleches"
+  },
+  {
+   "t": 4.24,
+   "type": "coup"
+  },
+  {
+   "t": 7.13,
+   "type": "coup"
+  },
+  {
+   "t": 8.28,
+   "type": "coup"
+  },
+  {
+   "t": 9.08,
+   "type": "coup"
+  },
+  {
+   "t": 9.59,
+   "type": "fleches"
+  },
+  {
+   "t": 9.59,
+   "type": "zoom"
+  },
+  {
+   "t": 9.88,
+   "type": "coup"
+  },
+  {
+   "t": 10.73,
+   "type": "fleches"
+  },
+  {
+   "t": 11.17,
+   "type": "sticker"
+  },
+  {
+   "t": 12.08,
+   "type": "coup"
+  },
+  {
+   "t": 12.44,
+   "type": "fleches"
+  },
+  {
+   "t": 12.44,
+   "type": "zoom"
+  },
+  {
+   "t": 13.3,
+   "type": "coup"
+  },
+  {
+   "t": 13.81,
+   "type": "sticker"
+  },
+  {
+   "t": 15.44,
+   "type": "position"
+  }
+ ],
+ "musique": "sneaky_spelunking.mp3"
+}
