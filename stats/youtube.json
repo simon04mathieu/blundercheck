@@ -1,5 +1,5 @@
 {
- "date": "2026-12-18T09:01:22.461426+00:00",
+ "date": "2026-12-18T09:11:22.200531+00:00",
  "chaine": {
   "id": "UCOeNkeulS5bvT5MQ9ZjhqmA",
   "nom": "BlunderCheck",
@@ -7,12 +7,21 @@
   "uploads": "UUOeNkeulS5bvT5MQ9ZjhqmA"
  },
  "videos": {
+  "0QrWOL6zARI": {
+   "titre": "His knight hits your queen: run, or sacrifice? ♟️ #chess #shorts",
+   "publiee": "2026-12-18T09:01:41Z",
+   "statut": "public",
+   "duree": "PT12S",
+   "vues": 0,
+   "jaime": 0,
+   "commentaires": 0
+  },
   "YPDvqKX78Lc": {
    "titre": "Bishop check: block it, or take it with your queen? ♟️ #chess #shorts",
    "publiee": "2026-12-17T18:01:39Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 1461,
+   "vues": 1451,
    "jaime": 7,
    "commentaires": 0
   },
@@ -30,7 +39,7 @@
    "publiee": "2026-12-17T12:01:43Z",
    "statut": "public",
    "duree": "PT14S",
-   "vues": 2403,
+   "vues": 2532,
    "jaime": 11,
    "commentaires": 0
   },
@@ -39,7 +48,7 @@
    "publiee": "2026-12-17T09:01:41Z",
    "statut": "public",
    "duree": "PT10S",
-   "vues": 6428,
+   "vues": 6454,
    "jaime": 13,
    "commentaires": 0
   },
@@ -48,7 +57,7 @@
    "publiee": "2026-12-16T18:01:41Z",
    "statut": "public",
    "duree": "PT12S",
-   "vues": 2892,
+   "vues": 2887,
    "jaime": 8,
    "commentaires": 0
   },
@@ -57,7 +66,7 @@
    "publiee": "2026-12-16T15:01:51Z",
    "statut": "public",
    "duree": "PT13S",
-   "vues": 7259,
+   "vues": 7409,
    "jaime": 13,
    "commentaires": 2
   },
@@ -66,7 +75,7 @@
    "publiee": "2026-12-16T12:01:48Z",
    "statut": "public",
    "duree": "PT13S",
-   "vues": 7468,
+   "vues": 7487,
    "jaime": 19,
    "commentaires": 0
   },
@@ -75,7 +84,7 @@
    "publiee": "2026-12-16T09:01:48Z",
    "statut": "public",
    "duree": "PT10S",
-   "vues": 2933,
+   "vues": 2882,
    "jaime": 12,
    "commentaires": 0
   },
@@ -93,7 +102,7 @@
    "publiee": "2026-12-15T15:01:44Z",
    "statut": "public",
    "duree": "PT12S",
-   "vues": 4011,
+   "vues": 4013,
    "jaime": 17,
    "commentaires": 0
   },
@@ -138,8 +147,8 @@
    "publiee": "2026-12-14T12:01:35Z",
    "statut": "public",
    "duree": "PT15S",
-   "vues": 26111,
-   "jaime": 57,
+   "vues": 26102,
+   "jaime": 56,
    "commentaires": 6
   },
   "2dpRiF5JR3c": {
@@ -147,7 +156,7 @@
    "publiee": "2026-12-14T09:01:47Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 8421,
+   "vues": 8388,
    "jaime": 13,
    "commentaires": 2
   },
@@ -219,7 +228,7 @@
    "publiee": "2026-12-12T09:01:33Z",
    "statut": "public",
    "duree": "PT10S",
-   "vues": 21839,
+   "vues": 21841,
    "jaime": 29,
    "commentaires": 2
   },
@@ -624,7 +633,7 @@
    "publiee": "2026-11-30T18:01:55Z",
    "statut": "public",
    "duree": "PT24S",
-   "vues": 4751,
+   "vues": 4749,
    "jaime": 19,
    "commentaires": 0
   },
@@ -948,7 +957,7 @@
    "publiee": "2026-11-21T18:11:31Z",
    "statut": "public",
    "duree": "PT15S",
-   "vues": 17027,
+   "vues": 17025,
    "jaime": 55,
    "commentaires": 8
   },
@@ -1797,15 +1806,6 @@
    "vues": 1446,
    "jaime": 10,
    "commentaires": 0
-  },
-  "uGywEhTNoU4": {
-   "titre": "This capture is illegal (can you see why?) ♟️ #chess #shorts",
-   "publiee": "2026-10-28T19:47:32Z",
-   "statut": "public",
-   "duree": "PT24S",
-   "vues": 10905,
-   "jaime": 68,
-   "commentaires": 20
   }
  }
 }
