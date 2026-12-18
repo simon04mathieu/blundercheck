@@ -55,12 +55,12 @@
    "badge": "gaffe"
   },
   {
-   "t": 4.24,
+   "t": 2.64,
    "coup": "Nxf3+",
    "badge": null
   },
   {
-   "t": 7.13,
+   "t": 6.63,
    "coup": "Qxf3",
    "badge": null
   },
@@ -113,11 +113,19 @@
    "type": "fleches"
   },
   {
-   "t": 4.24,
+   "t": 2.64,
    "type": "coup"
   },
   {
-   "t": 7.13,
+   "t": 5.22,
+   "type": "fleches"
+  },
+  {
+   "t": 5.22,
+   "type": "zoom"
+  },
+  {
+   "t": 6.63,
    "type": "coup"
   },
   {
@@ -155,10 +163,6 @@
   {
    "t": 12.44,
    "type": "fleches"
-  },
-  {
-   "t": 12.44,
-   "type": "zoom"
   },
   {
    "t": 13.3,
