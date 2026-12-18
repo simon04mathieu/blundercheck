@@ -1,0 +1,189 @@
+{
+ "nom": "mustang_dame_d1_1_fr",
+ "tempo": 1.0,
+ "duree_s": 14.78,
+ "hook": {
+  "texte": "Il bouge sa tour :|tu pousses ton pion, ou tu sacrifies ?",
+  "fin": 3.05
+ },
+ "question": {
+  "texte": "Il bouge sa tour :|tu pousses ton pion, ou tu sacrifies ?",
+  "t": 11.58
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "Il bouge sa tour."
+  },
+  {
+   "t": 1.07,
+   "texte": "Tu pousses ton pion ?"
+  },
+  {
+   "t": 3.05,
+   "texte": "Non !"
+  },
+  {
+   "t": 3.44,
+   "texte": "Donne ton fou : échec !"
+  },
+  {
+   "t": 5.69,
+   "texte": "Son roi le prend."
+  },
+  {
+   "t": 6.74,
+   "texte": "Ton cavalier saute : échec !"
+  },
+  {
+   "t": 9.07,
+   "texte": "Il recule."
+  },
+  {
+   "t": 9.61,
+   "texte": "Saute encore  sa dame est coincée !"
+  },
+  {
+   "t": 11.42,
+   "texte": "Elle n'a aucune case."
+  },
+  {
+   "t": 12.37,
+   "texte": "Prends-la !"
+  },
+  {
+   "t": 13.08,
+   "texte": "Alors regarde son roi quand"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "Re1",
+   "badge": "gaffe"
+  },
+  {
+   "t": 3.64,
+   "coup": "Bxf2+",
+   "badge": "brillant"
+  },
+  {
+   "t": 6.25,
+   "coup": "Kxf2",
+   "badge": null
+  },
+  {
+   "t": 7.32,
+   "coup": "Ng4+",
+   "badge": null
+  },
+  {
+   "t": 9.25,
+   "coup": "Kg1",
+   "badge": null
+  },
+  {
+   "t": 10.37,
+   "coup": "Ne3",
+   "badge": null
+  },
+  {
+   "t": 11.66,
+   "coup": "c4",
+   "badge": null
+  },
+  {
+   "t": 13.08,
+   "coup": "Nxd1",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 1.07,
+   "type": "fleches"
+  },
+  {
+   "t": 3.05,
+   "type": "fleches"
+  },
+  {
+   "t": 3.05,
+   "type": "zoom"
+  },
+  {
+   "t": 3.64,
+   "type": "coup"
+  },
+  {
+   "t": 6.25,
+   "type": "coup"
+  },
+  {
+   "t": 6.74,
+   "type": "fleches"
+  },
+  {
+   "t": 6.74,
+   "type": "zoom"
+  },
+  {
+   "t": 7.32,
+   "type": "coup"
+  },
+  {
+   "t": 9.25,
+   "type": "coup"
+  },
+  {
+   "t": 9.61,
+   "type": "fleches"
+  },
+  {
+   "t": 10.37,
+   "type": "coup"
+  },
+  {
+   "t": 10.37,
+   "type": "fleches"
+  },
+  {
+   "t": 11.42,
+   "type": "sticker"
+  },
+  {
+   "t": 11.66,
+   "type": "coup"
+  },
+  {
+   "t": 12.37,
+   "type": "fleches"
+  },
+  {
+   "t": 13.08,
+   "type": "coup"
+  },
+  {
+   "t": 13.08,
+   "type": "sticker"
+  },
+  {
+   "t": 14.25,
+   "type": "position"
+  }
+ ],
+ "musique": "investigations.mp3"
+}
