@@ -1,5 +1,5 @@
 {
- "date": "2026-12-18T18:01:23.188199+00:00",
+ "date": "2026-12-18T18:11:24.838743+00:00",
  "chaine": {
   "id": "UCOeNkeulS5bvT5MQ9ZjhqmA",
   "nom": "BlunderCheck",
@@ -7,12 +7,21 @@
   "uploads": "UUOeNkeulS5bvT5MQ9ZjhqmA"
  },
  "videos": {
+  "wzHIC2VXXMs": {
+   "titre": "His pawn hits your knight: retreat, or give your rook? ♟️ #chess #shorts",
+   "publiee": "2026-12-18T18:01:41Z",
+   "statut": "public",
+   "duree": "PT11S",
+   "vues": 0,
+   "jaime": 0,
+   "commentaires": 0
+  },
   "cL1dIgVf1ZQ": {
    "titre": "Bishop check: block with a pawn, or a knight? ♟️ #chess #shorts",
    "publiee": "2026-12-18T15:01:38Z",
    "statut": "public",
    "duree": "PT10S",
-   "vues": 788,
+   "vues": 818,
    "jaime": 8,
    "commentaires": 0
   },
@@ -30,7 +39,7 @@
    "publiee": "2026-12-18T09:01:41Z",
    "statut": "public",
    "duree": "PT12S",
-   "vues": 1953,
+   "vues": 1954,
    "jaime": 7,
    "commentaires": 0
   },
@@ -48,7 +57,7 @@
    "publiee": "2026-12-17T15:01:35Z",
    "statut": "public",
    "duree": "PT12S",
-   "vues": 2625,
+   "vues": 2690,
    "jaime": 6,
    "commentaires": 0
   },
@@ -57,7 +66,7 @@
    "publiee": "2026-12-17T12:01:43Z",
    "statut": "public",
    "duree": "PT14S",
-   "vues": 3024,
+   "vues": 3047,
    "jaime": 11,
    "commentaires": 0
   },
@@ -66,7 +75,7 @@
    "publiee": "2026-12-17T09:01:41Z",
    "statut": "public",
    "duree": "PT10S",
-   "vues": 7510,
+   "vues": 7538,
    "jaime": 14,
    "commentaires": 0
   },
@@ -75,7 +84,7 @@
    "publiee": "2026-12-16T18:01:41Z",
    "statut": "public",
    "duree": "PT12S",
-   "vues": 3070,
+   "vues": 2981,
    "jaime": 11,
    "commentaires": 0
   },
@@ -84,7 +93,7 @@
    "publiee": "2026-12-16T15:01:51Z",
    "statut": "public",
    "duree": "PT13S",
-   "vues": 9525,
+   "vues": 9558,
    "jaime": 15,
    "commentaires": 3
   },
@@ -93,7 +102,7 @@
    "publiee": "2026-12-16T12:01:48Z",
    "statut": "public",
    "duree": "PT13S",
-   "vues": 7550,
+   "vues": 7538,
    "jaime": 19,
    "commentaires": 0
   },
@@ -102,7 +111,7 @@
    "publiee": "2026-12-16T09:01:48Z",
    "statut": "public",
    "duree": "PT10S",
-   "vues": 3052,
+   "vues": 3103,
    "jaime": 13,
    "commentaires": 0
   },
@@ -111,7 +120,7 @@
    "publiee": "2026-12-15T18:02:04Z",
    "statut": "public",
    "duree": "PT13S",
-   "vues": 1873,
+   "vues": 1871,
    "jaime": 8,
    "commentaires": 1
   },
@@ -120,8 +129,8 @@
    "publiee": "2026-12-15T15:01:44Z",
    "statut": "public",
    "duree": "PT12S",
-   "vues": 4157,
-   "jaime": 18,
+   "vues": 4151,
+   "jaime": 17,
    "commentaires": 0
   },
   "lhV9fUqWF64": {
@@ -129,7 +138,7 @@
    "publiee": "2026-12-15T12:01:43Z",
    "statut": "public",
    "duree": "PT12S",
-   "vues": 1772,
+   "vues": 1770,
    "jaime": 5,
    "commentaires": 0
   },
@@ -138,7 +147,7 @@
    "publiee": "2026-12-15T09:01:56Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 15235,
+   "vues": 15232,
    "jaime": 41,
    "commentaires": 3
   },
@@ -255,7 +264,7 @@
    "publiee": "2026-12-11T18:01:44Z",
    "statut": "public",
    "duree": "PT13S",
-   "vues": 6930,
+   "vues": 6931,
    "jaime": 18,
    "commentaires": 3
   },
@@ -1796,15 +1805,6 @@
    "duree": "PT21S",
    "vues": 2256,
    "jaime": 15,
-   "commentaires": 0
-  },
-  "fBT-QY6OvAI": {
-   "titre": "Chess Trap #1: he eats your bishop, you mate him ♟️ #chess #shorts",
-   "publiee": "2026-10-29T16:54:19Z",
-   "statut": "public",
-   "duree": "PT13S",
-   "vues": 1042,
-   "jaime": 9,
    "commentaires": 0
   }
  }
