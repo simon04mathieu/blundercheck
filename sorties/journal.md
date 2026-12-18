@@ -2570,3 +2570,7 @@
     voix réutilisée (0 crédit)
     silences coupés : voix 18.16 s -> 14.64 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/mustang_dame_d1_1_fr.mp4 {"voix_brute_s": 14.6, "tempo": 1.0, "video_s": 14.7, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "investigations.mp3", "mots_transcrits": 53, "minutage": "11 phrases, 8 coups, 0 pauses"}
+### commandes/perso_queens_pawn_fourchette_dame_a5_1.json
+    voix générée : 142 caractères
+    silences coupés : voix 12.40 s -> 8.65 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/queens_pawn_fourchette_dame_a5_1.mp4 {"voix_brute_s": 8.6, "tempo": 1.0, "video_s": 8.7, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "chicago.mp3", "mots_transcrits": 26, "minutage": "9 phrases, 6 coups, 0 pauses"}
