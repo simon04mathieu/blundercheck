@@ -5282,3 +5282,6 @@
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "226"}
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "226"}
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "226"}
+{"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "226"}
+### 2026-12-18 15:01 publications/youtube/queens_pawn_fourchette_dame_a5_1.json
+{"id": "cL1dIgVf1ZQ", "url": "https://www.youtube.com/shorts/cL1dIgVf1ZQ", "statut": "public", "publier_le": null}
