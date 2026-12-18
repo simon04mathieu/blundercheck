@@ -4961,3 +4961,4 @@ Reference&#32;&#35;15&#46;d4f8da17&#46;1795791095&#46;12e17fb6
 ### 2026-12-18 00:17 publications/tiktok-en/queens_pawn_fourchette_dame_a5_1.json
 {"publish_id": "v_inbox_file~v2.7720431099322697750", "mode": "brouillon", "vie_privee": null, "legende": "Bishop check: block with a pawn, or a knight? 👇 4.Bb5+?? c6 5.Be2 Qa5+! 6.Qd2 Qxg5 (Queen's Pawn Game) Find your own blunders, free: https://blundercheck.app/try?src=tiktok-en One new trap every day.\n\nToo easy? Follow and try tomorrow's.\n\n#chess #chesstactics #chesstraps #chesspuzzle #chesstok #chessgame"}
 {"compte": "BlunderCheck • Chess", "utilisateur": "blundercheck.ches", "abonnes": 92, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
+{"compte": "BlunderCheck • Chess", "utilisateur": "blundercheck.ches", "abonnes": 92, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
