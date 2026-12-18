@@ -434,3 +434,5 @@
 {"reseau": "facebook", "id": "1076533218809607", "ok": true}
 ### 2026-12-18 12:02 publications/facebook/italienne_echec_intermediaire_e7_1.json
 {"reseau": "facebook", "id": "1754945916351116", "ok": true}
+### 2026-12-18 15:01 publications/facebook/queens_pawn_fourchette_dame_a5_1.json
+{"reseau": "facebook", "id": "2528172837988593", "ok": true}

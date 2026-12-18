@@ -452,3 +452,5 @@ jeton Threads renouvelé (valable 60 jours)
 {"reseau": "threads", "id": "18140952691638112"}
 ### 2026-12-18 12:02 publications/threads/italienne_echec_intermediaire_e7_1.json
 {"reseau": "threads", "id": "17876891802643006"}
+### 2026-12-18 15:02 publications/threads/queens_pawn_fourchette_dame_a5_1.json
+{"reseau": "threads", "id": "18071883008516969"}
