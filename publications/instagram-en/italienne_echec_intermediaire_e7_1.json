@@ -1,0 +1,29 @@
+{
+ "legende": "He grabs your pawn: take his knight, or his bishop? 👇 10...Nxe4?? 11.Nxg6! Nxg3 12.Nxe7+! Qxe7 13.fxg3 (Italian Game) One new trap every day.\n\n#chess #chesstactics #chesstraps",
+ "envoyer_apres": "2026-12-18T13:00:00+01:00",
+ "fichier": "sorties/italienne_echec_intermediaire_e7_1.mp4",
+ "concept": "italienne_echec_intermediaire_e7",
+ "format": "TACTIQUE",
+ "langue": "en",
+ "duree": 10.9,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "échec intermédiaire, gain de pièce",
+  "langue": "en",
+  "duree_s": 11,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "italienne_echec_intermediaire_e7",
+  "niveau": "1200-1500",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 32,
+  "look": "corail",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}

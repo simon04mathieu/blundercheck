@@ -1,0 +1,29 @@
+{
+ "legende": "His knight hits your queen: run, or sacrifice? 👇 10...Nf6?? 11.Bxh7+!! Nxh7 12.Qxf7+ Kh8 13.Ng6# (French Defense) Find your own blunders, free: https://blundercheck.app/try?src=threads-en\n\n#chess #chesstactics #chesstraps",
+ "envoyer_apres": "2026-12-18T10:00:00+01:00",
+ "fichier": "sorties/francaise_grec_mat_h7_1.mp4",
+ "concept": "francaise_grec_mat_h7",
+ "format": "TACTIQUE",
+ "langue": "en",
+ "duree": 11.1,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "sacrifice du fou, mat (valeur du site)",
+  "langue": "en",
+  "duree_s": 11,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "oui",
+  "fin": "boucle",
+  "motif": "francaise_grec_mat_h7",
+  "niveau": "1300-1600",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "mat",
+  "pieces": 30,
+  "look": "bois",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}

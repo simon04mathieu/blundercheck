@@ -1,0 +1,33 @@
+{
+ "legende": "Il bouge sa tour : tu pousses ton pion, ou tu sacrifies ? 👇 7.Te1?? Fxf2+!! 8.Rxf2 Cg4+ 9.Rg1 Ce3 10.c4 Cxd1 Un piège d'échecs par jour. #echecs #chess #echecsfr",
+ "envoyer_apres": "2026-12-18T00:00:00+01:00",
+ "heure_conseillee": "2026-12-18T13:00:00+01:00",
+ "repere": "13 h · mustang_dame_d1_1_fr · 14.8 s",
+ "ia": true,
+ "marque": true,
+ "fichier": "sorties/mustang_dame_d1_1_fr.mp4",
+ "concept": "mustang_dame_d1",
+ "format": "TACTIQUE",
+ "langue": "fr",
+ "duree": 14.8,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "sacrifice sur le roi, dame piégée",
+  "langue": "fr",
+  "duree_s": 15,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "mustang_dame_d1",
+  "niveau": "1300-1700",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 32,
+  "look": "papier",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}
