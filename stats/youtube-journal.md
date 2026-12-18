@@ -5303,3 +5303,6 @@
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "226"}
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "226"}
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "226"}
+{"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "226"}
+### 2026-12-18 18:01 publications/youtube/francaise_tour_donnee_c1_1.json
+{"id": "wzHIC2VXXMs", "url": "https://www.youtube.com/shorts/wzHIC2VXXMs", "statut": "public", "publier_le": null}
