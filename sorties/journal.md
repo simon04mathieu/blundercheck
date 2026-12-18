@@ -2574,3 +2574,8 @@
     voix générée : 142 caractères
     silences coupés : voix 12.40 s -> 8.65 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/queens_pawn_fourchette_dame_a5_1.mp4 {"voix_brute_s": 8.6, "tempo": 1.0, "video_s": 8.7, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "chicago.mp3", "mots_transcrits": 26, "minutage": "9 phrases, 6 coups, 0 pauses"}
+## 2026-12-18 00:14 UTC · run 50190291270
+### commandes/perso_queens_pawn_fourchette_dame_a5_1.json
+    Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+    silences coupés : voix 13.20 s -> 9.47 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/queens_pawn_fourchette_dame_a5_1.mp4 {"voix_brute_s": 9.5, "tempo": 1.0, "video_s": 9.5, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "chicago.mp3", "mots_transcrits": 28, "minutage": "10 phrases, 6 coups, 0 pauses"}

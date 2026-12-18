@@ -1,14 +1,14 @@
 {
  "nom": "queens_pawn_fourchette_dame_a5_1",
  "tempo": 1.0,
- "duree_s": 8.93,
+ "duree_s": 9.79,
  "hook": {
   "texte": "Bishop check:|block with a pawn, or a knight?",
-  "fin": 2.04
+  "fin": 2.18
  },
  "question": {
   "texte": "Bishop check:|block with a pawn, or a knight?",
-  "t": 5.73
+  "t": 6.59
  },
  "phrases": [
   {
@@ -16,35 +16,39 @@
    "texte": "Bishop check."
   },
   {
-   "t": 0.83,
+   "t": 0.87,
    "texte": "Block with a pawn?"
   },
   {
-   "t": 2.04,
+   "t": 2.18,
    "texte": "Yes!"
   },
   {
-   "t": 2.67,
+   "t": 2.73,
    "texte": "He retreats."
   },
   {
-   "t": 3.48,
+   "t": 3.52,
    "texte": "Now your queen checks!"
   },
   {
-   "t": 4.57,
+   "t": 4.61,
    "texte": "King and bishop forked!"
   },
   {
-   "t": 6.23,
+   "t": 6.3,
    "texte": "He blocks."
   },
   {
-   "t": 6.86,
+   "t": 6.89,
    "texte": "Take the bishop!"
   },
   {
-   "t": 7.59,
+   "t": 7.62,
+   "texte": "A piece up!"
+  },
+  {
+   "t": 8.37,
    "texte": "So never fear a"
   }
  ],
@@ -55,27 +59,27 @@
    "badge": "gaffe"
   },
   {
-   "t": 2.04,
+   "t": 2.18,
    "coup": "c6",
    "badge": null
   },
   {
-   "t": 2.84,
+   "t": 2.98,
    "coup": "Be2",
    "badge": null
   },
   {
-   "t": 4.08,
+   "t": 4.14,
    "coup": "Qa5+",
    "badge": null
   },
   {
-   "t": 6.37,
+   "t": 6.42,
    "coup": "Qd2",
    "badge": null
   },
   {
-   "t": 7.17,
+   "t": 7.22,
    "coup": "Qxg5",
    "badge": null
   }
@@ -95,59 +99,59 @@
    "type": "zoom"
   },
   {
-   "t": 0.83,
+   "t": 0.87,
    "type": "fleches"
   },
   {
-   "t": 2.04,
+   "t": 2.18,
    "type": "fleches"
   },
   {
-   "t": 2.04,
+   "t": 2.18,
    "type": "coup"
   },
   {
-   "t": 2.84,
+   "t": 2.98,
    "type": "coup"
   },
   {
-   "t": 3.57,
+   "t": 3.71,
    "type": "fleches"
   },
   {
-   "t": 4.08,
+   "t": 4.14,
    "type": "coup"
   },
   {
-   "t": 4.57,
+   "t": 4.61,
    "type": "fleches"
   },
   {
-   "t": 4.57,
+   "t": 4.61,
    "type": "sticker"
   },
   {
-   "t": 4.57,
+   "t": 4.61,
    "type": "zoom"
   },
   {
-   "t": 6.37,
+   "t": 6.42,
    "type": "coup"
   },
   {
-   "t": 6.86,
+   "t": 6.89,
    "type": "fleches"
   },
   {
-   "t": 7.17,
+   "t": 7.22,
    "type": "coup"
   },
   {
-   "t": 7.76,
+   "t": 7.83,
    "type": "sticker"
   },
   {
-   "t": 8.43,
+   "t": 9.35,
    "type": "position"
   }
  ],
