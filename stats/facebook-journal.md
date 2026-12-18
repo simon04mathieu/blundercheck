@@ -430,3 +430,5 @@
 {"reseau": "facebook", "id": "1192201766578348", "ok": true}
 ### 2026-12-17 18:02 publications/facebook/winawer_dame_prend_b5_1.json
 {"reseau": "facebook", "id": "978487122013744", "ok": true}
+### 2026-12-18 09:01 publications/facebook/francaise_grec_mat_h7_1.json
+{"reseau": "facebook", "id": "1076533218809607", "ok": true}
