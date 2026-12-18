@@ -1,0 +1,167 @@
+{
+ "nom": "italienne_echec_intermediaire_e7_1",
+ "tempo": 1.0,
+ "duree_s": 10.91,
+ "hook": {
+  "texte": "He grabs your pawn:|take his knight, or his bishop?",
+  "fin": 1.86
+ },
+ "question": {
+  "texte": "He grabs your pawn:|take his knight, or his bishop?",
+  "t": 7.71
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "He grabs your pawn."
+  },
+  {
+   "t": 1.13,
+   "texte": "Take his knight?"
+  },
+  {
+   "t": 1.86,
+   "texte": "No!"
+  },
+  {
+   "t": 2.29,
+   "texte": "Take his bishop!"
+  },
+  {
+   "t": 3.02,
+   "texte": "He grabs your other knight."
+  },
+  {
+   "t": 4.41,
+   "texte": "Take back now?"
+  },
+  {
+   "t": 5.32,
+   "texte": "Not yet!"
+  },
+  {
+   "t": 6.01,
+   "texte": "Check first!"
+  },
+  {
+   "t": 6.68,
+   "texte": "His queen takes."
+  },
+  {
+   "t": 7.65,
+   "texte": "Now take his knight!"
+  },
+  {
+   "t": 8.7,
+   "texte": "A piece up!"
+  },
+  {
+   "t": 9.45,
+   "texte": "So look twice when"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "Nxe4",
+   "badge": "gaffe"
+  },
+  {
+   "t": 2.39,
+   "coup": "Nxg6",
+   "badge": null
+  },
+  {
+   "t": 3.46,
+   "coup": "Nxg3",
+   "badge": null
+  },
+  {
+   "t": 6.01,
+   "coup": "Nxe7+",
+   "badge": null
+  },
+  {
+   "t": 7.12,
+   "coup": "Qxe7",
+   "badge": null
+  },
+  {
+   "t": 8.07,
+   "coup": "fxg3",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 1.13,
+   "type": "fleches"
+  },
+  {
+   "t": 1.86,
+   "type": "fleches"
+  },
+  {
+   "t": 2.39,
+   "type": "coup"
+  },
+  {
+   "t": 3.46,
+   "type": "coup"
+  },
+  {
+   "t": 4.41,
+   "type": "fleches"
+  },
+  {
+   "t": 4.41,
+   "type": "zoom"
+  },
+  {
+   "t": 5.32,
+   "type": "fleches"
+  },
+  {
+   "t": 6.01,
+   "type": "coup"
+  },
+  {
+   "t": 6.68,
+   "type": "sticker"
+  },
+  {
+   "t": 7.12,
+   "type": "coup"
+  },
+  {
+   "t": 7.65,
+   "type": "fleches"
+  },
+  {
+   "t": 8.07,
+   "type": "coup"
+  },
+  {
+   "t": 8.7,
+   "type": "sticker"
+  },
+  {
+   "t": 10.14,
+   "type": "position"
+  }
+ ],
+ "musique": "got_him_from_behind.mp3"
+}

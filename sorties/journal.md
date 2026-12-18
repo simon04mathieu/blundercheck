@@ -2545,3 +2545,7 @@
     voix générée : 182 caractères
     silences coupés : voix 15.68 s -> 10.49 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/francaise_tour_donnee_c1_1.mp4 {"voix_brute_s": 10.5, "tempo": 1.0, "video_s": 10.5, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "sneaky_spelunking.mp3", "mots_transcrits": 35, "minutage": "11 phrases, 6 coups, 0 pauses"}
+### commandes/perso_italienne_echec_intermediaire_e7_1.json
+    voix générée : 191 caractères
+    silences coupés : voix 17.68 s -> 10.81 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/italienne_echec_intermediaire_e7_1.mp4 {"voix_brute_s": 10.8, "tempo": 1.0, "video_s": 10.9, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "got_him_from_behind.mp3", "mots_transcrits": 37, "minutage": "12 phrases, 6 coups, 0 pauses"}
