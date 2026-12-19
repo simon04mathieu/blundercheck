@@ -1,0 +1,193 @@
+{
+ "nom": "vienne_decouverte_dame_e7_1",
+ "tempo": 1.0,
+ "duree_s": 12.82,
+ "hook": {
+  "texte": "His pawn hits yours:|take it, or jump?",
+  "fin": 1.82
+ },
+ "question": {
+  "texte": "His pawn hits yours:|take it, or jump?",
+  "t": 9.62
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "His pawn hits yours."
+  },
+  {
+   "t": 1.29,
+   "texte": "Take it?"
+  },
+  {
+   "t": 1.82,
+   "texte": "No!"
+  },
+  {
+   "t": 2.37,
+   "texte": "Jump at his queen!"
+  },
+  {
+   "t": 3.3,
+   "texte": "She slides over."
+  },
+  {
+   "t": 4.31,
+   "texte": "Now give your knight, with check!"
+  },
+  {
+   "t": 5.94,
+   "texte": "His queen takes it."
+  },
+  {
+   "t": 7.13,
+   "texte": "Your pawn takes and your queen gives check!"
+  },
+  {
+   "t": 9.64,
+   "texte": "She can only block."
+  },
+  {
+   "t": 10.69,
+   "texte": "Grab her!"
+  },
+  {
+   "t": 11.38,
+   "texte": "So look deeper when"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "d6",
+   "badge": "gaffe"
+  },
+  {
+   "t": 2.55,
+   "coup": "Nd5",
+   "badge": null
+  },
+  {
+   "t": 3.42,
+   "coup": "Qd7",
+   "badge": null
+  },
+  {
+   "t": 4.65,
+   "coup": "Nxc7+",
+   "badge": "brillant"
+  },
+  {
+   "t": 6.4,
+   "coup": "Qxc7",
+   "badge": null
+  },
+  {
+   "t": 7.55,
+   "coup": "exd6+",
+   "badge": "brillant"
+  },
+  {
+   "t": 10.22,
+   "coup": "Qe7",
+   "badge": null
+  },
+  {
+   "t": 11.02,
+   "coup": "dxe7",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 1.29,
+   "type": "fleches"
+  },
+  {
+   "t": 1.82,
+   "type": "fleches"
+  },
+  {
+   "t": 2.55,
+   "type": "coup"
+  },
+  {
+   "t": 3.3,
+   "type": "fleches"
+  },
+  {
+   "t": 3.3,
+   "type": "zoom"
+  },
+  {
+   "t": 3.42,
+   "type": "coup"
+  },
+  {
+   "t": 4.31,
+   "type": "fleches"
+  },
+  {
+   "t": 4.65,
+   "type": "coup"
+  },
+  {
+   "t": 6.4,
+   "type": "coup"
+  },
+  {
+   "t": 7.13,
+   "type": "fleches"
+  },
+  {
+   "t": 7.13,
+   "type": "zoom"
+  },
+  {
+   "t": 7.55,
+   "type": "coup"
+  },
+  {
+   "t": 7.91,
+   "type": "fleches"
+  },
+  {
+   "t": 9.64,
+   "type": "sticker"
+  },
+  {
+   "t": 10.22,
+   "type": "coup"
+  },
+  {
+   "t": 10.69,
+   "type": "fleches"
+  },
+  {
+   "t": 11.02,
+   "type": "coup"
+  },
+  {
+   "t": 11.49,
+   "type": "sticker"
+  },
+  {
+   "t": 12.26,
+   "type": "position"
+  }
+ ],
+ "musique": "investigations.mp3"
+}
