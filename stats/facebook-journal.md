@@ -438,3 +438,5 @@
 {"reseau": "facebook", "id": "2528172837988593", "ok": true}
 ### 2026-12-18 18:02 publications/facebook/francaise_tour_donnee_c1_1.json
 {"reseau": "facebook", "id": "1488511323404675", "ok": true}
+### 2026-12-19 09:01 publications/facebook/schliemann_dame_h2_1.json
+{"reseau": "facebook", "id": "29561991840094368", "ok": true}
