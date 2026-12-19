@@ -1,0 +1,231 @@
+{
+ "nom": "kid_averbakh_pin_f6_1",
+ "tempo": 1.0,
+ "duree_s": 15.44,
+ "hook": {
+  "texte": "He pushes a pawn:|push past it, or take?",
+  "fin": 2.16
+ },
+ "question": {
+  "texte": "He pushes a pawn:|push past it, or take?",
+  "t": 12.24
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "He pushes a pawn."
+  },
+  {
+   "t": 1.03,
+   "texte": "Push past it?"
+  },
+  {
+   "t": 2.16,
+   "texte": "No!"
+  },
+  {
+   "t": 2.71,
+   "texte": "Take it!"
+  },
+  {
+   "t": 3.24,
+   "texte": "He takes back."
+  },
+  {
+   "t": 4.07,
+   "texte": "Now trade queens with check!"
+  },
+  {
+   "t": 5.82,
+   "texte": "His king must take."
+  },
+  {
+   "t": 6.91,
+   "texte": "Jump in!"
+  },
+  {
+   "t": 7.5,
+   "texte": "His knight is pinned, and hit twice!"
+  },
+  {
+   "t": 9.73,
+   "texte": "He kicks your bishop."
+  },
+  {
+   "t": 10.74,
+   "texte": "Take, with check!"
+  },
+  {
+   "t": 11.79,
+   "texte": "He takes back."
+  },
+  {
+   "t": 12.64,
+   "texte": "Take again!"
+  },
+  {
+   "t": 13.29,
+   "texte": "A piece up!"
+  },
+  {
+   "t": 14.06,
+   "texte": "So look twice when"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "e5",
+   "badge": "gaffe"
+  },
+  {
+   "t": 2.87,
+   "coup": "dxe5",
+   "badge": null
+  },
+  {
+   "t": 3.67,
+   "coup": "dxe5",
+   "badge": null
+  },
+  {
+   "t": 4.99,
+   "coup": "Qxd8+",
+   "badge": null
+  },
+  {
+   "t": 6.24,
+   "coup": "Kxd8",
+   "badge": null
+  },
+  {
+   "t": 7.09,
+   "coup": "Nd5",
+   "badge": null
+  },
+  {
+   "t": 9.81,
+   "coup": "h6",
+   "badge": null
+  },
+  {
+   "t": 11.04,
+   "coup": "Bxf6+",
+   "badge": null
+  },
+  {
+   "t": 11.91,
+   "coup": "Bxf6",
+   "badge": null
+  },
+  {
+   "t": 12.8,
+   "coup": "Nxf6",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 1.03,
+   "type": "fleches"
+  },
+  {
+   "t": 2.16,
+   "type": "fleches"
+  },
+  {
+   "t": 2.87,
+   "type": "coup"
+  },
+  {
+   "t": 3.67,
+   "type": "coup"
+  },
+  {
+   "t": 4.34,
+   "type": "fleches"
+  },
+  {
+   "t": 4.34,
+   "type": "zoom"
+  },
+  {
+   "t": 4.99,
+   "type": "coup"
+  },
+  {
+   "t": 6.24,
+   "type": "coup"
+  },
+  {
+   "t": 6.91,
+   "type": "sticker"
+  },
+  {
+   "t": 6.91,
+   "type": "fleches"
+  },
+  {
+   "t": 6.91,
+   "type": "zoom"
+  },
+  {
+   "t": 7.09,
+   "type": "coup"
+  },
+  {
+   "t": 7.5,
+   "type": "fleches"
+  },
+  {
+   "t": 8.4,
+   "type": "sticker"
+  },
+  {
+   "t": 9.81,
+   "type": "coup"
+  },
+  {
+   "t": 10.74,
+   "type": "fleches"
+  },
+  {
+   "t": 11.04,
+   "type": "coup"
+  },
+  {
+   "t": 11.91,
+   "type": "coup"
+  },
+  {
+   "t": 12.64,
+   "type": "fleches"
+  },
+  {
+   "t": 12.8,
+   "type": "coup"
+  },
+  {
+   "t": 13.29,
+   "type": "sticker"
+  },
+  {
+   "t": 14.69,
+   "type": "position"
+  }
+ ],
+ "musique": "sneaky_spelunking.mp3"
+}

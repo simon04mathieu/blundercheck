@@ -2588,3 +2588,7 @@
     voix générée : 187 caractères
     silences coupés : voix 12.56 s -> 12.35 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/evans_double_sacrifice_d8_1_fr.mp4 {"voix_brute_s": 12.3, "tempo": 1.0, "video_s": 12.4, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "kitty_down_the_stairs.mp3", "mots_transcrits": 41, "minutage": "9 phrases, 6 coups, 0 pauses"}
+### commandes/perso_kid_averbakh_pin_f6_1.json
+    voix générée : 253 caractères
+    silences coupés : voix 23.84 s -> 15.30 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/kid_averbakh_pin_f6_1.mp4 {"voix_brute_s": 15.3, "tempo": 1.0, "video_s": 15.3, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "sneaky_spelunking.mp3", "mots_transcrits": 50, "minutage": "15 phrases, 10 coups, 0 pauses"}
