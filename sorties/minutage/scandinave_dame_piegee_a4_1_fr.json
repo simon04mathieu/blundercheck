@@ -1,0 +1,125 @@
+{
+ "nom": "scandinave_dame_piegee_a4_1_fr",
+ "tempo": 1.0,
+ "duree_s": 10.34,
+ "hook": {
+  "texte": "Sa dame vise ton pion :|tu le défends, ou tu la chasses ?",
+  "fin": 2.51
+ },
+ "question": {
+  "texte": "Sa dame vise ton pion :|tu le défends, ou tu la chasses ?",
+  "t": 7.14
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "Sa dame vise ton pion."
+  },
+  {
+   "t": 1.31,
+   "texte": "Tu le défends ?"
+  },
+  {
+   "t": 2.51,
+   "texte": "Non !"
+  },
+  {
+   "t": 3.33,
+   "texte": "Attaque-la avec ton cavalier !"
+  },
+  {
+   "t": 4.47,
+   "texte": "Elle n'a plus d'issue."
+  },
+  {
+   "t": 5.54,
+   "texte": "Elle prend quand même le pion."
+  },
+  {
+   "t": 7.25,
+   "texte": "Ton autre cavalier la croque."
+  },
+  {
+   "t": 8.96,
+   "texte": "Alors méfie-toi quand"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "Qb6",
+   "badge": "gaffe"
+  },
+  {
+   "t": 3.52,
+   "coup": "Na4",
+   "badge": null
+  },
+  {
+   "t": 6.32,
+   "coup": "Qxd4",
+   "badge": null
+  },
+  {
+   "t": 8.23,
+   "coup": "Nxd4",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 0.74,
+   "type": "fleches"
+  },
+  {
+   "t": 2.51,
+   "type": "fleches"
+  },
+  {
+   "t": 3.52,
+   "type": "coup"
+  },
+  {
+   "t": 4.47,
+   "type": "sticker"
+  },
+  {
+   "t": 6.32,
+   "type": "coup"
+  },
+  {
+   "t": 7.25,
+   "type": "fleches"
+  },
+  {
+   "t": 7.25,
+   "type": "zoom"
+  },
+  {
+   "t": 8.23,
+   "type": "coup"
+  },
+  {
+   "t": 8.96,
+   "type": "sticker"
+  },
+  {
+   "t": 9.73,
+   "type": "position"
+  }
+ ],
+ "musique": "losing_your_marbles.mp3"
+}

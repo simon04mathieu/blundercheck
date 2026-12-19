@@ -2592,3 +2592,7 @@
     voix générée : 253 caractères
     silences coupés : voix 23.84 s -> 15.30 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/kid_averbakh_pin_f6_1.mp4 {"voix_brute_s": 15.3, "tempo": 1.0, "video_s": 15.3, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "sneaky_spelunking.mp3", "mots_transcrits": 50, "minutage": "15 phrases, 10 coups, 0 pauses"}
+### commandes/perso_scandinave_dame_piegee_a4_1_fr.json
+    voix générée : 181 caractères
+    silences coupés : voix 12.88 s -> 10.18 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/scandinave_dame_piegee_a4_1_fr.mp4 {"voix_brute_s": 10.2, "tempo": 1.0, "video_s": 10.2, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "losing_your_marbles.mp3", "mots_transcrits": 36, "minutage": "8 phrases, 4 coups, 0 pauses"}
