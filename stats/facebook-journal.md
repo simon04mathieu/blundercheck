@@ -442,3 +442,5 @@
 {"reseau": "facebook", "id": "29561991840094368", "ok": true}
 ### 2026-12-19 12:02 publications/facebook/kid_averbakh_pin_f6_1.json
 {"reseau": "facebook", "id": "2190167934920802", "ok": true}
+### 2026-12-19 15:01 publications/facebook/vienne_decouverte_dame_e7_1.json
+{"reseau": "facebook", "id": "2336676856908762", "ok": true}
