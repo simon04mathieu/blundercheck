@@ -5469,3 +5469,4 @@
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "226"}
 ### 2026-12-19 18:01 publications/youtube/caro_chasse_roi_h3_1.json
 {"id": "3xrj16foheY", "url": "https://www.youtube.com/shorts/3xrj16foheY", "statut": "public", "publier_le": null}
+{"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "226"}
