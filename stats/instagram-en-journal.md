@@ -419,3 +419,5 @@ jeton Instagram EN renouvelé (valable 60 jours)
 ### 2026-12-19 09:03 publications/instagram-en/schliemann_dame_h2_1.json
 jeton Instagram EN renouvelé (valable 60 jours)
 {"reseau": "instagram-en", "id": "17960677695290988"}
+### 2026-12-19 12:03 publications/instagram-en/kid_averbakh_pin_f6_1.json
+{"reseau": "instagram-en", "id": "17920977768504465"}

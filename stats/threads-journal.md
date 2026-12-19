@@ -458,3 +458,5 @@ jeton Threads renouvelé (valable 60 jours)
 {"reseau": "threads", "id": "17971823229210609"}
 ### 2026-12-19 09:02 publications/threads/schliemann_dame_h2_1.json
 {"reseau": "threads", "id": "18132822430918966"}
+### 2026-12-19 12:02 publications/threads/kid_averbakh_pin_f6_1.json
+{"reseau": "threads", "id": "18092614355517983"}

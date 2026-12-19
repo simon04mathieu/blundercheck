@@ -440,3 +440,5 @@
 {"reseau": "facebook", "id": "1488511323404675", "ok": true}
 ### 2026-12-19 09:01 publications/facebook/schliemann_dame_h2_1.json
 {"reseau": "facebook", "id": "29561991840094368", "ok": true}
+### 2026-12-19 12:02 publications/facebook/kid_averbakh_pin_f6_1.json
+{"reseau": "facebook", "id": "2190167934920802", "ok": true}

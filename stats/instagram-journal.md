@@ -245,3 +245,5 @@
 {"reseau": "instagram", "id": "17946820737406133"}
 ### 2026-12-18 18:02 publications/instagram/italienne_fourchette_b5_1_fr.json
 {"reseau": "instagram", "id": "18484406449137876"}
+### 2026-12-19 12:02 publications/instagram/scandinave_dame_piegee_a4_1_fr.json
+{"reseau": "instagram", "id": "18144617221623095"}
