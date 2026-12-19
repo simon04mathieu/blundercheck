@@ -462,3 +462,6 @@ jeton Threads renouvelé (valable 60 jours)
 {"reseau": "threads", "id": "18092614355517983"}
 ### 2026-12-19 15:02 publications/threads/vienne_decouverte_dame_e7_1.json
 {"reseau": "threads", "id": "18144337504654042"}
+### 2026-12-19 18:03 publications/threads/caro_chasse_roi_h3_1.json
+jeton Threads renouvelé (valable 60 jours)
+{"reseau": "threads", "id": "18025139411954875"}

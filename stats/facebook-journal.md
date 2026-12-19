@@ -444,3 +444,5 @@
 {"reseau": "facebook", "id": "2190167934920802", "ok": true}
 ### 2026-12-19 15:01 publications/facebook/vienne_decouverte_dame_e7_1.json
 {"reseau": "facebook", "id": "2336676856908762", "ok": true}
+### 2026-12-19 18:02 publications/facebook/caro_chasse_roi_h3_1.json
+{"reseau": "facebook", "id": "1204671812120747", "ok": true}
