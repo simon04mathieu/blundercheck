@@ -5444,3 +5444,6 @@
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "227"}
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "227"}
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "227"}
+{"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "227"}
+### 2026-12-19 15:01 publications/youtube/vienne_decouverte_dame_e7_1.json
+{"id": "o6IC2nflON4", "url": "https://www.youtube.com/shorts/o6IC2nflON4", "statut": "public", "publier_le": null}
