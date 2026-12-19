@@ -1,0 +1,159 @@
+{
+ "nom": "evans_double_sacrifice_d8_1_fr",
+ "tempo": 1.0,
+ "duree_s": 12.51,
+ "hook": {
+  "texte": "Sa dame sort :|tu développes, ou tu sacrifies ?",
+  "fin": 1.63
+ },
+ "question": {
+  "texte": "Sa dame sort :|tu développes, ou tu sacrifies ?",
+  "t": 9.31
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "Sa dame sort."
+  },
+  {
+   "t": 0.91,
+   "texte": "Tu développes ?"
+  },
+  {
+   "t": 1.63,
+   "texte": "Non !"
+  },
+  {
+   "t": 2.33,
+   "texte": "Donne ton fou : échec !"
+  },
+  {
+   "t": 3.99,
+   "texte": "Sa dame doit le prendre."
+  },
+  {
+   "t": 5.57,
+   "texte": "Donne aussi ta tour  échec !"
+  },
+  {
+   "t": 7.65,
+   "texte": "Son roi la prend."
+  },
+  {
+   "t": 8.95,
+   "texte": "Et ta dame croque la sienne !"
+  },
+  {
+   "t": 10.99,
+   "texte": "Alors regarde bien quand"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "Qf6",
+   "badge": "gaffe"
+  },
+  {
+   "t": 2.33,
+   "coup": "Bxf7+",
+   "badge": "brillant"
+  },
+  {
+   "t": 4.61,
+   "coup": "Qxf7",
+   "badge": null
+  },
+  {
+   "t": 6.01,
+   "coup": "Rd8+",
+   "badge": "brillant"
+  },
+  {
+   "t": 8.21,
+   "coup": "Kxd8",
+   "badge": null
+  },
+  {
+   "t": 9.61,
+   "coup": "Qxf7",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 0.91,
+   "type": "fleches"
+  },
+  {
+   "t": 1.63,
+   "type": "fleches"
+  },
+  {
+   "t": 2.33,
+   "type": "coup"
+  },
+  {
+   "t": 4.61,
+   "type": "coup"
+  },
+  {
+   "t": 5.57,
+   "type": "sticker"
+  },
+  {
+   "t": 5.57,
+   "type": "fleches"
+  },
+  {
+   "t": 5.57,
+   "type": "zoom"
+  },
+  {
+   "t": 6.01,
+   "type": "coup"
+  },
+  {
+   "t": 8.21,
+   "type": "coup"
+  },
+  {
+   "t": 8.95,
+   "type": "sticker"
+  },
+  {
+   "t": 8.95,
+   "type": "fleches"
+  },
+  {
+   "t": 8.95,
+   "type": "zoom"
+  },
+  {
+   "t": 9.61,
+   "type": "coup"
+  },
+  {
+   "t": 10.99,
+   "type": "sticker"
+  },
+  {
+   "t": 11.82,
+   "type": "position"
+  }
+ ],
+ "musique": "kitty_down_the_stairs.mp3"
+}

@@ -2584,3 +2584,7 @@
     Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
     silences coupés : voix 21.84 s -> 14.46 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/caro_chasse_roi_h3_1.mp4 {"voix_brute_s": 14.5, "tempo": 1.0, "video_s": 14.5, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "zoobeedoo.mp3", "mots_transcrits": 41, "minutage": "11 phrases, 8 coups, 0 pauses"}
+### commandes/perso_evans_double_sacrifice_d8_1_fr.json
+    voix générée : 187 caractères
+    silences coupés : voix 12.56 s -> 12.35 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/evans_double_sacrifice_d8_1_fr.mp4 {"voix_brute_s": 12.3, "tempo": 1.0, "video_s": 12.4, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "kitty_down_the_stairs.mp3", "mots_transcrits": 41, "minutage": "9 phrases, 6 coups, 0 pauses"}
