@@ -1,0 +1,33 @@
+{
+ "legende": "Your knight gets kicked: go home, or sacrifice it? 👇 7...h6?? 8.Nxf7!! Kxf7 9.Qxe6+ Kg6 10.Bd3+ Kh5 11.Qh3# (Caro-Kann) One new trap every day. #chess #chesstactics #chesstraps",
+ "envoyer_apres": "2026-12-19T00:00:00+01:00",
+ "heure_conseillee": "2026-12-19T19:00:00+01:00",
+ "repere": "19 h · caro_chasse_roi_h3_1 · 14.7 s",
+ "ia": true,
+ "marque": true,
+ "fichier": "sorties/caro_chasse_roi_h3_1.mp4",
+ "concept": "caro_chasse_roi_h3",
+ "format": "TACTIQUE",
+ "langue": "en",
+ "duree": 14.7,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "sacrifice du cavalier, chasse au roi, mat",
+  "langue": "en",
+  "duree_s": 15,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "caro_chasse_roi_h3",
+  "niveau": "1200-1700",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "mat",
+  "pieces": 30,
+  "look": "corail",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}

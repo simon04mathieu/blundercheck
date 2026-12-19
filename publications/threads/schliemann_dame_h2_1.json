@@ -1,0 +1,29 @@
+{
+ "legende": "His knight steps back: take a pawn, or sacrifice? 👇 9.Nc4?? Bxh2+!! 10.Kxh2 Ng4+ 11.Kg1 Qh4 12.Qxg4 fxg4 (Ruy Lopez, Schliemann)\n\n#chess #chesstactics #chesstraps",
+ "envoyer_apres": "2026-12-19T10:00:00+01:00",
+ "fichier": "sorties/schliemann_dame_h2_1.mp4",
+ "concept": "schliemann_dame_h2",
+ "format": "TACTIQUE",
+ "langue": "en",
+ "duree": 13.1,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "sacrifice du fou, dame gagnée",
+  "langue": "en",
+  "duree_s": 13,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "schliemann_dame_h2",
+  "niveau": "1300-1700",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 29,
+  "look": "papier",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}

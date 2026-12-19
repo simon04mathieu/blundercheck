@@ -1,0 +1,29 @@
+{
+ "legende": "Sa dame sort : tu développes, ou tu sacrifies ? 👇 12...Df6?? 13.Fxf7+!! Dxf7 14.Td8+!! Rxd8 15.Dxf7 (gambit Evans) Un piège d'échecs par jour.\n\n#echecs #chess #echecsfr",
+ "envoyer_apres": "2026-12-19T19:00:00+01:00",
+ "fichier": "sorties/evans_double_sacrifice_d8_1_fr.mp4",
+ "concept": "evans_double_sacrifice_d8",
+ "format": "TACTIQUE",
+ "langue": "fr",
+ "duree": 12.5,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "double sacrifice, dame gagnée",
+  "langue": "fr",
+  "duree_s": 12,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "evans_double_sacrifice_d8",
+  "niveau": "1200-1700",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 27,
+  "look": "bois",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}

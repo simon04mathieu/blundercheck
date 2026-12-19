@@ -1,0 +1,33 @@
+{
+ "legende": "Sa dame vise ton pion : tu le défends, ou tu la chasses ? 👇 8...Db6?? 9.Ca4! Dxd4 10.Cxd4 (défense scandinave) Un piège d'échecs par jour. #echecs #chess #echecsfr",
+ "envoyer_apres": "2026-12-19T00:00:00+01:00",
+ "heure_conseillee": "2026-12-19T13:00:00+01:00",
+ "repere": "13 h · scandinave_dame_piegee_a4_1_fr · 10.3 s",
+ "ia": true,
+ "marque": true,
+ "fichier": "sorties/scandinave_dame_piegee_a4_1_fr.mp4",
+ "concept": "scandinave_dame_piegee_a4",
+ "format": "TACTIQUE",
+ "langue": "fr",
+ "duree": 10.3,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "dame piégée",
+  "langue": "fr",
+  "duree_s": 10,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "scandinave_dame_piegee_a4",
+  "niveau": "1200-1500",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 30,
+  "look": "emeraude",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}

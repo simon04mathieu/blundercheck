@@ -1,0 +1,29 @@
+{
+ "legende": "His pawn hits yours: take it, or jump? 👇 6...d6?? 7.Nd5! Qd7 8.Nxc7+!! Qxc7 9.exd6+ Qe7 10.dxe7 (Vienna Gambit) Find your own blunders, free: https://blundercheck.app/try?src=facebook-en\n\n#chess #chesstactics #chesstraps",
+ "envoyer_apres": "2026-12-19T16:00:00+01:00",
+ "fichier": "sorties/vienne_decouverte_dame_e7_1.mp4",
+ "concept": "vienne_decouverte_dame_e7",
+ "format": "TACTIQUE",
+ "langue": "en",
+ "duree": 12.8,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "échec à la découverte, dame gagnée",
+  "langue": "en",
+  "duree_s": 13,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "vienne_decouverte_dame_e7",
+  "niveau": "1200-1600",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 31,
+  "look": "ardoise",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}

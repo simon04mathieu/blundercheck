@@ -722,6 +722,35 @@
   "ligne_uci": ""
  },
  {
+  "nom": "caro_chasse_roi_h3_1",
+  "langue": "en",
+  "concept": "caro_chasse_roi_h3",
+  "sujet": "Your knight gets kicked: go home, or sacrifice it? ♟️",
+  "reseaux": {
+   "youtube": "programmé 2026-12-19",
+   "tiktok-en": "programmé 2026-12-19",
+   "facebook": "programmé 2026-12-19",
+   "threads": "programmé 2026-12-19"
+  },
+  "statut": "programmé",
+  "test": null,
+  "variante": null,
+  "position_depart": "r1bqkb1r/pp1n1ppp/2p1pn2/6N1/2BP4/8/PPP1QPPP/R1B1K1NR b",
+  "position_finale": "r1bqkb1r/pp1n1ppp/2p1pn2/6N1/2BP4/8/PPP1QPPP/R1B1K1NR b",
+  "positions": [
+   "r1bq1b1r/pp1n1kp1/2p1Qn1p/8/2BP4/8/PPP2PPP/R1B1K1NR b",
+   "r1bq1b1r/pp1n1kp1/2p1pn1p/8/2BP4/8/PPP1QPPP/R1B1K1NR w",
+   "r1bq1b1r/pp1n2p1/2p1Qn1p/7k/3P4/3B4/PPP2PPP/R1B1K1NR w",
+   "r1bq1b1r/pp1n2p1/2p1Qnkp/8/2BP4/8/PPP2PPP/R1B1K1NR w",
+   "r1bq1b1r/pp1n2p1/2p1Qnkp/8/3P4/3B4/PPP2PPP/R1B1K1NR b",
+   "r1bq1b1r/pp1n2p1/2p2n1p/7k/3P4/3B3Q/PPP2PPP/R1B1K1NR b",
+   "r1bqkb1r/pp1n1Np1/2p1pn1p/8/2BP4/8/PPP1QPPP/R1B1K1NR b",
+   "r1bqkb1r/pp1n1pp1/2p1pn1p/6N1/2BP4/8/PPP1QPPP/R1B1K1NR w",
+   "r1bqkb1r/pp1n1ppp/2p1pn2/6N1/2BP4/8/PPP1QPPP/R1B1K1NR b"
+  ],
+  "ligne_uci": ""
+ },
+ {
   "nom": "caro_fourchette_pion_d4_1",
   "langue": "en",
   "concept": "caro_fourchette_pion_d4",
@@ -2201,6 +2230,31 @@
   "ligne_uci": ""
  },
  {
+  "nom": "evans_double_sacrifice_d8_1_fr",
+  "langue": "fr",
+  "concept": "evans_double_sacrifice_d8",
+  "sujet": "Sa dame sort : tu développes, ou tu sacrifies ? 👇 12...Df6?? 13.Fxf7+!! Dxf7 14.Td8+!! Rxd8 15.Dxf7 (gambit Ev",
+  "reseaux": {
+   "tiktok": "programmé 2026-12-19",
+   "instagram": "programmé 2026-12-19"
+  },
+  "statut": "programmé",
+  "test": null,
+  "variante": null,
+  "position_depart": "r1b1k1nr/ppp1qppp/1b6/4p3/2B1P3/BQP5/P4PPP/RN1R2K1 b",
+  "position_finale": "r1b1k1nr/ppp1qppp/1b6/4p3/2B1P3/BQP5/P4PPP/RN1R2K1 b",
+  "positions": [
+   "r1b1k1nr/ppp1qppp/1b6/4p3/2B1P3/BQP5/P4PPP/RN1R2K1 b",
+   "r1b1k1nr/ppp2Bpp/1b3q2/4p3/4P3/BQP5/P4PPP/RN1R2K1 b",
+   "r1b1k1nr/ppp2ppp/1b3q2/4p3/2B1P3/BQP5/P4PPP/RN1R2K1 w",
+   "r1b1k1nr/ppp2qpp/1b6/4p3/4P3/BQP5/P4PPP/RN1R2K1 w",
+   "r1bRk1nr/ppp2qpp/1b6/4p3/4P3/BQP5/P4PPP/RN4K1 b",
+   "r1bk2nr/ppp2Qpp/1b6/4p3/4P3/B1P5/P4PPP/RN4K1 b",
+   "r1bk2nr/ppp2qpp/1b6/4p3/4P3/BQP5/P4PPP/RN4K1 w"
+  ],
+  "ligne_uci": ""
+ },
+ {
   "nom": "evergreen_1",
   "langue": "en",
   "concept": "evergreen",
@@ -2954,12 +3008,12 @@
   "concept": "francaise_grec_mat_h7",
   "sujet": "His knight hits your queen: run, or sacrifice? ♟️",
   "reseaux": {
-   "youtube": "programmé 2026-12-18",
-   "tiktok-en": "programmé 2026-12-18",
-   "facebook": "programmé 2026-12-18",
-   "threads": "programmé 2026-12-18"
+   "youtube": "publié 2026-12-18",
+   "tiktok-en": "publié 2026-12-18",
+   "facebook": "publié 2026-12-18",
+   "threads": "publié 2026-12-18"
   },
-  "statut": "programmé",
+  "statut": "publié",
   "test": null,
   "variante": null,
   "position_depart": "r1bqr1k1/pppn1ppp/2nb4/3pN2Q/3P1P2/2PB4/PP4PP/RNB2RK1 b",
@@ -3012,12 +3066,12 @@
   "concept": "francaise_tour_donnee_c1",
   "sujet": "His pawn hits your knight: retreat, or give your rook? ♟️",
   "reseaux": {
-   "youtube": "programmé 2026-12-18",
-   "tiktok-en": "programmé 2026-12-18",
-   "facebook": "programmé 2026-12-18",
-   "threads": "programmé 2026-12-18"
+   "youtube": "publié 2026-12-18",
+   "tiktok-en": "publié 2026-12-18",
+   "facebook": "publié 2026-12-18",
+   "threads": "publié 2026-12-18"
   },
-  "statut": "programmé",
+  "statut": "publié",
   "test": null,
   "variante": null,
   "position_depart": "2rqkb1r/pp1bnppp/4p3/3pP3/1n1P4/3B1N2/PP3PPP/RNBQR1K1 w",
@@ -3401,12 +3455,12 @@
   "concept": "italienne_echec_intermediaire_e7",
   "sujet": "He grabs your pawn: take his knight, or his bishop? ♟️",
   "reseaux": {
-   "youtube": "programmé 2026-12-18",
-   "tiktok-en": "programmé 2026-12-18",
-   "facebook": "programmé 2026-12-18",
-   "threads": "programmé 2026-12-18"
+   "youtube": "publié 2026-12-18",
+   "tiktok-en": "publié 2026-12-18",
+   "facebook": "publié 2026-12-18",
+   "threads": "publié 2026-12-18"
   },
-  "statut": "programmé",
+  "statut": "publié",
   "test": null,
   "variante": null,
   "position_depart": "r2q1rk1/ppp1bppp/2np1nb1/4p3/2B1P2N/2PP2NP/PP3PP1/R1BQK2R b",
@@ -3457,10 +3511,10 @@
   "concept": "italienne_fourchette_b5",
   "sujet": "Fou attaqué : tu recules, ou tu échanges ? 👇 10.Ca4?? Cxf3+ 11.Dxf3 Fxe3 12.Dxe3 b5! 13.Cc3 bxc4 Un piège d'éc",
   "reseaux": {
-   "tiktok": "programmé 2026-12-18",
-   "instagram": "programmé 2026-12-18"
+   "tiktok": "publié 2026-12-18",
+   "instagram": "publié 2026-12-18"
   },
-  "statut": "programmé",
+  "statut": "publié",
   "test": null,
   "variante": null,
   "position_depart": "r1bq1rk1/1pp2pp1/p2p1n1p/2b1p3/2BnP3/2NPBN1P/PPP2PP1/R2QR1K1 w",
@@ -3561,6 +3615,37 @@
    "b2r3r/k4p1p/p2q1np1/NppP4/3p1Q2/P4PPB/1PP4P/1K1RR3 w"
   ],
   "ligne_uci": "d1d4 c5d4 e1e7 a7b6 f4d4 b6a5 b2b4 a5a4 d4c3"
+ },
+ {
+  "nom": "kid_averbakh_pin_f6_1",
+  "langue": "en",
+  "concept": "kid_averbakh_pin_f6",
+  "sujet": "He pushes a pawn: push past it, or take? ♟️",
+  "reseaux": {
+   "youtube": "programmé 2026-12-19",
+   "tiktok-en": "programmé 2026-12-19",
+   "facebook": "programmé 2026-12-19",
+   "threads": "programmé 2026-12-19"
+  },
+  "statut": "programmé",
+  "test": null,
+  "variante": null,
+  "position_depart": "rnbqk2r/ppp1ppbp/3p1np1/6B1/2PPP3/2N5/PP3PPP/R2QKBNR b",
+  "position_finale": "rnbqk2r/ppp1ppbp/3p1np1/6B1/2PPP3/2N5/PP3PPP/R2QKBNR b",
+  "positions": [
+   "rnbQk2r/ppp2pbp/5np1/4p1B1/2P1P3/2N5/PP3PPP/R3KBNR b",
+   "rnbk3r/ppp2p2/5Npp/4p3/2P1P3/8/PP3PPP/R3KBNR b",
+   "rnbk3r/ppp2p2/5bpp/3Np3/2P1P3/8/PP3PPP/R3KBNR w",
+   "rnbk3r/ppp2pb1/5Bpp/3Np3/2P1P3/8/PP3PPP/R3KBNR b",
+   "rnbk3r/ppp2pb1/5npp/3Np1B1/2P1P3/8/PP3PPP/R3KBNR w",
+   "rnbk3r/ppp2pbp/5np1/3Np1B1/2P1P3/8/PP3PPP/R3KBNR b",
+   "rnbk3r/ppp2pbp/5np1/4p1B1/2P1P3/2N5/PP3PPP/R3KBNR w",
+   "rnbqk2r/ppp1ppbp/3p1np1/6B1/2PPP3/2N5/PP3PPP/R2QKBNR b",
+   "rnbqk2r/ppp2pbp/3p1np1/4P1B1/2P1P3/2N5/PP3PPP/R2QKBNR b",
+   "rnbqk2r/ppp2pbp/3p1np1/4p1B1/2PPP3/2N5/PP3PPP/R2QKBNR w",
+   "rnbqk2r/ppp2pbp/5np1/4p1B1/2P1P3/2N5/PP3PPP/R2QKBNR w"
+  ],
+  "ligne_uci": ""
  },
  {
   "nom": "krause_bxf6_1",
@@ -4233,10 +4318,10 @@
   "concept": "mustang_dame_d1",
   "sujet": "Il bouge sa tour : tu pousses ton pion, ou tu sacrifies ? 👇 7.Te1?? Fxf2+!! 8.Rxf2 Cg4+ 9.Rg1 Ce3 10.c4 Cxd1 U",
   "reseaux": {
-   "tiktok": "programmé 2026-12-18",
-   "instagram": "programmé 2026-12-18"
+   "tiktok": "publié 2026-12-18",
+   "instagram": "publié 2026-12-18"
   },
-  "statut": "programmé",
+  "statut": "publié",
   "test": null,
   "variante": null,
   "position_depart": "r1bq1rk1/ppp2ppp/2n1pn2/2bp4/8/3P1NP1/PPPNPPBP/R1BQ1RK1 w",
@@ -7228,12 +7313,12 @@
   "concept": "queens_pawn_fourchette_dame_a5",
   "sujet": "Bishop check: block with a pawn, or a knight? ♟️",
   "reseaux": {
-   "youtube": "programmé 2026-12-18",
-   "tiktok-en": "programmé 2026-12-18",
-   "facebook": "programmé 2026-12-18",
-   "threads": "programmé 2026-12-18"
+   "youtube": "publié 2026-12-18",
+   "tiktok-en": "publié 2026-12-18",
+   "facebook": "publié 2026-12-18",
+   "threads": "publié 2026-12-18"
   },
-  "statut": "programmé",
+  "statut": "publié",
   "test": null,
   "variante": null,
   "position_depart": "rnbqk1nr/ppp1ppbp/3p2p1/6B1/3P4/4P3/PPP2PPP/RN1QKBNR w",
@@ -8332,6 +8417,58 @@
    "2kr1b1r/ppp1pppp/2n2n2/8/N2N2b1/8/PPPBBPPP/R2Q1RK1 b",
    "2kr1b1r/ppp1pppp/2n2n2/8/N2q2b1/5N2/PPPBBPPP/R2Q1RK1 w",
    "2kr1b1r/ppp1pppp/2n2n2/q7/3P2b1/2N2N2/PPPBBPPP/R2Q1RK1 b"
+  ],
+  "ligne_uci": ""
+ },
+ {
+  "nom": "scandinave_dame_piegee_a4_1_fr",
+  "langue": "fr",
+  "concept": "scandinave_dame_piegee_a4",
+  "sujet": "Sa dame vise ton pion : tu le défends, ou tu la chasses ? 👇 8...Db6?? 9.Ca4! Dxd4 10.Cxd4 (défense scandinave)",
+  "reseaux": {
+   "tiktok": "programmé 2026-12-19",
+   "instagram": "programmé 2026-12-19"
+  },
+  "statut": "programmé",
+  "test": null,
+  "variante": null,
+  "position_depart": "2kr1b1r/ppp1pppp/2n2n2/q7/3P2b1/2N2N2/PPPBBPPP/R2Q1RK1 b",
+  "position_finale": "2kr1b1r/ppp1pppp/2n2n2/q7/3P2b1/2N2N2/PPPBBPPP/R2Q1RK1 b",
+  "positions": [
+   "2kr1b1r/ppp1pppp/1qn2n2/8/3P2b1/2N2N2/PPPBBPPP/R2Q1RK1 w",
+   "2kr1b1r/ppp1pppp/1qn2n2/8/N2P2b1/5N2/PPPBBPPP/R2Q1RK1 b",
+   "2kr1b1r/ppp1pppp/2n2n2/8/N2N2b1/8/PPPBBPPP/R2Q1RK1 b",
+   "2kr1b1r/ppp1pppp/2n2n2/8/N2q2b1/5N2/PPPBBPPP/R2Q1RK1 w",
+   "2kr1b1r/ppp1pppp/2n2n2/q7/3P2b1/2N2N2/PPPBBPPP/R2Q1RK1 b"
+  ],
+  "ligne_uci": ""
+ },
+ {
+  "nom": "schliemann_dame_h2_1",
+  "langue": "en",
+  "concept": "schliemann_dame_h2",
+  "sujet": "His knight steps back: take a pawn, or sacrifice? ♟️",
+  "reseaux": {
+   "youtube": "programmé 2026-12-19",
+   "tiktok-en": "programmé 2026-12-19",
+   "facebook": "programmé 2026-12-19",
+   "threads": "programmé 2026-12-19"
+  },
+  "statut": "programmé",
+  "test": null,
+  "variante": null,
+  "position_depart": "r1bq1rk1/ppp3pp/2pb1n2/4Np2/4P3/2N5/PPPPQPPP/R1B2RK1 w",
+  "position_finale": "r1bq1rk1/ppp3pp/2pb1n2/4Np2/4P3/2N5/PPPPQPPP/R1B2RK1 w",
+  "positions": [
+   "r1b2rk1/ppp3pp/2p5/5p2/2N1P1Qq/2N5/PPPP1PP1/R1B2RK1 b",
+   "r1b2rk1/ppp3pp/2p5/5p2/2N1P1nq/2N5/PPPPQPP1/R1B2RK1 w",
+   "r1b2rk1/ppp3pp/2p5/8/2N1P1pq/2N5/PPPP1PP1/R1B2RK1 w",
+   "r1bq1rk1/ppp3pp/2p2n2/5p2/2N1P3/2N5/PPPPQPPK/R1B2R2 b",
+   "r1bq1rk1/ppp3pp/2p2n2/5p2/2N1P3/2N5/PPPPQPPb/R1B2RK1 w",
+   "r1bq1rk1/ppp3pp/2p5/5p2/2N1P1n1/2N5/PPPPQPP1/R1B2RK1 b",
+   "r1bq1rk1/ppp3pp/2p5/5p2/2N1P1n1/2N5/PPPPQPPK/R1B2R2 w",
+   "r1bq1rk1/ppp3pp/2pb1n2/4Np2/4P3/2N5/PPPPQPPP/R1B2RK1 w",
+   "r1bq1rk1/ppp3pp/2pb1n2/5p2/2N1P3/2N5/PPPPQPPP/R1B2RK1 b"
   ],
   "ligne_uci": ""
  },
@@ -10823,6 +10960,35 @@
    "rnbqkb1r/ppp1pppp/5n2/6N1/8/3B4/PPP2PPP/RNBQK2R b"
   ],
   "ligne_uci": "g1f3 d7d5 e2e4 d5e4 f3g5 g8f6 d2d3 e4d3 f1d3 b8c6"
+ },
+ {
+  "nom": "vienne_decouverte_dame_e7_1",
+  "langue": "en",
+  "concept": "vienne_decouverte_dame_e7",
+  "sujet": "His pawn hits yours: take it, or jump? ♟️",
+  "reseaux": {
+   "youtube": "programmé 2026-12-19",
+   "tiktok-en": "programmé 2026-12-19",
+   "facebook": "programmé 2026-12-19",
+   "threads": "programmé 2026-12-19"
+  },
+  "statut": "programmé",
+  "test": null,
+  "variante": null,
+  "position_depart": "rnb1kbnr/ppppqppp/8/4P3/5p2/2N2N2/PPPPQ1PP/R1B1KB1R b",
+  "position_finale": "rnb1kbnr/ppppqppp/8/4P3/5p2/2N2N2/PPPPQ1PP/R1B1KB1R b",
+  "positions": [
+   "rnb1kbnr/pp2Pppp/8/8/5p2/5N2/PPPPQ1PP/R1B1KB1R b",
+   "rnb1kbnr/pp2qppp/3P4/8/5p2/5N2/PPPPQ1PP/R1B1KB1R w",
+   "rnb1kbnr/ppNq1ppp/3p4/4P3/5p2/5N2/PPPPQ1PP/R1B1KB1R b",
+   "rnb1kbnr/ppp1qppp/3p4/3NP3/5p2/5N2/PPPPQ1PP/R1B1KB1R b",
+   "rnb1kbnr/ppp1qppp/3p4/4P3/5p2/2N2N2/PPPPQ1PP/R1B1KB1R w",
+   "rnb1kbnr/ppppqppp/8/4P3/5p2/2N2N2/PPPPQ1PP/R1B1KB1R b",
+   "rnb1kbnr/pppq1ppp/3p4/3NP3/5p2/5N2/PPPPQ1PP/R1B1KB1R w",
+   "rnb1kbnr/ppq2ppp/3P4/8/5p2/5N2/PPPPQ1PP/R1B1KB1R b",
+   "rnb1kbnr/ppq2ppp/3p4/4P3/5p2/5N2/PPPPQ1PP/R1B1KB1R w"
+  ],
+  "ligne_uci": ""
  },
  {
   "nom": "vienne_stanley_1",
