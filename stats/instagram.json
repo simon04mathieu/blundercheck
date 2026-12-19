@@ -1,8 +1,40 @@
 {
- "releve": "2026-12-18T20:49:18Z",
+ "releve": "2026-12-19T19:58:36Z",
  "compte": "blundercheckapp",
  "abonnes": 7,
  "publications": [
+  {
+   "id": "18007968383806736",
+   "caption": "Sa dame sort : tu développes, ou tu sacrifies ? 👇 12...Df6?? 13.Fxf7+!! Dxf7 14.",
+   "comments_count": 0,
+   "like_count": 1,
+   "media_product_type": "REELS",
+   "permalink": "https://www.instagram.com/reel/DhI7PAigyMM/",
+   "timestamp": "2026-12-19T18:02:32+0000",
+   "insights": {
+    "views": 179,
+    "reach": 118,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 1
+   }
+  },
+  {
+   "id": "18144617221623095",
+   "caption": "Sa dame vise ton pion : tu le défends, ou tu la chasses ? 👇 8...Db6?? 9.Ca4! Dxd",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "REELS",
+   "permalink": "https://www.instagram.com/reel/DhIR9ELCDmr/",
+   "timestamp": "2026-12-19T12:02:02+0000",
+   "insights": {
+    "views": 179,
+    "reach": 107,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0
+   }
+  },
   {
    "id": "18484406449137876",
    "caption": "Fou attaqué : tu recules, ou tu échanges ? 👇 10.Ca4?? Cxf3+ 11.Dxf3 Fxe3 12.Dxe3",
@@ -12,8 +44,8 @@
    "permalink": "https://www.instagram.com/reel/DhGWWHqh_gV/",
    "timestamp": "2026-12-18T18:01:57+0000",
    "insights": {
-    "views": 201,
-    "reach": 129,
+    "views": 205,
+    "reach": 131,
     "shares": 0,
     "saved": 0,
     "total_interactions": 1
@@ -44,8 +76,8 @@
    "permalink": "https://www.instagram.com/reel/DhDxjAcNqJU/",
    "timestamp": "2026-12-17T18:01:56+0000",
    "insights": {
-    "views": 200,
-    "reach": 122,
+    "views": 203,
+    "reach": 123,
     "shares": 0,
     "saved": 0,
     "total_interactions": 1
@@ -449,38 +481,6 @@
     "shares": 0,
     "saved": 0,
     "total_interactions": 1
-   }
-  },
-  {
-   "id": "18114117845273704",
-   "caption": "Ton fou est attaqué : tu le sauves, ou tu donnes la dame ? 👇 Dxh5+ !! puis Fg6 m",
-   "comments_count": 0,
-   "like_count": 0,
-   "media_product_type": "REELS",
-   "permalink": "https://www.instagram.com/reel/DgiTPseJaaL/",
-   "timestamp": "2026-12-04T18:02:11+0000",
-   "insights": {
-    "views": 163,
-    "reach": 114,
-    "shares": 0,
-    "saved": 0,
-    "total_interactions": 0
-   }
-  },
-  {
-   "id": "18002565410825312",
-   "caption": "Cavalier pris : tu reprends, ou échec ? 👇 7...Fxf2+ ! et mat au coup suivant. (d",
-   "comments_count": 0,
-   "like_count": 2,
-   "media_product_type": "REELS",
-   "permalink": "https://www.instagram.com/reel/DghqEG2zXdR/",
-   "timestamp": "2026-12-04T12:02:28+0000",
-   "insights": {
-    "views": 153,
-    "reach": 117,
-    "shares": 0,
-    "saved": 0,
-    "total_interactions": 2
    }
   }
  ],
