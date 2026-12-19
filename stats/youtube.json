@@ -1,5 +1,5 @@
 {
- "date": "2026-12-19T15:01:23.846058+00:00",
+ "date": "2026-12-19T15:11:21.521976+00:00",
  "chaine": {
   "id": "UCOeNkeulS5bvT5MQ9ZjhqmA",
   "nom": "BlunderCheck",
@@ -7,13 +7,22 @@
   "uploads": "UUOeNkeulS5bvT5MQ9ZjhqmA"
  },
  "videos": {
+  "o6IC2nflON4": {
+   "titre": "His pawn hits yours: take it, or jump? ♟️ #chess #shorts",
+   "publiee": "2026-12-19T15:01:39Z",
+   "statut": "public",
+   "duree": "PT13S",
+   "vues": 12,
+   "jaime": 0,
+   "commentaires": 0
+  },
   "VlvsonB6Ne0": {
    "titre": "He pushes a pawn: push past it, or take? ♟️ #chess #shorts",
    "publiee": "2026-12-19T12:01:47Z",
    "statut": "public",
    "duree": "PT16S",
    "vues": 887,
-   "jaime": 7,
+   "jaime": 6,
    "commentaires": 1
   },
   "qdIy32qaLmo": {
@@ -21,7 +30,7 @@
    "publiee": "2026-12-19T09:01:43Z",
    "statut": "public",
    "duree": "PT14S",
-   "vues": 1248,
+   "vues": 1275,
    "jaime": 6,
    "commentaires": 0
   },
@@ -30,7 +39,7 @@
    "publiee": "2026-12-18T18:01:41Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 3136,
+   "vues": 3149,
    "jaime": 4,
    "commentaires": 2
   },
@@ -39,7 +48,7 @@
    "publiee": "2026-12-18T15:01:38Z",
    "statut": "public",
    "duree": "PT10S",
-   "vues": 6296,
+   "vues": 6317,
    "jaime": 9,
    "commentaires": 0
   },
@@ -48,7 +57,7 @@
    "publiee": "2026-12-18T12:01:52Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 4525,
+   "vues": 4550,
    "jaime": 11,
    "commentaires": 1
   },
@@ -57,7 +66,7 @@
    "publiee": "2026-12-18T09:01:41Z",
    "statut": "public",
    "duree": "PT12S",
-   "vues": 4312,
+   "vues": 4338,
    "jaime": 9,
    "commentaires": 0
   },
@@ -66,7 +75,7 @@
    "publiee": "2026-12-17T18:01:39Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 1771,
+   "vues": 1761,
    "jaime": 7,
    "commentaires": 0
   },
@@ -84,7 +93,7 @@
    "publiee": "2026-12-17T12:01:43Z",
    "statut": "public",
    "duree": "PT14S",
-   "vues": 4933,
+   "vues": 4762,
    "jaime": 11,
    "commentaires": 0
   },
@@ -93,7 +102,7 @@
    "publiee": "2026-12-17T09:01:41Z",
    "statut": "public",
    "duree": "PT10S",
-   "vues": 9363,
+   "vues": 9367,
    "jaime": 16,
    "commentaires": 1
   },
@@ -102,7 +111,7 @@
    "publiee": "2026-12-16T18:01:41Z",
    "statut": "public",
    "duree": "PT12S",
-   "vues": 3541,
+   "vues": 3547,
    "jaime": 13,
    "commentaires": 0
   },
@@ -111,7 +120,7 @@
    "publiee": "2026-12-16T15:01:51Z",
    "statut": "public",
    "duree": "PT13S",
-   "vues": 10022,
+   "vues": 10026,
    "jaime": 15,
    "commentaires": 3
   },
@@ -138,7 +147,7 @@
    "publiee": "2026-12-15T18:02:04Z",
    "statut": "public",
    "duree": "PT13S",
-   "vues": 1930,
+   "vues": 1932,
    "jaime": 8,
    "commentaires": 1
   },
@@ -147,7 +156,7 @@
    "publiee": "2026-12-15T15:01:44Z",
    "statut": "public",
    "duree": "PT12S",
-   "vues": 4351,
+   "vues": 4354,
    "jaime": 17,
    "commentaires": 0
   },
@@ -849,7 +858,7 @@
    "publiee": "2026-11-26T09:01:28Z",
    "statut": "public",
    "duree": "PT17S",
-   "vues": 5908,
+   "vues": 5909,
    "jaime": 13,
    "commentaires": 1
   },
@@ -1227,7 +1236,7 @@
    "publiee": "2026-11-15T15:17:48Z",
    "statut": "public",
    "duree": "PT19S",
-   "vues": 4129,
+   "vues": 4127,
    "jaime": 25,
    "commentaires": 1
   },
@@ -1797,15 +1806,6 @@
    "vues": 5181,
    "jaime": 94,
    "commentaires": 1
-  },
-  "utElZQZHWaw": {
-   "titre": "The AI teacher found my worst chess move ♟️ #chess #shorts",
-   "publiee": "2026-10-30T14:00:05Z",
-   "statut": "public",
-   "duree": "PT27S",
-   "vues": 1025,
-   "jaime": 11,
-   "commentaires": 0
   }
  }
 }
