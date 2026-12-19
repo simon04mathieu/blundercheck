@@ -2596,3 +2596,7 @@
     voix générée : 181 caractères
     silences coupés : voix 12.88 s -> 10.18 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/scandinave_dame_piegee_a4_1_fr.mp4 {"voix_brute_s": 10.2, "tempo": 1.0, "video_s": 10.2, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "losing_your_marbles.mp3", "mots_transcrits": 36, "minutage": "8 phrases, 4 coups, 0 pauses"}
+### commandes/perso_schliemann_dame_h2_1.json
+    voix générée : 221 caractères
+    silences coupés : voix 19.84 s -> 13.03 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/schliemann_dame_h2_1.mp4 {"voix_brute_s": 13.0, "tempo": 1.0, "video_s": 13.1, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "zoobeedoo.mp3", "mots_transcrits": 42, "minutage": "11 phrases, 8 coups, 0 pauses"}

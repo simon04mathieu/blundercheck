@@ -1,0 +1,189 @@
+{
+ "nom": "schliemann_dame_h2_1",
+ "tempo": 1.0,
+ "duree_s": 13.13,
+ "hook": {
+  "texte": "His knight steps back:|take a pawn, or sacrifice?",
+  "fin": 2.12
+ },
+ "question": {
+  "texte": "His knight steps back:|take a pawn, or sacrifice?",
+  "t": 9.93
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "His knight steps back."
+  },
+  {
+   "t": 1.25,
+   "texte": "Take a pawn?"
+  },
+  {
+   "t": 2.12,
+   "texte": "No!"
+  },
+  {
+   "t": 2.65,
+   "texte": "Give your bishop with check!"
+  },
+  {
+   "t": 4.08,
+   "texte": "His king takes."
+  },
+  {
+   "t": 5.01,
+   "texte": "Jump in with check!"
+  },
+  {
+   "t": 6.3,
+   "texte": "The king steps aside."
+  },
+  {
+   "t": 7.59,
+   "texte": "Now your queen swings over mate is coming!"
+  },
+  {
+   "t": 9.99,
+   "texte": "He gives his queen."
+  },
+  {
+   "t": 10.94,
+   "texte": "Take it!"
+  },
+  {
+   "t": 11.55,
+   "texte": "So never relax when"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "Nc4",
+   "badge": "gaffe"
+  },
+  {
+   "t": 2.75,
+   "coup": "Bxh2+",
+   "badge": "brillant"
+  },
+  {
+   "t": 4.52,
+   "coup": "Kxh2",
+   "badge": null
+  },
+  {
+   "t": 5.49,
+   "coup": "Ng4+",
+   "badge": null
+  },
+  {
+   "t": 6.68,
+   "coup": "Kg1",
+   "badge": null
+  },
+  {
+   "t": 8.31,
+   "coup": "Qh4",
+   "badge": null
+  },
+  {
+   "t": 10.09,
+   "coup": "Qxg4",
+   "badge": null
+  },
+  {
+   "t": 11.14,
+   "coup": "fxg4",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 1.25,
+   "type": "fleches"
+  },
+  {
+   "t": 2.12,
+   "type": "fleches"
+  },
+  {
+   "t": 2.75,
+   "type": "coup"
+  },
+  {
+   "t": 4.52,
+   "type": "coup"
+  },
+  {
+   "t": 5.01,
+   "type": "fleches"
+  },
+  {
+   "t": 5.01,
+   "type": "zoom"
+  },
+  {
+   "t": 5.49,
+   "type": "coup"
+  },
+  {
+   "t": 6.68,
+   "type": "coup"
+  },
+  {
+   "t": 7.59,
+   "type": "fleches"
+  },
+  {
+   "t": 8.31,
+   "type": "coup"
+  },
+  {
+   "t": 9.2,
+   "type": "fleches"
+  },
+  {
+   "t": 9.2,
+   "type": "sticker"
+  },
+  {
+   "t": 9.2,
+   "type": "zoom"
+  },
+  {
+   "t": 10.09,
+   "type": "coup"
+  },
+  {
+   "t": 10.94,
+   "type": "fleches"
+  },
+  {
+   "t": 11.14,
+   "type": "coup"
+  },
+  {
+   "t": 11.55,
+   "type": "sticker"
+  },
+  {
+   "t": 12.5,
+   "type": "position"
+  }
+ ],
+ "musique": "zoobeedoo.mp3"
+}
