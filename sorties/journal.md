@@ -2579,3 +2579,8 @@
     Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
     silences coupés : voix 13.20 s -> 9.47 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/queens_pawn_fourchette_dame_a5_1.mp4 {"voix_brute_s": 9.5, "tempo": 1.0, "video_s": 9.5, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "chicago.mp3", "mots_transcrits": 28, "minutage": "10 phrases, 6 coups, 0 pauses"}
+## 2026-12-19 00:09 UTC · run 50415598613
+### commandes/perso_caro_chasse_roi_h3_1.json
+    Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+    silences coupés : voix 21.84 s -> 14.46 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/caro_chasse_roi_h3_1.mp4 {"voix_brute_s": 14.5, "tempo": 1.0, "video_s": 14.5, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "zoobeedoo.mp3", "mots_transcrits": 41, "minutage": "11 phrases, 8 coups, 0 pauses"}

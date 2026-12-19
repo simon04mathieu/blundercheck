@@ -1,0 +1,181 @@
+{
+ "nom": "caro_chasse_roi_h3_1",
+ "tempo": 1.0,
+ "duree_s": 14.74,
+ "hook": {
+  "texte": "Your knight gets kicked:|go home, or sacrifice it?",
+  "fin": 1.98
+ },
+ "question": {
+  "texte": "Your knight gets kicked:|go home, or sacrifice it?",
+  "t": 11.54
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "Your knight gets kicked."
+  },
+  {
+   "t": 1.23,
+   "texte": "Go home?"
+  },
+  {
+   "t": 1.98,
+   "texte": "No!"
+  },
+  {
+   "t": 2.71,
+   "texte": "Jump right at his king!"
+  },
+  {
+   "t": 3.86,
+   "texte": "He takes it."
+  },
+  {
+   "t": 4.69,
+   "texte": "Your queen crashes in: check!"
+  },
+  {
+   "t": 6.55,
+   "texte": "His king has one square."
+  },
+  {
+   "t": 7.96,
+   "texte": "Your bishop joins check!"
+  },
+  {
+   "t": 9.36,
+   "texte": "One square again."
+  },
+  {
+   "t": 10.22,
+   "texte": "Your queen drops back: mate!"
+  },
+  {
+   "t": 12.86,
+   "texte": "So stay brave when"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "h6",
+   "badge": "gaffe"
+  },
+  {
+   "t": 2.85,
+   "coup": "Nxf7",
+   "badge": "brillant"
+  },
+  {
+   "t": 4.02,
+   "coup": "Kxf7",
+   "badge": null
+  },
+  {
+   "t": 5.23,
+   "coup": "Qxe6+",
+   "badge": null
+  },
+  {
+   "t": 7.01,
+   "coup": "Kg6",
+   "badge": null
+  },
+  {
+   "t": 8.38,
+   "coup": "Bd3+",
+   "badge": null
+  },
+  {
+   "t": 9.84,
+   "coup": "Kh5",
+   "badge": null
+  },
+  {
+   "t": 11.56,
+   "coup": "Qh3#",
+   "badge": "mat"
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 1.23,
+   "type": "fleches"
+  },
+  {
+   "t": 1.98,
+   "type": "fleches"
+  },
+  {
+   "t": 2.85,
+   "type": "coup"
+  },
+  {
+   "t": 4.02,
+   "type": "coup"
+  },
+  {
+   "t": 4.69,
+   "type": "fleches"
+  },
+  {
+   "t": 4.69,
+   "type": "zoom"
+  },
+  {
+   "t": 5.23,
+   "type": "coup"
+  },
+  {
+   "t": 7.01,
+   "type": "coup"
+  },
+  {
+   "t": 7.96,
+   "type": "sticker"
+  },
+  {
+   "t": 7.96,
+   "type": "fleches"
+  },
+  {
+   "t": 8.38,
+   "type": "coup"
+  },
+  {
+   "t": 9.84,
+   "type": "coup"
+  },
+  {
+   "t": 10.22,
+   "type": "fleches"
+  },
+  {
+   "t": 11.56,
+   "type": "coup"
+  },
+  {
+   "t": 12.86,
+   "type": "sticker"
+  },
+  {
+   "t": 13.85,
+   "type": "position"
+  }
+ ],
+ "musique": "zoobeedoo.mp3"
+}
