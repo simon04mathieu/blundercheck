@@ -1,5 +1,5 @@
 {
- "date": "2026-12-19T12:01:29.946364+00:00",
+ "date": "2026-12-19T12:11:24.526355+00:00",
  "chaine": {
   "id": "UCOeNkeulS5bvT5MQ9ZjhqmA",
   "nom": "BlunderCheck",
@@ -7,13 +7,22 @@
   "uploads": "UUOeNkeulS5bvT5MQ9ZjhqmA"
  },
  "videos": {
+  "VlvsonB6Ne0": {
+   "titre": "He pushes a pawn: push past it, or take? ♟️ #chess #shorts",
+   "publiee": "2026-12-19T12:01:47Z",
+   "statut": "public",
+   "duree": "PT16S",
+   "vues": 1,
+   "jaime": 0,
+   "commentaires": 0
+  },
   "qdIy32qaLmo": {
    "titre": "His knight steps back: take a pawn, or sacrifice? ♟️ #chess #shorts",
    "publiee": "2026-12-19T09:01:43Z",
    "statut": "public",
    "duree": "PT14S",
-   "vues": 914,
-   "jaime": 6,
+   "vues": 915,
+   "jaime": 7,
    "commentaires": 0
   },
   "wzHIC2VXXMs": {
@@ -30,7 +39,7 @@
    "publiee": "2026-12-18T15:01:38Z",
    "statut": "public",
    "duree": "PT10S",
-   "vues": 6186,
+   "vues": 6210,
    "jaime": 9,
    "commentaires": 0
   },
@@ -39,8 +48,8 @@
    "publiee": "2026-12-18T12:01:52Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 3718,
-   "jaime": 10,
+   "vues": 3754,
+   "jaime": 11,
    "commentaires": 1
   },
   "0QrWOL6zARI": {
@@ -48,7 +57,7 @@
    "publiee": "2026-12-18T09:01:41Z",
    "statut": "public",
    "duree": "PT12S",
-   "vues": 3402,
+   "vues": 3449,
    "jaime": 9,
    "commentaires": 0
   },
@@ -1797,15 +1806,6 @@
    "vues": 1025,
    "jaime": 11,
    "commentaires": 0
-  },
-  "MlymzacbNGc": {
-   "titre": "Chess Trap #2: he takes your knight… you mate him ♟️ #chess #shorts",
-   "publiee": "2026-10-30T10:47:56Z",
-   "statut": "public",
-   "duree": "PT21S",
-   "vues": 1224,
-   "jaime": 6,
-   "commentaires": 1
   }
  }
 }
