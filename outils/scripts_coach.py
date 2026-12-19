@@ -3011,3 +3011,26 @@ _P18 = {
 }
 PERSO.update({k: {"cote": c, "sous_titres": "phrase", "hook": h, "script": sc, "voix": _lu(sc)} for k, (c, h, sc) in _P18.items()})
 QUESTIONS.update({k: v[1] for k, v in _P18.items()})
+
+# 19/12 (Producteur) : file du Scénariste du 18/12 (Schliemann dame, Est-indienne clouage ; FR jumeaux Scandinave et Evans) ; 16 h et 19 h EN laissés vides
+# → vrais pièges de théorie (Vienne, découverte sur la dame ; Caro-Kann, chasse au roi), vérifiés python-chess + Stockfish 16, deja_fait.py = NOUVEAU
+SL19 = "fen:r1bq1rk1/ppp3pp/2pb1n2/4Np2/4P3/2N5/PPPPQPPP/R1B2RK1_w_-_-_3_9"
+KI19 = "fen:rnbqk2r/ppp1ppbp/3p1np1/6B1/2PPP3/2N5/PP3PPP/R2QKBNR_b_KQkq_-_2_5"
+VI19 = "fen:rnb1kbnr/ppppqppp/8/4P3/5p2/2N2N2/PPPPQ1PP/R1B1KB1R_b_KQkq_-_4_6"
+CK19 = "fen:r1bqkb1r/pp1n1ppp/2p1pn2/6N1/2BP4/8/PPP1QPPP/R1B1K1NR_b_KQkq_-_1_7"
+_P19 = {
+"schliemann_dame_h2_1": ("noirs", "His knight steps back:|take a pawn, or sacrifice?",
+"""[p """ + SL19 + """] [m Nc4 gaffe] [z e4 1.24 1.2] His knight steps back. [f !f5e4] Take a pawn? [h] [f d6h2] No! Give [m Bxh2+ brillant] [x impact] your bishop, with check! His king [m Kxh2] takes. [f f6g4] Jump in, [m Ng4+] with check! The king [m Kg1] steps aside. [f d8h4] Now your queen [m Qh4] [x impact] swings over: [f !h4h2] [s tag h2 1.2 MATE_THREAT] mate is coming! He [m Qxg4] gives his queen. [f f5g4] Take [m fxg4] [x impact] it! [s tag g4 1.5 QUEEN_WON] So never relax [p """ + SL19 + """] when"""),
+"kid_averbakh_pin_f6_1": ("blancs", "He pushes a pawn:|push past it, or take?",
+"""[p """ + KI19 + """] [m e5 gaffe] [z e5 1.24 1.2] He pushes a pawn. [f !d4d5] Push past it? [h] [f d4e5] No! Take [m dxe5] it! He [m dxe5] takes back. [f d1d8] Now trade queens, [m Qxd8+] [x impact] with check! His king [m Kxd8] must take. [s tag d8 1.0 FORCED] [f c3d5] Jump [m Nd5] [x impact] in! [f !d5f6 !g5f6] His knight is pinned, [s tag f6 1.2 PINNED] and hit twice! He [m h6] kicks your bishop. [f g5f6] Take, [m Bxf6+] with check! He [m Bxf6] takes back. [f d5f6] Take [m Nxf6] [x impact] again! [s tag f6 1.5 +1_PIECE] A piece up! So look twice [p """ + KI19 + """] when"""),
+"vienne_decouverte_dame_e7_1": ("blancs", "His pawn hits yours:|take it, or jump?",
+"""[p """ + VI19 + """] [m d6 gaffe] [z d5 1.24 1.2] His pawn hits yours. [f !e5d6] Take it? [h] [f c3d5] No! Jump [m Nd5] [x impact] at his queen! [f !d5e7 !d5c7] She [m Qd7] slides over. [f d5c7] Now give [m Nxc7+ brillant] [x impact] your knight, with check! His queen [m Qxc7] takes it. [f e5d6] Your pawn [m exd6+ brillant] [x impact] takes, [f e2e8 !d6c7] and your queen gives check! [s tag c7 1.2 TRAPPED] She can only [m Qe7] block. [f d6e7] Grab [m dxe7] [x impact] her! [s tag e7 1.5 QUEEN_WON] So look deeper [p """ + VI19 + """] when"""),
+"caro_chasse_roi_h3_1": ("blancs", "Your knight gets kicked:|go home, or sacrifice it?",
+"""[p """ + CK19 + """] [m h6 gaffe] [z f5 1.24 1.2] Your knight gets kicked. [f !g5f3] Go home? [h] [f g5f7] No! Jump [m Nxf7 brillant] [x impact] right at his king! He [m Kxf7] takes it. [f e2e6] Your queen [m Qxe6+] [x impact] crashes in: check! His king [m Kg6] has one square. [s tag g6 1.0 FORCED] [f c4d3] Your bishop [m Bd3+] joins: check! One square [m Kh5] again. [f e6h3] Your queen [m Qh3# mat] [x impact] drops back: mate! [s tag h3 1.5 CHECKMATE] So stay brave [p """ + CK19 + """] when"""),
+"scandinave_dame_piegee_a4_1_fr": ("blancs", "Sa dame vise ton pion :|tu le défends, ou tu la chasses ?",
+"""[p """ + SC17 + """] [m Qb6 gaffe] [z c6 1.24 1.2] Sa dame vise [f !b6d4] ton pion. Tu le défends ? [h] [f c3a4] Non ! Attaque-la [m Na4] [x impact] avec ton cavalier ! [s tag b6 1.2 DAME_PIÉGÉE] Elle n'a plus d'issue. Elle prend [m Qxd4] quand même le pion. [f f3d4] Ton autre cavalier [m Nxd4] [x impact] la croque. [s tag d4 1.5 DAME_GAGNÉE] Alors méfie-toi [p """ + SC17 + """] quand"""),
+"evans_double_sacrifice_d8_1_fr": ("blancs", "Sa dame sort :|tu développes, ou tu sacrifies ?",
+"""[p """ + D11 + """] [m Qf6 gaffe] [z e6 1.24 1.2] Sa dame sort. [f !c1g5] Tu développes ? [f c4f7] [h] Non ! [m Bxf7+ brillant] [x impact] Donne ton fou : échec ! Sa dame [m Qxf7] doit le prendre. [s tag f7 1.0 FORCÉ] [f d1d8] Donne aussi [m Rd8+ brillant] [x impact] ta tour : échec ! Son roi [m Kxd8] la prend. [s tag d8 1.0 FORCÉ] [f b3f7] Et ta dame [m Qxf7] [x impact] croque la sienne ! [s tag f7 1.5 DAME_GAGNÉE] Alors regarde bien [p """ + D11 + """] quand"""),
+}
+PERSO.update({k: {"cote": c, "sous_titres": "phrase", "hook": h, "script": sc, "voix": _lu(sc)} for k, (c, h, sc) in _P19.items()})
+QUESTIONS.update({k: v[1] for k, v in _P19.items()})
