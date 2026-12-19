@@ -5072,3 +5072,4 @@ http.client.IncompleteRead: IncompleteRead(263 bytes read)
 ### 2026-12-19 00:17 publications/tiktok/scandinave_dame_piegee_a4_1_fr.json
 {"publish_id": "v_inbox_file~v2.7720802062795458582", "mode": "brouillon", "vie_privee": null, "legende": "Sa dame vise ton pion : tu le défends, ou tu la chasses ? 👇 8...Db6?? 9.Ca4! Dxd4 10.Cxd4 (défense scandinave) Un piège d'échecs par jour.\n\nRaté ? Abonne-toi, tu auras le prochain.\n\n#echecs #chess #echecsfr #chesstok #puzzle"}
 {"compte": "BlunderCheck", "utilisateur": "blundercheckapp", "abonnes": 21, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
+{"compte": "BlunderCheck", "utilisateur": "blundercheckapp", "abonnes": 21, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
