@@ -1,0 +1,147 @@
+{
+ "nom": "dragon_acc_fou_f7_1",
+ "tempo": 1.0,
+ "duree_s": 10.06,
+ "hook": {
+  "texte": "Your bishop is attacked:|save it, or sacrifice?",
+  "fin": 2.3
+ },
+ "question": {
+  "texte": "Your bishop is attacked:|save it, or sacrifice?",
+  "t": 6.86
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "His knight retreats."
+  },
+  {
+   "t": 1.45,
+   "texte": "Save your bishop?"
+  },
+  {
+   "t": 2.3,
+   "texte": "No!"
+  },
+  {
+   "t": 2.75,
+   "texte": "Give it with check!"
+  },
+  {
+   "t": 3.98,
+   "texte": "His king takes it."
+  },
+  {
+   "t": 5.07,
+   "texte": "Now give your knight too!"
+  },
+  {
+   "t": 6.32,
+   "texte": "He takes it and your queen takes his queen!"
+  },
+  {
+   "t": 8.62,
+   "texte": "So don't hurry when"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "Ne8",
+   "badge": "gaffe"
+  },
+  {
+   "t": 2.91,
+   "coup": "Bxf7+",
+   "badge": "brillant"
+  },
+  {
+   "t": 4.38,
+   "coup": "Kxf7",
+   "badge": null
+  },
+  {
+   "t": 5.41,
+   "coup": "Ne6",
+   "badge": "brillant"
+  },
+  {
+   "t": 6.46,
+   "coup": "dxe6",
+   "badge": null
+  },
+  {
+   "t": 7.61,
+   "coup": "Qxd8",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 1.45,
+   "type": "fleches"
+  },
+  {
+   "t": 2.3,
+   "type": "fleches"
+  },
+  {
+   "t": 2.91,
+   "type": "coup"
+  },
+  {
+   "t": 4.38,
+   "type": "coup"
+  },
+  {
+   "t": 5.07,
+   "type": "fleches"
+  },
+  {
+   "t": 5.07,
+   "type": "zoom"
+  },
+  {
+   "t": 5.41,
+   "type": "coup"
+  },
+  {
+   "t": 6.32,
+   "type": "sticker"
+  },
+  {
+   "t": 6.46,
+   "type": "coup"
+  },
+  {
+   "t": 7.11,
+   "type": "fleches"
+  },
+  {
+   "t": 7.61,
+   "type": "coup"
+  },
+  {
+   "t": 8.62,
+   "type": "sticker"
+  },
+  {
+   "t": 9.39,
+   "type": "position"
+  }
+ ],
+ "musique": "zoobeedoo.mp3"
+}

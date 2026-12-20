@@ -2609,3 +2609,7 @@
     Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
     silences coupés : voix 13.76 s -> 9.79 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/berlin_decouverte_dame_d8_1.mp4 {"voix_brute_s": 9.8, "tempo": 1.0, "video_s": 9.8, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "investigations.mp3", "mots_transcrits": 34, "minutage": "8 phrases, 4 coups, 0 pauses"}
+### commandes/perso_dragon_acc_fou_f7_1.json
+    voix générée : 173 caractères
+    silences coupés : voix 14.08 s -> 9.96 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/dragon_acc_fou_f7_1.mp4 {"voix_brute_s": 10.0, "tempo": 1.0, "video_s": 10.0, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "zoobeedoo.mp3", "mots_transcrits": 33, "minutage": "8 phrases, 6 coups, 0 pauses"}
