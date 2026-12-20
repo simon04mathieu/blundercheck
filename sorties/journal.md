@@ -2621,3 +2621,7 @@
     voix générée : 210 caractères
     silences coupés : voix 18.72 s -> 12.09 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/moderne_fou_f7_mat_1.mp4 {"voix_brute_s": 12.1, "tempo": 1.0, "video_s": 12.1, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "losing_your_marbles.mp3", "mots_transcrits": 40, "minutage": "9 phrases, 6 coups, 0 pauses"}
+### commandes/perso_mortimer_fourchette_e5_1_fr.json
+    voix générée : 188 caractères
+    silences coupés : voix 16.24 s -> 13.88 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/mortimer_fourchette_e5_1_fr.mp4 {"voix_brute_s": 13.9, "tempo": 1.0, "video_s": 13.9, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "zoobeedoo.mp3", "mots_transcrits": 44, "minutage": "10 phrases, 6 coups, 0 pauses"}

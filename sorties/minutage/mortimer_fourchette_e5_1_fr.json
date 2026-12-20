@@ -1,0 +1,163 @@
+{
+ "nom": "mortimer_fourchette_e5_1_fr",
+ "tempo": 1.0,
+ "duree_s": 14.42,
+ "hook": {
+  "texte": "Il prend ton pion :|tu attaques son cavalier, ou son fou ?",
+  "fin": 3.05
+ },
+ "question": {
+  "texte": "Il prend ton pion :|tu attaques son cavalier, ou son fou ?",
+  "t": 11.22
+ },
+ "phrases": [
+  {
+   "t": 0.12,
+   "texte": "Il prend ton pion."
+  },
+  {
+   "t": 1.11,
+   "texte": "Tu chasses son cavalier ?"
+  },
+  {
+   "t": 3.05,
+   "texte": "Non !"
+  },
+  {
+   "t": 3.44,
+   "texte": "Attaque d'abord son fou."
+  },
+  {
+   "t": 5.6,
+   "texte": "Il recule."
+  },
+  {
+   "t": 6.43,
+   "texte": "Ta dame sort : échec !"
+  },
+  {
+   "t": 9.34,
+   "texte": "Elle vise aussi le cavalier."
+  },
+  {
+   "t": 10.77,
+   "texte": "Il bloque."
+  },
+  {
+   "t": 11.24,
+   "texte": "Prends-le !"
+  },
+  {
+   "t": 12.6,
+   "texte": "Alors reste vigilant quand"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "Nxe5",
+   "badge": "gaffe"
+  },
+  {
+   "t": 3.76,
+   "coup": "c6",
+   "badge": "brillant"
+  },
+  {
+   "t": 5.74,
+   "coup": "Bc4",
+   "badge": null
+  },
+  {
+   "t": 6.75,
+   "coup": "Qa5+",
+   "badge": null
+  },
+  {
+   "t": 10.85,
+   "coup": "Nc3",
+   "badge": null
+  },
+  {
+   "t": 12.3,
+   "coup": "Qxe5",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 1.11,
+   "type": "fleches"
+  },
+  {
+   "t": 3.05,
+   "type": "fleches"
+  },
+  {
+   "t": 3.05,
+   "type": "zoom"
+  },
+  {
+   "t": 3.76,
+   "type": "coup"
+  },
+  {
+   "t": 5.74,
+   "type": "coup"
+  },
+  {
+   "t": 6.43,
+   "type": "fleches"
+  },
+  {
+   "t": 6.75,
+   "type": "coup"
+  },
+  {
+   "t": 9.34,
+   "type": "fleches"
+  },
+  {
+   "t": 9.34,
+   "type": "sticker"
+  },
+  {
+   "t": 9.34,
+   "type": "zoom"
+  },
+  {
+   "t": 10.85,
+   "type": "coup"
+  },
+  {
+   "t": 11.24,
+   "type": "fleches"
+  },
+  {
+   "t": 12.3,
+   "type": "coup"
+  },
+  {
+   "t": 12.6,
+   "type": "sticker"
+  },
+  {
+   "t": 13.77,
+   "type": "position"
+  }
+ ],
+ "musique": "zoobeedoo.mp3"
+}
