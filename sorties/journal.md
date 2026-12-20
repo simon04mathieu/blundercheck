@@ -2629,3 +2629,8 @@
     voix générée : 199 caractères
     silences coupés : voix 17.20 s -> 12.28 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/tennison_dame_d8_1_fr.mp4 {"voix_brute_s": 12.3, "tempo": 1.0, "video_s": 12.3, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "sneaky_spelunking.mp3", "mots_transcrits": 39, "minutage": "9 phrases, 6 coups, 0 pauses"}
+## 2026-12-20 00:10 UTC · run 50557679201
+### commandes/perso_levenfish_roi_f8_1.json
+    Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+    silences coupés : voix 13.12 s -> 8.84 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/levenfish_roi_f8_1.mp4 {"voix_brute_s": 8.8, "tempo": 1.0, "video_s": 8.9, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "fluffing_a_duck.mp3", "mots_transcrits": 30, "minutage": "8 phrases, 4 coups, 0 pauses"}
