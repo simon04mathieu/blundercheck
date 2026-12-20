@@ -2642,3 +2642,8 @@
     voix générée : 195 caractères
     silences coupés : voix 16.80 s -> 11.66 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/mortimer_fourchette_e5_1_fr.mp4 {"voix_brute_s": 11.7, "tempo": 1.0, "video_s": 11.7, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "zoobeedoo.mp3", "mots_transcrits": 36, "minutage": "10 phrases, 6 coups, 0 pauses"}
+## 2026-12-20 00:13 UTC · run 50557997009
+### commandes/perso_levenfish_roi_f8_1.json
+    Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+    silences coupés : voix 14.88 s -> 10.36 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/levenfish_roi_f8_1.mp4 {"voix_brute_s": 10.4, "tempo": 1.0, "video_s": 10.4, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "fluffing_a_duck.mp3", "mots_transcrits": 35, "minutage": "8 phrases, 4 coups, 0 pauses"}

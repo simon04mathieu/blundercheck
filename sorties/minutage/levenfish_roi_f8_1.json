@@ -1,14 +1,14 @@
 {
  "nom": "levenfish_roi_f8_1",
  "tempo": 1.0,
- "duree_s": 8.9,
+ "duree_s": 10.64,
  "hook": {
   "texte": "His king steps aside:|take the knight, or sacrifice?",
-  "fin": 2.16
+  "fin": 2.42
  },
  "question": {
   "texte": "His king steps aside:|take the knight, or sacrifice?",
-  "t": 5.7
+  "t": 7.44
  },
  "phrases": [
   {
@@ -16,32 +16,32 @@
    "texte": "His king steps aside."
   },
   {
-   "t": 1.45,
+   "t": 1.43,
    "texte": "Take the knight?"
   },
   {
-   "t": 2.16,
+   "t": 2.42,
    "texte": "No!"
   },
   {
-   "t": 2.57,
+   "t": 2.83,
    "texte": "Jump in with check!"
   },
   {
-   "t": 3.72,
+   "t": 4.04,
    "texte": "He takes it."
   },
   {
-   "t": 4.51,
+   "t": 4.81,
    "texte": "But look the file is open!"
   },
   {
-   "t": 6.05,
+   "t": 6.39,
    "texte": "Your queen takes his queen!"
   },
   {
-   "t": 7.52,
-   "texte": "So never rush when"
+   "t": 7.82,
+   "texte": "So never grab a free piece too fast when"
   }
  ],
  "coups": [
@@ -51,17 +51,17 @@
    "badge": "gaffe"
   },
   {
-   "t": 2.77,
+   "t": 3.01,
    "coup": "Ne6+",
    "badge": "brillant"
   },
   {
-   "t": 3.88,
+   "t": 4.18,
    "coup": "fxe6",
    "badge": null
   },
   {
-   "t": 6.81,
+   "t": 7.11,
    "coup": "Qxd8+",
    "badge": null
   }
@@ -81,43 +81,43 @@
    "type": "zoom"
   },
   {
-   "t": 1.45,
+   "t": 1.43,
    "type": "fleches"
   },
   {
-   "t": 2.16,
+   "t": 2.42,
    "type": "fleches"
   },
   {
-   "t": 2.77,
+   "t": 3.01,
    "type": "coup"
   },
   {
-   "t": 3.88,
+   "t": 4.18,
    "type": "coup"
   },
   {
-   "t": 4.51,
+   "t": 4.81,
    "type": "sticker"
   },
   {
-   "t": 5.1,
+   "t": 5.4,
    "type": "fleches"
   },
   {
-   "t": 5.1,
+   "t": 5.4,
    "type": "zoom"
   },
   {
-   "t": 6.81,
+   "t": 7.11,
    "type": "coup"
   },
   {
-   "t": 7.52,
+   "t": 7.82,
    "type": "sticker"
   },
   {
-   "t": 8.27,
+   "t": 9.91,
    "type": "position"
   }
  ],
