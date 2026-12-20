@@ -2634,3 +2634,7 @@
     Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
     silences coupés : voix 13.12 s -> 8.84 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/levenfish_roi_f8_1.mp4 {"voix_brute_s": 8.8, "tempo": 1.0, "video_s": 8.9, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "fluffing_a_duck.mp3", "mots_transcrits": 30, "minutage": "8 phrases, 4 coups, 0 pauses"}
+### commandes/perso_moderne_fou_f7_mat_1.json
+    voix réutilisée (0 crédit)
+    silences coupés : voix 18.72 s -> 12.09 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/moderne_fou_f7_mat_1.mp4 {"voix_brute_s": 12.1, "tempo": 1.0, "video_s": 12.1, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "losing_your_marbles.mp3", "mots_transcrits": 40, "minutage": "9 phrases, 6 coups, 0 pauses"}
