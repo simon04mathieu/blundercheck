@@ -2613,3 +2613,7 @@
     voix générée : 173 caractères
     silences coupés : voix 14.08 s -> 9.96 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/dragon_acc_fou_f7_1.mp4 {"voix_brute_s": 10.0, "tempo": 1.0, "video_s": 10.0, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "zoobeedoo.mp3", "mots_transcrits": 33, "minutage": "8 phrases, 6 coups, 0 pauses"}
+### commandes/perso_levenfish_roi_f8_1.json
+    voix générée : 161 caractères
+    silences coupés : voix 13.84 s -> 9.31 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/levenfish_roi_f8_1.mp4 {"voix_brute_s": 9.3, "tempo": 1.0, "video_s": 9.4, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "fluffing_a_duck.mp3", "mots_transcrits": 32, "minutage": "8 phrases, 4 coups, 0 pauses"}
