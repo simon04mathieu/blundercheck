@@ -450,3 +450,5 @@
 {"reseau": "facebook", "id": "1719699326408673", "ok": true}
 ### 2026-12-20 12:02 publications/facebook/levenfish_roi_f8_1.json
 {"reseau": "facebook", "id": "1465056795781204", "ok": true}
+### 2026-12-20 15:01 publications/facebook/berlin_decouverte_dame_d8_1.json
+{"reseau": "facebook", "id": "2777899199292277", "ok": true}
