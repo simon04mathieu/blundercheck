@@ -5571,3 +5571,4 @@
 ### 2026-12-20 09:01 publications/youtube/moderne_fou_f7_mat_1.json
 {"id": "3QZuOcICihk", "url": "https://www.youtube.com/shorts/3QZuOcICihk", "statut": "public", "publier_le": null}
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "227"}
+{"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "227"}
