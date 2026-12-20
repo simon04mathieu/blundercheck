@@ -5612,3 +5612,4 @@
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "228"}
 ### 2026-12-20 15:01 publications/youtube/berlin_decouverte_dame_d8_1.json
 {"id": "42igE_TvDrE", "url": "https://www.youtube.com/shorts/42igE_TvDrE", "statut": "public", "publier_le": null}
+{"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "228"}

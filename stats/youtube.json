@@ -1,5 +1,5 @@
 {
- "date": "2026-12-20T15:01:29.263229+00:00",
+ "date": "2026-12-20T15:11:20.685357+00:00",
  "chaine": {
   "id": "UCOeNkeulS5bvT5MQ9ZjhqmA",
   "nom": "BlunderCheck",
@@ -7,6 +7,15 @@
   "uploads": "UUOeNkeulS5bvT5MQ9ZjhqmA"
  },
  "videos": {
+  "42igE_TvDrE": {
+   "titre": "He takes your bishop: chase his knight, or jump? ♟️ #chess #shorts",
+   "publiee": "2026-12-20T15:01:51Z",
+   "statut": "public",
+   "duree": "PT10S",
+   "vues": 5,
+   "jaime": 1,
+   "commentaires": 0
+  },
   "rIo9D0W9fCI": {
    "titre": "His king steps aside: take the knight, or sacrifice? ♟️ #chess #shorts",
    "publiee": "2026-12-20T12:01:43Z",
@@ -30,7 +39,7 @@
    "publiee": "2026-12-19T18:02:09Z",
    "statut": "public",
    "duree": "PT15S",
-   "vues": 7200,
+   "vues": 7212,
    "jaime": 19,
    "commentaires": 1
   },
@@ -48,7 +57,7 @@
    "publiee": "2026-12-19T12:01:47Z",
    "statut": "public",
    "duree": "PT16S",
-   "vues": 13616,
+   "vues": 14013,
    "jaime": 10,
    "commentaires": 4
   },
@@ -84,7 +93,7 @@
    "publiee": "2026-12-18T12:01:52Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 14666,
+   "vues": 14700,
    "jaime": 14,
    "commentaires": 2
   },
@@ -1797,15 +1806,6 @@
    "vues": 1415,
    "jaime": 33,
    "commentaires": 0
-  },
-  "mjj5ssiT328": {
-   "titre": "The AI teacher checked every move of my chess game ♟️ #chess #shorts",
-   "publiee": "2026-10-31T13:45:16Z",
-   "statut": "public",
-   "duree": "PT58S",
-   "vues": 629,
-   "jaime": 7,
-   "commentaires": 1
   }
  }
 }
