@@ -251,3 +251,5 @@
 {"reseau": "instagram", "id": "18007968383806736"}
 ### 2026-12-20 12:02 publications/instagram/tennison_dame_d8_1_fr.json
 {"reseau": "instagram", "id": "18110430329649439"}
+### 2026-12-20 18:02 publications/instagram/mortimer_fourchette_e5_1_fr.json
+{"reseau": "instagram", "id": "18132767671875207"}

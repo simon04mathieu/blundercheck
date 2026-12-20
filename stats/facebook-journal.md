@@ -452,3 +452,5 @@
 {"reseau": "facebook", "id": "1465056795781204", "ok": true}
 ### 2026-12-20 15:01 publications/facebook/berlin_decouverte_dame_d8_1.json
 {"reseau": "facebook", "id": "2777899199292277", "ok": true}
+### 2026-12-20 18:02 publications/facebook/dragon_acc_fou_f7_1.json
+{"reseau": "facebook", "id": "1882681906078027", "ok": true}
