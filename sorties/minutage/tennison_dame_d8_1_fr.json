@@ -1,0 +1,151 @@
+{
+ "nom": "tennison_dame_d8_1_fr",
+ "tempo": 1.0,
+ "duree_s": 12.46,
+ "hook": {
+  "texte": "Son pion chasse ton cavalier :|tu recules, ou tu sacrifies ?",
+  "fin": 3.13
+ },
+ "question": {
+  "texte": "Son pion chasse ton cavalier :|tu recules, ou tu sacrifies ?",
+  "t": 9.26
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "Son pion chasse ton cavalier."
+  },
+  {
+   "t": 1.79,
+   "texte": "Tu recules ?"
+  },
+  {
+   "t": 3.13,
+   "texte": "Non !"
+  },
+  {
+   "t": 3.62,
+   "texte": "Saute à côté de son roi."
+  },
+  {
+   "t": 4.91,
+   "texte": "Il le prend."
+  },
+  {
+   "t": 5.74,
+   "texte": "Ton fou donne échec, et découvre ta dame !"
+  },
+  {
+   "t": 8.19,
+   "texte": "Son roi le prend."
+  },
+  {
+   "t": 9.22,
+   "texte": "Prends sa dame !"
+  },
+  {
+   "t": 10.05,
+   "texte": "Alors ne te précipite jamais quand"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "h6",
+   "badge": "gaffe"
+  },
+  {
+   "t": 3.7,
+   "coup": "Nxf7",
+   "badge": "brillant"
+  },
+  {
+   "t": 5.13,
+   "coup": "Kxf7",
+   "badge": null
+  },
+  {
+   "t": 6.14,
+   "coup": "Bg6+",
+   "badge": "brillant"
+  },
+  {
+   "t": 8.71,
+   "coup": "Kxg6",
+   "badge": null
+  },
+  {
+   "t": 9.51,
+   "coup": "Qxd8",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 0.96,
+   "type": "fleches"
+  },
+  {
+   "t": 3.13,
+   "type": "fleches"
+  },
+  {
+   "t": 3.13,
+   "type": "zoom"
+  },
+  {
+   "t": 3.7,
+   "type": "coup"
+  },
+  {
+   "t": 5.13,
+   "type": "coup"
+  },
+  {
+   "t": 5.74,
+   "type": "fleches"
+  },
+  {
+   "t": 5.74,
+   "type": "zoom"
+  },
+  {
+   "t": 6.14,
+   "type": "coup"
+  },
+  {
+   "t": 6.8,
+   "type": "fleches"
+  },
+  {
+   "t": 8.71,
+   "type": "coup"
+  },
+  {
+   "t": 9.51,
+   "type": "coup"
+  },
+  {
+   "t": 10.06,
+   "type": "sticker"
+  },
+  {
+   "t": 12.06,
+   "type": "position"
+  }
+ ],
+ "musique": "sneaky_spelunking.mp3"
+}

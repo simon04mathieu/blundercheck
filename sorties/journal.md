@@ -2625,3 +2625,7 @@
     voix générée : 188 caractères
     silences coupés : voix 16.24 s -> 13.88 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/mortimer_fourchette_e5_1_fr.mp4 {"voix_brute_s": 13.9, "tempo": 1.0, "video_s": 13.9, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "zoobeedoo.mp3", "mots_transcrits": 44, "minutage": "10 phrases, 6 coups, 0 pauses"}
+### commandes/perso_tennison_dame_d8_1_fr.json
+    voix générée : 199 caractères
+    silences coupés : voix 17.20 s -> 12.28 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/tennison_dame_d8_1_fr.mp4 {"voix_brute_s": 12.3, "tempo": 1.0, "video_s": 12.3, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "sneaky_spelunking.mp3", "mots_transcrits": 39, "minutage": "9 phrases, 6 coups, 0 pauses"}
