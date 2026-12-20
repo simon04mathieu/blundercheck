@@ -1,0 +1,151 @@
+{
+ "nom": "moderne_fou_f7_mat_1",
+ "tempo": 1.0,
+ "duree_s": 12.25,
+ "hook": {
+  "texte": "He develops a knight:|develop too, or sacrifice?",
+  "fin": 1.82
+ },
+ "question": {
+  "texte": "He develops a knight:|develop too, or sacrifice?",
+  "t": 9.05
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "He develops a knight."
+  },
+  {
+   "t": 1.09,
+   "texte": "Develop too?"
+  },
+  {
+   "t": 1.82,
+   "texte": "No!"
+  },
+  {
+   "t": 2.28,
+   "texte": "Give your bishop with check!"
+  },
+  {
+   "t": 3.6,
+   "texte": "His king takes it."
+  },
+  {
+   "t": 4.77,
+   "texte": "Now jump in with check!"
+  },
+  {
+   "t": 6.32,
+   "texte": "The king steps up, hoping to run."
+  },
+  {
+   "t": 8.29,
+   "texte": "But your queen drops in right behind: mate!"
+  },
+  {
+   "t": 10.61,
+   "texte": "So don't relax when"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "Nd7",
+   "badge": "gaffe"
+  },
+  {
+   "t": 2.36,
+   "coup": "Bxf7+",
+   "badge": "brillant"
+  },
+  {
+   "t": 4.04,
+   "coup": "Kxf7",
+   "badge": null
+  },
+  {
+   "t": 5.53,
+   "coup": "Ng5+",
+   "badge": null
+  },
+  {
+   "t": 7.32,
+   "coup": "Kf6",
+   "badge": null
+  },
+  {
+   "t": 8.79,
+   "coup": "Qf3#",
+   "badge": "mat"
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 1.09,
+   "type": "fleches"
+  },
+  {
+   "t": 1.82,
+   "type": "fleches"
+  },
+  {
+   "t": 2.36,
+   "type": "coup"
+  },
+  {
+   "t": 4.04,
+   "type": "coup"
+  },
+  {
+   "t": 4.77,
+   "type": "fleches"
+  },
+  {
+   "t": 4.77,
+   "type": "zoom"
+  },
+  {
+   "t": 5.53,
+   "type": "coup"
+  },
+  {
+   "t": 7.32,
+   "type": "coup"
+  },
+  {
+   "t": 8.29,
+   "type": "sticker"
+  },
+  {
+   "t": 8.29,
+   "type": "fleches"
+  },
+  {
+   "t": 8.79,
+   "type": "coup"
+  },
+  {
+   "t": 10.61,
+   "type": "sticker"
+  },
+  {
+   "t": 11.62,
+   "type": "position"
+  }
+ ],
+ "musique": "losing_your_marbles.mp3"
+}

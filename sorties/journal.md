@@ -2617,3 +2617,7 @@
     voix générée : 161 caractères
     silences coupés : voix 13.84 s -> 9.31 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/levenfish_roi_f8_1.mp4 {"voix_brute_s": 9.3, "tempo": 1.0, "video_s": 9.4, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "fluffing_a_duck.mp3", "mots_transcrits": 32, "minutage": "8 phrases, 4 coups, 0 pauses"}
+### commandes/perso_moderne_fou_f7_mat_1.json
+    voix générée : 210 caractères
+    silences coupés : voix 18.72 s -> 12.09 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/moderne_fou_f7_mat_1.mp4 {"voix_brute_s": 12.1, "tempo": 1.0, "video_s": 12.1, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "losing_your_marbles.mp3", "mots_transcrits": 40, "minutage": "9 phrases, 6 coups, 0 pauses"}
