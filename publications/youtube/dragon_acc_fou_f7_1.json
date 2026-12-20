@@ -1,0 +1,36 @@
+{
+ "titre": "Your bishop is attacked: save it, or sacrifice? ♟️ #chess #shorts",
+ "description": "Your bishop is attacked: save it, or sacrifice? 👇 9...Ne8?? 10.Bxf7+!! Kxf7 11.Ne6!! dxe6 12.Qxd8 (Sicilian, Accelerated Dragon)\n\n#chess #shorts",
+ "tags": [
+  "chess",
+  "chess traps",
+  "chess openings",
+  "chess tactics"
+ ],
+ "envoyer_apres": "2026-12-20T19:00:00+01:00",
+ "fichier": "sorties/dragon_acc_fou_f7_1.mp4",
+ "concept": "dragon_acc_fou_f7",
+ "format": "TACTIQUE",
+ "langue": "en",
+ "duree": 10.1,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "sacrifice du fou et du cavalier, dame gagnée",
+  "langue": "en",
+  "duree_s": 10,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "dragon_acc_fou_f7",
+  "niveau": "1000-1500",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 30,
+  "look": "papier",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}

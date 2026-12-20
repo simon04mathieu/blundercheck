@@ -1,0 +1,29 @@
+{
+ "legende": "He develops a knight: develop too, or sacrifice? 👇 4...Nd7?? 5.Bxf7+!! Kxf7 6.Ng5+ Kf6 7.Qf3# (Modern Defense) One new trap every day.\n\n#chess #chesstactics #chesstraps",
+ "envoyer_apres": "2026-12-20T10:00:00+01:00",
+ "fichier": "sorties/moderne_fou_f7_mat_1.mp4",
+ "concept": "moderne_fou_f7_mat",
+ "format": "TACTIQUE",
+ "langue": "en",
+ "duree": 12.2,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "sacrifice du fou, mat en 3",
+  "langue": "en",
+  "duree_s": 12,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "moderne_fou_f7_mat",
+  "niveau": "1000-1500",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "mat",
+  "pieces": 32,
+  "look": "corail",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}

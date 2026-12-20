@@ -1,0 +1,33 @@
+{
+ "legende": "Il prend ton pion : tu attaques son cavalier, ou son fou ? 👇 5.Cxe5?? c6! 6.Fc4 Da5+ 7.Cc3 Dxe5 (Espagnole, piège de Mortimer) Un piège d'échecs par jour. #echecs #chess #echecsfr",
+ "envoyer_apres": "2026-12-20T00:00:00+01:00",
+ "heure_conseillee": "2026-12-20T19:00:00+01:00",
+ "repere": "19 h · mortimer_fourchette_e5_1_fr · 11.8 s",
+ "ia": true,
+ "marque": true,
+ "fichier": "sorties/mortimer_fourchette_e5_1_fr.mp4",
+ "concept": "mortimer_fourchette_e5",
+ "format": "TACTIQUE",
+ "langue": "fr",
+ "duree": 11.8,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "fourchette de dame, pièce gagnée",
+  "langue": "fr",
+  "duree_s": 12,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "mortimer_fourchette_e5",
+  "niveau": "1000-1500",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 32,
+  "look": "emeraude",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}

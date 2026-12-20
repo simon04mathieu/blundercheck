@@ -1,0 +1,29 @@
+{
+ "legende": "Son pion chasse ton cavalier : tu recules, ou tu sacrifies ? 👇 5...h6?? 6.Cxf7!! Rxf7 7.Fg6+!! Rxg6 8.Dxd8 (gambit Tennison) Un piège d'échecs par jour.\n\n#echecs #chess #echecsfr",
+ "envoyer_apres": "2026-12-20T13:00:00+01:00",
+ "fichier": "sorties/tennison_dame_d8_1_fr.mp4",
+ "concept": "tennison_dame_d8",
+ "format": "TACTIQUE",
+ "langue": "fr",
+ "duree": 12.5,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "sacrifice, dame gagnée",
+  "langue": "fr",
+  "duree_s": 12,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "tennison_dame_d8",
+  "niveau": "1000-1500",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 29,
+  "look": "mono",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}

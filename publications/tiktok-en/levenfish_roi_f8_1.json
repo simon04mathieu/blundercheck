@@ -1,0 +1,33 @@
+{
+ "legende": "His king steps aside: take the knight, or sacrifice? 👇 9...Kf8?? 10.Ne6+!! fxe6 11.Qxd8+ (Sicilian Dragon, Levenfish) One new trap every day. #chess #chesstactics #chesstraps",
+ "envoyer_apres": "2026-12-20T00:00:00+01:00",
+ "heure_conseillee": "2026-12-20T13:00:00+01:00",
+ "repere": "13 h · levenfish_roi_f8_1 · 10.6 s",
+ "ia": true,
+ "marque": true,
+ "fichier": "sorties/levenfish_roi_f8_1.mp4",
+ "concept": "levenfish_roi_f8",
+ "format": "TACTIQUE",
+ "langue": "en",
+ "duree": 10.6,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "sacrifice du cavalier, dame gagnée",
+  "langue": "en",
+  "duree_s": 11,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "levenfish_roi_f8",
+  "niveau": "1000-1500",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 28,
+  "look": "ardoise",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}
