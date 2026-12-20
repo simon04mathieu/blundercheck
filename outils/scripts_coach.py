@@ -3034,3 +3034,26 @@ _P19 = {
 }
 PERSO.update({k: {"cote": c, "sous_titres": "phrase", "hook": h, "script": sc, "voix": _lu(sc)} for k, (c, h, sc) in _P19.items()})
 QUESTIONS.update({k: v[1] for k, v in _P19.items()})
+
+# 20/12 (Producteur) : file du Scénariste du 19/12 (Moderne mat, Levenfish dame, Dragon accéléré dame ; FR jumeaux Tennison et Mortimer) ; 16 h EN laissé vide
+# → vrai piège de théorie (Espagnole, Berlin : découverte de la tour), vérifiés python-chess + Stockfish 16, deja_fait.py = NOUVEAU
+MF20 = "fen:rnbqk1nr/ppp1ppbp/3p2p1/8/2BPP3/5N2/PPP2PPP/RNBQK2R_b_KQkq_-_1_4"
+LV20 = "fen:rnbqk2r/pp2ppbp/6p1/1B2P3/3N2n1/2N5/PPP3PP/R1BQK2R_b_KQkq_-_2_9"
+BE20 = "fen:r1bqkb1r/pppp1ppp/2nn4/1B2N3/8/8/PPPP1PPP/RNBQR1K1_b_kq_-_0_6"
+DA20 = "fen:r1bq1rk1/pp1pppbp/5np1/n3P3/3N4/1BN1B3/PPP2PPP/R2QK2R_b_KQ_-_0_9"
+_P20 = {
+"moderne_fou_f7_mat_1": ("blancs", "He develops a knight:|develop too, or sacrifice?",
+"""[p """ + MF20 + """] [m Nd7 gaffe] [z e6 1.24 1.2] He develops a knight. [f !b1c3] Develop too? [h] [f c4f7] No! Give [m Bxf7+ brillant] [x impact] your bishop, with check! His king [m Kxf7] takes it. [f f3g5] Now jump in, [m Ng5+] [x impact] with check! The king steps up, [m Kf6] hoping to run. [s tag f6 1.0 TRAPPED] [f d1f3] But your queen [m Qf3# mat] [x impact] drops in right behind: mate! [s tag f3 1.5 CHECKMATE] So don't relax [p """ + MF20 + """] when"""),
+"levenfish_roi_f8_1": ("blancs", "His king steps aside:|take the knight, or sacrifice?",
+"""[p """ + LV20 + """] [m Kf8 gaffe] [z e6 1.24 1.2] His king steps aside. [f !d1g4] Take the knight? [h] [f d4e6] No! Jump [m Ne6+ brillant] [x impact] in, with check! He [m fxe6] takes it. [s tag e6 1.0 GIFT] [f d1d8] Now your queen [m Qxd8+] [x impact] takes his queen, with check! [s tag d8 1.5 QUEEN_WON] A queen for a knight. So never rush [p """ + LV20 + """] when"""),
+"berlin_decouverte_dame_d8_1": ("blancs", "He takes your bishop:|chase his knight, or jump?",
+"""[p """ + BE20 + """] [m Nxb5 gaffe] [z d6 1.24 1.2] He takes your bishop. [f !a2a4] Chase his knight? [h] [f e5c6] No! Jump [m Nxc6+ brillant] [x impact] away: [f e1e8] your rook gives check! [f !d7c6] [s tag c6 1.2 CAN'T_TAKE] So his pawn can't take you. He [m Be7] has to block. [f c6d8] And your knight [m Nxd8] [x impact] grabs his queen! [s tag d8 1.5 QUEEN_WON] So look twice [p """ + BE20 + """] when"""),
+"dragon_acc_fou_f7_1": ("blancs", "Your bishop is attacked:|save it, or sacrifice?",
+"""[p """ + DA20 + """] [m Ne8 gaffe] [z d6 1.24 1.2] His knight retreats. [f !a5b3] Save your bishop? [h] [f b3f7] No! Give [m Bxf7+ brillant] [x impact] it, with check! His king [m Kxf7] takes it. [f d4e6] Now give [m Ne6 brillant] [x impact] your knight too! [s tag e6 1.0 GIFT] He [m dxe6] takes it, [f d1d8] and your queen [m Qxd8] [x impact] takes his queen! [s tag d8 1.5 QUEEN_WON] So don't hurry [p """ + DA20 + """] when"""),
+"tennison_dame_d8_1_fr": ("blancs", "Son pion chasse ton cavalier :|tu recules, ou tu sacrifies ?",
+"""[p """ + T12 + """] [m h6 gaffe] [z f6 1.24 1.2] Son pion chasse [f !h6g5] ton cavalier. Tu recules ? [h] [f g5f7] Non ! Saute [m Nxf7 brillant] [x impact] à côté de son roi. Il [m Kxf7] le prend. [f d3g6] Ton fou [m Bg6+ brillant] [x impact] donne échec, [f d1d8] et découvre ta dame ! Son roi [m Kxg6] le prend. Prends [m Qxd8] [x impact] sa dame ! [s tag d8 1.5 DAME_GAGNÉE] Alors ne te précipite jamais [p """ + T12 + """] quand"""),
+"mortimer_fourchette_e5_1_fr": ("noirs", "Il prend ton pion :|tu attaques son cavalier, ou son fou ?",
+"""[p """ + MO15 + """] [m Nxe5 gaffe] [z d4 1.24 1.2] Il prend ton pion. [f !e7g6] Tu chasses son cavalier ? [h] [f c7c6] Non ! Attaque [m c6 brillant] [x impact] d'abord son fou. Il [m Bc4] recule. [f d8a5] Ta dame [m Qa5+] sort : échec ! [f !a5e1 !a5e5] [s tag a5 1.2 FOURCHETTE] Elle vise aussi le cavalier. Il [m Nc3] bloque. [f a5e5] Prends-le [m Qxe5] [x impact] ! [s tag e5 1.5 +1_PIÈCE] Alors reste vigilant [p """ + MO15 + """] quand"""),
+}
+PERSO.update({k: {"cote": c, "sous_titres": "phrase", "hook": h, "script": sc, "voix": _lu(sc)} for k, (c, h, sc) in _P20.items()})
+QUESTIONS.update({k: v[1] for k, v in _P20.items()})
