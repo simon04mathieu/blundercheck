@@ -1,0 +1,133 @@
+{
+ "nom": "berlin_decouverte_dame_d8_1",
+ "tempo": 1.0,
+ "duree_s": 9.99,
+ "hook": {
+  "texte": "He takes your bishop:|chase his knight, or jump?",
+  "fin": 2.04
+ },
+ "question": {
+  "texte": "He takes your bishop:|chase his knight, or jump?",
+  "t": 6.79
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "He takes your bishop."
+  },
+  {
+   "t": 1.03,
+   "texte": "Chase his knight?"
+  },
+  {
+   "t": 2.04,
+   "texte": "No!"
+  },
+  {
+   "t": 2.46,
+   "texte": "Jump away your rook gives check!"
+  },
+  {
+   "t": 4.24,
+   "texte": "So his pawn can't take you."
+  },
+  {
+   "t": 5.81,
+   "texte": "He has to block."
+  },
+  {
+   "t": 6.66,
+   "texte": "And your knight grabs his queen!"
+  },
+  {
+   "t": 8.37,
+   "texte": "So look twice when"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "Nxb5",
+   "badge": "gaffe"
+  },
+  {
+   "t": 2.6,
+   "coup": "Nxc6+",
+   "badge": "brillant"
+  },
+  {
+   "t": 5.93,
+   "coup": "Be7",
+   "badge": null
+  },
+  {
+   "t": 7.3,
+   "coup": "Nxd8",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 1.03,
+   "type": "fleches"
+  },
+  {
+   "t": 2.04,
+   "type": "fleches"
+  },
+  {
+   "t": 2.6,
+   "type": "coup"
+  },
+  {
+   "t": 3.03,
+   "type": "fleches"
+  },
+  {
+   "t": 3.03,
+   "type": "zoom"
+  },
+  {
+   "t": 4.24,
+   "type": "fleches"
+  },
+  {
+   "t": 4.24,
+   "type": "sticker"
+  },
+  {
+   "t": 5.93,
+   "type": "coup"
+  },
+  {
+   "t": 6.66,
+   "type": "fleches"
+  },
+  {
+   "t": 7.3,
+   "type": "coup"
+  },
+  {
+   "t": 8.37,
+   "type": "sticker"
+  },
+  {
+   "t": 9.08,
+   "type": "position"
+  }
+ ],
+ "musique": "investigations.mp3"
+}

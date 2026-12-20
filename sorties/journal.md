@@ -2604,3 +2604,8 @@
     voix générée : 218 caractères
     silences coupés : voix 18.32 s -> 12.72 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/vienne_decouverte_dame_e7_1.mp4 {"voix_brute_s": 12.7, "tempo": 1.0, "video_s": 12.8, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "investigations.mp3", "mots_transcrits": 42, "minutage": "11 phrases, 8 coups, 0 pauses"}
+## 2026-12-20 00:05 UTC · run 50557217549
+### commandes/perso_berlin_decouverte_dame_d8_1.json
+    Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+    silences coupés : voix 13.76 s -> 9.79 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/berlin_decouverte_dame_d8_1.mp4 {"voix_brute_s": 9.8, "tempo": 1.0, "video_s": 9.8, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "investigations.mp3", "mots_transcrits": 34, "minutage": "8 phrases, 4 coups, 0 pauses"}
