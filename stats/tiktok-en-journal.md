@@ -5279,3 +5279,4 @@ Reference&#32;&#35;15&#46;d4f8da17&#46;1795791095&#46;12e17fb6
 ### 2026-12-20 00:21 publications/tiktok-en/dragon_acc_fou_f7_1.json
 {"publish_id": "v_inbox_file~v2.7721174386254481430", "mode": "brouillon", "vie_privee": null, "legende": "Your bishop is attacked: save it, or sacrifice? 👇 9...Ne8?? 10.Bxf7+!! Kxf7 11.Ne6!! dxe6 12.Qxd8 (Sicilian, Accelerated Dragon) One new trap every day.\n\nOnly real players find this. Found it? Follow.\n\n#chess #chesstactics #chesstraps #chesspuzzle #chesstok #chessgame"}
 {"compte": "BlunderCheck • Chess", "utilisateur": "blundercheck.ches", "abonnes": 90, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
+{"compte": "BlunderCheck • Chess", "utilisateur": "blundercheck.ches", "abonnes": 90, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
