@@ -5266,3 +5266,12 @@ Reference&#32;&#35;15&#46;d4f8da17&#46;1795791095&#46;12e17fb6
 {"compte": "BlunderCheck • Chess", "utilisateur": "blundercheck.ches", "abonnes": 90, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
 {"compte": "BlunderCheck • Chess", "utilisateur": "blundercheck.ches", "abonnes": 90, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
 {"compte": "BlunderCheck • Chess", "utilisateur": "blundercheck.ches", "abonnes": 90, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
+{"compte": "BlunderCheck • Chess", "utilisateur": "blundercheck.ches", "abonnes": 90, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
+### 2026-12-20 00:15 publications/tiktok-en/berlin_decouverte_dame_d8_1.json
+{"publish_id": "v_inbox_file~v2.7721172901545969686", "mode": "brouillon", "vie_privee": null, "legende": "He takes your bishop: chase his knight, or jump? 👇 6...Nxb5?? 7.Nxc6+!! Be7 8.Nxd8 (Ruy Lopez, Berlin) Find your own blunders, free: https://blundercheck.app/try?src=tiktok-en One new trap every day.\n\nMissed it? Follow, you'll get the next one.\n\n#chess #chesstactics #chesstraps #chesspuzzle #chesstok #chessgame\n\nMusic: \"Investigations\" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/"}
+### 2026-12-20 00:15 publications/tiktok-en/dragon_acc_fou_f7_1.json
+ÉCHEC : TikTok PUT https://open-upload-i18n.tiktokapis.com/upload -> 404 : null
+### 2026-12-20 00:15 publications/tiktok-en/levenfish_roi_f8_1.json
+{"publish_id": "v_inbox_file~v2.7721173132236638230", "mode": "brouillon", "vie_privee": null, "legende": "His king steps aside: take the knight, or sacrifice? 👇 9...Kf8?? 10.Ne6+!! fxe6 11.Qxd8+ (Sicilian Dragon, Levenfish) One new trap every day.\n\nOnly real players find this. Found it? Follow.\n\n#chess #chesstactics #chesstraps #chesspuzzle #chesstok #chessgame\n\nMusic: \"Fluffing a Duck\" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/"}
+### 2026-12-20 00:15 publications/tiktok-en/moderne_fou_f7_mat_1.json
+{"publish_id": "v_inbox_file~v2.7721172911779940374", "mode": "brouillon", "vie_privee": null, "legende": "He develops a knight: develop too, or sacrifice? 👇 4...Nd7?? 5.Bxf7+!! Kxf7 6.Ng5+ Kf6 7.Qf3# (Modern Defense) One new trap every day.\n\nMissed it? Follow, you'll get the next one.\n\n#chess #chesstactics #chesstraps #chesspuzzle #chesstok #chessgame"}

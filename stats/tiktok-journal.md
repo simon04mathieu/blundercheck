@@ -5220,3 +5220,8 @@ http.client.IncompleteRead: IncompleteRead(263 bytes read)
 {"compte": "BlunderCheck", "utilisateur": "blundercheckapp", "abonnes": 21, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
 {"compte": "BlunderCheck", "utilisateur": "blundercheckapp", "abonnes": 21, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
 {"compte": "BlunderCheck", "utilisateur": "blundercheckapp", "abonnes": 21, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
+{"compte": "BlunderCheck", "utilisateur": "blundercheckapp", "abonnes": 21, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
+### 2026-12-20 00:15 publications/tiktok/mortimer_fourchette_e5_1_fr.json
+{"publish_id": "v_inbox_file~v2.7721172911779743766", "mode": "brouillon", "vie_privee": null, "legende": "Il prend ton pion : tu attaques son cavalier, ou son fou ? 👇 5.Cxe5?? c6! 6.Fc4 Da5+ 7.Cc3 Dxe5 (Espagnole, piège de Mortimer) Un piège d'échecs par jour.\n\nRaté ? Abonne-toi, tu auras le prochain.\n\n#echecs #chess #echecsfr #chesstok #puzzle"}
+### 2026-12-20 00:15 publications/tiktok/tennison_dame_d8_1_fr.json
+{"publish_id": "v_inbox_file~v2.7721172974082148374", "mode": "brouillon", "vie_privee": null, "legende": "Son pion chasse ton cavalier : tu recules, ou tu sacrifies ? 👇 5...h6?? 6.Cxf7!! Rxf7 7.Fg6+!! Rxg6 8.Dxd8 (gambit Tennison) Un piège d'échecs par jour.\n\nÉcris ton coup en commentaire, puis abonne-toi pour celui de demain.\n\n#echecs #chess #echecsfr #chesstok #puzzle"}
