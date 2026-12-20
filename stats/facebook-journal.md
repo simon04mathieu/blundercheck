@@ -446,3 +446,5 @@
 {"reseau": "facebook", "id": "2336676856908762", "ok": true}
 ### 2026-12-19 18:02 publications/facebook/caro_chasse_roi_h3_1.json
 {"reseau": "facebook", "id": "1204671812120747", "ok": true}
+### 2026-12-20 09:01 publications/facebook/moderne_fou_f7_mat_1.json
+{"reseau": "facebook", "id": "1719699326408673", "ok": true}
