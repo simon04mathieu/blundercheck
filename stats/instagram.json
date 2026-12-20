@@ -1,8 +1,40 @@
 {
- "releve": "2026-12-19T19:58:36Z",
+ "releve": "2026-12-20T20:18:57Z",
  "compte": "blundercheckapp",
  "abonnes": 7,
  "publications": [
+  {
+   "id": "18132767671875207",
+   "caption": "Il prend ton pion : tu attaques son cavalier, ou son fou ? 👇 5.Cxe5?? c6! 6.Fc4 ",
+   "comments_count": 0,
+   "like_count": 1,
+   "media_product_type": "REELS",
+   "permalink": "https://www.instagram.com/reel/DhLf9YGA4dS/",
+   "timestamp": "2026-12-20T18:02:08+0000",
+   "insights": {
+    "views": 161,
+    "reach": 119,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 1
+   }
+  },
+  {
+   "id": "18110430329649439",
+   "caption": "Son pion chasse ton cavalier : tu recules, ou tu sacrifies ? 👇 5...h6?? 6.Cxf7!!",
+   "comments_count": 0,
+   "like_count": 4,
+   "media_product_type": "REELS",
+   "permalink": "https://www.instagram.com/reel/DhK2zgRB7PK/",
+   "timestamp": "2026-12-20T12:02:24+0000",
+   "insights": {
+    "views": 218,
+    "reach": 121,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 5
+   }
+  },
   {
    "id": "18007968383806736",
    "caption": "Sa dame sort : tu développes, ou tu sacrifies ? 👇 12...Df6?? 13.Fxf7+!! Dxf7 14.",
@@ -12,8 +44,8 @@
    "permalink": "https://www.instagram.com/reel/DhI7PAigyMM/",
    "timestamp": "2026-12-19T18:02:32+0000",
    "insights": {
-    "views": 179,
-    "reach": 118,
+    "views": 182,
+    "reach": 120,
     "shares": 0,
     "saved": 0,
     "total_interactions": 1
@@ -449,38 +481,6 @@
     "shares": 0,
     "saved": 0,
     "total_interactions": 2
-   }
-  },
-  {
-   "id": "18142127050640344",
-   "caption": "Il vient de gaffer. Tu vois pourquoi ? 👇 7...Cc6?? 8.Ca4 ! enferme la dame. (déf",
-   "comments_count": 0,
-   "like_count": 0,
-   "media_product_type": "REELS",
-   "permalink": "https://www.instagram.com/reel/Dgk3_-MhCfJ/",
-   "timestamp": "2026-12-05T18:01:54+0000",
-   "insights": {
-    "views": 154,
-    "reach": 111,
-    "shares": 0,
-    "saved": 0,
-    "total_interactions": 0
-   }
-  },
-  {
-   "id": "17996658867098030",
-   "caption": "Le roi arrive : pion du bord, ou du milieu ? 👇 2.b6 !! puis c6 ! (percée à trois",
-   "comments_count": 0,
-   "like_count": 1,
-   "media_product_type": "REELS",
-   "permalink": "https://www.instagram.com/reel/DgkO4uNtN3z/",
-   "timestamp": "2026-12-05T12:02:37+0000",
-   "insights": {
-    "views": 166,
-    "reach": 123,
-    "shares": 0,
-    "saved": 0,
-    "total_interactions": 1
    }
   }
  ],
