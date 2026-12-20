@@ -448,3 +448,5 @@
 {"reseau": "facebook", "id": "1204671812120747", "ok": true}
 ### 2026-12-20 09:01 publications/facebook/moderne_fou_f7_mat_1.json
 {"reseau": "facebook", "id": "1719699326408673", "ok": true}
+### 2026-12-20 12:02 publications/facebook/levenfish_roi_f8_1.json
+{"reseau": "facebook", "id": "1465056795781204", "ok": true}
