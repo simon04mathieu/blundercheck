@@ -2664,3 +2664,7 @@
     voix générée : 301 caractères
     silences coupés : voix 22.64 s -> 16.45 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/kid_averbakh_pin_f6_1_fr.mp4 {"voix_brute_s": 16.4, "tempo": 1.0, "video_s": 16.5, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "kitty_down_the_stairs.mp3", "mots_transcrits": 53, "minutage": "15 phrases, 10 coups, 0 pauses"}
+### commandes/perso_vienne_decouverte_dame_e7_1_fr.json
+    voix générée : 239 caractères
+    silences coupés : voix 17.84 s -> 13.75 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/vienne_decouverte_dame_e7_1_fr.mp4 {"voix_brute_s": 13.8, "tempo": 1.0, "video_s": 13.8, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "chicago.mp3", "mots_transcrits": 45, "minutage": "11 phrases, 8 coups, 0 pauses"}

@@ -1,0 +1,193 @@
+{
+ "nom": "vienne_decouverte_dame_e7_1_fr",
+ "tempo": 1.0,
+ "duree_s": 13.87,
+ "hook": {
+  "texte": "Son pion attaque le tien :|tu le prends, ou tu sautes ?",
+  "fin": 2.81
+ },
+ "question": {
+  "texte": "Son pion attaque le tien :|tu le prends, ou tu sautes ?",
+  "t": 10.67
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "Son pion attaque le tien."
+  },
+  {
+   "t": 1.41,
+   "texte": "Tu le prends ?"
+  },
+  {
+   "t": 2.81,
+   "texte": "Non !"
+  },
+  {
+   "t": 3.32,
+   "texte": "Saute sur sa dame !"
+  },
+  {
+   "t": 4.27,
+   "texte": "Elle glisse."
+  },
+  {
+   "t": 5.02,
+   "texte": "Donne ton cavalier avec échec !"
+  },
+  {
+   "t": 6.89,
+   "texte": "Sa dame le prend."
+  },
+  {
+   "t": 7.88,
+   "texte": "Ton pion prend et ta dame donne échec !"
+  },
+  {
+   "t": 10.67,
+   "texte": "Elle ne peut que bloquer."
+  },
+  {
+   "t": 12.0,
+   "texte": "Prends-la !"
+  },
+  {
+   "t": 12.47,
+   "texte": "Alors regarde plus loin quand"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "d6",
+   "badge": "gaffe"
+  },
+  {
+   "t": 3.48,
+   "coup": "Nd5",
+   "badge": null
+  },
+  {
+   "t": 4.47,
+   "coup": "Qd7",
+   "badge": null
+  },
+  {
+   "t": 5.28,
+   "coup": "Nxc7+",
+   "badge": "brillant"
+  },
+  {
+   "t": 7.35,
+   "coup": "Qxc7",
+   "badge": null
+  },
+  {
+   "t": 8.28,
+   "coup": "exd6+",
+   "badge": "brillant"
+  },
+  {
+   "t": 11.37,
+   "coup": "Qe7",
+   "badge": null
+  },
+  {
+   "t": 12.17,
+   "coup": "dxe7",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 1.41,
+   "type": "fleches"
+  },
+  {
+   "t": 2.81,
+   "type": "fleches"
+  },
+  {
+   "t": 2.81,
+   "type": "zoom"
+  },
+  {
+   "t": 3.48,
+   "type": "coup"
+  },
+  {
+   "t": 4.27,
+   "type": "fleches"
+  },
+  {
+   "t": 4.47,
+   "type": "coup"
+  },
+  {
+   "t": 5.02,
+   "type": "fleches"
+  },
+  {
+   "t": 5.02,
+   "type": "zoom"
+  },
+  {
+   "t": 5.28,
+   "type": "coup"
+  },
+  {
+   "t": 7.35,
+   "type": "coup"
+  },
+  {
+   "t": 7.88,
+   "type": "fleches"
+  },
+  {
+   "t": 8.28,
+   "type": "coup"
+  },
+  {
+   "t": 8.62,
+   "type": "fleches"
+  },
+  {
+   "t": 10.67,
+   "type": "sticker"
+  },
+  {
+   "t": 11.37,
+   "type": "coup"
+  },
+  {
+   "t": 12.0,
+   "type": "fleches"
+  },
+  {
+   "t": 12.17,
+   "type": "coup"
+  },
+  {
+   "t": 12.48,
+   "type": "sticker"
+  },
+  {
+   "t": 13.27,
+   "type": "position"
+  }
+ ],
+ "musique": "chicago.mp3"
+}
