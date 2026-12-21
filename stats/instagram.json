@@ -1,8 +1,40 @@
 {
- "releve": "2026-12-20T20:18:57Z",
+ "releve": "2026-12-21T23:16:07Z",
  "compte": "blundercheckapp",
  "abonnes": 7,
  "publications": [
+  {
+   "id": "18125852993078997",
+   "caption": "Son pion attaque le tien : tu le prends, ou tu sautes ? 👇 6...d6?? 7.Cd5! Dd7 8.",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "REELS",
+   "permalink": "https://www.instagram.com/reel/DhOEvi3hv5-/",
+   "timestamp": "2026-12-21T18:02:18+0000",
+   "insights": {
+    "views": 181,
+    "reach": 118,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0
+   }
+  },
+  {
+   "id": "18130272781687301",
+   "caption": "Il avance un pion : tu l'évites, ou tu le prends ? 👇 5...e5?? 6.dxe5 dxe5 7.Dxd8",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "REELS",
+   "permalink": "https://www.instagram.com/reel/DhNbjJph1fA/",
+   "timestamp": "2026-12-21T12:02:05+0000",
+   "insights": {
+    "views": 195,
+    "reach": 129,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0
+   }
+  },
   {
    "id": "18132767671875207",
    "caption": "Il prend ton pion : tu attaques son cavalier, ou son fou ? 👇 5.Cxe5?? c6! 6.Fc4 ",
@@ -12,8 +44,8 @@
    "permalink": "https://www.instagram.com/reel/DhLf9YGA4dS/",
    "timestamp": "2026-12-20T18:02:08+0000",
    "insights": {
-    "views": 161,
-    "reach": 119,
+    "views": 163,
+    "reach": 120,
     "shares": 0,
     "saved": 0,
     "total_interactions": 1
@@ -449,38 +481,6 @@
     "shares": 0,
     "saved": 0,
     "total_interactions": 1
-   }
-  },
-  {
-   "id": "18118282136152673",
-   "caption": "Il vient de gaffer. Tu vois pourquoi ? 👇 5...f6?? 6.Dh5+ g6 7.Cxg6 ! hxg6 8.Dxh8",
-   "comments_count": 0,
-   "like_count": 0,
-   "media_product_type": "REELS",
-   "permalink": "https://www.instagram.com/reel/Dgncz0xBy3G/",
-   "timestamp": "2026-12-06T18:01:57+0000",
-   "insights": {
-    "views": 144,
-    "reach": 115,
-    "shares": 0,
-    "saved": 0,
-    "total_interactions": 0
-   }
-  },
-  {
-   "id": "17959036356316278",
-   "caption": "Fou gratuit : tu prends, ou tu laisses ? 👇 11.axb4 !! puis 13.Dxc6+ !! 14.Fa6# (",
-   "comments_count": 0,
-   "like_count": 2,
-   "media_product_type": "REELS",
-   "permalink": "https://www.instagram.com/reel/DgmznejhiNC/",
-   "timestamp": "2026-12-06T12:02:01+0000",
-   "insights": {
-    "views": 131,
-    "reach": 107,
-    "shares": 0,
-    "saved": 0,
-    "total_interactions": 2
    }
   }
  ],
