@@ -2652,3 +2652,7 @@
     Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
     silences coupés : voix 13.04 s -> 8.64 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/benko_pin_cavalier_d6_1.mp4 {"voix_brute_s": 8.6, "tempo": 1.0, "video_s": 8.7, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "chicago.mp3", "mots_transcrits": 31, "minutage": "8 phrases, 4 coups, 0 pauses"}
+### commandes/perso_cambridge_fourchette_c4_1.json
+    voix générée : 202 caractères
+    silences coupés : voix 17.20 s -> 12.22 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/cambridge_fourchette_c4_1.mp4 {"voix_brute_s": 12.2, "tempo": 1.0, "video_s": 12.3, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "fluffing_a_duck.mp3", "mots_transcrits": 38, "minutage": "10 phrases, 6 coups, 0 pauses"}

@@ -1,0 +1,163 @@
+{
+ "nom": "cambridge_fourchette_c4_1",
+ "tempo": 1.0,
+ "duree_s": 12.32,
+ "hook": {
+  "texte": "He castles:|develop, or strike?",
+  "fin": 2.06
+ },
+ "question": {
+  "texte": "He castles:|develop, or strike?",
+  "t": 9.12
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "He castles."
+  },
+  {
+   "t": 0.93,
+   "texte": "Develop calmly?"
+  },
+  {
+   "t": 2.06,
+   "texte": "No!"
+  },
+  {
+   "t": 2.36,
+   "texte": "Take his bishop!"
+  },
+  {
+   "t": 3.25,
+   "texte": "He takes back."
+  },
+  {
+   "t": 4.14,
+   "texte": "Now one pawn does two jobs!"
+  },
+  {
+   "t": 6.05,
+   "texte": "It hits his bishop, and opens your queen!"
+  },
+  {
+   "t": 8.2,
+   "texte": "He saves the bishop."
+  },
+  {
+   "t": 9.25,
+   "texte": "Your queen grabs the knight!"
+  },
+  {
+   "t": 10.76,
+   "texte": "So stay sharp when"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "O-O",
+   "badge": "gaffe"
+  },
+  {
+   "t": 2.66,
+   "coup": "Nxg5",
+   "badge": null
+  },
+  {
+   "t": 3.46,
+   "coup": "Nxg5",
+   "badge": null
+  },
+  {
+   "t": 4.92,
+   "coup": "dxc4",
+   "badge": "brillant"
+  },
+  {
+   "t": 8.32,
+   "coup": "Bxc4",
+   "badge": null
+  },
+  {
+   "t": 9.73,
+   "coup": "Qxg5",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 0.93,
+   "type": "fleches"
+  },
+  {
+   "t": 2.06,
+   "type": "fleches"
+  },
+  {
+   "t": 2.66,
+   "type": "coup"
+  },
+  {
+   "t": 3.46,
+   "type": "coup"
+  },
+  {
+   "t": 4.19,
+   "type": "fleches"
+  },
+  {
+   "t": 4.19,
+   "type": "zoom"
+  },
+  {
+   "t": 4.92,
+   "type": "coup"
+  },
+  {
+   "t": 6.05,
+   "type": "fleches"
+  },
+  {
+   "t": 6.05,
+   "type": "sticker"
+  },
+  {
+   "t": 8.32,
+   "type": "coup"
+  },
+  {
+   "t": 9.25,
+   "type": "fleches"
+  },
+  {
+   "t": 9.25,
+   "type": "zoom"
+  },
+  {
+   "t": 9.73,
+   "type": "coup"
+  },
+  {
+   "t": 10.76,
+   "type": "sticker"
+  },
+  {
+   "t": 11.71,
+   "type": "position"
+  }
+ ],
+ "musique": "fluffing_a_duck.mp3"
+}
