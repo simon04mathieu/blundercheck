@@ -1,0 +1,125 @@
+{
+ "nom": "benko_pin_cavalier_d6_1",
+ "tempo": 1.0,
+ "duree_s": 8.68,
+ "hook": {
+  "texte": "He grabs your pawn:|hit his knight, or pin his pawn?",
+  "fin": 1.8
+ },
+ "question": {
+  "texte": "He grabs your pawn:|hit his knight, or pin his pawn?",
+  "t": 5.48
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "He grabs your pawn."
+  },
+  {
+   "t": 1.07,
+   "texte": "Hit his knight?"
+  },
+  {
+   "t": 1.8,
+   "texte": "No!"
+  },
+  {
+   "t": 2.23,
+   "texte": "Bring your queen!"
+  },
+  {
+   "t": 2.94,
+   "texte": "He runs back to be safe."
+  },
+  {
+   "t": 4.49,
+   "texte": "Now his pawn is pinned!"
+  },
+  {
+   "t": 5.8,
+   "texte": "Jump in mate!"
+  },
+  {
+   "t": 6.9,
+   "texte": "Always look for a trap when"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "Nxe4",
+   "badge": "gaffe"
+  },
+  {
+   "t": 2.31,
+   "coup": "Qe2",
+   "badge": null
+  },
+  {
+   "t": 3.11,
+   "coup": "Nf6",
+   "badge": null
+  },
+  {
+   "t": 6.06,
+   "coup": "Nd6#",
+   "badge": "mat"
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 1.07,
+   "type": "fleches"
+  },
+  {
+   "t": 1.8,
+   "type": "fleches"
+  },
+  {
+   "t": 2.31,
+   "type": "coup"
+  },
+  {
+   "t": 3.11,
+   "type": "coup"
+  },
+  {
+   "t": 4.5,
+   "type": "fleches"
+  },
+  {
+   "t": 4.5,
+   "type": "sticker"
+  },
+  {
+   "t": 5.81,
+   "type": "fleches"
+  },
+  {
+   "t": 6.06,
+   "type": "coup"
+  },
+  {
+   "t": 6.9,
+   "type": "sticker"
+  },
+  {
+   "t": 8.01,
+   "type": "position"
+  }
+ ],
+ "musique": "chicago.mp3"
+}

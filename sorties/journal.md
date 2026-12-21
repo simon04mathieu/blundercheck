@@ -2647,3 +2647,8 @@
     Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
     silences coupés : voix 14.88 s -> 10.36 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/levenfish_roi_f8_1.mp4 {"voix_brute_s": 10.4, "tempo": 1.0, "video_s": 10.4, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "fluffing_a_duck.mp3", "mots_transcrits": 35, "minutage": "8 phrases, 4 coups, 0 pauses"}
+## 2026-12-21 00:10 UTC · run 50698915707
+### commandes/perso_benko_pin_cavalier_d6_1.json
+    Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+    silences coupés : voix 13.04 s -> 8.64 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/benko_pin_cavalier_d6_1.mp4 {"voix_brute_s": 8.6, "tempo": 1.0, "video_s": 8.7, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "chicago.mp3", "mots_transcrits": 31, "minutage": "8 phrases, 4 coups, 0 pauses"}
