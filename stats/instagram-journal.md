@@ -253,3 +253,5 @@
 {"reseau": "instagram", "id": "18110430329649439"}
 ### 2026-12-20 18:02 publications/instagram/mortimer_fourchette_e5_1_fr.json
 {"reseau": "instagram", "id": "18132767671875207"}
+### 2026-12-21 12:02 publications/instagram/kid_averbakh_pin_f6_1_fr.json
+{"reseau": "instagram", "id": "18130272781687301"}

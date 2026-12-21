@@ -475,3 +475,5 @@ jeton Threads renouvelé (valable 60 jours)
 {"reseau": "threads", "id": "17916576993598934"}
 ### 2026-12-21 09:02 publications/threads/kgd_fourchette_tour_h1_1.json
 {"reseau": "threads", "id": "18133349965881158"}
+### 2026-12-21 12:03 publications/threads/benko_pin_cavalier_d6_1.json
+{"reseau": "threads", "id": "18108164522638963"}

@@ -435,3 +435,5 @@ jeton Instagram EN renouvelé (valable 60 jours)
 {"reseau": "instagram-en", "id": "18131704559313042"}
 ### 2026-12-21 09:02 publications/instagram-en/kgd_fourchette_tour_h1_1.json
 {"reseau": "instagram-en", "id": "18123149893808939"}
+### 2026-12-21 12:04 publications/instagram-en/benko_pin_cavalier_d6_1.json
+{"reseau": "instagram-en", "id": "18112946510458205"}

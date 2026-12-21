@@ -456,3 +456,5 @@
 {"reseau": "facebook", "id": "1882681906078027", "ok": true}
 ### 2026-12-21 09:01 publications/facebook/kgd_fourchette_tour_h1_1.json
 {"reseau": "facebook", "id": "3471954286324349", "ok": true}
+### 2026-12-21 12:02 publications/facebook/benko_pin_cavalier_d6_1.json
+{"reseau": "facebook", "id": "1162432706565512", "ok": true}
