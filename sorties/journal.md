@@ -2668,3 +2668,8 @@
     voix générée : 239 caractères
     silences coupés : voix 17.84 s -> 13.75 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/vienne_decouverte_dame_e7_1_fr.mp4 {"voix_brute_s": 13.8, "tempo": 1.0, "video_s": 13.8, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "chicago.mp3", "mots_transcrits": 45, "minutage": "11 phrases, 8 coups, 0 pauses"}
+## 2026-12-21 00:15 UTC · run 50699456180
+### commandes/perso_benko_pin_cavalier_d6_1.json
+    Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+    silences coupés : voix 14.48 s -> 9.12 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/benko_pin_cavalier_d6_1.mp4 {"voix_brute_s": 9.1, "tempo": 1.0, "video_s": 9.2, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "chicago.mp3", "mots_transcrits": 34, "minutage": "8 phrases, 4 coups, 0 pauses"}
