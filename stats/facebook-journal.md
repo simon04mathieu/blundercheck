@@ -454,3 +454,5 @@
 {"reseau": "facebook", "id": "2777899199292277", "ok": true}
 ### 2026-12-20 18:02 publications/facebook/dragon_acc_fou_f7_1.json
 {"reseau": "facebook", "id": "1882681906078027", "ok": true}
+### 2026-12-21 09:01 publications/facebook/kgd_fourchette_tour_h1_1.json
+{"reseau": "facebook", "id": "3471954286324349", "ok": true}
