@@ -1,0 +1,151 @@
+{
+ "nom": "kgd_fourchette_tour_h1_1",
+ "tempo": 1.0,
+ "duree_s": 8.96,
+ "hook": {
+  "texte": "His pawn takes yours:|take his knight, or check?",
+  "fin": 2.38
+ },
+ "question": {
+  "texte": "His pawn takes yours:|take his knight, or check?",
+  "t": 5.76
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "His pawn takes yours."
+  },
+  {
+   "t": 1.39,
+   "texte": "Take his knight?"
+  },
+  {
+   "t": 2.38,
+   "texte": "No!"
+  },
+  {
+   "t": 2.79,
+   "texte": "Check, with your queen!"
+  },
+  {
+   "t": 3.88,
+   "texte": "He hits her."
+  },
+  {
+   "t": 4.67,
+   "texte": "Run, taking a pawn, with check!"
+  },
+  {
+   "t": 6.48,
+   "texte": "He blocks."
+  },
+  {
+   "t": 6.99,
+   "texte": "Grab the rook!"
+  },
+  {
+   "t": 7.8,
+   "texte": "That's what happens when"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "fxe5",
+   "badge": "gaffe"
+  },
+  {
+   "t": 2.95,
+   "coup": "Qh4+",
+   "badge": null
+  },
+  {
+   "t": 4.06,
+   "coup": "g3",
+   "badge": null
+  },
+  {
+   "t": 5.1,
+   "coup": "Qxe4+",
+   "badge": null
+  },
+  {
+   "t": 6.62,
+   "coup": "Qe2",
+   "badge": null
+  },
+  {
+   "t": 7.42,
+   "coup": "Qxh1",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 1.39,
+   "type": "fleches"
+  },
+  {
+   "t": 2.38,
+   "type": "fleches"
+  },
+  {
+   "t": 2.95,
+   "type": "coup"
+  },
+  {
+   "t": 4.06,
+   "type": "coup"
+  },
+  {
+   "t": 4.67,
+   "type": "fleches"
+  },
+  {
+   "t": 4.67,
+   "type": "zoom"
+  },
+  {
+   "t": 5.1,
+   "type": "coup"
+  },
+  {
+   "t": 6.48,
+   "type": "sticker"
+  },
+  {
+   "t": 6.62,
+   "type": "coup"
+  },
+  {
+   "t": 6.99,
+   "type": "fleches"
+  },
+  {
+   "t": 7.42,
+   "type": "coup"
+  },
+  {
+   "t": 7.95,
+   "type": "sticker"
+  },
+  {
+   "t": 8.56,
+   "type": "position"
+  }
+ ],
+ "musique": "sneaky_spelunking.mp3"
+}

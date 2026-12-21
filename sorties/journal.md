@@ -2656,3 +2656,7 @@
     voix générée : 202 caractères
     silences coupés : voix 17.20 s -> 12.22 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/cambridge_fourchette_c4_1.mp4 {"voix_brute_s": 12.2, "tempo": 1.0, "video_s": 12.3, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "fluffing_a_duck.mp3", "mots_transcrits": 38, "minutage": "10 phrases, 6 coups, 0 pauses"}
+### commandes/perso_kgd_fourchette_tour_h1_1.json
+    voix générée : 162 caractères
+    silences coupés : voix 13.84 s -> 8.84 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/kgd_fourchette_tour_h1_1.mp4 {"voix_brute_s": 8.8, "tempo": 1.0, "video_s": 8.9, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "sneaky_spelunking.mp3", "mots_transcrits": 30, "minutage": "9 phrases, 6 coups, 0 pauses"}
