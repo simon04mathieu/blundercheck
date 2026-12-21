@@ -5374,3 +5374,8 @@ http.client.IncompleteRead: IncompleteRead(263 bytes read)
 {"compte": "BlunderCheck", "utilisateur": "blundercheckapp", "abonnes": 21, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
 {"compte": "BlunderCheck", "utilisateur": "blundercheckapp", "abonnes": 21, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
 {"compte": "BlunderCheck", "utilisateur": "blundercheckapp", "abonnes": 21, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
+{"compte": "BlunderCheck", "utilisateur": "blundercheckapp", "abonnes": 21, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
+### 2026-12-21 00:20 publications/tiktok/kid_averbakh_pin_f6_1_fr.json
+{"publish_id": "v_inbox_file~v2.7721545134080296982", "mode": "brouillon", "vie_privee": null, "legende": "Il avance un pion : tu l'évites, ou tu le prends ? 👇 5...e5?? 6.dxe5 dxe5 7.Dxd8+ Rxd8 8.Cd5 h6 9.Fxf6+ Fxf6 10.Cxf6 (Est-indienne, Averbakh) Un piège d'échecs par jour.\n\nTrouvé en 3 secondes ? Abonne-toi et prouve-le demain.\n\n#echecs #chess #echecsfr #chesstok #puzzle"}
+### 2026-12-21 00:20 publications/tiktok/vienne_decouverte_dame_e7_1_fr.json
+{"publish_id": "v_inbox_file~v2.7721544840080934934", "mode": "brouillon", "vie_privee": null, "legende": "Son pion attaque le tien : tu le prends, ou tu sautes ? 👇 6...d6?? 7.Cd5! Dd7 8.Cxc7+!! Dxc7 9.exd6+ De7 10.dxe7 (partie viennoise) Un piège d'échecs par jour.\n\nSeuls les vrais joueurs trouvent. Trouvé ? Abonne-toi.\n\n#echecs #chess #echecsfr #chesstok #puzzle"}
