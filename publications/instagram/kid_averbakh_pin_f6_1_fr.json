@@ -1,0 +1,29 @@
+{
+ "legende": "Il avance un pion : tu l'évites, ou tu le prends ? 👇 5...e5?? 6.dxe5 dxe5 7.Dxd8+ Rxd8 8.Cd5 h6 9.Fxf6+ Fxf6 10.Cxf6 (Est-indienne, Averbakh) Un piège d'échecs par jour.\n\n#echecs #chess #echecsfr",
+ "envoyer_apres": "2026-12-21T13:00:00+01:00",
+ "fichier": "sorties/kid_averbakh_pin_f6_1_fr.mp4",
+ "concept": "kid_averbakh_pin_f6",
+ "format": "TACTIQUE",
+ "langue": "fr",
+ "duree": 16.4,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "clouage, pièce gagnée",
+  "langue": "fr",
+  "duree_s": 16,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "kid_averbakh_pin_f6",
+  "niveau": "1000-1500",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 32,
+  "look": "corail",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}

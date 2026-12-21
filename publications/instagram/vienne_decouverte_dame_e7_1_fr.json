@@ -1,0 +1,29 @@
+{
+ "legende": "Son pion attaque le tien : tu le prends, ou tu sautes ? 👇 6...d6?? 7.Cd5! Dd7 8.Cxc7+!! Dxc7 9.exd6+ De7 10.dxe7 (partie viennoise) Un piège d'échecs par jour.\n\n#echecs #chess #echecsfr",
+ "envoyer_apres": "2026-12-21T19:00:00+01:00",
+ "fichier": "sorties/vienne_decouverte_dame_e7_1_fr.mp4",
+ "concept": "vienne_decouverte_dame_e7",
+ "format": "TACTIQUE",
+ "langue": "fr",
+ "duree": 13.9,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "dame piégée, dame gagnée",
+  "langue": "fr",
+  "duree_s": 13,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "vienne_decouverte_dame_e7",
+  "niveau": "1000-1500",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 31,
+  "look": "papier",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}

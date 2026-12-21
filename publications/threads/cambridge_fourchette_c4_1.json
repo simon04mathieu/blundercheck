@@ -1,0 +1,29 @@
+{
+ "legende": "He castles: develop, or strike? 👇 8.O-O?? Nxg5 9.Nxg5 dxc4! 10.Bxc4 Qxg5 (Queen's Gambit Declined, Cambridge Springs; 10.Nxf7 holds longer) Find your own blunders, free: https://blundercheck.app/try?src=threads-en\n\n#chess #chesstactics #chesstraps",
+ "envoyer_apres": "2026-12-21T16:00:00+01:00",
+ "fichier": "sorties/cambridge_fourchette_c4_1.mp4",
+ "concept": "cambridge_fourchette_c4",
+ "format": "TACTIQUE",
+ "langue": "en",
+ "duree": 12.3,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "double attaque du pion, pièce gagnée",
+  "langue": "en",
+  "duree_s": 12,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "cambridge_fourchette_c4",
+  "niveau": "1000-1500",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 32,
+  "look": "mono",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}

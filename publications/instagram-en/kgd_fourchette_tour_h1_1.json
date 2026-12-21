@@ -1,0 +1,29 @@
+{
+ "legende": "His pawn takes yours: take his knight, or check? 👇 3.fxe5?? Qh4+! 4.g3 Qxe4+ 5.Qe2 Qxh1 (King's Gambit Declined) One new trap every day.\n\n#chess #chesstactics #chesstraps",
+ "envoyer_apres": "2026-12-21T10:00:00+01:00",
+ "fichier": "sorties/kgd_fourchette_tour_h1_1.mp4",
+ "concept": "kgd_fourchette_tour_h1",
+ "format": "TACTIQUE",
+ "langue": "en",
+ "duree": 10.3,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "fourchette roi + tour, tour gagnée",
+  "langue": "en",
+  "duree_s": 10,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "kgd_fourchette_tour_h1",
+  "niveau": "1000-1500",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 32,
+  "look": "ardoise",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}

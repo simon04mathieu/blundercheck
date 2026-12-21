@@ -558,6 +558,31 @@
   "ligne_uci": ""
  },
  {
+  "nom": "benko_pin_cavalier_d6_1",
+  "langue": "en",
+  "concept": "benko_pin_cavalier_d6",
+  "sujet": "He grabs your pawn: hit his knight, or pin his pawn? ♟️",
+  "reseaux": {
+   "youtube": "programmé 2026-12-21",
+   "tiktok-en": "programmé 2026-12-21",
+   "facebook": "programmé 2026-12-21",
+   "threads": "programmé 2026-12-21"
+  },
+  "statut": "programmé",
+  "test": null,
+  "variante": null,
+  "position_depart": "rnbqkb1r/3ppppp/5n2/1NpP4/1p2P3/8/PP3PPP/R1BQKBNR b",
+  "position_finale": "rnbqkb1r/3ppppp/5n2/1NpP4/1p2P3/8/PP3PPP/R1BQKBNR b",
+  "positions": [
+   "rnbqkb1r/3ppppp/3N1n2/2pP4/1p6/8/PP2QPPP/R1B1KBNR b",
+   "rnbqkb1r/3ppppp/5n2/1NpP4/1p2P3/8/PP3PPP/R1BQKBNR b",
+   "rnbqkb1r/3ppppp/5n2/1NpP4/1p6/8/PP2QPPP/R1B1KBNR w",
+   "rnbqkb1r/3ppppp/8/1NpP4/1p2n3/8/PP2QPPP/R1B1KBNR b",
+   "rnbqkb1r/3ppppp/8/1NpP4/1p2n3/8/PP3PPP/R1BQKBNR w"
+  ],
+  "ligne_uci": ""
+ },
+ {
   "nom": "berger",
   "langue": "fr",
   "concept": "berger",
@@ -582,12 +607,12 @@
   "concept": "berlin_decouverte_dame_d8",
   "sujet": "He takes your bishop: chase his knight, or jump? ♟️",
   "reseaux": {
-   "youtube": "programmé 2026-12-20",
-   "tiktok-en": "programmé 2026-12-20",
-   "facebook": "programmé 2026-12-20",
-   "threads": "programmé 2026-12-20"
+   "youtube": "publié 2026-12-20",
+   "tiktok-en": "publié 2026-12-20",
+   "facebook": "publié 2026-12-20",
+   "threads": "publié 2026-12-20"
   },
-  "statut": "programmé",
+  "statut": "publié",
   "test": null,
   "variante": null,
   "position_depart": "r1bqkb1r/pppp1ppp/2nn4/1B2N3/8/8/PPPP1PPP/RNBQR1K1 b",
@@ -667,6 +692,33 @@
    "rnb2rk1/pp3ppp/2p5/4N3/2BqnN2/8/PPPP2PP/R1BQ2KR w",
    "rnbq1rk1/pp3ppp/2p5/3NN3/2B1n3/8/PPPP2PP/R1BQ2KR w",
    "rnbq1rk1/pp3ppp/2p5/4N3/2B1nN2/8/PPPP2PP/R1BQ2KR b"
+  ],
+  "ligne_uci": ""
+ },
+ {
+  "nom": "cambridge_fourchette_c4_1",
+  "langue": "en",
+  "concept": "cambridge_fourchette_c4",
+  "sujet": "He castles: develop, or strike? ♟️",
+  "reseaux": {
+   "youtube": "programmé 2026-12-21",
+   "tiktok-en": "programmé 2026-12-21",
+   "facebook": "programmé 2026-12-21",
+   "threads": "programmé 2026-12-21"
+  },
+  "statut": "programmé",
+  "test": null,
+  "variante": null,
+  "position_depart": "r1b1kb1r/pp1n1ppp/2p1p3/q2p2B1/2PPn3/2NBPN2/PP3PPP/R2QK2R w",
+  "position_finale": "r1b1kb1r/pp1n1ppp/2p1p3/q2p2B1/2PPn3/2NBPN2/PP3PPP/R2QK2R w",
+  "positions": [
+   "r1b1kb1r/pp1n1ppp/2p1p3/6q1/2BP4/2N1P3/PP3PPP/R2Q1RK1 w",
+   "r1b1kb1r/pp1n1ppp/2p1p3/q2p2B1/2PPn3/2NBPN2/PP3PPP/R2Q1RK1 b",
+   "r1b1kb1r/pp1n1ppp/2p1p3/q2p2B1/2PPn3/2NBPN2/PP3PPP/R2QK2R w",
+   "r1b1kb1r/pp1n1ppp/2p1p3/q2p2N1/2PP4/2NBP3/PP3PPP/R2Q1RK1 b",
+   "r1b1kb1r/pp1n1ppp/2p1p3/q2p2n1/2PP4/2NBPN2/PP3PPP/R2Q1RK1 w",
+   "r1b1kb1r/pp1n1ppp/2p1p3/q5N1/2BP4/2N1P3/PP3PPP/R2Q1RK1 b",
+   "r1b1kb1r/pp1n1ppp/2p1p3/q5N1/2pP4/2NBP3/PP3PPP/R2Q1RK1 w"
   ],
   "ligne_uci": ""
  },
@@ -1978,12 +2030,12 @@
   "concept": "dragon_acc_fou_f7",
   "sujet": "Your bishop is attacked: save it, or sacrifice? ♟️",
   "reseaux": {
-   "youtube": "programmé 2026-12-20",
-   "tiktok-en": "programmé 2026-12-20",
-   "facebook": "programmé 2026-12-20",
-   "threads": "programmé 2026-12-20"
+   "youtube": "publié 2026-12-20",
+   "tiktok-en": "publié 2026-12-20",
+   "facebook": "publié 2026-12-20",
+   "threads": "publié 2026-12-20"
   },
-  "statut": "programmé",
+  "statut": "publié",
   "test": null,
   "variante": null,
   "position_depart": "r1bq1rk1/pp1pppbp/5np1/n3P3/3N4/1BN1B3/PPP2PPP/R2QK2R b",
@@ -3669,6 +3721,33 @@
   "ligne_uci": "d1d4 c5d4 e1e7 a7b6 f4d4 b6a5 b2b4 a5a4 d4c3"
  },
  {
+  "nom": "kgd_fourchette_tour_h1_1",
+  "langue": "en",
+  "concept": "kgd_fourchette_tour_h1",
+  "sujet": "His pawn takes yours: take his knight, or check? ♟️",
+  "reseaux": {
+   "youtube": "programmé 2026-12-21",
+   "tiktok-en": "programmé 2026-12-21",
+   "facebook": "programmé 2026-12-21",
+   "threads": "programmé 2026-12-21"
+  },
+  "statut": "programmé",
+  "test": null,
+  "variante": null,
+  "position_depart": "rnbqk1nr/pppp1ppp/8/2b1p3/4PP2/8/PPPP2PP/RNBQKBNR w",
+  "position_finale": "rnbqk1nr/pppp1ppp/8/2b1p3/4PP2/8/PPPP2PP/RNBQKBNR w",
+  "positions": [
+   "rnb1k1nr/pppp1ppp/8/2b1P3/4P2q/6P1/PPPP3P/RNBQKBNR b",
+   "rnb1k1nr/pppp1ppp/8/2b1P3/4P2q/8/PPPP2PP/RNBQKBNR w",
+   "rnb1k1nr/pppp1ppp/8/2b1P3/4q3/6P1/PPPP3P/RNBQKBNR w",
+   "rnb1k1nr/pppp1ppp/8/2b1P3/4q3/6P1/PPPPQ2P/RNB1KBNR b",
+   "rnb1k1nr/pppp1ppp/8/2b1P3/8/6P1/PPPPQ2P/RNB1KBNq w",
+   "rnbqk1nr/pppp1ppp/8/2b1P3/4P3/8/PPPP2PP/RNBQKBNR b",
+   "rnbqk1nr/pppp1ppp/8/2b1p3/4PP2/8/PPPP2PP/RNBQKBNR w"
+  ],
+  "ligne_uci": ""
+ },
+ {
   "nom": "kid_averbakh_pin_f6_1",
   "langue": "en",
   "concept": "kid_averbakh_pin_f6",
@@ -3680,6 +3759,35 @@
    "threads": "publié 2026-12-19"
   },
   "statut": "publié",
+  "test": null,
+  "variante": null,
+  "position_depart": "rnbqk2r/ppp1ppbp/3p1np1/6B1/2PPP3/2N5/PP3PPP/R2QKBNR b",
+  "position_finale": "rnbqk2r/ppp1ppbp/3p1np1/6B1/2PPP3/2N5/PP3PPP/R2QKBNR b",
+  "positions": [
+   "rnbQk2r/ppp2pbp/5np1/4p1B1/2P1P3/2N5/PP3PPP/R3KBNR b",
+   "rnbk3r/ppp2p2/5Npp/4p3/2P1P3/8/PP3PPP/R3KBNR b",
+   "rnbk3r/ppp2p2/5bpp/3Np3/2P1P3/8/PP3PPP/R3KBNR w",
+   "rnbk3r/ppp2pb1/5Bpp/3Np3/2P1P3/8/PP3PPP/R3KBNR b",
+   "rnbk3r/ppp2pb1/5npp/3Np1B1/2P1P3/8/PP3PPP/R3KBNR w",
+   "rnbk3r/ppp2pbp/5np1/3Np1B1/2P1P3/8/PP3PPP/R3KBNR b",
+   "rnbk3r/ppp2pbp/5np1/4p1B1/2P1P3/2N5/PP3PPP/R3KBNR w",
+   "rnbqk2r/ppp1ppbp/3p1np1/6B1/2PPP3/2N5/PP3PPP/R2QKBNR b",
+   "rnbqk2r/ppp2pbp/3p1np1/4P1B1/2P1P3/2N5/PP3PPP/R2QKBNR b",
+   "rnbqk2r/ppp2pbp/3p1np1/4p1B1/2PPP3/2N5/PP3PPP/R2QKBNR w",
+   "rnbqk2r/ppp2pbp/5np1/4p1B1/2P1P3/2N5/PP3PPP/R2QKBNR w"
+  ],
+  "ligne_uci": ""
+ },
+ {
+  "nom": "kid_averbakh_pin_f6_1_fr",
+  "langue": "fr",
+  "concept": "kid_averbakh_pin_f6",
+  "sujet": "Il avance un pion : tu l'évites, ou tu le prends ? 👇 5...e5?? 6.dxe5 dxe5 7.Dxd8+ Rxd8 8.Cd5 h6 9.Fxf6+ Fxf6 1",
+  "reseaux": {
+   "tiktok": "programmé 2026-12-21",
+   "instagram": "programmé 2026-12-21"
+  },
+  "statut": "programmé",
   "test": null,
   "variante": null,
   "position_depart": "rnbqk2r/ppp1ppbp/3p1np1/6B1/2PPP3/2N5/PP3PPP/R2QKBNR b",
@@ -3970,12 +4078,12 @@
   "concept": "levenfish_roi_f8",
   "sujet": "His king steps aside: take the knight, or sacrifice? ♟️",
   "reseaux": {
-   "youtube": "programmé 2026-12-20",
-   "tiktok-en": "programmé 2026-12-20",
-   "facebook": "programmé 2026-12-20",
-   "threads": "programmé 2026-12-20"
+   "youtube": "publié 2026-12-20",
+   "tiktok-en": "publié 2026-12-20",
+   "facebook": "publié 2026-12-20",
+   "threads": "publié 2026-12-20"
   },
-  "statut": "programmé",
+  "statut": "publié",
   "test": null,
   "variante": null,
   "position_depart": "rnbqk2r/pp2ppbp/6p1/1B2P3/3N2n1/2N5/PPP3PP/R1BQK2R b",
@@ -4312,12 +4420,12 @@
   "concept": "moderne_fou_f7_mat",
   "sujet": "He develops a knight: develop too, or sacrifice? ♟️",
   "reseaux": {
-   "youtube": "programmé 2026-12-20",
-   "tiktok-en": "programmé 2026-12-20",
-   "facebook": "programmé 2026-12-20",
-   "threads": "programmé 2026-12-20"
+   "youtube": "publié 2026-12-20",
+   "tiktok-en": "publié 2026-12-20",
+   "facebook": "publié 2026-12-20",
+   "threads": "publié 2026-12-20"
   },
-  "statut": "programmé",
+  "statut": "publié",
   "test": null,
   "variante": null,
   "position_depart": "rnbqk1nr/ppp1ppbp/3p2p1/8/2BPP3/5N2/PPP2PPP/RNBQK2R b",
@@ -4366,10 +4474,10 @@
   "concept": "mortimer_fourchette_e5",
   "sujet": "Il prend ton pion : tu attaques son cavalier, ou son fou ? 👇 5.Cxe5?? c6! 6.Fc4 Da5+ 7.Cc3 Dxe5 (Espagnole, pi",
   "reseaux": {
-   "tiktok": "programmé 2026-12-20",
-   "instagram": "programmé 2026-12-20"
+   "tiktok": "publié 2026-12-20",
+   "instagram": "publié 2026-12-20"
   },
-  "statut": "programmé",
+  "statut": "publié",
   "test": null,
   "variante": null,
   "position_depart": "r1bqkb1r/ppppnppp/5n2/1B2p3/4P3/3P1N2/PPP2PPP/RNBQK2R w",
@@ -9115,10 +9223,10 @@
   "concept": "tennison_dame_d8",
   "sujet": "Son pion chasse ton cavalier : tu recules, ou tu sacrifies ? 👇 5...h6?? 6.Cxf7!! Rxf7 7.Fg6+!! Rxg6 8.Dxd8 (ga",
   "reseaux": {
-   "tiktok": "programmé 2026-12-20",
-   "instagram": "programmé 2026-12-20"
+   "tiktok": "publié 2026-12-20",
+   "instagram": "publié 2026-12-20"
   },
-  "statut": "programmé",
+  "statut": "publié",
   "test": null,
   "variante": null,
   "position_depart": "rnbqkb1r/ppp1pppp/5n2/6N1/8/3B4/PPP2PPP/RNBQK2R b",
@@ -11127,6 +11235,33 @@
    "threads": "publié 2026-12-19"
   },
   "statut": "publié",
+  "test": null,
+  "variante": null,
+  "position_depart": "rnb1kbnr/ppppqppp/8/4P3/5p2/2N2N2/PPPPQ1PP/R1B1KB1R b",
+  "position_finale": "rnb1kbnr/ppppqppp/8/4P3/5p2/2N2N2/PPPPQ1PP/R1B1KB1R b",
+  "positions": [
+   "rnb1kbnr/pp2Pppp/8/8/5p2/5N2/PPPPQ1PP/R1B1KB1R b",
+   "rnb1kbnr/pp2qppp/3P4/8/5p2/5N2/PPPPQ1PP/R1B1KB1R w",
+   "rnb1kbnr/ppNq1ppp/3p4/4P3/5p2/5N2/PPPPQ1PP/R1B1KB1R b",
+   "rnb1kbnr/ppp1qppp/3p4/3NP3/5p2/5N2/PPPPQ1PP/R1B1KB1R b",
+   "rnb1kbnr/ppp1qppp/3p4/4P3/5p2/2N2N2/PPPPQ1PP/R1B1KB1R w",
+   "rnb1kbnr/ppppqppp/8/4P3/5p2/2N2N2/PPPPQ1PP/R1B1KB1R b",
+   "rnb1kbnr/pppq1ppp/3p4/3NP3/5p2/5N2/PPPPQ1PP/R1B1KB1R w",
+   "rnb1kbnr/ppq2ppp/3P4/8/5p2/5N2/PPPPQ1PP/R1B1KB1R b",
+   "rnb1kbnr/ppq2ppp/3p4/4P3/5p2/5N2/PPPPQ1PP/R1B1KB1R w"
+  ],
+  "ligne_uci": ""
+ },
+ {
+  "nom": "vienne_decouverte_dame_e7_1_fr",
+  "langue": "fr",
+  "concept": "vienne_decouverte_dame_e7",
+  "sujet": "Son pion attaque le tien : tu le prends, ou tu sautes ? 👇 6...d6?? 7.Cd5! Dd7 8.Cxc7+!! Dxc7 9.exd6+ De7 10.dx",
+  "reseaux": {
+   "tiktok": "programmé 2026-12-21",
+   "instagram": "programmé 2026-12-21"
+  },
+  "statut": "programmé",
   "test": null,
   "variante": null,
   "position_depart": "rnb1kbnr/ppppqppp/8/4P3/5p2/2N2N2/PPPPQ1PP/R1B1KB1R b",

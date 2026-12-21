@@ -1,0 +1,29 @@
+{
+ "legende": "He grabs your pawn: hit his knight, or pin his pawn? 👇 7...Nxe4?? 8.Qe2! Nf6? 9.Nd6# (Benko Gambit, 8...Qb6 holds longer)\n\n#chess #chesstactics #chesstraps",
+ "envoyer_apres": "2026-12-21T13:00:00+01:00",
+ "fichier": "sorties/benko_pin_cavalier_d6_1.mp4",
+ "concept": "benko_pin_cavalier_d6",
+ "format": "TACTIQUE",
+ "langue": "en",
+ "duree": 9.4,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "clouage, mat du cavalier",
+  "langue": "en",
+  "duree_s": 9,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "benko_pin_cavalier_d6",
+  "niveau": "1000-1500",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 30,
+  "look": "emeraude",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}
