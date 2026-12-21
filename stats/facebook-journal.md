@@ -458,3 +458,5 @@
 {"reseau": "facebook", "id": "3471954286324349", "ok": true}
 ### 2026-12-21 12:02 publications/facebook/benko_pin_cavalier_d6_1.json
 {"reseau": "facebook", "id": "1162432706565512", "ok": true}
+### 2026-12-21 15:01 publications/facebook/cambridge_fourchette_c4_1.json
+{"reseau": "facebook", "id": "1064465256662411", "ok": true}
