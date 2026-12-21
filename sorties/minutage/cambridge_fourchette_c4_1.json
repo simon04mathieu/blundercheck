@@ -1,14 +1,14 @@
 {
  "nom": "cambridge_fourchette_c4_1",
  "tempo": 1.0,
- "duree_s": 12.32,
+ "duree_s": 12.26,
  "hook": {
   "texte": "He castles:|develop, or strike?",
-  "fin": 2.06
+  "fin": 2.04
  },
  "question": {
   "texte": "He castles:|develop, or strike?",
-  "t": 9.12
+  "t": 9.06
  },
  "phrases": [
   {
@@ -20,19 +20,19 @@
    "texte": "Develop calmly?"
   },
   {
-   "t": 2.06,
+   "t": 2.04,
    "texte": "No!"
   },
   {
-   "t": 2.36,
+   "t": 2.34,
    "texte": "Take his bishop!"
   },
   {
-   "t": 3.25,
+   "t": 3.23,
    "texte": "He takes back."
   },
   {
-   "t": 4.14,
+   "t": 4.12,
    "texte": "Now one pawn does two jobs!"
   },
   {
@@ -48,7 +48,7 @@
    "texte": "Your queen grabs the knight!"
   },
   {
-   "t": 10.76,
+   "t": 10.78,
    "texte": "So stay sharp when"
   }
  ],
@@ -59,12 +59,12 @@
    "badge": "gaffe"
   },
   {
-   "t": 2.66,
+   "t": 2.62,
    "coup": "Nxg5",
    "badge": null
   },
   {
-   "t": 3.46,
+   "t": 3.42,
    "coup": "Nxg5",
    "badge": null
   },
@@ -79,7 +79,7 @@
    "badge": null
   },
   {
-   "t": 9.73,
+   "t": 9.75,
    "coup": "Qxg5",
    "badge": null
   }
@@ -103,23 +103,23 @@
    "type": "fleches"
   },
   {
-   "t": 2.06,
+   "t": 2.04,
    "type": "fleches"
   },
   {
-   "t": 2.66,
+   "t": 2.62,
    "type": "coup"
   },
   {
-   "t": 3.46,
+   "t": 3.42,
    "type": "coup"
   },
   {
-   "t": 4.19,
+   "t": 4.15,
    "type": "fleches"
   },
   {
-   "t": 4.19,
+   "t": 4.15,
    "type": "zoom"
   },
   {
@@ -147,15 +147,15 @@
    "type": "zoom"
   },
   {
-   "t": 9.73,
+   "t": 9.75,
    "type": "coup"
   },
   {
-   "t": 10.76,
+   "t": 10.78,
    "type": "sticker"
   },
   {
-   "t": 11.71,
+   "t": 11.65,
    "type": "position"
   }
  ],
