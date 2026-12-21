@@ -5732,3 +5732,4 @@
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "229"}
 ### 2026-12-21 09:01 publications/youtube/kgd_fourchette_tour_h1_1.json
 {"id": "SSl4lZSlc6Y", "url": "https://www.youtube.com/shorts/SSl4lZSlc6Y", "statut": "public", "publier_le": null}
+{"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "229"}
