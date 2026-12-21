@@ -1,0 +1,231 @@
+{
+ "nom": "kid_averbakh_pin_f6_1_fr",
+ "tempo": 1.0,
+ "duree_s": 16.41,
+ "hook": {
+  "texte": "Il avance un pion :|tu l'évites, ou tu le prends ?",
+  "fin": 1.63
+ },
+ "question": {
+  "texte": "Il avance un pion :|tu l'évites, ou tu le prends ?",
+  "t": 13.21
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "Il avance un pion."
+  },
+  {
+   "t": 0.91,
+   "texte": "Tu l'évites ?"
+  },
+  {
+   "t": 1.63,
+   "texte": "Non !"
+  },
+  {
+   "t": 2.21,
+   "texte": "Prends ce pion !"
+  },
+  {
+   "t": 2.94,
+   "texte": "Il reprend."
+  },
+  {
+   "t": 3.69,
+   "texte": "Échange les dames avec échec !"
+  },
+  {
+   "t": 5.3,
+   "texte": "Son roi doit prendre."
+  },
+  {
+   "t": 6.57,
+   "texte": "Saute au centre !"
+  },
+  {
+   "t": 7.24,
+   "texte": "Son cavalier est cloué, et attaqué deux fois !"
+  },
+  {
+   "t": 9.85,
+   "texte": "Il chasse ton fou."
+  },
+  {
+   "t": 10.78,
+   "texte": "Prends, avec échec !"
+  },
+  {
+   "t": 12.05,
+   "texte": "Il reprend."
+  },
+  {
+   "t": 12.84,
+   "texte": "Reprends encore !"
+  },
+  {
+   "t": 13.7,
+   "texte": "Une pièce de plus !"
+  },
+  {
+   "t": 15.07,
+   "texte": "Alors regarde bien quand"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "e5",
+   "badge": "gaffe"
+  },
+  {
+   "t": 2.41,
+   "coup": "dxe5",
+   "badge": null
+  },
+  {
+   "t": 3.21,
+   "coup": "dxe5",
+   "badge": null
+  },
+  {
+   "t": 4.39,
+   "coup": "Qxd8+",
+   "badge": null
+  },
+  {
+   "t": 5.92,
+   "coup": "Kxd8",
+   "badge": null
+  },
+  {
+   "t": 6.72,
+   "coup": "Nd5",
+   "badge": null
+  },
+  {
+   "t": 9.99,
+   "coup": "h6",
+   "badge": null
+  },
+  {
+   "t": 11.3,
+   "coup": "Bxf6+",
+   "badge": null
+  },
+  {
+   "t": 12.27,
+   "coup": "Bxf6",
+   "badge": null
+  },
+  {
+   "t": 13.4,
+   "coup": "Nxf6",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 0.91,
+   "type": "fleches"
+  },
+  {
+   "t": 1.63,
+   "type": "fleches"
+  },
+  {
+   "t": 2.41,
+   "type": "coup"
+  },
+  {
+   "t": 3.21,
+   "type": "coup"
+  },
+  {
+   "t": 3.8,
+   "type": "fleches"
+  },
+  {
+   "t": 3.8,
+   "type": "zoom"
+  },
+  {
+   "t": 4.39,
+   "type": "coup"
+  },
+  {
+   "t": 5.92,
+   "type": "coup"
+  },
+  {
+   "t": 6.57,
+   "type": "sticker"
+  },
+  {
+   "t": 6.57,
+   "type": "fleches"
+  },
+  {
+   "t": 6.57,
+   "type": "zoom"
+  },
+  {
+   "t": 6.72,
+   "type": "coup"
+  },
+  {
+   "t": 7.31,
+   "type": "fleches"
+  },
+  {
+   "t": 8.47,
+   "type": "sticker"
+  },
+  {
+   "t": 9.99,
+   "type": "coup"
+  },
+  {
+   "t": 10.78,
+   "type": "fleches"
+  },
+  {
+   "t": 11.3,
+   "type": "coup"
+  },
+  {
+   "t": 12.27,
+   "type": "coup"
+  },
+  {
+   "t": 12.84,
+   "type": "fleches"
+  },
+  {
+   "t": 13.4,
+   "type": "coup"
+  },
+  {
+   "t": 13.7,
+   "type": "sticker"
+  },
+  {
+   "t": 15.82,
+   "type": "position"
+  }
+ ],
+ "musique": "kitty_down_the_stairs.mp3"
+}
