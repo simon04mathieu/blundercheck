@@ -3057,3 +3057,23 @@ _P20 = {
 }
 PERSO.update({k: {"cote": c, "sous_titres": "phrase", "hook": h, "script": sc, "voix": _lu(sc)} for k, (c, h, sc) in _P20.items()})
 QUESTIONS.update({k: v[1] for k, v in _P20.items()})
+
+# 21/12 (Producteur) : file du Scénariste du 20/12 (Gambit du roi refusé, Benko ; FR jumeaux KID et Vienne) ; 16 h EN laissé vide
+# → vrai piège de théorie (Gambit dame refusé, Cambridge Springs : 8.O-O?? Nxg5 9.Nxg5 dxc4!), vérifié python-chess + Stockfish 19 (−2,8 à la gaffe, −5,9 à la fin), deja_fait.py = NOUVEAU ; 19 h EN laissé vide
+KG21 = "fen:rnbqk1nr/pppp1ppp/8/2b1p3/4PP2/8/PPPP2PP/RNBQKBNR_w_KQkq_-_1_3"
+BK21 = "fen:rnbqkb1r/3ppppp/5n2/1NpP4/1p2P3/8/PP3PPP/R1BQKBNR_b_KQkq_-_1_7"
+CS21 = "fen:r1b1kb1r/pp1n1ppp/2p1p3/q2p2B1/2PPn3/2NBPN2/PP3PPP/R2QK2R_w_KQkq_-_4_8"
+_P21 = {
+"kgd_fourchette_tour_h1_1": ("noirs", "His pawn takes yours:|take his knight, or check?",
+"""[p """ + KG21 + """] [m fxe5 gaffe] [z f3 1.24 1.2] His pawn takes yours. [f !c5g1] Take his knight? [h] [f d8h4] No! Check, [m Qh4+] [x impact] with your queen! He [m g3] hits her. [f h4e4] Run, [m Qxe4+] [x impact] taking a pawn, with check! [s tag e4 1.2 FORK] He [m Qe2] blocks. [f e4h1] Grab [m Qxh1] [x impact] the rook! [s tag h1 1.5 ROOK_WON] That's what happens [p """ + KG21 + """] when"""),
+"benko_pin_cavalier_d6_1": ("blancs", "He grabs your pawn:|hit his knight, or pin his pawn?",
+"""[p """ + BK21 + """] [m Nxe4 gaffe] [z e5 1.24 1.2] He grabs your pawn. [f !f2f3] Hit his knight? [h] [f d1e2] No! Bring [m Qe2] [x impact] your queen! He [m Nf6] runs back, to be safe. [f !e2e7] [s tag e7 1.2 PINNED] Now his pawn is pinned! [f b5d6] Jump [m Nd6# mat] [x impact] in: mate! [s tag d6 1.5 CHECKMATE] Always look for a trap [p """ + BK21 + """] when"""),
+"cambridge_fourchette_c4_1": ("noirs", "He castles:|develop, or strike?",
+"""[p """ + CS21 + """] [m O-O gaffe] [z d5 1.24 1.2] He castles. [f !f8e7] Develop calmly? [h] [f e4g5] No! Take [m Nxg5] [x impact] his bishop! He [m Nxg5] takes back. [f d5c4] Now one pawn [m dxc4 brillant] [x impact] does two jobs! [f !c4d3 !a5g5] [s tag c4 1.2 FORK] It hits his bishop, and opens your queen! He [m Bxc4] saves the bishop. [f a5g5] Your queen [m Qxg5] [x impact] grabs the knight! [s tag g5 1.5 +1_PIECE] So stay sharp [p """ + CS21 + """] when"""),
+"kid_averbakh_pin_f6_1_fr": ("blancs", "Il avance un pion :|tu l'évites, ou tu le prends ?",
+"""[p """ + KI19 + """] [m e5 gaffe] [z e5 1.24 1.2] Il avance un pion. [f !d4d5] Tu l'évites ? [h] [f d4e5] Non ! Prends [m dxe5] ce pion ! Il [m dxe5] reprend. [f d1d8] Échange les dames, [m Qxd8+] [x impact] avec échec ! Son roi [m Kxd8] doit prendre. [s tag d8 1.0 FORCÉ] [f c3d5] Saute [m Nd5] [x impact] au centre ! [f !d5f6 !g5f6] Son cavalier est cloué, [s tag f6 1.2 CLOUÉ] et attaqué deux fois ! Il [m h6] chasse ton fou. [f g5f6] Prends, [m Bxf6+] avec échec ! Il [m Bxf6] reprend. [f d5f6] Reprends [m Nxf6] [x impact] encore ! [s tag f6 1.5 +1_PIÈCE] Une pièce de plus ! Alors regarde bien [p """ + KI19 + """] quand"""),
+"vienne_decouverte_dame_e7_1_fr": ("blancs", "Son pion attaque le tien :|tu le prends, ou tu sautes ?",
+"""[p """ + VI19 + """] [m d6 gaffe] [z d5 1.24 1.2] Son pion attaque le tien. [f !e5d6] Tu le prends ? [h] [f c3d5] Non ! Saute [m Nd5] [x impact] sur sa dame ! [f !d5e7 !d5c7] Elle [m Qd7] glisse. [f d5c7] Donne [m Nxc7+ brillant] [x impact] ton cavalier, avec échec ! Sa dame [m Qxc7] le prend. [f e5d6] Ton pion [m exd6+ brillant] [x impact] prend, [f e2e8 !d6c7] et ta dame donne échec ! [s tag c7 1.2 PIÉGÉE] Elle ne peut que [m Qe7] bloquer. [f d6e7] Prends-la [m dxe7] [x impact] ! [s tag e7 1.5 DAME_GAGNÉE] Alors regarde plus loin [p """ + VI19 + """] quand"""),
+}
+PERSO.update({k: {"cote": c, "sous_titres": "phrase", "hook": h, "script": sc, "voix": _lu(sc)} for k, (c, h, sc) in _P21.items()})
+QUESTIONS.update({k: v[1] for k, v in _P21.items()})
