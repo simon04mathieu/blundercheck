@@ -1,5 +1,5 @@
 {
- "date": "2026-12-22T19:01:49.843387+00:00",
+ "date": "2026-12-22T19:11:02.620632+00:00",
  "chaine": {
   "id": "UCOeNkeulS5bvT5MQ9ZjhqmA",
   "nom": "BlunderCheck",
@@ -12,7 +12,7 @@
    "publiee": "2026-12-21T15:01:50Z",
    "statut": "public",
    "duree": "PT13S",
-   "vues": 3042,
+   "vues": 3033,
    "jaime": 9,
    "commentaires": 0
   },
@@ -21,7 +21,7 @@
    "publiee": "2026-12-21T12:01:47Z",
    "statut": "public",
    "duree": "PT10S",
-   "vues": 1885,
+   "vues": 1894,
    "jaime": 6,
    "commentaires": 0
   },
@@ -30,7 +30,7 @@
    "publiee": "2026-12-21T09:01:41Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 13279,
+   "vues": 13085,
    "jaime": 8,
    "commentaires": 0
   },
@@ -39,7 +39,7 @@
    "publiee": "2026-12-20T18:01:48Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 2669,
+   "vues": 2703,
    "jaime": 9,
    "commentaires": 1
   },
@@ -48,7 +48,7 @@
    "publiee": "2026-12-20T15:01:51Z",
    "statut": "public",
    "duree": "PT10S",
-   "vues": 11429,
+   "vues": 11364,
    "jaime": 21,
    "commentaires": 0
   },
@@ -57,7 +57,7 @@
    "publiee": "2026-12-20T12:01:43Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 28505,
+   "vues": 28525,
    "jaime": 20,
    "commentaires": 4
   },
@@ -75,7 +75,7 @@
    "publiee": "2026-12-19T18:02:09Z",
    "statut": "public",
    "duree": "PT15S",
-   "vues": 9046,
+   "vues": 9051,
    "jaime": 21,
    "commentaires": 1
   },
@@ -84,7 +84,7 @@
    "publiee": "2026-12-19T15:01:39Z",
    "statut": "public",
    "duree": "PT13S",
-   "vues": 12684,
+   "vues": 12687,
    "jaime": 39,
    "commentaires": 2
   },
@@ -102,7 +102,7 @@
    "publiee": "2026-12-19T09:01:43Z",
    "statut": "public",
    "duree": "PT14S",
-   "vues": 2736,
+   "vues": 2733,
    "jaime": 9,
    "commentaires": 0
   },
@@ -1444,8 +1444,8 @@
    "statut": "public",
    "duree": "PT26S",
    "vues": 1515,
-   "jaime": 0,
-   "commentaires": 0
+   "jaime": 16,
+   "commentaires": 2
   },
   "6N0DtHpgSoQ": {
    "titre": "White has a queen and a rook. Who's winning? ♟️ #chess #shorts",
