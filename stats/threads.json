@@ -1,8 +1,53 @@
 {
- "releve": "2026-12-22T21:44:02Z",
+ "releve": "2026-12-23T21:35:11Z",
  "compte": "blundercheckapp",
  "abonnes": 2,
  "publications": [
+  {
+   "id": "17963839581270996",
+   "media_type": "VIDEO",
+   "permalink": "https://www.threads.com/@blundercheckapp/post/DhS5vP9o5Kq",
+   "text": "His queen grabs your knight: castle, or check? 👇 8...Qxd4?? 9.Bb5+! Bd7 10.Bxd7+",
+   "timestamp": "2026-12-23T15:02:01+0000",
+   "insights": {
+    "views": 0,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "17923103640520686",
+   "media_type": "VIDEO",
+   "permalink": "https://www.threads.com/@blundercheckapp/post/DhSlOZLh5f5",
+   "text": "His queen guards both pieces: take one, or sacrifice? 👇 11...Qd7?? 12.Nxe6 fxe6 ",
+   "timestamp": "2026-12-23T12:02:48+0000",
+   "insights": {
+    "views": 3,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "17972657334234636",
+   "media_type": "VIDEO",
+   "permalink": "https://www.threads.com/@blundercheckapp/post/DhSQigXAvXd",
+   "text": "His knight forks your queen: run, or check? 👇 10.Na4?? Bf2+! 11.Kd2 Qe3# (French",
+   "timestamp": "2026-12-23T09:02:01+0000",
+   "insights": {
+    "views": 6,
+    "likes": 0,
+    "replies": 1,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
   {
    "id": "18120289226160681",
    "media_type": "VIDEO",
@@ -40,7 +85,7 @@
    "text": "His pawn takes yours: take his knight, or check? 👇 3.fxe5?? Qh4+! 4.g3 Qxe4+ 5.Q",
    "timestamp": "2026-12-21T09:02:03+0000",
    "insights": {
-    "views": 8,
+    "views": 9,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
@@ -190,7 +235,7 @@
    "text": "Bishop check: block with a pawn, or a knight? 👇 4.Bb5+?? c6 5.Be2 Qa5+! 6.Qd2 Qx",
    "timestamp": "2026-12-18T15:01:59+0000",
    "insights": {
-    "views": 5,
+    "views": 6,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
@@ -399,51 +444,6 @@
    "permalink": "https://www.threads.com/@blundercheckapp/post/Dg9qN5JsH1D",
    "text": "Queen attacked: trade queens, or ignore it? 👇 12...Kg7 13.Bh6+!! Kxg6 14.Bd3# (S",
    "timestamp": "2026-12-15T09:02:22+0000",
-   "insights": {
-    "views": 1,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
-  },
-  {
-   "id": "18120814997161480",
-   "media_type": "VIDEO",
-   "permalink": "https://www.threads.com/@blundercheckapp/post/Dg8DWcCNX17",
-   "text": "He takes your knight: trade queens, or sacrifice? 👇 7.dxe4?? Bxf2+!! 8.Ke2 Bg4+ ",
-   "timestamp": "2026-12-14T18:03:30+0000",
-   "insights": {
-    "views": 4,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
-  },
-  {
-   "id": "18206382727388527",
-   "media_type": "VIDEO",
-   "permalink": "https://www.threads.com/@blundercheckapp/post/Dg7uk67TP4x",
-   "text": "He grabs back a pawn: recapture, or aim at the corner? 👇 5...cxb5?? 6.Qf3! Nc6 7",
-   "timestamp": "2026-12-14T15:01:58+0000",
-   "insights": {
-    "views": 1,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
-  },
-  {
-   "id": "18121059194105649",
-   "media_type": "VIDEO",
-   "permalink": "https://www.threads.com/@blundercheckapp/post/Dg7aDbWTqer",
-   "text": "Knight pinned: protect your queen, or jump? 👇 10...Nbd7?? 11.Nxe5!! Bxd1 12.Bxd7",
-   "timestamp": "2026-12-14T12:02:37+0000",
    "insights": {
     "views": 1,
     "likes": 0,
