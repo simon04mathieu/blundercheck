@@ -1,0 +1,36 @@
+{
+ "titre": "His queen guards both pieces: take one, or sacrifice? ♟️ #chess #shorts",
+ "description": "His queen guards both pieces: take one, or sacrifice? 👇 11...Qd7?? 12.Nxe6 fxe6 13.Rxe4! dxe4 14.Qxd7 (Ruy Lopez, Tarrasch Trap; 13...Rad8 is still winning, about +4)\n\n#chess #shorts",
+ "tags": [
+  "chess",
+  "chess traps",
+  "chess openings",
+  "chess tactics"
+ ],
+ "envoyer_apres": "2026-12-23T13:00:00+01:00",
+ "fichier": "sorties/ruy_tarrasch_tour_e4_1.mp4",
+ "concept": "ruy_tarrasch_tour_e4",
+ "format": "TACTIQUE",
+ "langue": "en",
+ "duree": 10.1,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "sacrifice de tour, colonne ouverte, dame gagnée",
+  "langue": "en",
+  "duree_s": 10,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "ruy_tarrasch_tour_e4",
+  "niveau": "1000-1500",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 30,
+  "look": "bois",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}

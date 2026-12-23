@@ -1,0 +1,33 @@
+{
+ "legende": "Son pion prend le tien : tu prends son cavalier, ou tu fais échec ? 👇 3.fxe5?? Dh4+! 4.g3 Dxe4+ 5.De2 Dxh1 (Gambit du roi refusé) Un piège d'échecs par jour. #echecs #chess #echecsfr",
+ "envoyer_apres": "2026-12-23T00:00:00+01:00",
+ "heure_conseillee": "2026-12-23T19:00:00+01:00",
+ "repere": "19 h · kgd_fourchette_tour_h1_1_fr · 12.1 s",
+ "ia": true,
+ "marque": true,
+ "fichier": "sorties/kgd_fourchette_tour_h1_1_fr.mp4",
+ "concept": "kgd_fourchette_tour_h1",
+ "format": "TACTIQUE",
+ "langue": "fr",
+ "duree": 12.1,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "fourchette roi + tour, tour gagnée",
+  "langue": "fr",
+  "duree_s": 12,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "kgd_fourchette_tour_h1",
+  "niveau": "1000-1500",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 32,
+  "look": "corail",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "legende": "His knight forks your queen: run, or check? 👇 10.Na4?? Bf2+! 11.Kd2 Qe3# (French Defense, Classical) One new trap every day. #chess #chesstactics #chesstraps",
+ "envoyer_apres": "2026-12-23T00:00:00+01:00",
+ "heure_conseillee": "2026-12-23T10:00:00+01:00",
+ "repere": "10 h · francaise_classique_na4_1 · 10.2 s",
+ "ia": true,
+ "marque": true,
+ "fichier": "sorties/francaise_classique_na4_1.mp4",
+ "concept": "francaise_classique_na4",
+ "format": "TACTIQUE",
+ "langue": "en",
+ "duree": 10.2,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "fourchette tentante, mat du fou",
+  "langue": "en",
+  "duree_s": 10,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "francaise_classique_na4",
+  "niveau": "1000-1500",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "mater",
+  "pieces": 28,
+  "look": "emeraude",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}

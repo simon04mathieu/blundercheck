@@ -1,0 +1,33 @@
+{
+ "legende": "Son roi s'écarte : tu prends le cavalier, ou tu sacrifies ? 👇 9...Rf8?? 10.Ce6+! fxe6 11.Dxd8+ (Sicilienne, Levenfish) Un piège d'échecs par jour. #echecs #chess #echecsfr",
+ "envoyer_apres": "2026-12-23T00:00:00+01:00",
+ "heure_conseillee": "2026-12-23T13:00:00+01:00",
+ "repere": "13 h · levenfish_roi_f8_1_fr · 10.7 s",
+ "ia": true,
+ "marque": true,
+ "fichier": "sorties/levenfish_roi_f8_1_fr.mp4",
+ "concept": "levenfish_roi_f8",
+ "format": "TACTIQUE",
+ "langue": "fr",
+ "duree": 10.7,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "sacrifice + colonne ouverte, dame gagnée",
+  "langue": "fr",
+  "duree_s": 11,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "levenfish_roi_f8",
+  "niveau": "1000-1500",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 26,
+  "look": "papier",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}

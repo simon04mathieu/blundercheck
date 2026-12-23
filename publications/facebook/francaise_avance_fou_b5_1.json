@@ -1,0 +1,29 @@
+{
+ "legende": "His queen grabs your knight: castle, or check? 👇 8...Qxd4?? 9.Bb5+! Bd7 10.Bxd7+ Kxd7 11.Qxd4 (French Defense, Advance) Find your own blunders, free: https://blundercheck.app/try?src=facebook-en\n\n#chess #chesstactics #chesstraps",
+ "envoyer_apres": "2026-12-23T16:00:00+01:00",
+ "fichier": "sorties/francaise_avance_fou_b5_1.mp4",
+ "concept": "francaise_avance_fou_b5",
+ "format": "TACTIQUE",
+ "langue": "en",
+ "duree": 10.5,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "échec à la découverte, dame gagnée",
+  "langue": "en",
+  "duree_s": 10,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "oui",
+  "fin": "boucle",
+  "motif": "francaise_avance_fou_b5",
+  "niveau": "1000-1500",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 28,
+  "look": "ardoise",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}
