@@ -259,3 +259,5 @@
 {"reseau": "instagram", "id": "18125852993078997"}
 ### 2026-12-23 12:02 publications/instagram/levenfish_roi_f8_1_fr.json
 {"reseau": "instagram", "id": "18148352590721004"}
+### 2026-12-23 18:02 publications/instagram/kgd_fourchette_tour_h1_1_fr.json
+{"reseau": "instagram", "id": "18247654543316578"}
