@@ -1,0 +1,155 @@
+{
+ "nom": "kgd_fourchette_tour_h1_1_fr",
+ "tempo": 1.0,
+ "duree_s": 12.06,
+ "hook": {
+  "texte": "Son pion prend le tien :|tu prends son cavalier, ou tu fais échec ?",
+  "fin": 2.43
+ },
+ "question": {
+  "texte": "Son pion prend le tien :|tu prends son cavalier, ou tu fais échec ?",
+  "t": 8.86
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "Son pion prend le tien."
+  },
+  {
+   "t": 1.13,
+   "texte": "Tu prends son cavalier ?"
+  },
+  {
+   "t": 2.43,
+   "texte": "Non !"
+  },
+  {
+   "t": 3.45,
+   "texte": "Échec, avec ta dame !"
+  },
+  {
+   "t": 4.86,
+   "texte": "Son pion la chasse."
+  },
+  {
+   "t": 6.03,
+   "texte": "Fuis en prenant un pion avec échec !"
+  },
+  {
+   "t": 8.4,
+   "texte": "Il bloque."
+  },
+  {
+   "t": 9.05,
+   "texte": "Prends la tour dans le coin !"
+  },
+  {
+   "t": 10.26,
+   "texte": "Voilà ce qui arrive quand"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "fxe5",
+   "badge": "gaffe"
+  },
+  {
+   "t": 3.93,
+   "coup": "Qh4+",
+   "badge": null
+  },
+  {
+   "t": 5.38,
+   "coup": "g3",
+   "badge": null
+  },
+  {
+   "t": 7.17,
+   "coup": "Qxe4+",
+   "badge": null
+  },
+  {
+   "t": 8.6,
+   "coup": "Qe2",
+   "badge": null
+  },
+  {
+   "t": 9.4,
+   "coup": "Qxh1",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 1.13,
+   "type": "fleches"
+  },
+  {
+   "t": 2.43,
+   "type": "fleches"
+  },
+  {
+   "t": 3.93,
+   "type": "coup"
+  },
+  {
+   "t": 5.38,
+   "type": "coup"
+  },
+  {
+   "t": 6.03,
+   "type": "fleches"
+  },
+  {
+   "t": 6.03,
+   "type": "zoom"
+  },
+  {
+   "t": 7.17,
+   "type": "coup"
+  },
+  {
+   "t": 8.4,
+   "type": "sticker"
+  },
+  {
+   "t": 8.6,
+   "type": "coup"
+  },
+  {
+   "t": 9.05,
+   "type": "fleches"
+  },
+  {
+   "t": 9.05,
+   "type": "zoom"
+  },
+  {
+   "t": 9.4,
+   "type": "coup"
+  },
+  {
+   "t": 10.29,
+   "type": "sticker"
+  },
+  {
+   "t": 11.28,
+   "type": "position"
+  }
+ ],
+ "musique": "corny_candy.mp3"
+}

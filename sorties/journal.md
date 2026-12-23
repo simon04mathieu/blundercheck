@@ -2691,3 +2691,7 @@
     voix générée : 140 caractères
     silences coupés : voix 12.88 s -> 8.79 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/francaise_classique_na4_1.mp4 {"voix_brute_s": 8.8, "tempo": 1.0, "video_s": 8.8, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "sneaky_spelunking.mp3", "mots_transcrits": 26, "minutage": "7 phrases, 4 coups, 0 pauses"}
+### commandes/perso_kgd_fourchette_tour_h1_1_fr.json
+    voix générée : 201 caractères
+    silences coupés : voix 15.60 s -> 11.78 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/kgd_fourchette_tour_h1_1_fr.mp4 {"voix_brute_s": 11.8, "tempo": 1.0, "video_s": 11.8, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "corny_candy.mp3", "mots_transcrits": 40, "minutage": "9 phrases, 6 coups, 0 pauses"}
