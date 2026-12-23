@@ -2699,3 +2699,7 @@
     voix générée : 183 caractères
     silences coupés : voix 12.32 s -> 10.52 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/levenfish_roi_f8_1_fr.mp4 {"voix_brute_s": 10.5, "tempo": 1.0, "video_s": 10.6, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "zoobeedoo.mp3", "mots_transcrits": 40, "minutage": "8 phrases, 4 coups, 0 pauses"}
+### commandes/perso_ruy_tarrasch_tour_e4_1.json
+    voix générée : 175 caractères
+    silences coupés : voix 14.88 s -> 10.01 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/ruy_tarrasch_tour_e4_1.mp4 {"voix_brute_s": 10.0, "tempo": 1.0, "video_s": 10.1, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "sneaky_spelunking.mp3", "mots_transcrits": 34, "minutage": "8 phrases, 6 coups, 0 pauses"}

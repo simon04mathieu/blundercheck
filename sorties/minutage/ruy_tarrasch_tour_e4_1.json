@@ -1,0 +1,147 @@
+{
+ "nom": "ruy_tarrasch_tour_e4_1",
+ "tempo": 1.0,
+ "duree_s": 10.07,
+ "hook": {
+  "texte": "His queen guards both pieces:|take one, or sacrifice?",
+  "fin": 1.84
+ },
+ "question": {
+  "texte": "His queen guards both pieces:|take one, or sacrifice?",
+  "t": 6.87
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "His queen guards both."
+  },
+  {
+   "t": 1.27,
+   "texte": "Take one?"
+  },
+  {
+   "t": 1.84,
+   "texte": "Yes, the bishop!"
+  },
+  {
+   "t": 2.83,
+   "texte": "He takes back."
+  },
+  {
+   "t": 3.62,
+   "texte": "Now give your rook!"
+  },
+  {
+   "t": 4.61,
+   "texte": "It looks free he takes it."
+  },
+  {
+   "t": 6.21,
+   "texte": "The file opens your queen takes his queen!"
+  },
+  {
+   "t": 8.63,
+   "texte": "So don't rush when"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "Qd7",
+   "badge": "gaffe"
+  },
+  {
+   "t": 2.83,
+   "coup": "Nxe6",
+   "badge": null
+  },
+  {
+   "t": 3.63,
+   "coup": "fxe6",
+   "badge": null
+  },
+  {
+   "t": 4.43,
+   "coup": "Rxe4",
+   "badge": "brillant"
+  },
+  {
+   "t": 5.56,
+   "coup": "dxe4",
+   "badge": null
+  },
+  {
+   "t": 7.58,
+   "coup": "Qxd7",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 1.27,
+   "type": "fleches"
+  },
+  {
+   "t": 1.84,
+   "type": "fleches"
+  },
+  {
+   "t": 2.83,
+   "type": "coup"
+  },
+  {
+   "t": 3.63,
+   "type": "coup"
+  },
+  {
+   "t": 4.32,
+   "type": "fleches"
+  },
+  {
+   "t": 4.43,
+   "type": "coup"
+  },
+  {
+   "t": 5.02,
+   "type": "fleches"
+  },
+  {
+   "t": 5.02,
+   "type": "zoom"
+  },
+  {
+   "t": 5.56,
+   "type": "coup"
+  },
+  {
+   "t": 6.21,
+   "type": "fleches"
+  },
+  {
+   "t": 7.58,
+   "type": "coup"
+  },
+  {
+   "t": 8.63,
+   "type": "sticker"
+  },
+  {
+   "t": 9.4,
+   "type": "position"
+  }
+ ],
+ "musique": "sneaky_spelunking.mp3"
+}
