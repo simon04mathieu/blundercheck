@@ -6083,3 +6083,4 @@
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "230"}
 ### 2026-12-23 15:01 publications/youtube/francaise_avance_fou_b5_1.json
 {"id": "Ng2bEDUcLxA", "url": "https://www.youtube.com/shorts/Ng2bEDUcLxA", "statut": "public", "publier_le": null}
+{"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "230"}
