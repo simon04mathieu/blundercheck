@@ -1,14 +1,14 @@
 {
  "nom": "francaise_classique_na4_1",
  "tempo": 1.0,
- "duree_s": 8.89,
+ "duree_s": 10.21,
  "hook": {
   "texte": "His knight forks your queen:|run, or check?",
-  "fin": 2.22
+  "fin": 2.18
  },
  "question": {
   "texte": "His knight forks your queen:|run, or check?",
-  "t": 5.69
+  "t": 7.01
  },
  "phrases": [
   {
@@ -16,27 +16,27 @@
    "texte": "His knight forks your queen."
   },
   {
-   "t": 1.61,
+   "t": 1.53,
    "texte": "Run?"
   },
   {
-   "t": 2.22,
+   "t": 2.18,
    "texte": "No!"
   },
   {
-   "t": 2.73,
+   "t": 2.61,
    "texte": "Check, with your bishop!"
   },
   {
-   "t": 3.92,
-   "texte": "The king can't take."
+   "t": 3.72,
+   "texte": "The king can't take: your queen guards it!"
   },
   {
-   "t": 5.13,
-   "texte": "He runs and your queen lands: mate!"
+   "t": 6.18,
+   "texte": "He runs away and your queen lands: mate!"
   },
   {
-   "t": 7.37,
+   "t": 8.59,
    "texte": "So never panic when"
   }
  ],
@@ -47,17 +47,17 @@
    "badge": "gaffe"
   },
   {
-   "t": 2.89,
+   "t": 2.75,
    "coup": "Bf2+",
    "badge": "brillant"
   },
   {
-   "t": 5.27,
+   "t": 6.3,
    "coup": "Kd2",
    "badge": null
   },
   {
-   "t": 6.43,
+   "t": 7.57,
    "coup": "Qe3#",
    "badge": "mat"
   }
@@ -69,6 +69,10 @@
    "type": "position"
   },
   {
+   "t": 0.48,
+   "type": "fleches"
+  },
+  {
    "t": 0.5,
    "type": "coup"
   },
@@ -77,39 +81,43 @@
    "type": "zoom"
   },
   {
-   "t": 0.5,
+   "t": 2.18,
    "type": "fleches"
   },
   {
-   "t": 2.22,
-   "type": "fleches"
-  },
-  {
-   "t": 2.89,
+   "t": 2.75,
    "type": "coup"
   },
   {
-   "t": 3.92,
+   "t": 3.72,
    "type": "sticker"
   },
   {
-   "t": 5.27,
-   "type": "coup"
-  },
-  {
-   "t": 5.61,
+   "t": 4.93,
    "type": "fleches"
   },
   {
-   "t": 6.43,
+   "t": 4.93,
+   "type": "zoom"
+  },
+  {
+   "t": 6.3,
    "type": "coup"
   },
   {
-   "t": 7.37,
+   "t": 7.05,
+   "type": "fleches"
+  },
+  {
+   "t": 7.57,
+   "type": "coup"
+  },
+  {
+   "t": 8.59,
    "type": "sticker"
   },
   {
-   "t": 8.22,
+   "t": 9.54,
    "type": "position"
   }
  ],

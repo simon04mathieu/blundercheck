@@ -2703,3 +2703,8 @@
     voix générée : 175 caractères
     silences coupés : voix 14.88 s -> 10.01 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/ruy_tarrasch_tour_e4_1.mp4 {"voix_brute_s": 10.0, "tempo": 1.0, "video_s": 10.1, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "sneaky_spelunking.mp3", "mots_transcrits": 34, "minutage": "8 phrases, 6 coups, 0 pauses"}
+## 2026-12-23 00:25 UTC · run 51207775549
+### commandes/perso_francaise_classique_na4_1.json
+    Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+    silences coupés : voix 14.80 s -> 10.05 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/francaise_classique_na4_1.mp4 {"voix_brute_s": 10.0, "tempo": 1.0, "video_s": 10.1, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "sneaky_spelunking.mp3", "mots_transcrits": 31, "minutage": "7 phrases, 4 coups, 0 pauses"}
