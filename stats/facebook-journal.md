@@ -464,3 +464,5 @@
 {"reseau": "facebook", "id": "1767413521394743", "ok": true}
 ### 2026-12-23 12:02 publications/facebook/ruy_tarrasch_tour_e4_1.json
 {"reseau": "facebook", "id": "1668862581651379", "ok": true}
+### 2026-12-23 15:01 publications/facebook/francaise_avance_fou_b5_1.json
+{"reseau": "facebook", "id": "1810745720225639", "ok": true}
