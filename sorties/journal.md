@@ -2687,3 +2687,7 @@
     Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
     silences coupés : voix 16.88 s -> 10.43 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/francaise_avance_fou_b5_1.mp4 {"voix_brute_s": 10.4, "tempo": 1.0, "video_s": 10.5, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "chicago.mp3", "mots_transcrits": 30, "minutage": "10 phrases, 6 coups, 0 pauses"}
+### commandes/perso_francaise_classique_na4_1.json
+    voix générée : 140 caractères
+    silences coupés : voix 12.88 s -> 8.79 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/francaise_classique_na4_1.mp4 {"voix_brute_s": 8.8, "tempo": 1.0, "video_s": 8.8, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "sneaky_spelunking.mp3", "mots_transcrits": 26, "minutage": "7 phrases, 4 coups, 0 pauses"}

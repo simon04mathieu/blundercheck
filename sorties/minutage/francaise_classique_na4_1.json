@@ -1,0 +1,117 @@
+{
+ "nom": "francaise_classique_na4_1",
+ "tempo": 1.0,
+ "duree_s": 8.89,
+ "hook": {
+  "texte": "His knight forks your queen:|run, or check?",
+  "fin": 2.22
+ },
+ "question": {
+  "texte": "His knight forks your queen:|run, or check?",
+  "t": 5.69
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "His knight forks your queen."
+  },
+  {
+   "t": 1.61,
+   "texte": "Run?"
+  },
+  {
+   "t": 2.22,
+   "texte": "No!"
+  },
+  {
+   "t": 2.73,
+   "texte": "Check, with your bishop!"
+  },
+  {
+   "t": 3.92,
+   "texte": "The king can't take."
+  },
+  {
+   "t": 5.13,
+   "texte": "He runs and your queen lands: mate!"
+  },
+  {
+   "t": 7.37,
+   "texte": "So never panic when"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "Na4",
+   "badge": "gaffe"
+  },
+  {
+   "t": 2.89,
+   "coup": "Bf2+",
+   "badge": "brillant"
+  },
+  {
+   "t": 5.27,
+   "coup": "Kd2",
+   "badge": null
+  },
+  {
+   "t": 6.43,
+   "coup": "Qe3#",
+   "badge": "mat"
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 0.5,
+   "type": "fleches"
+  },
+  {
+   "t": 2.22,
+   "type": "fleches"
+  },
+  {
+   "t": 2.89,
+   "type": "coup"
+  },
+  {
+   "t": 3.92,
+   "type": "sticker"
+  },
+  {
+   "t": 5.27,
+   "type": "coup"
+  },
+  {
+   "t": 5.61,
+   "type": "fleches"
+  },
+  {
+   "t": 6.43,
+   "type": "coup"
+  },
+  {
+   "t": 7.37,
+   "type": "sticker"
+  },
+  {
+   "t": 8.22,
+   "type": "position"
+  }
+ ],
+ "musique": "sneaky_spelunking.mp3"
+}
