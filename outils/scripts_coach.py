@@ -3085,7 +3085,7 @@ TR23 = "fen:r2q1rk1/2p1bppp/p1n1b3/1p1pP3/3Nn3/1BP5/PP3PPP/RNBQR1K1_b_-_-_4_11"
 FA23 = "fen:r1b1kbnr/pp3ppp/1q2p3/3pP3/3N4/3B4/PP3PPP/RNBQK2R_b_KQkq_-_0_8"
 _P23 = {
 "francaise_classique_na4_1": ("noirs", "His knight forks your queen:|run, or check?",
-"""[p """ + FC23 + """] [m Na4 gaffe] [z c4 1.24 1.2] His knight [f !a4b6 !a4c5] forks your queen. Run? [h] [f c5f2] No! Check, [m Bf2+ brillant] [x impact] with your bishop! [s tag f2 1.2 PROTECTED] The king can't take. He [m Kd2] runs, [f b6e3] and your queen [m Qe3# mat] [x impact] lands: mate! [s tag e3 1.5 CHECKMATE] So never panic [p """ + FC23 + """] when"""),
+"""[p """ + FC23 + """] [m Na4 gaffe] [z c4 1.24 1.2] His knight [f !a4b6 !a4c5] forks your queen. Run? [h] [f c5f2] No! Check, [m Bf2+ brillant] [x impact] with your bishop! [s tag f2 1.2 PROTECTED] The king can't take: [f b6f2] [z e2 1.18 1.0] your queen guards it! He [m Kd2] runs away, [f b6e3] and your queen [m Qe3# mat] [x impact] lands: mate! [s tag e3 1.5 CHECKMATE] So never panic [p """ + FC23 + """] when"""),
 "ruy_tarrasch_tour_e4_1": ("blancs", "His queen guards both pieces:|take one, or sacrifice?",
 """[p """ + TR23 + """] [m Qd7 gaffe] [z e6 1.24 1.2] His queen guards both. [f !d4c6] Take one? [h] [f d4e6] Yes, the bishop! [m Nxe6] [x impact] He [m fxe6] takes back. [f e1e4] Now give [m Rxe4 brillant] [x impact] your rook! [f !d5e4] It looks free: he [m dxe4] takes it. [f d1d7] The file opens: your queen [m Qxd7] [x impact] takes his queen! [s tag d7 1.5 QUEEN_WON] So don't rush [p """ + TR23 + """] when"""),
 "francaise_avance_fou_b5_1": ("blancs", "His queen grabs your knight:|castle, or check?",
