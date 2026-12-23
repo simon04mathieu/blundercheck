@@ -441,3 +441,5 @@ jeton Instagram EN renouvelé (valable 60 jours)
 {"reseau": "instagram-en", "id": "17997862863108972"}
 ### 2026-12-23 09:02 publications/instagram-en/francaise_classique_na4_1.json
 {"reseau": "instagram-en", "id": "18462226762192148"}
+### 2026-12-23 12:03 publications/instagram-en/ruy_tarrasch_tour_e4_1.json
+{"reseau": "instagram-en", "id": "17881723836576475"}

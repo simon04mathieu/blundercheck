@@ -481,3 +481,5 @@ jeton Threads renouvelé (valable 60 jours)
 {"reseau": "threads", "id": "18120289226160681"}
 ### 2026-12-23 09:02 publications/threads/francaise_classique_na4_1.json
 {"reseau": "threads", "id": "17972657334234636"}
+### 2026-12-23 12:02 publications/threads/ruy_tarrasch_tour_e4_1.json
+{"reseau": "threads", "id": "17923103640520686"}

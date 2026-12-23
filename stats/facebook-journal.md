@@ -462,3 +462,5 @@
 {"reseau": "facebook", "id": "1064465256662411", "ok": true}
 ### 2026-12-23 09:01 publications/facebook/francaise_classique_na4_1.json
 {"reseau": "facebook", "id": "1767413521394743", "ok": true}
+### 2026-12-23 12:02 publications/facebook/ruy_tarrasch_tour_e4_1.json
+{"reseau": "facebook", "id": "1668862581651379", "ok": true}
