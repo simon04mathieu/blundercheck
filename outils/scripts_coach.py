@@ -3077,3 +3077,23 @@ _P21 = {
 }
 PERSO.update({k: {"cote": c, "sous_titres": "phrase", "hook": h, "script": sc, "voix": _lu(sc)} for k, (c, h, sc) in _P21.items()})
 QUESTIONS.update({k: v[1] for k, v in _P21.items()})
+
+# 23/12 (Producteur) : file du Scénariste du 22/12 (Française classique mat du fou, Tarrasch sacrifice de tour, Française d'avance = site n° 6 ;
+# FR jumeaux Levenfish et Gambit du roi refusé) ; 19 h EN laissé vide. Vérifiés python-chess + Stockfish 16 (WASM, prof. 14) : #-2 ; +7,3 ; +6,7 ; deja_fait.py = NOUVEAU
+FC23 = "fen:rnb1k2r/pp3ppp/1q2p3/2bpP3/5P2/2N2N2/PPP3PP/R2QKB1R_w_KQkq_-_2_10"
+TR23 = "fen:r2q1rk1/2p1bppp/p1n1b3/1p1pP3/3Nn3/1BP5/PP3PPP/RNBQR1K1_b_-_-_4_11"
+FA23 = "fen:r1b1kbnr/pp3ppp/1q2p3/3pP3/3N4/3B4/PP3PPP/RNBQK2R_b_KQkq_-_0_8"
+_P23 = {
+"francaise_classique_na4_1": ("noirs", "His knight forks your queen:|run, or check?",
+"""[p """ + FC23 + """] [m Na4 gaffe] [z c4 1.24 1.2] His knight [f !a4b6 !a4c5] forks your queen. Run? [h] [f c5f2] No! Check, [m Bf2+ brillant] [x impact] with your bishop! [s tag f2 1.2 PROTECTED] The king can't take. He [m Kd2] runs, [f b6e3] and your queen [m Qe3# mat] [x impact] lands: mate! [s tag e3 1.5 CHECKMATE] So never panic [p """ + FC23 + """] when"""),
+"ruy_tarrasch_tour_e4_1": ("blancs", "His queen guards both pieces:|take one, or sacrifice?",
+"""[p """ + TR23 + """] [m Qd7 gaffe] [z e6 1.24 1.2] His queen guards both. [f !d4c6] Take one? [h] [f d4e6] Yes, the bishop! [m Nxe6] [x impact] He [m fxe6] takes back. [f e1e4] Now give [m Rxe4 brillant] [x impact] your rook! [f !d5e4] It looks free: he [m dxe4] takes it. [f d1d7] The file opens: your queen [m Qxd7] [x impact] takes his queen! [s tag d7 1.5 QUEEN_WON] So don't rush [p """ + TR23 + """] when"""),
+"francaise_avance_fou_b5_1": ("blancs", "His queen grabs your knight:|castle, or check?",
+"""[p """ + FA23 + """] [m Qxd4 gaffe] [z d5 1.24 1.2] His queen grabs your knight. [f !e1g1] Castle? [h] [f d3b5] No! Check, [m Bb5+ brillant] [x impact] with your bishop! [f !d1d4] [s tag d4 1.2 ATTACKED] He [m Bd7] blocks. Trade, [m Bxd7+] with check! His king [m Kxd7] takes. [f d1d4] Now grab [m Qxd4] [x impact] his queen! [s tag d4 1.5 QUEEN_WON] BlunderCheck finds these. So don't grab [p """ + FA23 + """] when"""),
+"levenfish_roi_f8_1_fr": ("blancs", "Son roi s'écarte :|tu prends le cavalier, ou tu sacrifies ?",
+"""[p """ + LV20 + """] [m Kf8 gaffe] [z e6 1.24 1.2] Son roi s'écarte. [f !d1g4] Tu prends le cavalier ? [h] [f d4e6] Non ! Saute, [m Ne6+ brillant] [x impact] avec échec ! Il [m fxe6] le prend. [s tag e6 1.0 CADEAU] Mais regarde : [f d1d8] la colonne est ouverte ! Ta dame prend [m Qxd8+] [x impact] sa dame ! [s tag d8 1.5 DAME_GAGNÉE] Alors ne prends jamais trop vite [p """ + LV20 + """] quand"""),
+"kgd_fourchette_tour_h1_1_fr": ("noirs", "Son pion prend le tien :|tu prends son cavalier, ou tu fais échec ?",
+"""[p """ + KG21 + """] [m fxe5 gaffe] [z f3 1.24 1.2] Son pion prend le tien. [f !c5g1] Tu prends son cavalier ? [h] [f d8h4] Non ! Échec, [m Qh4+] [x impact] avec ta dame ! Son pion [m g3] la chasse. [f h4e4] Fuis en prenant un pion, [m Qxe4+] [x impact] avec échec ! [s tag e4 1.2 FOURCHETTE] Il [m Qe2] bloque. [f e4h1] Prends [m Qxh1] [x impact] la tour dans le coin ! [s tag h1 1.5 TOUR_GAGNÉE] Voilà ce qui arrive [p """ + KG21 + """] quand"""),
+}
+PERSO.update({k: {"cote": c, "sous_titres": "phrase", "hook": h, "script": sc, "voix": _lu(sc)} for k, (c, h, sc) in _P23.items()})
+QUESTIONS.update({k: v[1] for k, v in _P23.items()})
