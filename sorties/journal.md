@@ -2695,3 +2695,7 @@
     voix générée : 201 caractères
     silences coupés : voix 15.60 s -> 11.78 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/kgd_fourchette_tour_h1_1_fr.mp4 {"voix_brute_s": 11.8, "tempo": 1.0, "video_s": 11.8, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "corny_candy.mp3", "mots_transcrits": 40, "minutage": "9 phrases, 6 coups, 0 pauses"}
+### commandes/perso_levenfish_roi_f8_1_fr.json
+    voix générée : 183 caractères
+    silences coupés : voix 12.32 s -> 10.52 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/levenfish_roi_f8_1_fr.mp4 {"voix_brute_s": 10.5, "tempo": 1.0, "video_s": 10.6, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "zoobeedoo.mp3", "mots_transcrits": 40, "minutage": "8 phrases, 4 coups, 0 pauses"}

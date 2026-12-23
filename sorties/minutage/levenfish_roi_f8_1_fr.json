@@ -1,0 +1,125 @@
+{
+ "nom": "levenfish_roi_f8_1_fr",
+ "tempo": 1.0,
+ "duree_s": 10.68,
+ "hook": {
+  "texte": "Son roi s'écarte :|tu prends le cavalier, ou tu sacrifies ?",
+  "fin": 2.43
+ },
+ "question": {
+  "texte": "Son roi s'écarte :|tu prends le cavalier, ou tu sacrifies ?",
+  "t": 7.48
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "Son roi s'écarte."
+  },
+  {
+   "t": 1.37,
+   "texte": "Tu prends le cavalier ?"
+  },
+  {
+   "t": 2.43,
+   "texte": "Non !"
+  },
+  {
+   "t": 2.84,
+   "texte": "Saute, avec échec !"
+  },
+  {
+   "t": 4.4,
+   "texte": "Il le prend."
+  },
+  {
+   "t": 5.03,
+   "texte": "Mais regarde  la colonne est ouverte !"
+  },
+  {
+   "t": 6.83,
+   "texte": "Ta dame prend sa dame !"
+  },
+  {
+   "t": 8.69,
+   "texte": "Alors ne prends jamais trop vite quand"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "Kf8",
+   "badge": "gaffe"
+  },
+  {
+   "t": 3.06,
+   "coup": "Ne6+",
+   "badge": "brillant"
+  },
+  {
+   "t": 4.5,
+   "coup": "fxe6",
+   "badge": null
+  },
+  {
+   "t": 7.49,
+   "coup": "Qxd8+",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 1.37,
+   "type": "fleches"
+  },
+  {
+   "t": 2.43,
+   "type": "fleches"
+  },
+  {
+   "t": 3.06,
+   "type": "coup"
+  },
+  {
+   "t": 4.5,
+   "type": "coup"
+  },
+  {
+   "t": 5.03,
+   "type": "sticker"
+  },
+  {
+   "t": 5.7,
+   "type": "fleches"
+  },
+  {
+   "t": 5.7,
+   "type": "zoom"
+  },
+  {
+   "t": 7.49,
+   "type": "coup"
+  },
+  {
+   "t": 8.69,
+   "type": "sticker"
+  },
+  {
+   "t": 10.25,
+   "type": "position"
+  }
+ ],
+ "musique": "zoobeedoo.mp3"
+}
