@@ -460,3 +460,5 @@
 {"reseau": "facebook", "id": "1162432706565512", "ok": true}
 ### 2026-12-21 15:01 publications/facebook/cambridge_fourchette_c4_1.json
 {"reseau": "facebook", "id": "1064465256662411", "ok": true}
+### 2026-12-23 09:01 publications/facebook/francaise_classique_na4_1.json
+{"reseau": "facebook", "id": "1767413521394743", "ok": true}

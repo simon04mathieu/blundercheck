@@ -479,3 +479,5 @@ jeton Threads renouvelé (valable 60 jours)
 {"reseau": "threads", "id": "18108164522638963"}
 ### 2026-12-21 15:02 publications/threads/cambridge_fourchette_c4_1.json
 {"reseau": "threads", "id": "18120289226160681"}
+### 2026-12-23 09:02 publications/threads/francaise_classique_na4_1.json
+{"reseau": "threads", "id": "17972657334234636"}
