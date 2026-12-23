@@ -5681,3 +5681,4 @@ http.client.IncompleteRead: IncompleteRead(263 bytes read)
 ### 2026-12-23 00:28 publications/tiktok/levenfish_roi_f8_1_fr.json
 {"publish_id": "v_inbox_file~v2.7722289252536698902", "mode": "brouillon", "vie_privee": null, "legende": "Son roi s'écarte : tu prends le cavalier, ou tu sacrifies ? 👇 9...Rf8?? 10.Ce6+! fxe6 11.Dxd8+ (Sicilienne, Levenfish) Un piège d'échecs par jour.\n\nRaté ? Abonne-toi, tu auras le prochain.\n\n#echecs #chess #echecsfr #chesstok #puzzle"}
 {"compte": "BlunderCheck", "utilisateur": "blundercheckapp", "abonnes": 21, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
+{"compte": "BlunderCheck", "utilisateur": "blundercheckapp", "abonnes": 21, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
