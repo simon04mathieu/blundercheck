@@ -2682,3 +2682,8 @@
     Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
     silences coupés : voix 17.20 s -> 12.16 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/cambridge_fourchette_c4_1.mp4 {"voix_brute_s": 12.2, "tempo": 1.0, "video_s": 12.2, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "fluffing_a_duck.mp3", "mots_transcrits": 38, "minutage": "10 phrases, 6 coups, 0 pauses"}
+## 2026-12-23 00:19 UTC · run 51206778656
+### commandes/perso_francaise_avance_fou_b5_1.json
+    Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+    silences coupés : voix 16.88 s -> 10.43 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/francaise_avance_fou_b5_1.mp4 {"voix_brute_s": 10.4, "tempo": 1.0, "video_s": 10.5, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "chicago.mp3", "mots_transcrits": 30, "minutage": "10 phrases, 6 coups, 0 pauses"}

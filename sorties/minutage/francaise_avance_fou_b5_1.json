@@ -1,0 +1,155 @@
+{
+ "nom": "francaise_avance_fou_b5_1",
+ "tempo": 1.0,
+ "duree_s": 10.49,
+ "hook": {
+  "texte": "His queen grabs your knight:|castle, or check?",
+  "fin": 2.18
+ },
+ "question": {
+  "texte": "His queen grabs your knight:|castle, or check?",
+  "t": 7.29
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "His queen grabs your knight."
+  },
+  {
+   "t": 1.65,
+   "texte": "Castle?"
+  },
+  {
+   "t": 2.18,
+   "texte": "No!"
+  },
+  {
+   "t": 2.73,
+   "texte": "Check, with your bishop!"
+  },
+  {
+   "t": 3.78,
+   "texte": "He blocks."
+  },
+  {
+   "t": 4.33,
+   "texte": "Trade, with check!"
+  },
+  {
+   "t": 5.46,
+   "texte": "His king takes."
+  },
+  {
+   "t": 6.41,
+   "texte": "Now grab his queen!"
+  },
+  {
+   "t": 7.56,
+   "texte": "BlunderCheck finds these."
+  },
+  {
+   "t": 9.11,
+   "texte": "So don't grab when"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "Qxd4",
+   "badge": "gaffe"
+  },
+  {
+   "t": 2.87,
+   "coup": "Bb5+",
+   "badge": "brillant"
+  },
+  {
+   "t": 3.92,
+   "coup": "Bd7",
+   "badge": null
+  },
+  {
+   "t": 4.73,
+   "coup": "Bxd7+",
+   "badge": null
+  },
+  {
+   "t": 5.92,
+   "coup": "Kxd7",
+   "badge": null
+  },
+  {
+   "t": 6.87,
+   "coup": "Qxd4",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 1.65,
+   "type": "fleches"
+  },
+  {
+   "t": 2.18,
+   "type": "fleches"
+  },
+  {
+   "t": 2.87,
+   "type": "coup"
+  },
+  {
+   "t": 3.78,
+   "type": "fleches"
+  },
+  {
+   "t": 3.78,
+   "type": "sticker"
+  },
+  {
+   "t": 3.92,
+   "type": "coup"
+  },
+  {
+   "t": 4.73,
+   "type": "coup"
+  },
+  {
+   "t": 5.92,
+   "type": "coup"
+  },
+  {
+   "t": 6.41,
+   "type": "fleches"
+  },
+  {
+   "t": 6.41,
+   "type": "zoom"
+  },
+  {
+   "t": 6.87,
+   "type": "coup"
+  },
+  {
+   "t": 7.56,
+   "type": "sticker"
+  },
+  {
+   "t": 9.82,
+   "type": "position"
+  }
+ ],
+ "musique": "chicago.mp3"
+}
