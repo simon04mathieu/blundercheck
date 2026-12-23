@@ -6043,3 +6043,4 @@
 ### 2026-12-23 09:01 publications/youtube/francaise_classique_na4_1.json
 {"id": "b57uH0zSUcQ", "url": "https://www.youtube.com/shorts/b57uH0zSUcQ", "statut": "public", "publier_le": null}
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "229"}
+{"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "229"}
