@@ -1,0 +1,36 @@
+{
+ "titre": "His knight hits your bishop: save it, or attack? ♟️ #chess #shorts",
+ "description": "His knight hits your bishop: save it, or attack? 👇 8.Nd3?? Bg4! 9.Nxc5 Bxd1 (Ruy Lopez, Berlin Defense) Find your own blunders, free: https://blundercheck.app/try?src=youtube-en\n\n#chess #shorts",
+ "tags": [
+  "chess",
+  "chess traps",
+  "chess openings",
+  "chess tactics"
+ ],
+ "envoyer_apres": "2026-12-24T16:00:00+01:00",
+ "fichier": "sorties/berlin_dame_piegee_g4_1.mp4",
+ "concept": "berlin_dame_piegee_g4",
+ "format": "TACTIQUE",
+ "langue": "en",
+ "duree": 9.4,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "dame piégée",
+  "langue": "en",
+  "duree_s": 9,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "berlin_dame_piegee_g4",
+  "niveau": "1000-1500",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 29,
+  "look": "corail",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}

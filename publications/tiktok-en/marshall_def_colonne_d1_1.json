@@ -1,0 +1,33 @@
+{
+ "legende": "He takes your pawn: take back, or sacrifice? 👇 6.dxe6?? Bxf2+! 7.Kxf2 Qxd1 (Queen's Gambit Declined, Marshall Defense) One new trap every day. #chess #chesstactics #chesstraps",
+ "envoyer_apres": "2026-12-24T00:00:00+01:00",
+ "heure_conseillee": "2026-12-24T13:00:00+01:00",
+ "repere": "13 h · marshall_def_colonne_d1_1 · 10.0 s",
+ "ia": true,
+ "marque": true,
+ "fichier": "sorties/marshall_def_colonne_d1_1.mp4",
+ "concept": "marshall_def_colonne_d1",
+ "format": "TACTIQUE",
+ "langue": "en",
+ "duree": 10.0,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "sacrifice + colonne ouverte, dame gagnée",
+  "langue": "en",
+  "duree_s": 10,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "marshall_def_colonne_d1",
+  "niveau": "1000-1500",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 29,
+  "look": "papier",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}

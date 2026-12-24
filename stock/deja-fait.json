@@ -602,6 +602,31 @@
   "ligne_uci": "e2e4 e7e5 f1c4 b8c6 d1h5 g7g6 h5f3 g8f6"
  },
  {
+  "nom": "berlin_dame_piegee_g4_1",
+  "langue": "en",
+  "concept": "berlin_dame_piegee_g4",
+  "sujet": "His knight hits your bishop: save it, or attack? ♟️",
+  "reseaux": {
+   "youtube": "programmé 2026-12-24",
+   "tiktok-en": "programmé 2026-12-24",
+   "facebook": "programmé 2026-12-24",
+   "threads": "programmé 2026-12-24"
+  },
+  "statut": "programmé",
+  "test": null,
+  "variante": null,
+  "position_depart": "r1bqr1k1/ppp2ppp/2p2n2/2b1N3/4P3/8/PPPP1PPP/RNBQR1K1 w",
+  "position_finale": "r1bqr1k1/ppp2ppp/2p2n2/2b1N3/4P3/8/PPPP1PPP/RNBQR1K1 w",
+  "positions": [
+   "r1bqr1k1/ppp2ppp/2p2n2/2b1N3/4P3/8/PPPP1PPP/RNBQR1K1 w",
+   "r1bqr1k1/ppp2ppp/2p2n2/2b5/4P3/3N4/PPPP1PPP/RNBQR1K1 b",
+   "r2qr1k1/ppp2ppp/2p2n2/2N5/4P1b1/8/PPPP1PPP/RNBQR1K1 b",
+   "r2qr1k1/ppp2ppp/2p2n2/2N5/4P3/8/PPPP1PPP/RNBbR1K1 w",
+   "r2qr1k1/ppp2ppp/2p2n2/2b5/4P1b1/3N4/PPPP1PPP/RNBQR1K1 w"
+  ],
+  "ligne_uci": ""
+ },
+ {
   "nom": "berlin_decouverte_dame_d8_1",
   "langue": "en",
   "concept": "berlin_decouverte_dame_d8",
@@ -632,10 +657,10 @@
   "concept": "berlin_decouverte_dame_d8",
   "sujet": "Il prend ton fou : tu chasses son cavalier, ou tu sautes ? 👇 6...Cxb5?? 7.Cxc6+!! Fe7 8.Cxd8 (Espagnole, Berli",
   "reseaux": {
-   "tiktok": "programmé 2026-12-24",
+   "tiktok": "publié 2026-12-24",
    "instagram": "programmé 2026-12-24"
   },
-  "statut": "programmé",
+  "statut": "publié",
   "test": null,
   "variante": null,
   "position_depart": "r1bqkb1r/pppp1ppp/2nn4/1B2N3/8/8/PPPP1PPP/RNBQR1K1 b",
@@ -692,6 +717,33 @@
    "r1bqkb1r/ppp1p1pp/2n5/1N1n4/3PpB2/8/PPP3PP/R2QKBNR w",
    "r1bqkb1r/ppp1p2p/2n3p1/1N1Q4/3PpB2/8/PPP3PP/R3KBNR b",
    "r1bqkb1r/ppp1p2p/2n3p1/1N1n3Q/3PpB2/8/PPP3PP/R3KBNR w"
+  ],
+  "ligne_uci": ""
+ },
+ {
+  "nom": "bowdler_clouage_d7_1",
+  "langue": "en",
+  "concept": "bowdler_clouage_d7",
+  "sujet": "Your knight is pinned: stay put, or take anyway? ♟️",
+  "reseaux": {
+   "youtube": "programmé 2026-12-24",
+   "tiktok-en": "programmé 2026-12-24",
+   "facebook": "programmé 2026-12-24",
+   "threads": "programmé 2026-12-24"
+  },
+  "statut": "programmé",
+  "test": null,
+  "variante": null,
+  "position_depart": "r2qkb1r/pp2pppp/3p1n2/1Bp1n3/4P1b1/2PP1N2/PP1N1PPP/R1BQK2R b",
+  "position_finale": "r2qkb1r/pp2pppp/3p1n2/1Bp1n3/4P1b1/2PP1N2/PP1N1PPP/R1BQK2R b",
+  "positions": [
+   "r2qkb1r/pp1Bpppp/3p4/2p1N3/4P3/2PP4/PP1N1PPP/R1BbK2R b",
+   "r2qkb1r/pp1npppp/3p4/1Bp1N3/4P1b1/2PP4/PP1N1PPP/R1BQK2R b",
+   "r2qkb1r/pp1npppp/3p4/1Bp1N3/4P3/2PP4/PP1N1PPP/R1BbK2R w",
+   "r2qkb1r/pp1npppp/3p4/1Bp1n3/4P1b1/2PP1N2/PP1N1PPP/R1BQK2R w",
+   "r2qkb1r/pp2pppp/3p1n2/1Bp1n3/4P1b1/2PP1N2/PP1N1PPP/R1BQK2R b",
+   "r3kb1r/pp1Npppp/3p4/2p5/4P3/2PP4/PP1N1PPP/R1BbK2R b",
+   "r3kb1r/pp1qpppp/3p4/2p1N3/4P3/2PP4/PP1N1PPP/R1BbK2R w"
   ],
   "ligne_uci": ""
  },
@@ -856,10 +908,10 @@
   "concept": "caro_chasse_roi_h3",
   "sujet": "Ton cavalier est chassé : tu rentres, ou tu le sacrifies ? 👇 7...h6?? 8.Cxf7!! Rxf7 9.Dxe6+ Rg6 10.Fd3+ Rh5 11",
   "reseaux": {
-   "tiktok": "programmé 2026-12-24",
+   "tiktok": "publié 2026-12-24",
    "instagram": "programmé 2026-12-24"
   },
-  "statut": "programmé",
+  "statut": "publié",
   "test": null,
   "variante": null,
   "position_depart": "r1bqkb1r/pp1n1ppp/2p1pn2/6N1/2BP4/8/PPP1QPPP/R1B1K1NR b",
@@ -3300,11 +3352,11 @@
   "sujet": "His knight steps out: develop, or sacrifice your bishop? ♟️",
   "reseaux": {
    "youtube": "programmé 2026-12-24",
-   "tiktok-en": "programmé 2026-12-24",
+   "tiktok-en": "publié 2026-12-24",
    "facebook": "programmé 2026-12-24",
    "threads": "programmé 2026-12-24"
   },
-  "statut": "programmé",
+  "statut": "publié",
   "test": null,
   "variante": null,
   "position_depart": "rnbq1rk1/pp2nppp/4p3/2ppP3/3P4/P1PB1N2/2P2PPP/R1BQK2R b",
@@ -4456,6 +4508,31 @@
    "r1bqkb1r/p3pB1p/2p2np1/4p3/8/2N5/PPP2PPP/R1BQK2R b",
    "r1bqkb1r/p3pp1p/2p2np1/4p3/2B5/2N5/PPP2PPP/R1BQK2R w",
    "r1bqkb1r/p3pp1p/2pp1np1/4P3/2B5/2N5/PPP2PPP/R1BQK2R b"
+  ],
+  "ligne_uci": ""
+ },
+ {
+  "nom": "marshall_def_colonne_d1_1",
+  "langue": "en",
+  "concept": "marshall_def_colonne_d1",
+  "sujet": "He takes your pawn: take back, or sacrifice? ♟️",
+  "reseaux": {
+   "youtube": "programmé 2026-12-24",
+   "tiktok-en": "programmé 2026-12-24",
+   "facebook": "programmé 2026-12-24",
+   "threads": "programmé 2026-12-24"
+  },
+  "statut": "programmé",
+  "test": null,
+  "variante": null,
+  "position_depart": "rnbqk2r/pp3ppp/4pn2/2bP4/8/6P1/PP2PP1P/RNBQKBNR w",
+  "position_finale": "rnbqk2r/pp3ppp/4pn2/2bP4/8/6P1/PP2PP1P/RNBQKBNR w",
+  "positions": [
+   "rnb1k2r/pp3ppp/4Pn2/8/8/6P1/PP2PK1P/RNBq1BNR w",
+   "rnbqk2r/pp3ppp/4Pn2/2b5/8/6P1/PP2PP1P/RNBQKBNR b",
+   "rnbqk2r/pp3ppp/4Pn2/8/8/6P1/PP2PK1P/RNBQ1BNR b",
+   "rnbqk2r/pp3ppp/4Pn2/8/8/6P1/PP2Pb1P/RNBQKBNR w",
+   "rnbqk2r/pp3ppp/4pn2/2bP4/8/6P1/PP2PP1P/RNBQKBNR w"
   ],
   "ligne_uci": ""
  },

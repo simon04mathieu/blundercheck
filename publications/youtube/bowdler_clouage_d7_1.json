@@ -1,0 +1,36 @@
+{
+ "titre": "Your knight is pinned: stay put, or take anyway? ♟️ #chess #shorts",
+ "description": "Your knight is pinned: stay put, or take anyway? 👇 7...Nfd7?? 8.Nxe5! Bxd1 9.Bxd7+ Qxd7 10.Nxd7 (Sicilian Defense, Bowdler Attack)\n\n#chess #shorts",
+ "tags": [
+  "chess",
+  "chess traps",
+  "chess openings",
+  "chess tactics"
+ ],
+ "envoyer_apres": "2026-12-24T19:00:00+01:00",
+ "fichier": "sorties/bowdler_clouage_d7_1.mp4",
+ "concept": "bowdler_clouage_d7",
+ "format": "TACTIQUE",
+ "langue": "en",
+ "duree": 11.3,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "faux clouage, sacrifice de dame, pièce gagnée",
+  "langue": "en",
+  "duree_s": 11,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "bowdler_clouage_d7",
+  "niveau": "1000-1500",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 32,
+  "look": "bois",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}
