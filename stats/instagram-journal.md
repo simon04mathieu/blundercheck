@@ -263,3 +263,5 @@
 {"reseau": "instagram", "id": "18247654543316578"}
 ### 2026-12-24 12:02 publications/instagram/berlin_decouverte_dame_d8_1_fr.json
 {"reseau": "instagram", "id": "18019986716944806"}
+### 2026-12-24 18:02 publications/instagram/caro_chasse_roi_h3_1_fr.json
+{"reseau": "instagram", "id": "18100726499172287"}

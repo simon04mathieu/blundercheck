@@ -472,3 +472,5 @@
 {"reseau": "facebook", "id": "4550652501822000", "ok": true}
 ### 2026-12-24 15:01 publications/facebook/berlin_dame_piegee_g4_1.json
 {"reseau": "facebook", "id": "1157952853515246", "ok": true}
+### 2026-12-24 18:02 publications/facebook/bowdler_clouage_d7_1.json
+{"reseau": "facebook", "id": "1178071324965688", "ok": true}
