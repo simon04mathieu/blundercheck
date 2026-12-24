@@ -2747,3 +2747,6 @@
     voix générée : 168 caractères
     silences coupés : voix 13.92 s -> 9.98 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/marshall_def_colonne_d1_1.mp4 {"voix_brute_s": 10.0, "tempo": 1.0, "video_s": 10.0, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "kitty_down_the_stairs.mp3", "mots_transcrits": 33, "minutage": "8 phrases, 4 coups, 0 pauses"}
+## 2026-12-24 21:44 UTC · pièges · run 51672353861
+### commandes/pieges/reserve_6.json
+    OK stock/pieges-candidats.md : 8 nouveaux pièges ajoutés, 88 en réserve ; écartés : {'export refusé': 3, 'déjà en réserve': 65, 'variété': 145, 'gain < 3 pions': 1, 'pas une faute': 1}
