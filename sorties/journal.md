@@ -2734,3 +2734,8 @@
 ## 2026-12-24 00:24 UTC · pièges · run 51472531343
 ### commandes/pieges/recherche_24_12b.json
     OK stock/pieges-candidats.md : 8 nouveaux pièges ajoutés, 80 en réserve ; écartés : {'export refusé': 3, 'déjà en réserve': 57, 'variété': 153, 'gain < 3 pions': 1, 'pas une faute': 1}
+## 2026-12-24 00:51 UTC · run 51476683627
+### commandes/perso_berlin_dame_piegee_g4_1.json
+    Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+    silences coupés : voix 14.16 s -> 9.32 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/berlin_dame_piegee_g4_1.mp4 {"voix_brute_s": 9.3, "tempo": 1.0, "video_s": 9.4, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "investigations.mp3", "mots_transcrits": 31, "minutage": "8 phrases, 4 coups, 0 pauses"}
