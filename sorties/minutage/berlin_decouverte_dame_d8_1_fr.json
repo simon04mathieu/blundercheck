@@ -1,0 +1,137 @@
+{
+ "nom": "berlin_decouverte_dame_d8_1_fr",
+ "tempo": 1.0,
+ "duree_s": 11.25,
+ "hook": {
+  "texte": "Il prend ton fou :|tu chasses son cavalier, ou tu sautes ?",
+  "fin": 2.85
+ },
+ "question": {
+  "texte": "Il prend ton fou :|tu chasses son cavalier, ou tu sautes ?",
+  "t": 8.05
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "Il prend ton fou."
+  },
+  {
+   "t": 0.93,
+   "texte": "Tu chasses son cavalier ?"
+  },
+  {
+   "t": 2.85,
+   "texte": "Non !"
+  },
+  {
+   "t": 3.34,
+   "texte": "Saute de côté : ta tour donne échec !"
+  },
+  {
+   "t": 5.12,
+   "texte": "Son pion ne peut pas te prendre."
+  },
+  {
+   "t": 6.67,
+   "texte": "Il doit bloquer."
+  },
+  {
+   "t": 7.62,
+   "texte": "Et ton cavalier croque sa dame !"
+  },
+  {
+   "t": 9.61,
+   "texte": "Alors regarde bien quand"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "Nxb5",
+   "badge": "gaffe"
+  },
+  {
+   "t": 3.46,
+   "coup": "Nxc6+",
+   "badge": "brillant"
+  },
+  {
+   "t": 6.75,
+   "coup": "Be7",
+   "badge": null
+  },
+  {
+   "t": 8.64,
+   "coup": "Nxd8",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 0.93,
+   "type": "fleches"
+  },
+  {
+   "t": 2.85,
+   "type": "fleches"
+  },
+  {
+   "t": 2.85,
+   "type": "zoom"
+  },
+  {
+   "t": 3.46,
+   "type": "coup"
+  },
+  {
+   "t": 4.07,
+   "type": "fleches"
+  },
+  {
+   "t": 5.12,
+   "type": "fleches"
+  },
+  {
+   "t": 5.12,
+   "type": "sticker"
+  },
+  {
+   "t": 5.12,
+   "type": "zoom"
+  },
+  {
+   "t": 6.75,
+   "type": "coup"
+  },
+  {
+   "t": 7.62,
+   "type": "fleches"
+  },
+  {
+   "t": 8.64,
+   "type": "coup"
+  },
+  {
+   "t": 9.61,
+   "type": "sticker"
+  },
+  {
+   "t": 10.64,
+   "type": "position"
+  }
+ ],
+ "musique": "sneaky_spelunking.mp3"
+}

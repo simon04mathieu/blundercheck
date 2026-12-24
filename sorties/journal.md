@@ -2708,3 +2708,8 @@
     Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
     silences coupés : voix 14.80 s -> 10.05 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/francaise_classique_na4_1.mp4 {"voix_brute_s": 10.0, "tempo": 1.0, "video_s": 10.1, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "sneaky_spelunking.mp3", "mots_transcrits": 31, "minutage": "7 phrases, 4 coups, 0 pauses"}
+## 2026-12-24 00:04 UTC · run 51469249285
+### commandes/perso_berlin_decouverte_dame_d8_1_fr.json
+    Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+    silences coupés : voix 15.20 s -> 11.17 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/berlin_decouverte_dame_d8_1_fr.mp4 {"voix_brute_s": 11.2, "tempo": 1.0, "video_s": 11.2, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "sneaky_spelunking.mp3", "mots_transcrits": 37, "minutage": "8 phrases, 4 coups, 0 pauses"}
