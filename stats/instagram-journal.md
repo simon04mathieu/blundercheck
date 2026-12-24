@@ -261,3 +261,5 @@
 {"reseau": "instagram", "id": "18148352590721004"}
 ### 2026-12-23 18:02 publications/instagram/kgd_fourchette_tour_h1_1_fr.json
 {"reseau": "instagram", "id": "18247654543316578"}
+### 2026-12-24 12:02 publications/instagram/berlin_decouverte_dame_d8_1_fr.json
+{"reseau": "instagram", "id": "18019986716944806"}

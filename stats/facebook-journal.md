@@ -468,3 +468,5 @@
 {"reseau": "facebook", "id": "1810745720225639", "ok": true}
 ### 2026-12-24 09:01 publications/facebook/francaise_winawer_grec_h7_1.json
 {"reseau": "facebook", "id": "1740492877467512", "ok": true}
+### 2026-12-24 12:02 publications/facebook/marshall_def_colonne_d1_1.json
+{"reseau": "facebook", "id": "4550652501822000", "ok": true}
