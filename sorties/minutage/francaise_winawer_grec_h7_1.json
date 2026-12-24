@@ -1,0 +1,173 @@
+{
+ "nom": "francaise_winawer_grec_h7_1",
+ "tempo": 1.0,
+ "duree_s": 12.42,
+ "hook": {
+  "texte": "His knight steps out:|develop, or sacrifice your bishop?",
+  "fin": 1.86
+ },
+ "question": {
+  "texte": "His knight steps out:|develop, or sacrifice your bishop?",
+  "t": 9.22
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "His knight steps out."
+  },
+  {
+   "t": 1.21,
+   "texte": "Sacrifice?"
+  },
+  {
+   "t": 1.86,
+   "texte": "Yes!"
+  },
+  {
+   "t": 2.37,
+   "texte": "Your bishop takes with check!"
+  },
+  {
+   "t": 3.9,
+   "texte": "He takes back."
+  },
+  {
+   "t": 4.71,
+   "texte": "Your knight jumps check!"
+  },
+  {
+   "t": 5.95,
+   "texte": "His king steps back."
+  },
+  {
+   "t": 7.18,
+   "texte": "Now your queen swings in."
+  },
+  {
+   "t": 8.85,
+   "texte": "He attacks your knight, and the queen mates!"
+  },
+  {
+   "t": 11.12,
+   "texte": "So watch out when"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "Nbc6",
+   "badge": "gaffe"
+  },
+  {
+   "t": 2.85,
+   "coup": "Bxh7+",
+   "badge": "brillant"
+  },
+  {
+   "t": 4.02,
+   "coup": "Kxh7",
+   "badge": null
+  },
+  {
+   "t": 5.6,
+   "coup": "Ng5+",
+   "badge": null
+  },
+  {
+   "t": 6.4,
+   "coup": "Kg8",
+   "badge": null
+  },
+  {
+   "t": 7.9,
+   "coup": "Qh5",
+   "badge": null
+  },
+  {
+   "t": 9.81,
+   "coup": "f6",
+   "badge": null
+  },
+  {
+   "t": 10.61,
+   "coup": "Qh7#",
+   "badge": "mat"
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 1.21,
+   "type": "sticker"
+  },
+  {
+   "t": 1.86,
+   "type": "fleches"
+  },
+  {
+   "t": 2.85,
+   "type": "coup"
+  },
+  {
+   "t": 4.02,
+   "type": "coup"
+  },
+  {
+   "t": 4.71,
+   "type": "fleches"
+  },
+  {
+   "t": 4.71,
+   "type": "zoom"
+  },
+  {
+   "t": 5.6,
+   "type": "coup"
+  },
+  {
+   "t": 6.4,
+   "type": "coup"
+  },
+  {
+   "t": 7.23,
+   "type": "fleches"
+  },
+  {
+   "t": 7.9,
+   "type": "coup"
+  },
+  {
+   "t": 8.85,
+   "type": "fleches"
+  },
+  {
+   "t": 9.81,
+   "type": "coup"
+  },
+  {
+   "t": 10.61,
+   "type": "coup"
+  },
+  {
+   "t": 11.16,
+   "type": "sticker"
+  },
+  {
+   "t": 11.85,
+   "type": "position"
+  }
+ ],
+ "musique": "kitty_down_the_stairs.mp3"
+}

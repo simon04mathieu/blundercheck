@@ -2717,3 +2717,7 @@
     voix générée : 223 caractères
     silences coupés : voix 19.52 s -> 14.87 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/caro_chasse_roi_h3_1_fr.mp4 {"voix_brute_s": 14.9, "tempo": 1.0, "video_s": 14.9, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "investigations.mp3", "mots_transcrits": 40, "minutage": "11 phrases, 8 coups, 0 pauses"}
+### commandes/perso_francaise_winawer_grec_h7_1.json
+    voix générée : 219 caractères
+    silences coupés : voix 19.60 s -> 12.36 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/francaise_winawer_grec_h7_1.mp4 {"voix_brute_s": 12.4, "tempo": 1.0, "video_s": 12.4, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "kitty_down_the_stairs.mp3", "mots_transcrits": 39, "minutage": "10 phrases, 8 coups, 0 pauses"}
