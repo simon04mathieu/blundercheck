@@ -5909,3 +5909,4 @@ Reference&#32;&#35;15&#46;ad51c317&#46;1797994283&#46;71e551aa
 {"publish_id": "v_inbox_file~v2.7722666805944174614", "mode": "brouillon", "vie_privee": null, "legende": "He takes your pawn: take back, or sacrifice? 👇 6.dxe6?? Bxf2+! 7.Kxf2 Qxd1 (Queen's Gambit Declined, Marshall Defense) One new trap every day.\n\nFound it? Follow, a new puzzle drops every day.\n\n#chess #chesstactics #chesstraps #chesspuzzle #chesstok #chessgame"}
 {"compte": "BlunderCheck • Chess", "utilisateur": "blundercheck.ches", "abonnes": 90, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
 {"compte": "BlunderCheck • Chess", "utilisateur": "blundercheck.ches", "abonnes": 90, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
+{"compte": "BlunderCheck • Chess", "utilisateur": "blundercheck.ches", "abonnes": 90, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
