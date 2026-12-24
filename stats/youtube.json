@@ -1,5 +1,5 @@
 {
- "date": "2026-12-24T12:01:28.645199+00:00",
+ "date": "2026-12-24T12:11:27.540452+00:00",
  "chaine": {
   "id": "UCOeNkeulS5bvT5MQ9ZjhqmA",
   "nom": "BlunderCheck",
@@ -7,13 +7,22 @@
   "uploads": "UUOeNkeulS5bvT5MQ9ZjhqmA"
  },
  "videos": {
+  "sxWIInvTuGQ": {
+   "titre": "He takes your pawn: take back, or sacrifice? ♟️ #chess #shorts",
+   "publiee": "2026-12-24T12:02:01Z",
+   "statut": "public",
+   "duree": "PT11S",
+   "vues": 0,
+   "jaime": 0,
+   "commentaires": 0
+  },
   "s_OdL7h_j-4": {
    "titre": "His knight steps out: develop, or sacrifice your bishop? ♟️ #chess #shorts",
    "publiee": "2026-12-24T09:01:59Z",
    "statut": "public",
    "duree": "PT13S",
-   "vues": 452,
-   "jaime": 4,
+   "vues": 495,
+   "jaime": 6,
    "commentaires": 0
   },
   "Ng2bEDUcLxA": {
@@ -21,7 +30,7 @@
    "publiee": "2026-12-23T15:01:38Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 1392,
+   "vues": 1386,
    "jaime": 4,
    "commentaires": 0
   },
@@ -30,7 +39,7 @@
    "publiee": "2026-12-23T12:01:36Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 4525,
+   "vues": 4580,
    "jaime": 3,
    "commentaires": 0
   },
@@ -39,7 +48,7 @@
    "publiee": "2026-12-23T09:01:38Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 5922,
+   "vues": 6262,
    "jaime": 8,
    "commentaires": 0
   },
@@ -48,7 +57,7 @@
    "publiee": "2026-12-21T15:01:50Z",
    "statut": "public",
    "duree": "PT13S",
-   "vues": 3287,
+   "vues": 3288,
    "jaime": 9,
    "commentaires": 0
   },
@@ -57,7 +66,7 @@
    "publiee": "2026-12-21T12:01:47Z",
    "statut": "public",
    "duree": "PT10S",
-   "vues": 2064,
+   "vues": 2063,
    "jaime": 6,
    "commentaires": 0
   },
@@ -75,7 +84,7 @@
    "publiee": "2026-12-20T18:01:48Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 3229,
+   "vues": 3231,
    "jaime": 10,
    "commentaires": 1
   },
@@ -84,7 +93,7 @@
    "publiee": "2026-12-20T15:01:51Z",
    "statut": "public",
    "duree": "PT10S",
-   "vues": 12983,
+   "vues": 12977,
    "jaime": 21,
    "commentaires": 0
   },
@@ -93,7 +102,7 @@
    "publiee": "2026-12-20T12:01:43Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 30455,
+   "vues": 30481,
    "jaime": 21,
    "commentaires": 4
   },
@@ -156,7 +165,7 @@
    "publiee": "2026-12-18T15:01:38Z",
    "statut": "public",
    "duree": "PT10S",
-   "vues": 7922,
+   "vues": 7927,
    "jaime": 11,
    "commentaires": 0
   },
@@ -1797,15 +1806,6 @@
    "vues": 2815,
    "jaime": 14,
    "commentaires": 1
-  },
-  "SC6ahqlfBPQ": {
-   "titre": "Your bishop is attacked. Ignore it! Chess Trap #4 ♟️ #chess #shorts",
-   "publiee": "2026-11-02T18:56:15Z",
-   "statut": "public",
-   "duree": "PT31S",
-   "vues": 1442,
-   "jaime": 10,
-   "commentaires": 0
   }
  }
 }

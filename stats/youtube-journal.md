@@ -6222,3 +6222,4 @@
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "231"}
 ### 2026-12-24 12:01 publications/youtube/marshall_def_colonne_d1_1.json
 {"id": "sxWIInvTuGQ", "url": "https://www.youtube.com/shorts/sxWIInvTuGQ", "statut": "public", "publier_le": null}
+{"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "231"}
