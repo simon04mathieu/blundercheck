@@ -2721,3 +2721,8 @@
     voix générée : 219 caractères
     silences coupés : voix 19.60 s -> 12.36 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/francaise_winawer_grec_h7_1.mp4 {"voix_brute_s": 12.4, "tempo": 1.0, "video_s": 12.4, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "kitty_down_the_stairs.mp3", "mots_transcrits": 39, "minutage": "10 phrases, 8 coups, 0 pauses"}
+## 2026-12-24 00:11 UTC · run 51470458693
+### commandes/perso_caro_chasse_roi_h3_1_fr.json
+    Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+    silences coupés : voix 23.12 s -> 18.23 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/caro_chasse_roi_h3_1_fr.mp4 {"voix_brute_s": 18.2, "tempo": 1.0, "video_s": 15.8, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "investigations.mp3", "mots_transcrits": 46, "minutage": "11 phrases, 8 coups, 0 pauses"}

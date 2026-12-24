@@ -1,14 +1,14 @@
 {
  "nom": "caro_chasse_roi_h3_1_fr",
  "tempo": 1.0,
- "duree_s": 15.07,
+ "duree_s": 15.17,
  "hook": {
   "texte": "Ton cavalier est chassé :|tu rentres, ou tu le sacrifies ?",
-  "fin": 2.09
+  "fin": 2.41
  },
  "question": {
   "texte": "Ton cavalier est chassé :|tu rentres, ou tu le sacrifies ?",
-  "t": 11.87
+  "t": 11.97
  },
  "phrases": [
   {
@@ -16,44 +16,44 @@
    "texte": "Ton cavalier est chassé."
   },
   {
-   "t": 1.23,
+   "t": 1.29,
    "texte": "Tu rentres ?"
   },
   {
-   "t": 2.09,
+   "t": 2.41,
    "texte": "Non !"
   },
   {
-   "t": 3.11,
+   "t": 2.8,
    "texte": "Saute sur son roi !"
   },
   {
-   "t": 4.28,
+   "t": 3.95,
    "texte": "Il le prend."
   },
   {
-   "t": 4.95,
+   "t": 4.74,
    "texte": "Ta dame déboule : échec !"
   },
   {
-   "t": 6.63,
+   "t": 6.54,
    "texte": "Son roi n'a qu'une case."
   },
   {
-   "t": 7.92,
+   "t": 7.81,
    "texte": "Ton fou arrive : échec !"
   },
   {
-   "t": 9.36,
+   "t": 9.45,
    "texte": "Une case encore."
   },
   {
-   "t": 10.23,
+   "t": 10.38,
    "texte": "Ta dame redescend : mat !"
   },
   {
-   "t": 12.73,
-   "texte": "Alors reste audacieux quand"
+   "t": 13.59,
+   "texte": "Reste audacieux quand"
   }
  ],
  "coups": [
@@ -63,37 +63,37 @@
    "badge": "gaffe"
   },
   {
-   "t": 3.45,
+   "t": 3.02,
    "coup": "Nxf7",
    "badge": "brillant"
   },
   {
-   "t": 4.4,
+   "t": 4.11,
    "coup": "Kxf7",
    "badge": null
   },
   {
-   "t": 5.35,
+   "t": 5.22,
    "coup": "Qxe6+",
    "badge": null
   },
   {
-   "t": 7.17,
+   "t": 7.08,
    "coup": "Kg6",
    "badge": null
   },
   {
-   "t": 8.22,
+   "t": 8.21,
    "coup": "Bd3+",
    "badge": null
   },
   {
-   "t": 9.82,
+   "t": 9.97,
    "coup": "Kh5",
    "badge": null
   },
   {
-   "t": 10.71,
+   "t": 11.73,
    "coup": "Qh3#",
    "badge": "mat"
   }
@@ -113,67 +113,67 @@
    "type": "zoom"
   },
   {
-   "t": 1.23,
+   "t": 1.29,
    "type": "fleches"
   },
   {
-   "t": 2.09,
+   "t": 2.41,
    "type": "fleches"
   },
   {
-   "t": 3.45,
+   "t": 3.02,
    "type": "coup"
   },
   {
-   "t": 4.4,
+   "t": 4.11,
    "type": "coup"
   },
   {
-   "t": 4.95,
+   "t": 4.74,
    "type": "fleches"
   },
   {
-   "t": 4.95,
+   "t": 4.74,
    "type": "zoom"
   },
   {
-   "t": 5.35,
+   "t": 5.22,
    "type": "coup"
   },
   {
-   "t": 7.17,
+   "t": 7.08,
    "type": "coup"
   },
   {
-   "t": 7.92,
+   "t": 7.81,
    "type": "sticker"
   },
   {
-   "t": 7.92,
+   "t": 7.81,
    "type": "fleches"
   },
   {
-   "t": 8.22,
+   "t": 8.21,
    "type": "coup"
   },
   {
-   "t": 9.82,
+   "t": 9.97,
    "type": "coup"
   },
   {
-   "t": 10.23,
+   "t": 10.38,
    "type": "fleches"
   },
   {
-   "t": 10.71,
+   "t": 11.73,
    "type": "coup"
   },
   {
-   "t": 12.73,
+   "t": 13.59,
    "type": "sticker"
   },
   {
-   "t": 14.52,
+   "t": 14.54,
    "type": "position"
   }
  ],
