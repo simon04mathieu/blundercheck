@@ -627,6 +627,29 @@
   "ligne_uci": ""
  },
  {
+  "nom": "berlin_decouverte_dame_d8_1_fr",
+  "langue": "fr",
+  "concept": "berlin_decouverte_dame_d8",
+  "sujet": "Il prend ton fou : tu chasses son cavalier, ou tu sautes ? 👇 6...Cxb5?? 7.Cxc6+!! Fe7 8.Cxd8 (Espagnole, Berli",
+  "reseaux": {
+   "tiktok": "programmé 2026-12-24",
+   "instagram": "programmé 2026-12-24"
+  },
+  "statut": "programmé",
+  "test": null,
+  "variante": null,
+  "position_depart": "r1bqkb1r/pppp1ppp/2nn4/1B2N3/8/8/PPPP1PPP/RNBQR1K1 b",
+  "position_finale": "r1bqkb1r/pppp1ppp/2nn4/1B2N3/8/8/PPPP1PPP/RNBQR1K1 b",
+  "positions": [
+   "r1bNk2r/ppppbppp/8/1n6/8/8/PPPP1PPP/RNBQR1K1 b",
+   "r1bqk2r/ppppbppp/2N5/1n6/8/8/PPPP1PPP/RNBQR1K1 w",
+   "r1bqkb1r/pppp1ppp/2N5/1n6/8/8/PPPP1PPP/RNBQR1K1 b",
+   "r1bqkb1r/pppp1ppp/2n5/1n2N3/8/8/PPPP1PPP/RNBQR1K1 w",
+   "r1bqkb1r/pppp1ppp/2nn4/1B2N3/8/8/PPPP1PPP/RNBQR1K1 b"
+  ],
+  "ligne_uci": ""
+ },
+ {
   "nom": "blackburne",
   "langue": "fr",
   "concept": "blackburne",
@@ -810,6 +833,33 @@
    "threads": "publié 2026-12-19"
   },
   "statut": "publié",
+  "test": null,
+  "variante": null,
+  "position_depart": "r1bqkb1r/pp1n1ppp/2p1pn2/6N1/2BP4/8/PPP1QPPP/R1B1K1NR b",
+  "position_finale": "r1bqkb1r/pp1n1ppp/2p1pn2/6N1/2BP4/8/PPP1QPPP/R1B1K1NR b",
+  "positions": [
+   "r1bq1b1r/pp1n1kp1/2p1Qn1p/8/2BP4/8/PPP2PPP/R1B1K1NR b",
+   "r1bq1b1r/pp1n1kp1/2p1pn1p/8/2BP4/8/PPP1QPPP/R1B1K1NR w",
+   "r1bq1b1r/pp1n2p1/2p1Qn1p/7k/3P4/3B4/PPP2PPP/R1B1K1NR w",
+   "r1bq1b1r/pp1n2p1/2p1Qnkp/8/2BP4/8/PPP2PPP/R1B1K1NR w",
+   "r1bq1b1r/pp1n2p1/2p1Qnkp/8/3P4/3B4/PPP2PPP/R1B1K1NR b",
+   "r1bq1b1r/pp1n2p1/2p2n1p/7k/3P4/3B3Q/PPP2PPP/R1B1K1NR b",
+   "r1bqkb1r/pp1n1Np1/2p1pn1p/8/2BP4/8/PPP1QPPP/R1B1K1NR b",
+   "r1bqkb1r/pp1n1pp1/2p1pn1p/6N1/2BP4/8/PPP1QPPP/R1B1K1NR w",
+   "r1bqkb1r/pp1n1ppp/2p1pn2/6N1/2BP4/8/PPP1QPPP/R1B1K1NR b"
+  ],
+  "ligne_uci": ""
+ },
+ {
+  "nom": "caro_chasse_roi_h3_1_fr",
+  "langue": "fr",
+  "concept": "caro_chasse_roi_h3",
+  "sujet": "Ton cavalier est chassé : tu rentres, ou tu le sacrifies ? 👇 7...h6?? 8.Cxf7!! Rxf7 9.Dxe6+ Rg6 10.Fd3+ Rh5 11",
+  "reseaux": {
+   "tiktok": "programmé 2026-12-24",
+   "instagram": "programmé 2026-12-24"
+  },
+  "statut": "programmé",
   "test": null,
   "variante": null,
   "position_depart": "r1bqkb1r/pp1n1ppp/2p1pn2/6N1/2BP4/8/PPP1QPPP/R1B1K1NR b",
@@ -3014,12 +3064,12 @@
   "concept": "francaise_avance_fou_b5",
   "sujet": "His queen grabs your knight: castle, or check? ♟️",
   "reseaux": {
-   "youtube": "programmé 2026-12-23",
-   "tiktok-en": "programmé 2026-12-23",
-   "facebook": "programmé 2026-12-23",
-   "threads": "programmé 2026-12-23"
+   "youtube": "publié 2026-12-23",
+   "tiktok-en": "publié 2026-12-23",
+   "facebook": "publié 2026-12-23",
+   "threads": "publié 2026-12-23"
   },
-  "statut": "programmé",
+  "statut": "publié",
   "test": null,
   "variante": null,
   "position_depart": "r1b1kbnr/pp3ppp/1q2p3/3pP3/3N4/3B4/PP3PPP/RNBQK2R b",
@@ -3091,12 +3141,12 @@
   "concept": "francaise_classique_na4",
   "sujet": "His knight forks your queen: run, or check? ♟️",
   "reseaux": {
-   "youtube": "programmé 2026-12-23",
-   "tiktok-en": "programmé 2026-12-23",
-   "facebook": "programmé 2026-12-23",
-   "threads": "programmé 2026-12-23"
+   "youtube": "publié 2026-12-23",
+   "tiktok-en": "publié 2026-12-23",
+   "facebook": "publié 2026-12-23",
+   "threads": "publié 2026-12-23"
   },
-  "statut": "programmé",
+  "statut": "publié",
   "test": null,
   "variante": null,
   "position_depart": "rnb1k2r/pp3ppp/1q2p3/2bpP3/5P2/2N2N2/PPP3PP/R2QKB1R w",
@@ -3240,6 +3290,35 @@
    "3qkb1r/pp1bnppp/4p3/3pP3/3P4/P2n1N2/1P1Q1PPP/RN2R1K1 b",
    "3qkb1r/pp1bnppp/4p3/3pP3/3P4/P2n1N2/1P3PPP/RNQ1R1K1 w",
    "3qkb1r/pp1bnppp/4p3/3pP3/3P4/P4N2/1P1Q1PPP/RN2n1K1 w"
+  ],
+  "ligne_uci": ""
+ },
+ {
+  "nom": "francaise_winawer_grec_h7_1",
+  "langue": "en",
+  "concept": "francaise_winawer_grec_h7",
+  "sujet": "His knight steps out: develop, or sacrifice your bishop? ♟️",
+  "reseaux": {
+   "youtube": "programmé 2026-12-24",
+   "tiktok-en": "programmé 2026-12-24",
+   "facebook": "programmé 2026-12-24",
+   "threads": "programmé 2026-12-24"
+  },
+  "statut": "programmé",
+  "test": null,
+  "variante": null,
+  "position_depart": "rnbq1rk1/pp2nppp/4p3/2ppP3/3P4/P1PB1N2/2P2PPP/R1BQK2R b",
+  "position_finale": "rnbq1rk1/pp2nppp/4p3/2ppP3/3P4/P1PB1N2/2P2PPP/R1BQK2R b",
+  "positions": [
+   "r1bq1r2/pp2nppk/2n1p3/2ppP1N1/3P4/P1P5/2P2PPP/R1BQK2R b",
+   "r1bq1r2/pp2nppk/2n1p3/2ppP3/3P4/P1P2N2/2P2PPP/R1BQK2R w",
+   "r1bq1rk1/pp2n1p1/2n1pp2/2ppP1NQ/3P4/P1P5/2P2PPP/R1B1K2R w",
+   "r1bq1rk1/pp2n1pQ/2n1pp2/2ppP1N1/3P4/P1P5/2P2PPP/R1B1K2R b",
+   "r1bq1rk1/pp2npp1/2n1p3/2ppP1N1/3P4/P1P5/2P2PPP/R1BQK2R w",
+   "r1bq1rk1/pp2npp1/2n1p3/2ppP1NQ/3P4/P1P5/2P2PPP/R1B1K2R b",
+   "r1bq1rk1/pp2nppB/2n1p3/2ppP3/3P4/P1P2N2/2P2PPP/R1BQK2R b",
+   "r1bq1rk1/pp2nppp/2n1p3/2ppP3/3P4/P1PB1N2/2P2PPP/R1BQK2R w",
+   "rnbq1rk1/pp2nppp/4p3/2ppP3/3P4/P1PB1N2/2P2PPP/R1BQK2R b"
   ],
   "ligne_uci": ""
  },
@@ -3805,10 +3884,10 @@
   "concept": "kgd_fourchette_tour_h1",
   "sujet": "Son pion prend le tien : tu prends son cavalier, ou tu fais échec ? 👇 3.fxe5?? Dh4+! 4.g3 Dxe4+ 5.De2 Dxh1 (Ga",
   "reseaux": {
-   "tiktok": "programmé 2026-12-23",
-   "instagram": "programmé 2026-12-23"
+   "tiktok": "publié 2026-12-23",
+   "instagram": "publié 2026-12-23"
   },
-  "statut": "programmé",
+  "statut": "publié",
   "test": null,
   "variante": null,
   "position_depart": "rnbqk1nr/pppp1ppp/8/2b1p3/4PP2/8/PPPP2PP/RNBQKBNR w",
@@ -4180,10 +4259,10 @@
   "concept": "levenfish_roi_f8",
   "sujet": "Son roi s'écarte : tu prends le cavalier, ou tu sacrifies ? 👇 9...Rf8?? 10.Ce6+! fxe6 11.Dxd8+ (Sicilienne, Le",
   "reseaux": {
-   "tiktok": "programmé 2026-12-23",
-   "instagram": "programmé 2026-12-23"
+   "tiktok": "publié 2026-12-23",
+   "instagram": "publié 2026-12-23"
   },
-  "statut": "programmé",
+  "statut": "publié",
   "test": null,
   "variante": null,
   "position_depart": "rnbqk2r/pp2ppbp/6p1/1B2P3/3N2n1/2N5/PPP3PP/R1BQK2R b",
@@ -8611,12 +8690,12 @@
   "concept": "ruy_tarrasch_tour_e4",
   "sujet": "His queen guards both pieces: take one, or sacrifice? ♟️",
   "reseaux": {
-   "youtube": "programmé 2026-12-23",
-   "tiktok-en": "programmé 2026-12-23",
-   "facebook": "programmé 2026-12-23",
-   "threads": "programmé 2026-12-23"
+   "youtube": "publié 2026-12-23",
+   "tiktok-en": "publié 2026-12-23",
+   "facebook": "publié 2026-12-23",
+   "threads": "publié 2026-12-23"
   },
-  "statut": "programmé",
+  "statut": "publié",
   "test": null,
   "variante": null,
   "position_depart": "r2q1rk1/2p1bppp/p1n1b3/1p1pP3/3Nn3/1BP5/PP3PPP/RNBQR1K1 b",

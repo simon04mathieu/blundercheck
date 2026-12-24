@@ -1,0 +1,29 @@
+{
+ "legende": "Il prend ton fou : tu chasses son cavalier, ou tu sautes ? 👇 6...Cxb5?? 7.Cxc6+!! Fe7 8.Cxd8 (Espagnole, Berlin) Un piège d'échecs par jour.\n\n#echecs #chess #echecsfr",
+ "envoyer_apres": "2026-12-24T13:00:00+01:00",
+ "fichier": "sorties/berlin_decouverte_dame_d8_1_fr.mp4",
+ "concept": "berlin_decouverte_dame_d8",
+ "format": "TACTIQUE",
+ "langue": "fr",
+ "duree": 11.2,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "échec à la découverte, dame gagnée",
+  "langue": "fr",
+  "duree_s": 11,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "berlin_decouverte_dame_d8",
+  "niveau": "1000-1500",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 30,
+  "look": "emeraude",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}

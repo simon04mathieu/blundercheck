@@ -1,0 +1,29 @@
+{
+ "legende": "His knight steps out: develop, or sacrifice your bishop? 👇 8...Nbc6?? 9.Bxh7+! Kxh7 10.Ng5+ Kg8 11.Qh5 f6 12.Qh7# (French Defense, Winawer; 11...Re8 is the only defence, still about +8)\n\n#chess #chesstactics #chesstraps",
+ "envoyer_apres": "2026-12-24T10:00:00+01:00",
+ "fichier": "sorties/francaise_winawer_grec_h7_1.mp4",
+ "concept": "francaise_winawer_grec_h7",
+ "format": "TACTIQUE",
+ "langue": "en",
+ "duree": 12.4,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "sacrifice grec h7, mat du cavalier + dame",
+  "langue": "en",
+  "duree_s": 12,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "francaise_winawer_grec_h7",
+  "niveau": "1000-1500",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "mater",
+  "pieces": 26,
+  "look": "ardoise",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "legende": "Ton cavalier est chassé : tu rentres, ou tu le sacrifies ? 👇 7...h6?? 8.Cxf7!! Rxf7 9.Dxe6+ Rg6 10.Fd3+ Rh5 11.Dh3# (Caro-Kann) Un piège d'échecs par jour. #echecs #chess #echecsfr",
+ "envoyer_apres": "2026-12-24T00:00:00+01:00",
+ "heure_conseillee": "2026-12-24T19:00:00+01:00",
+ "repere": "19 h · caro_chasse_roi_h3_1_fr · 15.8 s",
+ "ia": true,
+ "marque": true,
+ "fichier": "sorties/caro_chasse_roi_h3_1_fr.mp4",
+ "concept": "caro_chasse_roi_h3",
+ "format": "TACTIQUE",
+ "langue": "fr",
+ "duree": 15.8,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "roi poursuivi, mat",
+  "langue": "fr",
+  "duree_s": 16,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "caro_chasse_roi_h3",
+  "niveau": "1000-1500",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "mater",
+  "pieces": 30,
+  "look": "bois",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}
