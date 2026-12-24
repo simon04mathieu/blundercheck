@@ -1,8 +1,40 @@
 {
- "releve": "2026-12-23T21:34:07Z",
+ "releve": "2026-12-24T21:31:15Z",
  "compte": "blundercheckapp",
  "abonnes": 7,
  "publications": [
+  {
+   "id": "18100726499172287",
+   "caption": "Ton cavalier est chassé : tu rentres, ou tu le sacrifies ? 👇 7...h6?? 8.Cxf7!! R",
+   "comments_count": 0,
+   "like_count": 1,
+   "media_product_type": "REELS",
+   "permalink": "https://www.instagram.com/reel/DhVzH3thcBJ/",
+   "timestamp": "2026-12-24T18:01:59+0000",
+   "insights": {
+    "views": 143,
+    "reach": 107,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 1
+   }
+  },
+  {
+   "id": "18019986716944806",
+   "caption": "Il prend ton fou : tu chasses son cavalier, ou tu sautes ? 👇 6...Cxb5?? 7.Cxc6+!",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "REELS",
+   "permalink": "https://www.instagram.com/reel/DhVJ9NeuPW_/",
+   "timestamp": "2026-12-24T12:02:01+0000",
+   "insights": {
+    "views": 182,
+    "reach": 118,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0
+   }
+  },
   {
    "id": "18247654543316578",
    "caption": "Son pion prend le tien : tu prends son cavalier, ou tu fais échec ? 👇 3.fxe5?? D",
@@ -12,8 +44,8 @@
    "permalink": "https://www.instagram.com/reel/DhTOa25B7I4/",
    "timestamp": "2026-12-23T18:02:43+0000",
    "insights": {
-    "views": 192,
-    "reach": 116,
+    "views": 193,
+    "reach": 117,
     "shares": 0,
     "saved": 0,
     "total_interactions": 2
@@ -61,7 +93,7 @@
    "timestamp": "2026-12-21T12:02:05+0000",
    "insights": {
     "views": 196,
-    "reach": 130,
+    "reach": 131,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0
@@ -446,38 +478,6 @@
    "insights": {
     "views": 256,
     "reach": 145,
-    "shares": 0,
-    "saved": 0,
-    "total_interactions": 0
-   }
-  },
-  {
-   "id": "18107026796536620",
-   "caption": "Il vient de gaffer : tu prends, ou tu évites ? 👇 7...Fa6 ?? 8.Fxa6 Cxa6 9.Da4+ g",
-   "comments_count": 0,
-   "like_count": 1,
-   "media_product_type": "REELS",
-   "permalink": "https://www.instagram.com/reel/DgsmZcdgJLi/",
-   "timestamp": "2026-12-08T18:01:59+0000",
-   "insights": {
-    "views": 204,
-    "reach": 128,
-    "shares": 0,
-    "saved": 0,
-    "total_interactions": 1
-   }
-  },
-  {
-   "id": "18151488973594154",
-   "caption": "Deux pièces attaquées : fuir, ou frapper ? 👇 8.Ca4 ?? Ff2+ ! 9.Rd2 De3# (défense",
-   "comments_count": 0,
-   "like_count": 0,
-   "media_product_type": "REELS",
-   "permalink": "https://www.instagram.com/reel/Dgr9MLzRQL4/",
-   "timestamp": "2026-12-08T12:01:55+0000",
-   "insights": {
-    "views": 204,
-    "reach": 124,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0
