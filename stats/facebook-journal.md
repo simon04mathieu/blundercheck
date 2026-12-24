@@ -470,3 +470,5 @@
 {"reseau": "facebook", "id": "1740492877467512", "ok": true}
 ### 2026-12-24 12:02 publications/facebook/marshall_def_colonne_d1_1.json
 {"reseau": "facebook", "id": "4550652501822000", "ok": true}
+### 2026-12-24 15:01 publications/facebook/berlin_dame_piegee_g4_1.json
+{"reseau": "facebook", "id": "1157952853515246", "ok": true}
