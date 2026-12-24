@@ -1,6 +1,6 @@
 # Pièges candidats (réserve du Scénariste)
 
-*Généré le 16/12/2026 par `outils/chercher_pieges.py` (puzzles Lichess, CC0) : pièges d'ouverture à mat où de vrais joueurs
+*Généré le 24/12/2026 par `outils/chercher_pieges.py` (puzzles Lichess, CC0) : pièges d'ouverture à mat où de vrais joueurs
 tombent souvent (puzzle classé 1400-2100, idéal ≈ 1750 ; mat en 3 à 5+ **ou gain d'une pièce**, 3 à 8 coups par camp ; réserve cumulée, jamais écrasée). Ligne vérifiée python-chess + Stockfish 1 s. « Déjà fait » = d'après `marketing/deja-fait.md`.
 **Variété (Simon, 31/10)** : au plus 1 piège par motif + pièce finale, au plus 1 sacrifice de dame par recherche (Simon, 3/11) ; le Scénariste ne répète pas le motif ni la pièce qui mate de la veille.
 Le Scénariste prend d'abord les « non » ; « fr » seul = jumeau EN possible, et inversement.*
@@ -79,3 +79,11 @@ Le Scénariste prend d'abord les « non » ; « fr » seul = jumeau EN possible,
 | 70 | Queens Pawn Game Other variations | 2 | 1624 | gain | clearance | gain | non | noirs | Bb5+?? (c3) | `fen:rnbqk1nr/ppp1ppbp/3p2p1/6B1/3P4/4P3/PPP2PPP/RN1QKBNR_w_KQkq_-_1_4 Bb5+ c6 Be2 Qa5+ Qd2 Qxg5` | non |
 | 71 | French Defense Classical Variation | 2 | 1700 | mat en 2 | autre | dame | non | noirs | Na4?? (Bb5+) | `fen:rnb1k2r/pp3ppp/1q2p3/2bpP3/5P2/2N2N2/PPP3PP/R2QKB1R_w_KQkq_-_2_10 Na4 Bf2+ Kd2 Qe3#` | non |
 | 72 | French Defense Advance Variation | 2 | 1682 | gain | deflection | gain | non | noirs | a3?? (Nc3) | `fen:2rqkb1r/pp1bnppp/4p3/3pP3/1n1P4/3B1N2/PP3PPP/RNBQR1K1_w_k_-_3_10 a3 Rxc1 Qxc1 Nxd3` | non |
+| 73 | French Defense Normal Variation | 3 | 1654 | gain | fork | gain | non | blancs | Nf6?? (Qe7+) | `fen:rn1qk1nr/pbp2ppp/1p6/3P4/1bB5/2N2N2/PP3PPP/R1BQK2R_b_KQkq_-_2_9 Nf6 Qa4+ Nbd7 Qxb4 Qe7+ Qxe7+` | non |
+| 74 | Sicilian Defense Wing Gambit | 3 | 1568 | gain | attraction | gain | non | blancs | O-O?? (Nbc6) | `fen:rnbqk2r/pp2nppp/1b2p3/3pP3/3P4/3B1N2/P1P2PPP/RNBQK2R_b_KQkq_-_0_7 O-O Bxh7+ Kxh7 Ng5+` | non |
+| 75 | Ruy Lopez Berlin Defense | 3 | 2040 | gain | trappedPiece | gain | non | noirs | Nd3?? (Nf3) | `fen:r1bqr1k1/ppp2ppp/2p2n2/2b1N3/4P3/8/PPPP1PPP/RNBQR1K1_w_-_-_5_8 Nd3 Bg4 Nxc5 Bxd1` | non |
+| 76 | Bird Opening Other variations | 2 | 1814 | gain | discoveredAttack | gain | non | blancs | O-O?? (f6) | `fen:r1bqk2r/pp2nppp/2nbp3/2pp4/5P2/1P1BPN2/PBPP2PP/RN1Q1RK1_b_kq_-_4_7 O-O Bxh7+ Kxh7 Ng5+ Kg6 Qg4 f6 Nxe6+ Kf7 Nxd8+` | non |
+| 77 | Sicilian Defense Bowdler Attack | 2 | 1766 | gain | pin | gain | oui | blancs | Nfd7?? (Nc6) | `fen:r2qkb1r/pp2pppp/3p1n2/1Bp1n3/4P1b1/2PP1N2/PP1N1PPP/R1BQK2R_b_KQkq_-_2_7 Nfd7 Nxe5 Bxd1 Bxd7+ Qxd7 Nxd7` | non |
+| 78 | French Defense Winawer Variation | 2 | 1550 | gain | clearance | gain | non | blancs | Nbc6?? (h6) | `fen:rnbq1rk1/pp2nppp/4p3/2ppP3/1b1P4/2NB1N2/PPPB1PPP/R2QK2R_b_KQ_-_1_7 Nbc6 Bxh7+ Kxh7 Ng5+ Kg8 Qh5` | non |
+| 79 | Mikenas Defense Other variations | 2 | 1678 | mat en 2 | autre | dame | non | blancs | Nxg3?? (g4) | `fen:r1bqkb1r/ppp1p3/2n4p/3pNpp1/3Pn3/4P1B1/PPP1BPPP/RN1QK2R_b_KQkq_-_4_8 Nxg3 Bh5+ Nxh5 Qxh5#` | non |
+| 80 | Queens Gambit Declined Marshall Defense | 2 | 1654 | gain | deflection | gain | non | noirs | dxe6?? (Bg2) | `fen:rnbqk2r/pp3ppp/4pn2/2bP4/8/6P1/PP2PP1P/RNBQKBNR_w_KQkq_-_0_6 dxe6 Bxf2+ Kxf2 Qxd1` | non |
