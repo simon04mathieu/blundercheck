@@ -1,0 +1,163 @@
+{
+ "nom": "bowdler_clouage_d7_1",
+ "tempo": 1.0,
+ "duree_s": 11.36,
+ "hook": {
+  "texte": "Your knight is pinned:|stay put, or take anyway?",
+  "fin": 2.93
+ },
+ "question": {
+  "texte": "Your knight is pinned:|stay put, or take anyway?",
+  "t": 8.16
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "His knight backs up."
+  },
+  {
+   "t": 1.27,
+   "texte": "Your knight is pinned."
+  },
+  {
+   "t": 2.3,
+   "texte": "Stay put?"
+  },
+  {
+   "t": 2.93,
+   "texte": "No!"
+  },
+  {
+   "t": 3.48,
+   "texte": "Take anyway!"
+  },
+  {
+   "t": 4.07,
+   "texte": "He grabs your queen."
+  },
+  {
+   "t": 5.16,
+   "texte": "Now check with your bishop!"
+  },
+  {
+   "t": 6.71,
+   "texte": "His queen takes."
+  },
+  {
+   "t": 7.7,
+   "texte": "Take her back!"
+  },
+  {
+   "t": 8.57,
+   "texte": "A piece up!"
+  },
+  {
+   "t": 9.32,
+   "texte": "So ignore the pin when"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "Nfd7",
+   "badge": "gaffe"
+  },
+  {
+   "t": 3.58,
+   "coup": "Nxe5",
+   "badge": "brillant"
+  },
+  {
+   "t": 4.38,
+   "coup": "Bxd1",
+   "badge": null
+  },
+  {
+   "t": 5.7,
+   "coup": "Bxd7+",
+   "badge": null
+  },
+  {
+   "t": 7.15,
+   "coup": "Qxd7",
+   "badge": null
+  },
+  {
+   "t": 7.96,
+   "coup": "Nxd7",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 1.27,
+   "type": "fleches"
+  },
+  {
+   "t": 1.27,
+   "type": "sticker"
+  },
+  {
+   "t": 2.93,
+   "type": "fleches"
+  },
+  {
+   "t": 2.93,
+   "type": "zoom"
+  },
+  {
+   "t": 3.58,
+   "type": "coup"
+  },
+  {
+   "t": 4.38,
+   "type": "coup"
+  },
+  {
+   "t": 5.31,
+   "type": "fleches"
+  },
+  {
+   "t": 5.31,
+   "type": "zoom"
+  },
+  {
+   "t": 5.7,
+   "type": "coup"
+  },
+  {
+   "t": 7.15,
+   "type": "coup"
+  },
+  {
+   "t": 7.7,
+   "type": "fleches"
+  },
+  {
+   "t": 7.96,
+   "type": "coup"
+  },
+  {
+   "t": 8.57,
+   "type": "sticker"
+  },
+  {
+   "t": 10.29,
+   "type": "position"
+  }
+ ],
+ "musique": "zoobeedoo.mp3"
+}
