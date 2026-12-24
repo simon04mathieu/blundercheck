@@ -1,0 +1,125 @@
+{
+ "nom": "marshall_def_colonne_d1_1",
+ "tempo": 1.0,
+ "duree_s": 10.02,
+ "hook": {
+  "texte": "He takes your pawn:|take back, or sacrifice?",
+  "fin": 1.68
+ },
+ "question": {
+  "texte": "He takes your pawn:|take back, or sacrifice?",
+  "t": 6.82
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "He takes your pawn."
+  },
+  {
+   "t": 1.11,
+   "texte": "Take back?"
+  },
+  {
+   "t": 1.68,
+   "texte": "No!"
+  },
+  {
+   "t": 2.21,
+   "texte": "Give your bishop with check!"
+  },
+  {
+   "t": 3.74,
+   "texte": "His king takes it."
+  },
+  {
+   "t": 4.91,
+   "texte": "But look the file is open!"
+  },
+  {
+   "t": 6.47,
+   "texte": "Your queen takes his queen for free!"
+  },
+  {
+   "t": 8.68,
+   "texte": "So look twice when"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "dxe6",
+   "badge": "gaffe"
+  },
+  {
+   "t": 2.29,
+   "coup": "Bxf2+",
+   "badge": "brillant"
+  },
+  {
+   "t": 4.2,
+   "coup": "Kxf2",
+   "badge": null
+  },
+  {
+   "t": 6.89,
+   "coup": "Qxd1",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 1.11,
+   "type": "fleches"
+  },
+  {
+   "t": 1.68,
+   "type": "fleches"
+  },
+  {
+   "t": 2.29,
+   "type": "coup"
+  },
+  {
+   "t": 4.2,
+   "type": "coup"
+  },
+  {
+   "t": 4.91,
+   "type": "sticker"
+  },
+  {
+   "t": 5.46,
+   "type": "fleches"
+  },
+  {
+   "t": 5.46,
+   "type": "zoom"
+  },
+  {
+   "t": 6.89,
+   "type": "coup"
+  },
+  {
+   "t": 8.68,
+   "type": "sticker"
+  },
+  {
+   "t": 9.31,
+   "type": "position"
+  }
+ ],
+ "musique": "kitty_down_the_stairs.mp3"
+}

@@ -2743,3 +2743,7 @@
     voix générée : 187 caractères
     silences coupés : voix 17.68 s -> 11.26 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/bowdler_clouage_d7_1.mp4 {"voix_brute_s": 11.3, "tempo": 1.0, "video_s": 11.3, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "zoobeedoo.mp3", "mots_transcrits": 36, "minutage": "11 phrases, 6 coups, 0 pauses"}
+### commandes/perso_marshall_def_colonne_d1_1.json
+    voix générée : 168 caractères
+    silences coupés : voix 13.92 s -> 9.98 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/marshall_def_colonne_d1_1.mp4 {"voix_brute_s": 10.0, "tempo": 1.0, "video_s": 10.0, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "kitty_down_the_stairs.mp3", "mots_transcrits": 33, "minutage": "8 phrases, 4 coups, 0 pauses"}
