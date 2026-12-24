@@ -1,5 +1,5 @@
 {
- "date": "2026-12-24T18:01:24.627630+00:00",
+ "date": "2026-12-24T18:11:41.473120+00:00",
  "chaine": {
   "id": "UCOeNkeulS5bvT5MQ9ZjhqmA",
   "nom": "BlunderCheck",
@@ -7,12 +7,21 @@
   "uploads": "UUOeNkeulS5bvT5MQ9ZjhqmA"
  },
  "videos": {
+  "JqUPc2GcbFg": {
+   "titre": "Your knight is pinned: stay put, or take anyway? ♟️ #chess #shorts",
+   "publiee": "2026-12-24T18:01:43Z",
+   "statut": "public",
+   "duree": "PT12S",
+   "vues": 7,
+   "jaime": 0,
+   "commentaires": 0
+  },
   "Ksyo15CMMYE": {
    "titre": "His knight hits your bishop: save it, or attack? ♟️ #chess #shorts",
    "publiee": "2026-12-24T15:01:46Z",
    "statut": "public",
    "duree": "PT10S",
-   "vues": 817,
+   "vues": 850,
    "jaime": 2,
    "commentaires": 2
   },
@@ -21,7 +30,7 @@
    "publiee": "2026-12-24T12:02:01Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 1219,
+   "vues": 1262,
    "jaime": 7,
    "commentaires": 0
   },
@@ -30,7 +39,7 @@
    "publiee": "2026-12-24T09:01:59Z",
    "statut": "public",
    "duree": "PT13S",
-   "vues": 993,
+   "vues": 980,
    "jaime": 7,
    "commentaires": 0
   },
@@ -39,7 +48,7 @@
    "publiee": "2026-12-23T15:01:38Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 2221,
+   "vues": 2052,
    "jaime": 4,
    "commentaires": 0
   },
@@ -48,7 +57,7 @@
    "publiee": "2026-12-23T12:01:36Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 10893,
+   "vues": 11179,
    "jaime": 6,
    "commentaires": 1
   },
@@ -57,7 +66,7 @@
    "publiee": "2026-12-23T09:01:38Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 7985,
+   "vues": 8049,
    "jaime": 11,
    "commentaires": 0
   },
@@ -66,7 +75,7 @@
    "publiee": "2026-12-21T15:01:50Z",
    "statut": "public",
    "duree": "PT13S",
-   "vues": 3295,
+   "vues": 3297,
    "jaime": 9,
    "commentaires": 0
   },
@@ -75,7 +84,7 @@
    "publiee": "2026-12-21T12:01:47Z",
    "statut": "public",
    "duree": "PT10S",
-   "vues": 2072,
+   "vues": 2073,
    "jaime": 6,
    "commentaires": 0
   },
@@ -84,7 +93,7 @@
    "publiee": "2026-12-21T09:01:41Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 16998,
+   "vues": 17005,
    "jaime": 9,
    "commentaires": 0
   },
@@ -102,8 +111,8 @@
    "publiee": "2026-12-20T15:01:51Z",
    "statut": "public",
    "duree": "PT10S",
-   "vues": 13020,
-   "jaime": 21,
+   "vues": 13030,
+   "jaime": 22,
    "commentaires": 0
   },
   "rIo9D0W9fCI": {
@@ -111,7 +120,7 @@
    "publiee": "2026-12-20T12:01:43Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 30502,
+   "vues": 30505,
    "jaime": 21,
    "commentaires": 4
   },
@@ -1797,15 +1806,6 @@
    "vues": 1531,
    "jaime": 11,
    "commentaires": 0
-  },
-  "loRGPdwzAKo": {
-   "titre": "The shortest game ever… or a myth? ♟️ #chess #shorts",
-   "publiee": "2026-11-03T14:13:46Z",
-   "statut": "public",
-   "duree": "PT31S",
-   "vues": 1524,
-   "jaime": 11,
-   "commentaires": 1
   }
  }
 }
