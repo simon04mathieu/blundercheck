@@ -3111,3 +3111,19 @@ _P24 = {
 }
 PERSO.update({k: {"cote": c, "sous_titres": "phrase", "hook": h, "script": sc, "voix": _lu(sc)} for k, (c, h, sc) in _P24.items()})
 QUESTIONS.update({k: v[1] for k, v in _P24.items()})
+
+# 24/12 (Producteur) : 13/16/19 h EN vides à la file → recherche Lichess relancée cette nuit (GitHub Actions, +8 pièges) :
+# Défense Marshall (puzzle réel, −7,9), Berlin dame piégée (−6,3), Bowdler (+6,2) ; Stockfish 19 WASM, deja_fait.py = NOUVEAU
+MA24 = "fen:rnbqk2r/pp3ppp/4pn2/2bP4/8/6P1/PP2PP1P/RNBQKBNR_w_KQkq_-_0_6"
+BL24 = "fen:r1bqr1k1/ppp2ppp/2p2n2/2b1N3/4P3/8/PPPP1PPP/RNBQR1K1_w_-_-_5_8"
+BO24 = "fen:r2qkb1r/pp2pppp/3p1n2/1Bp1n3/4P1b1/2PP1N2/PP1N1PPP/R1BQK2R_b_KQkq_-_2_7"
+_P24b = {
+"marshall_def_colonne_d1_1": ("noirs", "He takes your pawn:|take back, or sacrifice?",
+"""[p """ + MA24 + """] [m dxe6 gaffe] [z d4 1.24 1.2] He takes your pawn. [f !f7e6] Take back? [h] [f c5f2] No! Give [m Bxf2+ brillant] [x impact] your bishop, with check! His king [m Kxf2] takes it. [s tag f2 1.0 GIFT] But look: [f d8d1] the file is open! Your queen [m Qxd1] [x impact] takes his queen, for free! [s tag d1 1.5 QUEEN_WON] So look twice [p """ + MA24 + """] when"""),
+"berlin_dame_piegee_g4_1": ("noirs", "His knight hits your bishop:|save it, or attack?",
+"""[p """ + BL24 + """] [m Nd3 gaffe] [z e4 1.24 1.2] His knight hits your bishop. [f !d3c5] Save it? [h] [f c8g4] No! Hit [m Bg4 brillant] [x impact] his queen! [f !d1e2 !d1f3] [s tag d1 1.2 TRAPPED] She can't escape, and your knight guards the bishop. He [m Nxc5] grabs yours anyway. [f g4d1] Take [m Bxd1] [x impact] his queen! [s tag d1 1.5 QUEEN_WON] So think again [p """ + BL24 + """] when"""),
+"bowdler_clouage_d7_1": ("blancs", "Your knight is pinned:|stay put, or take anyway?",
+"""[p """ + BO24 + """] [m Nfd7 gaffe] [z e5 1.24 1.2] His knight backs up. [f !g4d1] [s tag f3 1.2 PINNED] Your knight is pinned. Stay put? [h] [f f3e5] No! Take [m Nxe5 brillant] [x impact] anyway! He [m Bxd1] grabs your queen. [f b5d7] Now check, [m Bxd7+] [x impact] with your bishop! His queen [m Qxd7] takes. [f e5d7] Take [m Nxd7] [x impact] her back! [s tag d7 1.5 +1_PIECE] A piece up! So ignore the pin [p """ + BO24 + """] when"""),
+}
+PERSO.update({k: {"cote": c, "sous_titres": "phrase", "hook": h, "script": sc, "voix": _lu(sc)} for k, (c, h, sc) in _P24b.items()})
+QUESTIONS.update({k: v[1] for k, v in _P24b.items()})
