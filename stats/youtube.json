@@ -1,5 +1,5 @@
 {
- "date": "2026-12-24T02:21:25.636973+00:00",
+ "date": "2026-12-24T02:31:21.654422+00:00",
  "chaine": {
   "id": "UCOeNkeulS5bvT5MQ9ZjhqmA",
   "nom": "BlunderCheck",
@@ -12,8 +12,8 @@
    "publiee": "2026-12-23T15:01:38Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 1282,
-   "jaime": 4,
+   "vues": 1269,
+   "jaime": 5,
    "commentaires": 0
   },
   "6scQiAYKZNY": {
@@ -21,7 +21,7 @@
    "publiee": "2026-12-23T12:01:36Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 2337,
+   "vues": 2354,
    "jaime": 3,
    "commentaires": 0
   },
@@ -30,7 +30,7 @@
    "publiee": "2026-12-23T09:01:38Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 4594,
+   "vues": 4642,
    "jaime": 8,
    "commentaires": 0
   },
@@ -39,7 +39,7 @@
    "publiee": "2026-12-21T15:01:50Z",
    "statut": "public",
    "duree": "PT13S",
-   "vues": 3265,
+   "vues": 3266,
    "jaime": 9,
    "commentaires": 0
   },
@@ -66,7 +66,7 @@
    "publiee": "2026-12-20T18:01:48Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 3228,
+   "vues": 3225,
    "jaime": 10,
    "commentaires": 1
   },
@@ -75,7 +75,7 @@
    "publiee": "2026-12-20T15:01:51Z",
    "statut": "public",
    "duree": "PT10S",
-   "vues": 12877,
+   "vues": 12811,
    "jaime": 21,
    "commentaires": 0
   },
@@ -93,7 +93,7 @@
    "publiee": "2026-12-20T09:02:17Z",
    "statut": "public",
    "duree": "PT13S",
-   "vues": 3950,
+   "vues": 4002,
    "jaime": 10,
    "commentaires": 0
   },
@@ -147,7 +147,7 @@
    "publiee": "2026-12-18T15:01:38Z",
    "statut": "public",
    "duree": "PT10S",
-   "vues": 7922,
+   "vues": 7918,
    "jaime": 11,
    "commentaires": 0
   },
@@ -273,7 +273,7 @@
    "publiee": "2026-12-15T09:01:56Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 15353,
+   "vues": 15352,
    "jaime": 41,
    "commentaires": 3
   },
@@ -489,7 +489,7 @@
    "publiee": "2026-12-09T09:01:49Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 5096,
+   "vues": 5095,
    "jaime": 13,
    "commentaires": 3
   },
