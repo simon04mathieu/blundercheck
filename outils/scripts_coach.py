@@ -3097,3 +3097,17 @@ _P23 = {
 }
 PERSO.update({k: {"cote": c, "sous_titres": "phrase", "hook": h, "script": sc, "voix": _lu(sc)} for k, (c, h, sc) in _P23.items()})
 QUESTIONS.update({k: v[1] for k, v in _P23.items()})
+
+# 24/12 (Producteur) : file du Scénariste du 23/12 (Winawer, sacrifice grec ; FR jumeaux Berlin et Caro-Kann) ; 13/16/19 h EN vides à la file.
+# Vérifiés python-chess + Stockfish 19 (WASM, 2 s/coup) : 8…Nbc6?? +6,1 (h6 +0,9) puis 11…f6?? Qh7# ; deja_fait.py = NOUVEAU / jumeaux FR permis
+WI24 = "fen:rnbq1rk1/pp2nppp/4p3/2ppP3/3P4/P1PB1N2/2P2PPP/R1BQK2R_b_KQ_-_4_8"
+_P24 = {
+"francaise_winawer_grec_h7_1": ("blancs", "His knight steps out:|develop, or sacrifice your bishop?",
+"""[p """ + WI24 + """] [m Nbc6 gaffe] [z f6 1.24 1.2] His knight steps out. [s tag h7 1.2 WEAK_SPOT] Sacrifice? [h] [f d3h7] Yes! Your bishop [m Bxh7+ brillant] [x impact] takes, with check! He [m Kxh7] takes back. [f f3g5] Your knight jumps, [m Ng5+] [x impact] check! His king [m Kg8] steps back. [f d1h5] Now your queen [m Qh5] swings in. [f !h5h7] He attacks your knight, [m f6] and the queen [m Qh7# mat] [x impact] mates! [s tag h7 1.5 CHECKMATE] So watch out [p """ + WI24 + """] when"""),
+"berlin_decouverte_dame_d8_1_fr": ("blancs", "Il prend ton fou :|tu chasses son cavalier, ou tu sautes ?",
+"""[p """ + BE20 + """] [m Nxb5 gaffe] [z d6 1.24 1.2] Il prend ton fou. [f !a2a4] Tu chasses son cavalier ? [h] [f e5c6] Non ! Saute [m Nxc6+ brillant] [x impact] de côté : [f e1e8] ta tour donne échec ! [f !d7c6] [s tag c6 1.2 INTOUCHABLE] Son pion ne peut pas te prendre. Il [m Be7] doit bloquer. [f c6d8] Et ton cavalier [m Nxd8] [x impact] croque sa dame ! [s tag d8 1.5 DAME_GAGNÉE] Alors regarde bien [p """ + BE20 + """] quand"""),
+"caro_chasse_roi_h3_1_fr": ("blancs", "Ton cavalier est chassé :|tu rentres, ou tu le sacrifies ?",
+"""[p """ + CK19 + """] [m h6 gaffe] [z f5 1.24 1.2] Ton cavalier est chassé. [f !g5f3] Tu rentres ? [h] [f g5f7] Non ! Saute [m Nxf7 brillant] [x impact] sur son roi ! Il [m Kxf7] le prend. [f e2e6] Ta dame [m Qxe6+] [x impact] déboule : échec ! Son roi [m Kg6] n'a qu'une case. [s tag g6 1.0 FORCÉ] [f c4d3] Ton fou [m Bd3+] arrive : échec ! Une case [m Kh5] encore. [f e6h3] Ta dame [m Qh3# mat] [x impact] redescend : mat ! [s tag h3 1.5 ÉCHEC_ET_MAT] Alors reste audacieux [p """ + CK19 + """] quand"""),
+}
+PERSO.update({k: {"cote": c, "sous_titres": "phrase", "hook": h, "script": sc, "voix": _lu(sc)} for k, (c, h, sc) in _P24.items()})
+QUESTIONS.update({k: v[1] for k, v in _P24.items()})
