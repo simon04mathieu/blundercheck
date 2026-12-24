@@ -485,3 +485,5 @@ jeton Threads renouvelé (valable 60 jours)
 {"reseau": "threads", "id": "17923103640520686"}
 ### 2026-12-23 15:02 publications/threads/francaise_avance_fou_b5_1.json
 {"reseau": "threads", "id": "17963839581270996"}
+### 2026-12-24 09:02 publications/threads/francaise_winawer_grec_h7_1.json
+{"reseau": "threads", "id": "17966726426997247"}

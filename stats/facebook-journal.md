@@ -466,3 +466,5 @@
 {"reseau": "facebook", "id": "1668862581651379", "ok": true}
 ### 2026-12-23 15:01 publications/facebook/francaise_avance_fou_b5_1.json
 {"reseau": "facebook", "id": "1810745720225639", "ok": true}
+### 2026-12-24 09:01 publications/facebook/francaise_winawer_grec_h7_1.json
+{"reseau": "facebook", "id": "1740492877467512", "ok": true}
