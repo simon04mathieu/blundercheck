@@ -1,0 +1,181 @@
+{
+ "nom": "caro_chasse_roi_h3_1_fr",
+ "tempo": 1.0,
+ "duree_s": 15.07,
+ "hook": {
+  "texte": "Ton cavalier est chassé :|tu rentres, ou tu le sacrifies ?",
+  "fin": 2.09
+ },
+ "question": {
+  "texte": "Ton cavalier est chassé :|tu rentres, ou tu le sacrifies ?",
+  "t": 11.87
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "Ton cavalier est chassé."
+  },
+  {
+   "t": 1.23,
+   "texte": "Tu rentres ?"
+  },
+  {
+   "t": 2.09,
+   "texte": "Non !"
+  },
+  {
+   "t": 3.11,
+   "texte": "Saute sur son roi !"
+  },
+  {
+   "t": 4.28,
+   "texte": "Il le prend."
+  },
+  {
+   "t": 4.95,
+   "texte": "Ta dame déboule : échec !"
+  },
+  {
+   "t": 6.63,
+   "texte": "Son roi n'a qu'une case."
+  },
+  {
+   "t": 7.92,
+   "texte": "Ton fou arrive : échec !"
+  },
+  {
+   "t": 9.36,
+   "texte": "Une case encore."
+  },
+  {
+   "t": 10.23,
+   "texte": "Ta dame redescend : mat !"
+  },
+  {
+   "t": 12.73,
+   "texte": "Alors reste audacieux quand"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "h6",
+   "badge": "gaffe"
+  },
+  {
+   "t": 3.45,
+   "coup": "Nxf7",
+   "badge": "brillant"
+  },
+  {
+   "t": 4.4,
+   "coup": "Kxf7",
+   "badge": null
+  },
+  {
+   "t": 5.35,
+   "coup": "Qxe6+",
+   "badge": null
+  },
+  {
+   "t": 7.17,
+   "coup": "Kg6",
+   "badge": null
+  },
+  {
+   "t": 8.22,
+   "coup": "Bd3+",
+   "badge": null
+  },
+  {
+   "t": 9.82,
+   "coup": "Kh5",
+   "badge": null
+  },
+  {
+   "t": 10.71,
+   "coup": "Qh3#",
+   "badge": "mat"
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 1.23,
+   "type": "fleches"
+  },
+  {
+   "t": 2.09,
+   "type": "fleches"
+  },
+  {
+   "t": 3.45,
+   "type": "coup"
+  },
+  {
+   "t": 4.4,
+   "type": "coup"
+  },
+  {
+   "t": 4.95,
+   "type": "fleches"
+  },
+  {
+   "t": 4.95,
+   "type": "zoom"
+  },
+  {
+   "t": 5.35,
+   "type": "coup"
+  },
+  {
+   "t": 7.17,
+   "type": "coup"
+  },
+  {
+   "t": 7.92,
+   "type": "sticker"
+  },
+  {
+   "t": 7.92,
+   "type": "fleches"
+  },
+  {
+   "t": 8.22,
+   "type": "coup"
+  },
+  {
+   "t": 9.82,
+   "type": "coup"
+  },
+  {
+   "t": 10.23,
+   "type": "fleches"
+  },
+  {
+   "t": 10.71,
+   "type": "coup"
+  },
+  {
+   "t": 12.73,
+   "type": "sticker"
+  },
+  {
+   "t": 14.52,
+   "type": "position"
+  }
+ ],
+ "musique": "investigations.mp3"
+}

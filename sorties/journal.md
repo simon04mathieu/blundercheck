@@ -2713,3 +2713,7 @@
     Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
     silences coupés : voix 15.20 s -> 11.17 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/berlin_decouverte_dame_d8_1_fr.mp4 {"voix_brute_s": 11.2, "tempo": 1.0, "video_s": 11.2, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "sneaky_spelunking.mp3", "mots_transcrits": 37, "minutage": "8 phrases, 4 coups, 0 pauses"}
+### commandes/perso_caro_chasse_roi_h3_1_fr.json
+    voix générée : 223 caractères
+    silences coupés : voix 19.52 s -> 14.87 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/caro_chasse_roi_h3_1_fr.mp4 {"voix_brute_s": 14.9, "tempo": 1.0, "video_s": 14.9, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "investigations.mp3", "mots_transcrits": 40, "minutage": "11 phrases, 8 coups, 0 pauses"}
