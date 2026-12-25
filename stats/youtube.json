@@ -1,5 +1,5 @@
 {
- "date": "2026-12-25T09:01:31.773030+00:00",
+ "date": "2026-12-25T09:11:38.156574+00:00",
  "chaine": {
   "id": "UCOeNkeulS5bvT5MQ9ZjhqmA",
   "nom": "BlunderCheck",
@@ -7,12 +7,21 @@
   "uploads": "UUOeNkeulS5bvT5MQ9ZjhqmA"
  },
  "videos": {
+  "is-zVKT-_3M": {
+   "titre": "He takes your bishop: take back, or sacrifice? ♟️ #chess #shorts",
+   "publiee": "2026-12-25T09:01:49Z",
+   "statut": "public",
+   "duree": "PT10S",
+   "vues": 16,
+   "jaime": 0,
+   "commentaires": 0
+  },
   "JqUPc2GcbFg": {
    "titre": "Your knight is pinned: stay put, or take anyway? ♟️ #chess #shorts",
    "publiee": "2026-12-24T18:01:43Z",
    "statut": "public",
    "duree": "PT12S",
-   "vues": 3371,
+   "vues": 3410,
    "jaime": 10,
    "commentaires": 0
   },
@@ -21,7 +30,7 @@
    "publiee": "2026-12-24T15:01:46Z",
    "statut": "public",
    "duree": "PT10S",
-   "vues": 1568,
+   "vues": 1571,
    "jaime": 2,
    "commentaires": 2
   },
@@ -30,7 +39,7 @@
    "publiee": "2026-12-24T12:02:01Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 2273,
+   "vues": 2291,
    "jaime": 7,
    "commentaires": 0
   },
@@ -48,7 +57,7 @@
    "publiee": "2026-12-23T15:01:38Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 3078,
+   "vues": 3051,
    "jaime": 4,
    "commentaires": 0
   },
@@ -57,7 +66,7 @@
    "publiee": "2026-12-23T12:01:36Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 13826,
+   "vues": 13840,
    "jaime": 6,
    "commentaires": 1
   },
@@ -66,7 +75,7 @@
    "publiee": "2026-12-23T09:01:38Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 11181,
+   "vues": 11192,
    "jaime": 12,
    "commentaires": 0
   },
@@ -75,7 +84,7 @@
    "publiee": "2026-12-21T15:01:50Z",
    "statut": "public",
    "duree": "PT13S",
-   "vues": 3313,
+   "vues": 3315,
    "jaime": 10,
    "commentaires": 0
   },
@@ -84,7 +93,7 @@
    "publiee": "2026-12-21T12:01:47Z",
    "statut": "public",
    "duree": "PT10S",
-   "vues": 2079,
+   "vues": 2081,
    "jaime": 6,
    "commentaires": 0
   },
@@ -93,7 +102,7 @@
    "publiee": "2026-12-21T09:01:41Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 17014,
+   "vues": 17025,
    "jaime": 9,
    "commentaires": 0
   },
@@ -1797,15 +1806,6 @@
    "vues": 1258,
    "jaime": 10,
    "commentaires": 1
-  },
-  "8vGKsd8-05w": {
-   "titre": "White played a quiet move. What's the threat? Chess Trap #5 ♟️ #chess #shorts",
-   "publiee": "2026-11-03T18:33:59Z",
-   "statut": "public",
-   "duree": "PT33S",
-   "vues": 1531,
-   "jaime": 11,
-   "commentaires": 0
   }
  }
 }
