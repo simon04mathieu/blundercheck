@@ -1,0 +1,129 @@
+{
+ "nom": "zukertort_deviation_f7_1",
+ "tempo": 1.0,
+ "duree_s": 9.87,
+ "hook": {
+  "texte": "His knight grabs yours:|take back, or check?",
+  "fin": 1.92
+ },
+ "question": {
+  "texte": "His knight grabs yours:|take back, or check?",
+  "t": 6.67
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "His knight grabs yours."
+  },
+  {
+   "t": 1.37,
+   "texte": "Take back?"
+  },
+  {
+   "t": 1.92,
+   "texte": "No!"
+  },
+  {
+   "t": 2.37,
+   "texte": "Check, with your bishop!"
+  },
+  {
+   "t": 3.4,
+   "texte": "His king must take."
+  },
+  {
+   "t": 4.55,
+   "texte": "But look the file is open!"
+  },
+  {
+   "t": 6.07,
+   "texte": "Your queen takes his queen for free!"
+  },
+  {
+   "t": 8.34,
+   "texte": "So check first when"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "Nxc3",
+   "badge": "gaffe"
+  },
+  {
+   "t": 2.51,
+   "coup": "Bxf7+",
+   "badge": "brillant"
+  },
+  {
+   "t": 3.8,
+   "coup": "Kxf7",
+   "badge": null
+  },
+  {
+   "t": 6.51,
+   "coup": "Qxd8",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 1.37,
+   "type": "fleches"
+  },
+  {
+   "t": 1.37,
+   "type": "sticker"
+  },
+  {
+   "t": 1.92,
+   "type": "fleches"
+  },
+  {
+   "t": 2.51,
+   "type": "coup"
+  },
+  {
+   "t": 3.8,
+   "type": "coup"
+  },
+  {
+   "t": 4.55,
+   "type": "sticker"
+  },
+  {
+   "t": 6.07,
+   "type": "fleches"
+  },
+  {
+   "t": 6.07,
+   "type": "zoom"
+  },
+  {
+   "t": 6.51,
+   "type": "coup"
+  },
+  {
+   "t": 8.34,
+   "type": "sticker"
+  },
+  {
+   "t": 9.32,
+   "type": "position"
+  }
+ ],
+ "musique": "losing_your_marbles.mp3"
+}

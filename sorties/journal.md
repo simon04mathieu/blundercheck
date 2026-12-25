@@ -2771,3 +2771,7 @@
     voix générée : 186 caractères
     silences coupés : voix 16.24 s -> 12.46 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/mikenas_fou_h5_1_fr.mp4 {"voix_brute_s": 12.5, "tempo": 1.0, "video_s": 12.5, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "fluffing_a_duck.mp3", "mots_transcrits": 41, "minutage": "8 phrases, 4 coups, 0 pauses"}
+### commandes/perso_zukertort_deviation_f7_1.json
+    voix générée : 169 caractères
+    silences coupés : voix 14.72 s -> 9.75 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/zukertort_deviation_f7_1.mp4 {"voix_brute_s": 9.8, "tempo": 1.0, "video_s": 9.8, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "losing_your_marbles.mp3", "mots_transcrits": 32, "minutage": "8 phrases, 4 coups, 0 pauses"}
