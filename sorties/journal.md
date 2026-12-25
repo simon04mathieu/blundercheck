@@ -2755,3 +2755,7 @@
     Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
     silences coupés : voix 17.36 s -> 11.53 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/francaise_fourchette_a4_1.mp4 {"voix_brute_s": 11.5, "tempo": 1.0, "video_s": 11.6, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "got_him_from_behind.mp3", "mots_transcrits": 38, "minutage": "9 phrases, 7 coups, 0 pauses"}
+### commandes/perso_francaise_fourchette_a4_1_fr.json
+    voix générée : 221 caractères
+    silences coupés : voix 16.64 s -> 13.98 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/francaise_fourchette_a4_1_fr.mp4 {"voix_brute_s": 14.0, "tempo": 1.0, "video_s": 14.0, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "got_him_from_behind.mp3", "mots_transcrits": 44, "minutage": "9 phrases, 7 coups, 0 pauses"}

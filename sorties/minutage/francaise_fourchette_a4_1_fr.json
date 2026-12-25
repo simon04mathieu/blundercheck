@@ -1,0 +1,172 @@
+{
+ "nom": "francaise_fourchette_a4_1_fr",
+ "tempo": 1.0,
+ "duree_s": 14.22,
+ "hook": {
+  "texte": "Son cavalier attaque ton pion :|tu défends, ou échec ?",
+  "fin": 2.53
+ },
+ "question": {
+  "texte": "Son cavalier attaque ton pion :|tu défends, ou échec ?",
+  "t": 11.02
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "Son cavalier attaque ton pion."
+  },
+  {
+   "t": 1.53,
+   "texte": "Tu défends ?"
+  },
+  {
+   "t": 2.53,
+   "texte": "Non !"
+  },
+  {
+   "t": 3.29,
+   "texte": "Échec !"
+  },
+  {
+   "t": 4.35,
+   "texte": "Ta dame fourche son roi et son fou."
+  },
+  {
+   "t": 6.62,
+   "texte": "Il bloque et tu prends le fou."
+  },
+  {
+   "t": 8.33,
+   "texte": "Il propose l'échange : tu acceptes."
+  },
+  {
+   "t": 10.49,
+   "texte": "Une pièce de plus !"
+  },
+  {
+   "t": 11.46,
+   "texte": "Alors ne défends jamais trop vite quand"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "Nf6",
+   "badge": "gaffe"
+  },
+  {
+   "t": 4.35,
+   "coup": "Qa4+",
+   "badge": "brillant"
+  },
+  {
+   "t": 6.76,
+   "coup": "Nbd7",
+   "badge": null
+  },
+  {
+   "t": 7.7,
+   "coup": "Qxb4",
+   "badge": null
+  },
+  {
+   "t": 8.5,
+   "coup": "Qe7+",
+   "badge": null
+  },
+  {
+   "t": 9.52,
+   "coup": "Qxe7+",
+   "badge": null
+  },
+  {
+   "t": 10.49,
+   "coup": "Kxe7",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 1.53,
+   "type": "fleches"
+  },
+  {
+   "t": 1.53,
+   "type": "sticker"
+  },
+  {
+   "t": 2.53,
+   "type": "fleches"
+  },
+  {
+   "t": 4.35,
+   "type": "coup"
+  },
+  {
+   "t": 4.35,
+   "type": "fleches"
+  },
+  {
+   "t": 4.35,
+   "type": "sticker"
+  },
+  {
+   "t": 4.35,
+   "type": "zoom"
+  },
+  {
+   "t": 6.76,
+   "type": "coup"
+  },
+  {
+   "t": 7.04,
+   "type": "fleches"
+  },
+  {
+   "t": 7.04,
+   "type": "zoom"
+  },
+  {
+   "t": 7.7,
+   "type": "coup"
+  },
+  {
+   "t": 8.5,
+   "type": "coup"
+  },
+  {
+   "t": 9.45,
+   "type": "fleches"
+  },
+  {
+   "t": 9.52,
+   "type": "coup"
+  },
+  {
+   "t": 10.49,
+   "type": "coup"
+  },
+  {
+   "t": 10.49,
+   "type": "sticker"
+  },
+  {
+   "t": 13.65,
+   "type": "position"
+  }
+ ],
+ "musique": "got_him_from_behind.mp3"
+}
