@@ -476,3 +476,5 @@
 {"reseau": "facebook", "id": "1178071324965688", "ok": true}
 ### 2026-12-25 09:01 publications/facebook/mikenas_fou_h5_1.json
 {"reseau": "facebook", "id": "1918621932841350", "ok": true}
+### 2026-12-25 12:02 publications/facebook/francaise_fourchette_a4_1.json
+{"reseau": "facebook", "id": "2670639090103864", "ok": true}

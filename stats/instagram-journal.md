@@ -265,3 +265,5 @@
 {"reseau": "instagram", "id": "18019986716944806"}
 ### 2026-12-24 18:02 publications/instagram/caro_chasse_roi_h3_1_fr.json
 {"reseau": "instagram", "id": "18100726499172287"}
+### 2026-12-25 12:02 publications/instagram/mikenas_fou_h5_1_fr.json
+{"reseau": "instagram", "id": "18087345590343667"}
