@@ -480,3 +480,5 @@
 {"reseau": "facebook", "id": "2670639090103864", "ok": true}
 ### 2026-12-25 15:01 publications/facebook/zukertort_deviation_f7_1.json
 {"reseau": "facebook", "id": "1229350893096731", "ok": true}
+### 2026-12-25 18:01 publications/facebook/london_dame_piegee_e6_1.json
+{"reseau": "facebook", "id": "2418441055597799", "ok": true}
