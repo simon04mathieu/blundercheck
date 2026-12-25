@@ -2759,3 +2759,7 @@
     voix générée : 221 caractères
     silences coupés : voix 16.64 s -> 13.98 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/francaise_fourchette_a4_1_fr.mp4 {"voix_brute_s": 14.0, "tempo": 1.0, "video_s": 14.0, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "got_him_from_behind.mp3", "mots_transcrits": 44, "minutage": "9 phrases, 7 coups, 0 pauses"}
+### commandes/perso_london_dame_piegee_e6_1.json
+    voix générée : 245 caractères
+    silences coupés : voix 20.40 s -> 13.55 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/london_dame_piegee_e6_1.mp4 {"voix_brute_s": 13.5, "tempo": 1.0, "video_s": 13.6, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "got_him_from_behind.mp3", "mots_transcrits": 46, "minutage": "11 phrases, 8 coups, 0 pauses"}

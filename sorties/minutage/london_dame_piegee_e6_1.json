@@ -1,0 +1,189 @@
+{
+ "nom": "london_dame_piegee_e6_1",
+ "tempo": 1.0,
+ "duree_s": 13.63,
+ "hook": {
+  "texte": "His rook moves over:|castle, or sacrifice?",
+  "fin": 1.76
+ },
+ "question": {
+  "texte": "His rook moves over:|castle, or sacrifice?",
+  "t": 10.43
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "His rook moves over."
+  },
+  {
+   "t": 1.29,
+   "texte": "Castle?"
+  },
+  {
+   "t": 1.76,
+   "texte": "No!"
+  },
+  {
+   "t": 2.29,
+   "texte": "Give your bishop with check!"
+  },
+  {
+   "t": 3.62,
+   "texte": "His king takes."
+  },
+  {
+   "t": 4.53,
+   "texte": "Your knight jumps in: check!"
+  },
+  {
+   "t": 6.07,
+   "texte": "He steps back."
+  },
+  {
+   "t": 7.0,
+   "texte": "Now the knight lands on his queen."
+  },
+  {
+   "t": 8.79,
+   "texte": "She can't move at all!"
+  },
+  {
+   "t": 9.96,
+   "texte": "He tries something and you take the queen!"
+  },
+  {
+   "t": 12.13,
+   "texte": "So never castle when"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "Re8",
+   "badge": "gaffe"
+  },
+  {
+   "t": 2.39,
+   "coup": "Bxf7+",
+   "badge": "brillant"
+  },
+  {
+   "t": 4.08,
+   "coup": "Kxf7",
+   "badge": null
+  },
+  {
+   "t": 4.91,
+   "coup": "Ng5+",
+   "badge": null
+  },
+  {
+   "t": 6.29,
+   "coup": "Kg8",
+   "badge": null
+  },
+  {
+   "t": 8.0,
+   "coup": "Ne6",
+   "badge": null
+  },
+  {
+   "t": 10.08,
+   "coup": "Nb6",
+   "badge": null
+  },
+  {
+   "t": 11.32,
+   "coup": "Nxd8",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 1.29,
+   "type": "fleches"
+  },
+  {
+   "t": 1.76,
+   "type": "fleches"
+  },
+  {
+   "t": 2.39,
+   "type": "coup"
+  },
+  {
+   "t": 4.08,
+   "type": "coup"
+  },
+  {
+   "t": 4.53,
+   "type": "fleches"
+  },
+  {
+   "t": 4.53,
+   "type": "zoom"
+  },
+  {
+   "t": 4.91,
+   "type": "coup"
+  },
+  {
+   "t": 6.29,
+   "type": "coup"
+  },
+  {
+   "t": 7.0,
+   "type": "fleches"
+  },
+  {
+   "t": 7.0,
+   "type": "zoom"
+  },
+  {
+   "t": 8.0,
+   "type": "coup"
+  },
+  {
+   "t": 8.79,
+   "type": "fleches"
+  },
+  {
+   "t": 8.79,
+   "type": "sticker"
+  },
+  {
+   "t": 10.08,
+   "type": "coup"
+  },
+  {
+   "t": 10.7,
+   "type": "fleches"
+  },
+  {
+   "t": 11.32,
+   "type": "coup"
+  },
+  {
+   "t": 12.13,
+   "type": "sticker"
+  },
+  {
+   "t": 12.94,
+   "type": "position"
+  }
+ ],
+ "musique": "got_him_from_behind.mp3"
+}
