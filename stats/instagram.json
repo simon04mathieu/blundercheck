@@ -1,8 +1,40 @@
 {
- "releve": "2026-12-24T21:31:15Z",
+ "releve": "2026-12-25T21:36:33Z",
  "compte": "blundercheckapp",
  "abonnes": 7,
  "publications": [
+  {
+   "id": "18445738105195906",
+   "caption": "Son cavalier attaque ton pion : tu défends, ou échec ? 👇 9...Cf6?? 10.Da4+! Cbd7",
+   "comments_count": 0,
+   "like_count": 2,
+   "media_product_type": "REELS",
+   "permalink": "https://www.instagram.com/reel/DhYX5-OsiUI/",
+   "timestamp": "2026-12-25T18:01:39+0000",
+   "insights": {
+    "views": 170,
+    "reach": 109,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 2
+   }
+  },
+  {
+   "id": "18087345590343667",
+   "caption": "Il prend ton fou : tu reprends, ou tu sacrifies ? 👇 8...Cxg3?? 9.Fh5+! Cxh5 10.D",
+   "comments_count": 0,
+   "like_count": 2,
+   "media_product_type": "REELS",
+   "permalink": "https://www.instagram.com/reel/DhXuvFgzc5X/",
+   "timestamp": "2026-12-25T12:02:08+0000",
+   "insights": {
+    "views": 167,
+    "reach": 117,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 2
+   }
+  },
   {
    "id": "18100726499172287",
    "caption": "Ton cavalier est chassé : tu rentres, ou tu le sacrifies ? 👇 7...h6?? 8.Cxf7!! R",
@@ -449,38 +481,6 @@
     "shares": 0,
     "saved": 0,
     "total_interactions": 1
-   }
-  },
-  {
-   "id": "18592361914078161",
-   "caption": "Il vient de gaffer : tu pousses, ou tu sautes ? 👇 11...Ch5 ?? 12.Cd5 ! Cf4 13.Cc",
-   "comments_count": 0,
-   "like_count": 2,
-   "media_product_type": "REELS",
-   "permalink": "https://www.instagram.com/reel/DgvLN9BhRWb/",
-   "timestamp": "2026-12-09T18:02:10+0000",
-   "insights": {
-    "views": 188,
-    "reach": 121,
-    "shares": 0,
-    "saved": 0,
-    "total_interactions": 2
-   }
-  },
-  {
-   "id": "18029833409930186",
-   "caption": "Tu prends le fou, ou le pion ? 👇 9.axb4 ?? Dxf2+ ! 10.Rd1 Dxf1# Un piège d'échec",
-   "comments_count": 0,
-   "like_count": 0,
-   "media_product_type": "REELS",
-   "permalink": "https://www.instagram.com/reel/Dguh_YsyOTH/",
-   "timestamp": "2026-12-09T12:01:40+0000",
-   "insights": {
-    "views": 256,
-    "reach": 145,
-    "shares": 0,
-    "saved": 0,
-    "total_interactions": 0
    }
   }
  ],
