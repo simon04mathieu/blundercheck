@@ -1,0 +1,29 @@
+{
+ "legende": "His rook moves over: castle, or sacrifice? 👇 7...Re8?? 8.Bxf7+! Kxf7 9.Ng5+ Kg8 10.Ne6 Nb6 11.Nxd8 (London System; the queen has no square left) One new trap every day.\n\n#chess #chesstactics #chesstraps",
+ "envoyer_apres": "2026-12-25T19:00:00+01:00",
+ "fichier": "sorties/london_dame_piegee_e6_1.mp4",
+ "concept": "london_dame_piegee_e6",
+ "format": "TACTIQUE",
+ "langue": "en",
+ "duree": 13.6,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "sacrifice de fou, dame piégée",
+  "langue": "en",
+  "duree_s": 14,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "london_dame_piegee_e6",
+  "niveau": "1000-1500",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 32,
+  "look": "ardoise",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}

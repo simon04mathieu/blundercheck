@@ -1,0 +1,29 @@
+{
+ "legende": "Son cavalier attaque ton pion : tu défends, ou échec ? 👇 9...Cf6?? 10.Da4+! Cbd7 11.Dxb4 De7+ 12.Dxe7+ Rxe7 (Défense française) Un piège d'échecs par jour.\n\n#echecs #chess #echecsfr",
+ "envoyer_apres": "2026-12-25T19:00:00+01:00",
+ "fichier": "sorties/francaise_fourchette_a4_1_fr.mp4",
+ "concept": "francaise_fourchette_a4",
+ "format": "TACTIQUE",
+ "langue": "fr",
+ "duree": 14.2,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "fourchette de dame, pièce gagnée",
+  "langue": "fr",
+  "duree_s": 14,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "francaise_fourchette_a4",
+  "niveau": "1000-1500",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 28,
+  "look": "ardoise",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "titre": "His knight attacks your pawn: defend it, or check? ♟️ #chess #shorts",
+ "description": "His knight attacks your pawn: defend it, or check? 👇 9...Nf6?? 10.Qa4+! Nbd7 11.Qxb4 Qe7+ 12.Qxe7+ Kxe7 (French Defense; the queen forks the king and the loose bishop)\n\n#chess #shorts",
+ "tags": [
+  "chess",
+  "chess traps",
+  "chess openings",
+  "chess tactics"
+ ],
+ "envoyer_apres": "2026-12-25T13:00:00+01:00",
+ "fichier": "sorties/francaise_fourchette_a4_1.mp4",
+ "concept": "francaise_fourchette_a4",
+ "format": "TACTIQUE",
+ "langue": "en",
+ "duree": 11.6,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "fourchette de dame, pièce gagnée",
+  "langue": "en",
+  "duree_s": 12,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "francaise_fourchette_a4",
+  "niveau": "1000-1500",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 28,
+  "look": "emeraude",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}

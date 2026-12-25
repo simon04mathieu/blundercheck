@@ -1,0 +1,33 @@
+{
+ "legende": "Il prend ton fou : tu reprends, ou tu sacrifies ? 👇 8...Cxg3?? 9.Fh5+! Cxh5 10.Dxh5# (Défense Mikenas) Un piège d'échecs par jour. #echecs #chess #echecsfr",
+ "envoyer_apres": "2026-12-25T00:00:00+01:00",
+ "heure_conseillee": "2026-12-25T13:00:00+01:00",
+ "repere": "13 h · mikenas_fou_h5_1_fr · 12.6 s",
+ "ia": true,
+ "marque": true,
+ "fichier": "sorties/mikenas_fou_h5_1_fr.mp4",
+ "concept": "mikenas_fou_h5",
+ "format": "TACTIQUE",
+ "langue": "fr",
+ "duree": 12.6,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "sacrifice de fou, mat de la dame",
+  "langue": "fr",
+  "duree_s": 13,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "mikenas_fou_h5",
+  "niveau": "1000-1500",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "mater",
+  "pieces": 32,
+  "look": "bois",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}
