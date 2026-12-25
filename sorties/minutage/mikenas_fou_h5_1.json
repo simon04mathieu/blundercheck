@@ -1,0 +1,129 @@
+{
+ "nom": "mikenas_fou_h5_1",
+ "tempo": 1.0,
+ "duree_s": 9.59,
+ "hook": {
+  "texte": "He takes your bishop:|take back, or sacrifice?",
+  "fin": 2.38
+ },
+ "question": {
+  "texte": "He takes your bishop:|take back, or sacrifice?",
+  "t": 6.39
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "He takes your bishop."
+  },
+  {
+   "t": 1.13,
+   "texte": "Take back with a pawn?"
+  },
+  {
+   "t": 2.38,
+   "texte": "No!"
+  },
+  {
+   "t": 3.01,
+   "texte": "Check!"
+  },
+  {
+   "t": 3.3,
+   "texte": "His knight must take."
+  },
+  {
+   "t": 4.47,
+   "texte": "Now his own pieces box in his king."
+  },
+  {
+   "t": 6.56,
+   "texte": "Your queen takes mate!"
+  },
+  {
+   "t": 8.21,
+   "texte": "So never rush when"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "Nxg3",
+   "badge": "gaffe"
+  },
+  {
+   "t": 3.3,
+   "coup": "Bh5+",
+   "badge": "brillant"
+  },
+  {
+   "t": 4.1,
+   "coup": "Nxh5",
+   "badge": null
+  },
+  {
+   "t": 6.96,
+   "coup": "Qxh5#",
+   "badge": "mat"
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 1.13,
+   "type": "fleches"
+  },
+  {
+   "t": 1.13,
+   "type": "sticker"
+  },
+  {
+   "t": 2.38,
+   "type": "fleches"
+  },
+  {
+   "t": 3.3,
+   "type": "coup"
+  },
+  {
+   "t": 3.3,
+   "type": "zoom"
+  },
+  {
+   "t": 4.1,
+   "type": "coup"
+  },
+  {
+   "t": 4.87,
+   "type": "sticker"
+  },
+  {
+   "t": 6.94,
+   "type": "fleches"
+  },
+  {
+   "t": 6.96,
+   "type": "coup"
+  },
+  {
+   "t": 8.21,
+   "type": "sticker"
+  },
+  {
+   "t": 8.98,
+   "type": "position"
+  }
+ ],
+ "musique": "kitty_down_the_stairs.mp3"
+}

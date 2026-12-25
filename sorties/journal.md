@@ -2763,3 +2763,7 @@
     voix générée : 245 caractères
     silences coupés : voix 20.40 s -> 13.55 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/london_dame_piegee_e6_1.mp4 {"voix_brute_s": 13.5, "tempo": 1.0, "video_s": 13.6, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "got_him_from_behind.mp3", "mots_transcrits": 46, "minutage": "11 phrases, 8 coups, 0 pauses"}
+### commandes/perso_mikenas_fou_h5_1.json
+    voix générée : 156 caractères
+    silences coupés : voix 13.76 s -> 9.49 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/mikenas_fou_h5_1.mp4 {"voix_brute_s": 9.5, "tempo": 1.0, "video_s": 9.5, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "kitty_down_the_stairs.mp3", "mots_transcrits": 32, "minutage": "8 phrases, 4 coups, 0 pauses"}
