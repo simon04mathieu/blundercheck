@@ -2750,3 +2750,8 @@
 ## 2026-12-24 21:44 UTC · pièges · run 51672353861
 ### commandes/pieges/reserve_6.json
     OK stock/pieges-candidats.md : 8 nouveaux pièges ajoutés, 88 en réserve ; écartés : {'export refusé': 3, 'déjà en réserve': 65, 'variété': 145, 'gain < 3 pions': 1, 'pas une faute': 1}
+## 2026-12-25 00:06 UTC · run 51691114871
+### commandes/perso_francaise_fourchette_a4_1.json
+    Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+    silences coupés : voix 17.36 s -> 11.53 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/francaise_fourchette_a4_1.mp4 {"voix_brute_s": 11.5, "tempo": 1.0, "video_s": 11.6, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "got_him_from_behind.mp3", "mots_transcrits": 38, "minutage": "9 phrases, 7 coups, 0 pauses"}

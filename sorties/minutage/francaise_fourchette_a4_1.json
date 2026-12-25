@@ -1,0 +1,172 @@
+{
+ "nom": "francaise_fourchette_a4_1",
+ "tempo": 1.0,
+ "duree_s": 11.6,
+ "hook": {
+  "texte": "His knight attacks your pawn:|defend it, or check?",
+  "fin": 2.3
+ },
+ "question": {
+  "texte": "His knight attacks your pawn:|defend it, or check?",
+  "t": 8.4
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "His knight hits your pawn."
+  },
+  {
+   "t": 1.43,
+   "texte": "Defend it?"
+  },
+  {
+   "t": 2.3,
+   "texte": "No!"
+  },
+  {
+   "t": 3.03,
+   "texte": "Check!"
+  },
+  {
+   "t": 3.32,
+   "texte": "Your queen forks his king and his bishop."
+  },
+  {
+   "t": 5.57,
+   "texte": "He just blocks and you take the bishop."
+  },
+  {
+   "t": 7.7,
+   "texte": "He offers a trade: you accept."
+  },
+  {
+   "t": 9.3,
+   "texte": "A piece up!"
+  },
+  {
+   "t": 10.09,
+   "texte": "So never defend when"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "Nf6",
+   "badge": "gaffe"
+  },
+  {
+   "t": 3.32,
+   "coup": "Qa4+",
+   "badge": "brillant"
+  },
+  {
+   "t": 5.91,
+   "coup": "Nbd7",
+   "badge": null
+  },
+  {
+   "t": 6.93,
+   "coup": "Qxb4",
+   "badge": null
+  },
+  {
+   "t": 7.86,
+   "coup": "Qe7+",
+   "badge": null
+  },
+  {
+   "t": 8.83,
+   "coup": "Qxe7+",
+   "badge": null
+  },
+  {
+   "t": 9.63,
+   "coup": "Kxe7",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 1.43,
+   "type": "fleches"
+  },
+  {
+   "t": 1.43,
+   "type": "sticker"
+  },
+  {
+   "t": 2.3,
+   "type": "fleches"
+  },
+  {
+   "t": 3.32,
+   "type": "coup"
+  },
+  {
+   "t": 3.32,
+   "type": "fleches"
+  },
+  {
+   "t": 3.32,
+   "type": "sticker"
+  },
+  {
+   "t": 3.32,
+   "type": "zoom"
+  },
+  {
+   "t": 5.91,
+   "type": "coup"
+  },
+  {
+   "t": 6.23,
+   "type": "fleches"
+  },
+  {
+   "t": 6.23,
+   "type": "zoom"
+  },
+  {
+   "t": 6.93,
+   "type": "coup"
+  },
+  {
+   "t": 7.86,
+   "type": "coup"
+  },
+  {
+   "t": 8.69,
+   "type": "fleches"
+  },
+  {
+   "t": 8.83,
+   "type": "coup"
+  },
+  {
+   "t": 9.63,
+   "type": "coup"
+  },
+  {
+   "t": 9.63,
+   "type": "sticker"
+  },
+  {
+   "t": 11.19,
+   "type": "position"
+  }
+ ],
+ "musique": "got_him_from_behind.mp3"
+}
