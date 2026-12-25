@@ -457,3 +457,5 @@ jeton Instagram EN renouvelé (valable 60 jours)
 {"reseau": "instagram-en", "id": "17923399095556071"}
 ### 2026-12-25 12:03 publications/instagram-en/francaise_fourchette_a4_1.json
 {"reseau": "instagram-en", "id": "18121492424155693"}
+### 2026-12-25 15:02 publications/instagram-en/zukertort_deviation_f7_1.json
+{"reseau": "instagram-en", "id": "18134749045857421"}

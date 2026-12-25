@@ -478,3 +478,5 @@
 {"reseau": "facebook", "id": "1918621932841350", "ok": true}
 ### 2026-12-25 12:02 publications/facebook/francaise_fourchette_a4_1.json
 {"reseau": "facebook", "id": "2670639090103864", "ok": true}
+### 2026-12-25 15:01 publications/facebook/zukertort_deviation_f7_1.json
+{"reseau": "facebook", "id": "1229350893096731", "ok": true}
