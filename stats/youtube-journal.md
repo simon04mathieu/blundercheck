@@ -6422,3 +6422,6 @@
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "233"}
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "233"}
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "233"}
+{"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "233"}
+### 2026-12-25 18:01 publications/youtube/london_dame_piegee_e6_1.json
+{"id": "naUMNmlFe7U", "url": "https://www.youtube.com/shorts/naUMNmlFe7U", "statut": "public", "publier_le": null}
