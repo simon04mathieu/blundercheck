@@ -2775,3 +2775,6 @@
     voix générée : 169 caractères
     silences coupés : voix 14.72 s -> 9.75 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/zukertort_deviation_f7_1.mp4 {"voix_brute_s": 9.8, "tempo": 1.0, "video_s": 9.8, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "losing_your_marbles.mp3", "mots_transcrits": 32, "minutage": "8 phrases, 4 coups, 0 pauses"}
+## 2026-12-25 21:37 UTC · pièges · run 51851679540
+### commandes/pieges/reserve_7.json
+    OK stock/pieges-candidats.md : 6 nouveaux pièges ajoutés, 94 en réserve ; écartés : {'export refusé': 3, 'déjà en réserve': 73, 'variété': 138, 'gain < 3 pions': 2, 'pas une faute': 1}

@@ -1,6 +1,6 @@
 # Pièges candidats (réserve du Scénariste)
 
-*Généré le 24/12/2026 par `outils/chercher_pieges.py` (puzzles Lichess, CC0) : pièges d'ouverture à mat où de vrais joueurs
+*Généré le 25/12/2026 par `outils/chercher_pieges.py` (puzzles Lichess, CC0) : pièges d'ouverture à mat où de vrais joueurs
 tombent souvent (puzzle classé 1400-2100, idéal ≈ 1750 ; mat en 3 à 5+ **ou gain d'une pièce**, 3 à 8 coups par camp ; réserve cumulée, jamais écrasée). Ligne vérifiée python-chess + Stockfish 1 s. « Déjà fait » = d'après `marketing/deja-fait.md`.
 **Variété (Simon, 31/10)** : au plus 1 piège par motif + pièce finale, au plus 1 sacrifice de dame par recherche (Simon, 3/11) ; le Scénariste ne répète pas le motif ni la pièce qui mate de la veille.
 Le Scénariste prend d'abord les « non » ; « fr » seul = jumeau EN possible, et inversement.*
@@ -95,3 +95,9 @@ Le Scénariste prend d'abord les « non » ; « fr » seul = jumeau EN possible,
 | 86 | Sicilian Defense Smith-Morra Gambit Declined | 2 | 1538 | gain | clearance | gain | non | blancs | O-O?? (Ng6) | `fen:rnbqk2r/pp2nppp/4p3/3pP3/1b6/2NB1N2/PP3PPP/R1BQ1RK1_b_kq_-_5_8 O-O Bxh7+ Kxh7 Ng5+ Kg8 Qh5` | non |
 | 87 | Bishops Opening Other variations | 2 | 1837 | mat en 2 | autre | dame | non | blancs | d6?? (d5) | `fen:r1bq1bnr/pppp2pp/2k5/nN2Q3/4P3/8/PPPP1PPP/R1B1K1NR_b_KQ_-_0_8 d6 Nd4+ Kd7 Qe6#` | non |
 | 88 | Zukertort Opening Sicilian Invitation | 2 | 1652 | gain | deflection | gain | non | blancs | Nxc3?? (e6) | `fen:r1bqkb1r/pp2pppp/5n2/2pn4/2B5/P1N1PN2/1P3PPP/R1BQK2R_b_KQkq_-_1_9 Nxc3 Bxf7+ Kxf7 Qxd8` | non |
+| 89 | Queens Pawn Game Other variations | 3 | 1884 | gain | fork | gain | non | noirs | Nxd5?? (O-O) | `fen:r2qk2r/pp1b1ppp/2n2n2/1Bbp4/8/2N1PN2/PP3PPP/R1BQK2R_w_KQkq_-_6_9 Nxd5 Nxd5 Qxd5 Qa5+ Bd2 Qxb5` | non |
+| 90 | St George Defense Other variations | 3 | 1510 | gain | attraction | gain | non | blancs | c6?? (e6) | `fen:rnbqkbnr/1pppppp1/p6p/8/2B1P3/5N2/PPPP1PPP/RNBQK2R_b_KQkq_-_1_3 c6 Bxf7+ Kxf7 Ne5+` | non |
+| 91 | Pirc Defense Other variations | 2 | 1853 | gain | trappedPiece | gain | non | blancs | Re8?? (Nb6) | `fen:r1bq1rk1/pppnppbp/3p1np1/8/2B1P3/2NP1N2/PPPB1PPP/R2Q1RK1_b_-_-_6_7 Re8 Bxf7+ Kxf7 Ng5+ Kg8 Ne6 Ne5 Nxd8` | non |
+| 92 | Italian Game Giuoco Pianissimo | 2 | 1552 | gain | discoveredAttack | gain | non | blancs | Na5?? (Bxd5) | `fen:r2q1rk1/1pp2pp1/p1npbn1p/2bNp3/2B1P3/P2P1N1P/1PP1QPP1/R1B2RK1_b_-_-_3_10 Na5 Nxf6+ Qxf6 Bxe6 fxe6 b4` | non |
+| 93 | Sicilian Defense Modern Variations | 2 | 1830 | gain | pin | gain | oui | blancs | Nfd7?? (Bd7) | `fen:r2qkb1r/pp2ppp1/3p1n1p/1Bp1n3/4P1b1/2PP1N2/PP3PPP/RNBQR1K1_b_kq_-_5_8 Nfd7 Nxe5 Bxd1 Bxd7+ Qxd7 Nxd7` | non |
+| 94 | French Defense Advance Variation | 2 | 1538 | gain | clearance | gain | non | blancs | Ba7?? (Bd4) | `fen:r1bq1rk1/1p2nppp/p1n1p3/2bpP3/1P6/P1NB1N2/2P2PPP/R1BQ1RK1_b_-_-_0_11 Ba7 Bxh7+ Kxh7 Ng5+ Kg8 Qh5` | non |
