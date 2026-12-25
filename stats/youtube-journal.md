@@ -6401,3 +6401,6 @@
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "232"}
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "232"}
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "232"}
+{"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "232"}
+### 2026-12-25 15:01 publications/youtube/zukertort_deviation_f7_1.json
+{"id": "ZY4mhmT3Phs", "url": "https://www.youtube.com/shorts/ZY4mhmT3Phs", "statut": "public", "publier_le": null}
