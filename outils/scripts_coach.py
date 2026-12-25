@@ -3127,3 +3127,26 @@ _P24b = {
 }
 PERSO.update({k: {"cote": c, "sous_titres": "phrase", "hook": h, "script": sc, "voix": _lu(sc)} for k, (c, h, sc) in _P24b.items()})
 QUESTIONS.update({k: v[1] for k, v in _P24b.items()})
+
+# 25/12 (Producteur) : file du Scénariste du 24/12 (Mikenas mat, Française fourchette Qa4+ ; jumeaux FR) ; 16 h / 19 h EN remplis
+# par la recherche relancée le 24/12 22 h 40 (n° 88 Zukertort, n° 83 London ; vraies parties, Stockfish 19 : +7,4 / +7,0 ; deja_fait.py = NOUVEAU)
+MK25 = "fen:r1bqkb1r/ppp1p3/2n4p/3pNpp1/3Pn3/4P1B1/PPP1BPPP/RN1QK2R_b_KQkq_-_4_8"
+FF25 = "fen:rn1qk1nr/pbp2ppp/1p6/3P4/1bB5/2N2N2/PP3PPP/R1BQK2R_b_KQkq_-_2_9"
+ZK25 = "fen:r1bqkb1r/pp2pppp/5n2/2pn4/2B5/P1N1PN2/1P3PPP/R1BQK2R_b_KQkq_-_1_9"
+LD25 = "fen:r1bq1rk1/pppnppbp/3p1np1/8/2BP1B2/2N1PN1P/PPP2PP1/R2QK2R_b_KQ_-_2_7"
+_P25 = {
+"mikenas_fou_h5_1": ("blancs", "He takes your bishop:|take back, or sacrifice?",
+"""[p """ + MK25 + """] [m Nxg3 gaffe] [z f4 1.24 1.2] He takes your bishop. [f !f2g3] [s tag g3 1.2 TAKE_BACK?] Take back with a pawn? [h] [f e2h5] No! Check! [m Bh5+ brillant] [x impact] [z h5e8 1.2 1.2] His knight [m Nxh5] must take. [s tag e8 1.2 BOXED_IN] Now his own pieces box in his king. [f d1h5] Your queen [m Qxh5# mat] [x impact] takes: mate! [s tag h5 1.5 CHECKMATE] So never rush [p """ + MK25 + """] when"""),
+"francaise_fourchette_a4_1": ("blancs", "His knight attacks your pawn:|defend it, or check?",
+"""[p """ + FF25 + """] [m Nf6 gaffe] [z e6 1.24 1.2] His knight hits your pawn. [f !f6d5] [s tag d5 1.2 DEFEND?] Defend it? [h] [f d1a4] No! Check! [m Qa4+ brillant] [x impact] [f a4b4 a4e8] [s tag b4 1.2 FORK] Your queen forks his king and his bishop. He just [m Nbd7] blocks, [f a4b4] and you [m Qxb4] [x impact] take the bishop. He [m Qe7+] offers a trade: [f b4e7] you [m Qxe7+] accept. [m Kxe7] [s tag e7 1.5 +1_PIECE] A piece up! So never defend [p """ + FF25 + """] when"""),
+"zukertort_deviation_f7_1": ("blancs", "His knight grabs yours:|take back, or check?",
+"""[p """ + ZK25 + """] [m Nxc3 gaffe] [z d5 1.24 1.2] His knight grabs yours. [f !b2c3] [s tag c3 1.2 TAKE_BACK?] Take back? [h] [f c4f7] No! Check, [m Bxf7+ brillant] [x impact] with your bishop! His king [m Kxf7] must take. [s tag d8 1.2 ALONE] But look: the file is open! [f d1d8] Your queen [m Qxd8] [x impact] takes his queen, for free! [s tag d8 1.5 QUEEN_WON] So check first [p """ + ZK25 + """] when"""),
+"london_dame_piegee_e6_1": ("blancs", "His rook moves over:|castle, or sacrifice?",
+"""[p """ + LD25 + """] [m Re8 gaffe] [z f6 1.24 1.2] His rook moves over. [f !e1g1] Castle? [h] [f c4f7] No! Give [m Bxf7+ brillant] [x impact] your bishop, with check! His king [m Kxf7] takes. [f f3g5] Your knight [m Ng5+] [x impact] jumps in: check! He [m Kg8] steps back. [f g5e6] Now the knight lands [m Ne6] [x impact] on his queen. [f !d8e7 !d8c8] [s tag d8 1.2 TRAPPED] She can't move at all! He [m Nb6] tries something, [f e6d8] and you [m Nxd8] [x impact] take the queen! [s tag d8 1.5 QUEEN_WON] So never castle [p """ + LD25 + """] when"""),
+"mikenas_fou_h5_1_fr": ("blancs", "Il prend ton fou :|tu reprends, ou tu sacrifies ?",
+"""[p """ + MK25 + """] [m Nxg3 gaffe] [z f4 1.24 1.2] Il prend ton fou. [f !f2g3] [s tag g3 1.2 REPRISE_?] Tu reprends du pion ? [h] [f e2h5] Non ! Échec ! [m Bh5+ brillant] [x impact] [z h5e8 1.2 1.2] Son cavalier [m Nxh5] doit prendre. [s tag e8 1.2 ENFERMÉ] Maintenant ses propres pièces enferment son roi. [f d1h5] Ta dame [m Qxh5# mat] [x impact] prend : mat ! [s tag h5 1.5 ÉCHEC_ET_MAT] Alors ne te précipite jamais [p """ + MK25 + """] quand"""),
+"francaise_fourchette_a4_1_fr": ("blancs", "Son cavalier attaque ton pion :|tu défends, ou échec ?",
+"""[p """ + FF25 + """] [m Nf6 gaffe] [z e6 1.24 1.2] Son cavalier attaque ton pion. [f !f6d5] [s tag d5 1.2 DÉFENDRE_?] Tu défends ? [h] [f d1a4] Non ! Échec ! [m Qa4+ brillant] [x impact] [f a4b4 a4e8] [s tag b4 1.2 FOURCHETTE] Ta dame fourche son roi et son fou. Il [m Nbd7] bloque, [f a4b4] et tu [m Qxb4] [x impact] prends le fou. Il [m Qe7+] propose l'échange : [f b4e7] tu [m Qxe7+] acceptes. [m Kxe7] [s tag e7 1.5 +1_PIÈCE] Une pièce de plus ! Alors ne défends jamais trop vite [p """ + FF25 + """] quand"""),
+}
+PERSO.update({k: {"cote": c, "sous_titres": "phrase", "hook": h, "script": sc, "voix": _lu(sc)} for k, (c, h, sc) in _P25.items()})
+QUESTIONS.update({k: v[1] for k, v in _P25.items()})
