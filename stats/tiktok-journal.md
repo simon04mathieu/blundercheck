@@ -5981,3 +5981,8 @@ http.client.IncompleteRead: IncompleteRead(263 bytes read)
 {"compte": "BlunderCheck", "utilisateur": "blundercheckapp", "abonnes": 21, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
 {"compte": "BlunderCheck", "utilisateur": "blundercheckapp", "abonnes": 21, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
 {"compte": "BlunderCheck", "utilisateur": "blundercheckapp", "abonnes": 21, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
+{"compte": "BlunderCheck", "utilisateur": "blundercheckapp", "abonnes": 21, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
+### 2026-12-25 00:13 publications/tiktok/francaise_fourchette_a4_1_fr.json
+{"publish_id": "v_inbox_file~v2.7723027889423173654", "mode": "brouillon", "vie_privee": null, "legende": "Son cavalier attaque ton pion : tu défends, ou échec ? 👇 9...Cf6?? 10.Da4+! Cbd7 11.Dxb4 De7+ 12.Dxe7+ Rxe7 (Défense française) Un piège d'échecs par jour.\n\nTrouvé en 3 secondes ? Abonne-toi et prouve-le demain.\n\n#echecs #chess #echecsfr #chesstok #puzzle"}
+### 2026-12-25 00:13 publications/tiktok/mikenas_fou_h5_1_fr.json
+{"publish_id": "v_inbox_file~v2.7723027684393306134", "mode": "brouillon", "vie_privee": null, "legende": "Il prend ton fou : tu reprends, ou tu sacrifies ? 👇 8...Cxg3?? 9.Fh5+! Cxh5 10.Dxh5# (Défense Mikenas) Un piège d'échecs par jour.\n\nRaté ? Abonne-toi, tu auras le prochain.\n\n#echecs #chess #echecsfr #chesstok #puzzle\n\nMusic: \"Fluffing a Duck\" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/"}
