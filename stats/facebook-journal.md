@@ -474,3 +474,5 @@
 {"reseau": "facebook", "id": "1157952853515246", "ok": true}
 ### 2026-12-24 18:02 publications/facebook/bowdler_clouage_d7_1.json
 {"reseau": "facebook", "id": "1178071324965688", "ok": true}
+### 2026-12-25 09:01 publications/facebook/mikenas_fou_h5_1.json
+{"reseau": "facebook", "id": "1918621932841350", "ok": true}
