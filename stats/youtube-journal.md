@@ -6383,3 +6383,4 @@
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "231"}
 ### 2026-12-25 12:01 publications/youtube/francaise_fourchette_a4_1.json
 {"id": "QRY7etCzy1o", "url": "https://www.youtube.com/shorts/QRY7etCzy1o", "statut": "public", "publier_le": null}
+{"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "231"}

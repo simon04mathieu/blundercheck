@@ -1,5 +1,5 @@
 {
- "date": "2026-12-25T12:01:43.190872+00:00",
+ "date": "2026-12-25T12:11:23.950844+00:00",
  "chaine": {
   "id": "UCOeNkeulS5bvT5MQ9ZjhqmA",
   "nom": "BlunderCheck",
@@ -7,12 +7,21 @@
   "uploads": "UUOeNkeulS5bvT5MQ9ZjhqmA"
  },
  "videos": {
+  "QRY7etCzy1o": {
+   "titre": "His knight attacks your pawn: defend it, or check? ♟️ #chess #shorts",
+   "publiee": "2026-12-25T12:02:02Z",
+   "statut": "public",
+   "duree": "PT12S",
+   "vues": 2,
+   "jaime": 0,
+   "commentaires": 0
+  },
   "is-zVKT-_3M": {
    "titre": "He takes your bishop: take back, or sacrifice? ♟️ #chess #shorts",
    "publiee": "2026-12-25T09:01:49Z",
    "statut": "public",
    "duree": "PT10S",
-   "vues": 876,
+   "vues": 888,
    "jaime": 6,
    "commentaires": 0
   },
@@ -21,7 +30,7 @@
    "publiee": "2026-12-24T18:01:43Z",
    "statut": "public",
    "duree": "PT12S",
-   "vues": 4115,
+   "vues": 4164,
    "jaime": 11,
    "commentaires": 0
   },
@@ -30,7 +39,7 @@
    "publiee": "2026-12-24T15:01:46Z",
    "statut": "public",
    "duree": "PT10S",
-   "vues": 1732,
+   "vues": 1887,
    "jaime": 2,
    "commentaires": 2
   },
@@ -39,7 +48,7 @@
    "publiee": "2026-12-24T12:02:01Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 2521,
+   "vues": 2525,
    "jaime": 8,
    "commentaires": 0
   },
@@ -48,7 +57,7 @@
    "publiee": "2026-12-24T09:01:59Z",
    "statut": "public",
    "duree": "PT13S",
-   "vues": 1108,
+   "vues": 1109,
    "jaime": 9,
    "commentaires": 0
   },
@@ -66,7 +75,7 @@
    "publiee": "2026-12-23T12:01:36Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 13924,
+   "vues": 13929,
    "jaime": 6,
    "commentaires": 1
   },
@@ -75,7 +84,7 @@
    "publiee": "2026-12-23T09:01:38Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 11192,
+   "vues": 11357,
    "jaime": 12,
    "commentaires": 0
   },
@@ -102,7 +111,7 @@
    "publiee": "2026-12-21T09:01:41Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 17025,
+   "vues": 17027,
    "jaime": 9,
    "commentaires": 0
   },
@@ -1348,15 +1357,6 @@
    "jaime": 32,
    "commentaires": 4
   },
-  "uVegdaaKTLs": {
-   "titre": "One pawn attacks two. Which one takes? ♟️ #chess #shorts",
-   "publiee": "2026-11-16T15:04:28Z",
-   "statut": "public",
-   "duree": "PT17S",
-   "vues": 30922,
-   "jaime": 72,
-   "commentaires": 4
-  },
   "yucrFFnubcA": {
    "titre": "Your queen is attacked twice. Take, or run? ♟️ #chess #shorts",
    "publiee": "2026-11-16T09:41:14Z",
@@ -1797,15 +1797,6 @@
    "vues": 3303,
    "jaime": 20,
    "commentaires": 5
-  },
-  "nnh6pB0VS9w": {
-   "titre": "Don't make a queen! ♟️ #chess #shorts",
-   "publiee": "2026-11-03T20:33:54Z",
-   "statut": "public",
-   "duree": "PT37S",
-   "vues": 1258,
-   "jaime": 10,
-   "commentaires": 1
   }
  }
 }
