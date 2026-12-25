@@ -1,0 +1,129 @@
+{
+ "nom": "mikenas_fou_h5_1_fr",
+ "tempo": 1.0,
+ "duree_s": 12.62,
+ "hook": {
+  "texte": "Il prend ton fou :|tu reprends, ou tu sacrifies ?",
+  "fin": 3.11
+ },
+ "question": {
+  "texte": "Il prend ton fou :|tu reprends, ou tu sacrifies ?",
+  "t": 9.42
+ },
+ "phrases": [
+  {
+   "t": 0.14,
+   "texte": "Il prend ton fou."
+  },
+  {
+   "t": 1.15,
+   "texte": "Tu reprends du pion ?"
+  },
+  {
+   "t": 3.11,
+   "texte": "Non !"
+  },
+  {
+   "t": 3.56,
+   "texte": "Échec !"
+  },
+  {
+   "t": 4.21,
+   "texte": "Son cavalier doit prendre."
+  },
+  {
+   "t": 5.74,
+   "texte": "Maintenant ses propres pièces enferment son roi."
+  },
+  {
+   "t": 8.57,
+   "texte": "Ta dame prend : mat !"
+  },
+  {
+   "t": 10.34,
+   "texte": "Alors ne te précipite jamais quand"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "Nxg3",
+   "badge": "gaffe"
+  },
+  {
+   "t": 4.21,
+   "coup": "Bh5+",
+   "badge": "brillant"
+  },
+  {
+   "t": 5.01,
+   "coup": "Nxh5",
+   "badge": null
+  },
+  {
+   "t": 8.79,
+   "coup": "Qxh5#",
+   "badge": "mat"
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 1.15,
+   "type": "fleches"
+  },
+  {
+   "t": 1.15,
+   "type": "sticker"
+  },
+  {
+   "t": 3.11,
+   "type": "fleches"
+  },
+  {
+   "t": 4.21,
+   "type": "coup"
+  },
+  {
+   "t": 4.21,
+   "type": "zoom"
+  },
+  {
+   "t": 5.01,
+   "type": "coup"
+  },
+  {
+   "t": 5.76,
+   "type": "sticker"
+  },
+  {
+   "t": 8.59,
+   "type": "fleches"
+  },
+  {
+   "t": 8.79,
+   "type": "coup"
+  },
+  {
+   "t": 10.34,
+   "type": "sticker"
+  },
+  {
+   "t": 11.85,
+   "type": "position"
+  }
+ ],
+ "musique": "fluffing_a_duck.mp3"
+}

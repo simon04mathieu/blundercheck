@@ -2767,3 +2767,7 @@
     voix générée : 156 caractères
     silences coupés : voix 13.76 s -> 9.49 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/mikenas_fou_h5_1.mp4 {"voix_brute_s": 9.5, "tempo": 1.0, "video_s": 9.5, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "kitty_down_the_stairs.mp3", "mots_transcrits": 32, "minutage": "8 phrases, 4 coups, 0 pauses"}
+### commandes/perso_mikenas_fou_h5_1_fr.json
+    voix générée : 186 caractères
+    silences coupés : voix 16.24 s -> 12.46 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/mikenas_fou_h5_1_fr.mp4 {"voix_brute_s": 12.5, "tempo": 1.0, "video_s": 12.5, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "fluffing_a_duck.mp3", "mots_transcrits": 41, "minutage": "8 phrases, 4 coups, 0 pauses"}
