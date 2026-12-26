@@ -1,8 +1,40 @@
 {
- "releve": "2026-12-25T21:36:33Z",
+ "releve": "2026-12-26T20:28:14Z",
  "compte": "blundercheckapp",
  "abonnes": 7,
  "publications": [
+  {
+   "id": "18151711468594098",
+   "caption": "Ton cavalier est cloué : tu prends quand même, ou tu restes ? 👇 7...Cfd7?? 8.Cxe",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "REELS",
+   "permalink": "https://www.instagram.com/reel/Dha8v7Yhasq/",
+   "timestamp": "2026-12-26T18:02:08+0000",
+   "insights": {
+    "views": 192,
+    "reach": 121,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0
+   }
+  },
+  {
+   "id": "18152190499500256",
+   "caption": "Son pion attaque ta dame : tu fuis, ou échec ? 👇 8...d6?? 9.Cd4+! Rd7 10.De6# (O",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "REELS",
+   "permalink": "https://www.instagram.com/reel/DhaTggnpngm/",
+   "timestamp": "2026-12-26T12:01:58+0000",
+   "insights": {
+    "views": 166,
+    "reach": 109,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0
+   }
+  },
   {
    "id": "18445738105195906",
    "caption": "Son cavalier attaque ton pion : tu défends, ou échec ? 👇 9...Cf6?? 10.Da4+! Cbd7",
@@ -12,8 +44,8 @@
    "permalink": "https://www.instagram.com/reel/DhYX5-OsiUI/",
    "timestamp": "2026-12-25T18:01:39+0000",
    "insights": {
-    "views": 170,
-    "reach": 109,
+    "views": 173,
+    "reach": 112,
     "shares": 0,
     "saved": 0,
     "total_interactions": 2
@@ -449,38 +481,6 @@
     "shares": 0,
     "saved": 0,
     "total_interactions": 2
-   }
-  },
-  {
-   "id": "18106294115389041",
-   "caption": "Il pousse un pion : tu développes, ou tu sacrifies ? 👇 6.g3?? Cxf2 !! 7.Rxf2 Fxg",
-   "comments_count": 0,
-   "like_count": 0,
-   "media_product_type": "REELS",
-   "permalink": "https://www.instagram.com/reel/DgxwAgethY5/",
-   "timestamp": "2026-12-10T18:02:07+0000",
-   "insights": {
-    "views": 203,
-    "reach": 127,
-    "shares": 0,
-    "saved": 0,
-    "total_interactions": 0
-   }
-  },
-  {
-   "id": "17997847968068084",
-   "caption": "Il sort un cavalier : tu développes, ou échec ? 👇 4.Cc3?? Dh4+ 5.g3 Dxg3+ !! 6.h",
-   "comments_count": 0,
-   "like_count": 1,
-   "media_product_type": "REELS",
-   "permalink": "https://www.instagram.com/reel/DgxG-AUK_2H/",
-   "timestamp": "2026-12-10T12:03:34+0000",
-   "insights": {
-    "views": 182,
-    "reach": 121,
-    "shares": 0,
-    "saved": 0,
-    "total_interactions": 1
    }
   }
  ],
