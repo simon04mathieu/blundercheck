@@ -2825,3 +2825,6 @@
     Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
     silences coupés : voix 17.44 s -> 13.25 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/alapin_clouage_cavalier_e5_1_fr.mp4 {"voix_brute_s": 13.2, "tempo": 1.0, "video_s": 13.3, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "chicago.mp3", "mots_transcrits": 39, "minutage": "8 phrases, 6 coups, 0 pauses"}
+## 2026-12-26 21:42 UTC · pièges · run 52012801468
+### commandes/pieges/reserve_8.json
+    OK stock/pieges-candidats.md : 6 nouveaux pièges ajoutés, 100 en réserve ; écartés : {'export refusé': 3, 'déjà en réserve': 79, 'variété': 133, 'gain < 3 pions': 1, 'pas une faute': 1}

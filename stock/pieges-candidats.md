@@ -1,6 +1,6 @@
 # Pièges candidats (réserve du Scénariste)
 
-*Généré le 25/12/2026 par `outils/chercher_pieges.py` (puzzles Lichess, CC0) : pièges d'ouverture à mat où de vrais joueurs
+*Généré le 26/12/2026 par `outils/chercher_pieges.py` (puzzles Lichess, CC0) : pièges d'ouverture à mat où de vrais joueurs
 tombent souvent (puzzle classé 1400-2100, idéal ≈ 1750 ; mat en 3 à 5+ **ou gain d'une pièce**, 3 à 8 coups par camp ; réserve cumulée, jamais écrasée). Ligne vérifiée python-chess + Stockfish 1 s. « Déjà fait » = d'après `marketing/deja-fait.md`.
 **Variété (Simon, 31/10)** : au plus 1 piège par motif + pièce finale, au plus 1 sacrifice de dame par recherche (Simon, 3/11) ; le Scénariste ne répète pas le motif ni la pièce qui mate de la veille.
 Le Scénariste prend d'abord les « non » ; « fr » seul = jumeau EN possible, et inversement.*
@@ -101,3 +101,9 @@ Le Scénariste prend d'abord les « non » ; « fr » seul = jumeau EN possible,
 | 92 | Italian Game Giuoco Pianissimo | 2 | 1552 | gain | discoveredAttack | gain | non | blancs | Na5?? (Bxd5) | `fen:r2q1rk1/1pp2pp1/p1npbn1p/2bNp3/2B1P3/P2P1N1P/1PP1QPP1/R1B2RK1_b_-_-_3_10 Na5 Nxf6+ Qxf6 Bxe6 fxe6 b4` | non |
 | 93 | Sicilian Defense Modern Variations | 2 | 1830 | gain | pin | gain | oui | blancs | Nfd7?? (Bd7) | `fen:r2qkb1r/pp2ppp1/3p1n1p/1Bp1n3/4P1b1/2PP1N2/PP3PPP/RNBQR1K1_b_kq_-_5_8 Nfd7 Nxe5 Bxd1 Bxd7+ Qxd7 Nxd7` | non |
 | 94 | French Defense Advance Variation | 2 | 1538 | gain | clearance | gain | non | blancs | Ba7?? (Bd4) | `fen:r1bq1rk1/1p2nppp/p1n1p3/2bpP3/1P6/P1NB1N2/2P2PPP/R1BQ1RK1_b_-_-_0_11 Ba7 Bxh7+ Kxh7 Ng5+ Kg8 Qh5` | non |
+| 95 | Queens Pawn Game Zukertort Variation | 3 | 1608 | gain | fork | gain | non | noirs | Ba3?? (O-O) | `fen:rnbqk2r/pp4pp/2pbpn2/3p1p2/2PP4/1P1BPN2/P4PPP/RNBQK2R_w_KQkq_-_0_7 Ba3 Bxa3 Nxa3 Qa5+ Qd2 Qxa3` | non |
+| 96 | Zukertort Opening Black Mustang Defense | 2 | 1802 | gain | attraction | gain | non | noirs | Re1?? (a3) | `fen:r1bqk2r/1pp2ppp/p1np1n2/2b1p3/8/3P1NP1/PPPNPPBP/R1BQ1RK1_w_kq_-_0_7 Re1 Bxf2+ Kxf2 Ng4+ Kf1 Ne3+` | non |
+| 97 | Modern Defense Other variations | 2 | 1856 | gain | trappedPiece | gain | non | blancs | Re8?? (a6) | `fen:r1bq1rk1/pppnppbp/3p1np1/8/2B1P3/P1NP1N1P/1PP2PP1/R1BQK2R_b_KQ_-_2_7 Re8 Bxf7+ Kxf7 Ng5+ Kg8 Ne6 c5 Nxd8` | non |
+| 98 | Zukertort Opening Tennison Gambit | 2 | 1978 | gain | discoveredAttack | gain | non | blancs | c6?? (Nc6) | `fen:rnbqkb1r/ppp1pp1p/5np1/6N1/8/2NB4/PPP2PPP/R1BQK2R_b_KQkq_-_1_6 c6 Nxf7 Kxf7 Bxg6+ hxg6 Qxd8` | non |
+| 99 | Queens Gambit Declined Queens Knight Variation | 2 | 1840 | gain | pin | gain | oui | noirs | Qb3?? (Qc2) | `fen:rnb1k2r/ppp2ppp/4p3/3q4/1b1Pn3/2N1PN2/PP3PPP/R1BQKB1R_w_KQkq_-_1_7 Qb3 Qxb3 axb3 Nxc3 Bd2 Nd5` | non |
+| 100 | Caro-Kann Defense Other variations | 2 | 1514 | gain | clearance | gain | non | blancs | O-O?? (a6) | `fen:r1bqk2r/pp2nppp/2n1p3/2bpP3/8/2NB1N2/PPP2PPP/R1BQ1RK1_b_kq_-_3_8 O-O Bxh7+ Kxh7 Ng5+ Kg8 Qh5` | non |
