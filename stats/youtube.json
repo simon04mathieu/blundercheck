@@ -1,5 +1,5 @@
 {
- "date": "2026-12-26T03:11:30.902763+00:00",
+ "date": "2026-12-26T03:19:50.686547+00:00",
  "chaine": {
   "id": "UCOeNkeulS5bvT5MQ9ZjhqmA",
   "nom": "BlunderCheck",
@@ -21,7 +21,7 @@
    "publiee": "2026-12-25T15:01:58Z",
    "statut": "public",
    "duree": "PT10S",
-   "vues": 1105,
+   "vues": 1071,
    "jaime": 3,
    "commentaires": 0
   },
@@ -30,7 +30,7 @@
    "publiee": "2026-12-25T12:02:02Z",
    "statut": "public",
    "duree": "PT12S",
-   "vues": 1606,
+   "vues": 1563,
    "jaime": 3,
    "commentaires": 0
   },
@@ -39,7 +39,7 @@
    "publiee": "2026-12-25T09:01:49Z",
    "statut": "public",
    "duree": "PT10S",
-   "vues": 1942,
+   "vues": 1931,
    "jaime": 6,
    "commentaires": 0
   },
@@ -48,8 +48,8 @@
    "publiee": "2026-12-24T18:01:43Z",
    "statut": "public",
    "duree": "PT12S",
-   "vues": 8007,
-   "jaime": 12,
+   "vues": 8030,
+   "jaime": 13,
    "commentaires": 0
   },
   "Ksyo15CMMYE": {
@@ -57,7 +57,7 @@
    "publiee": "2026-12-24T15:01:46Z",
    "statut": "public",
    "duree": "PT10S",
-   "vues": 4300,
+   "vues": 4318,
    "jaime": 6,
    "commentaires": 2
   },
@@ -66,7 +66,7 @@
    "publiee": "2026-12-24T12:02:01Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 3335,
+   "vues": 3346,
    "jaime": 9,
    "commentaires": 0
   },
@@ -75,7 +75,7 @@
    "publiee": "2026-12-24T09:01:59Z",
    "statut": "public",
    "duree": "PT13S",
-   "vues": 1238,
+   "vues": 1242,
    "jaime": 9,
    "commentaires": 0
   },
@@ -84,7 +84,7 @@
    "publiee": "2026-12-23T15:01:38Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 3916,
+   "vues": 3924,
    "jaime": 4,
    "commentaires": 0
   },
@@ -93,7 +93,7 @@
    "publiee": "2026-12-23T12:01:36Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 14127,
+   "vues": 14134,
    "jaime": 6,
    "commentaires": 1
   },
@@ -228,7 +228,7 @@
    "publiee": "2026-12-18T12:01:52Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 17112,
+   "vues": 17114,
    "jaime": 15,
    "commentaires": 2
   },
