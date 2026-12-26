@@ -1,14 +1,14 @@
 {
  "nom": "bishops_pion_dame_d6_1",
  "tempo": 1.0,
- "duree_s": 7.23,
+ "duree_s": 9.54,
  "hook": {
   "texte": "His pawn hits your queen:|run, or check?",
-  "fin": 2.04
+  "fin": 2.22
  },
  "question": {
   "texte": "His pawn hits your queen:|run, or check?",
-  "t": 4.03
+  "t": 6.34
  },
  "phrases": [
   {
@@ -16,24 +16,28 @@
    "texte": "His pawn hits your queen."
   },
   {
-   "t": 1.41,
+   "t": 1.55,
    "texte": "Run away?"
   },
   {
-   "t": 2.04,
+   "t": 2.22,
    "texte": "No: check!"
   },
   {
-   "t": 2.76,
+   "t": 2.94,
    "texte": "His king must step aside."
   },
   {
-   "t": 4.25,
-   "texte": "And your queen lands: mate!"
+   "t": 4.29,
+   "texte": "Your queen is still attacked but who cares?"
   },
   {
-   "t": 5.77,
-   "texte": "So never run when"
+   "t": 6.35,
+   "texte": "She steps up and it's mate!"
+  },
+  {
+   "t": 8.0,
+   "texte": "So never run away when"
   }
  ],
  "coups": [
@@ -43,17 +47,17 @@
    "badge": "gaffe"
   },
   {
-   "t": 2.76,
+   "t": 2.94,
    "coup": "Nd4+",
    "badge": "brillant"
   },
   {
-   "t": 3.56,
+   "t": 3.74,
    "coup": "Kd7",
    "badge": null
   },
   {
-   "t": 4.75,
+   "t": 7.29,
    "coup": "Qe6#",
    "badge": "mat"
   }
@@ -73,43 +77,51 @@
    "type": "zoom"
   },
   {
-   "t": 1.41,
+   "t": 1.55,
    "type": "fleches"
   },
   {
-   "t": 1.41,
+   "t": 1.55,
    "type": "sticker"
   },
   {
-   "t": 2.04,
+   "t": 2.22,
    "type": "fleches"
   },
   {
-   "t": 2.76,
+   "t": 2.94,
    "type": "coup"
   },
   {
-   "t": 2.76,
+   "t": 2.94,
    "type": "zoom"
   },
   {
-   "t": 3.56,
+   "t": 3.74,
    "type": "coup"
   },
   {
-   "t": 4.57,
+   "t": 4.65,
    "type": "fleches"
   },
   {
-   "t": 4.75,
-   "type": "coup"
-  },
-  {
-   "t": 5.77,
+   "t": 4.65,
    "type": "sticker"
   },
   {
-   "t": 6.5,
+   "t": 6.71,
+   "type": "fleches"
+  },
+  {
+   "t": 7.29,
+   "type": "coup"
+  },
+  {
+   "t": 8.0,
+   "type": "sticker"
+  },
+  {
+   "t": 8.89,
    "type": "position"
   }
  ],

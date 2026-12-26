@@ -2808,3 +2808,7 @@
     Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
     silences coupés : voix 17.44 s -> 13.13 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/alapin_clouage_cavalier_e5_1_fr.mp4 {"voix_brute_s": 13.1, "tempo": 1.0, "video_s": 13.2, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "chicago.mp3", "mots_transcrits": 39, "minutage": "8 phrases, 6 coups, 0 pauses"}
+### commandes/perso_bishops_pion_dame_d6_1.json
+    voix générée : 169 caractères
+    silences coupés : voix 14.16 s -> 9.48 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/bishops_pion_dame_d6_1.mp4 {"voix_brute_s": 9.5, "tempo": 1.0, "video_s": 9.5, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "investigations.mp3", "mots_transcrits": 33, "minutage": "7 phrases, 4 coups, 0 pauses"}
