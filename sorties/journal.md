@@ -2816,3 +2816,7 @@
     voix réutilisée (0 crédit)
     silences coupés : voix 13.36 s -> 10.63 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/bishops_pion_dame_d6_1_fr.mp4 {"voix_brute_s": 10.6, "tempo": 1.0, "video_s": 10.7, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "losing_your_marbles.mp3", "mots_transcrits": 27, "minutage": "6 phrases, 4 coups, 0 pauses"}
+### commandes/perso_stgeorge_mat_g6_1.json
+    voix réutilisée (0 crédit)
+    silences coupés : voix 17.44 s -> 10.51 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/stgeorge_mat_g6_1.mp4 {"voix_brute_s": 10.5, "tempo": 1.0, "video_s": 10.6, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "fluffing_a_duck.mp3", "mots_transcrits": 31, "minutage": "9 phrases, 8 coups, 0 pauses"}
