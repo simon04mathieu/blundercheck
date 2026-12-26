@@ -269,3 +269,5 @@
 {"reseau": "instagram", "id": "18087345590343667"}
 ### 2026-12-25 18:01 publications/instagram/francaise_fourchette_a4_1_fr.json
 {"reseau": "instagram", "id": "18445738105195906"}
+### 2026-12-26 12:02 publications/instagram/bishops_pion_dame_d6_1_fr.json
+{"reseau": "instagram", "id": "18152190499500256"}

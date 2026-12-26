@@ -503,3 +503,5 @@ jeton Threads renouvelé (valable 60 jours)
 {"reseau": "threads", "id": "18000882801114817"}
 ### 2026-12-26 09:02 publications/threads/bishops_pion_dame_d6_1.json
 {"reseau": "threads", "id": "17988014751122114"}
+### 2026-12-26 12:02 publications/threads/alapin_clouage_cavalier_e5_1.json
+{"reseau": "threads", "id": "18019615826996443"}
