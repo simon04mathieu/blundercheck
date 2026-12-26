@@ -6139,3 +6139,4 @@ http.client.IncompleteRead: IncompleteRead(263 bytes read)
 ### 2026-12-26 00:19 publications/tiktok/bishops_pion_dame_d6_1_fr.json
 {"publish_id": "v_inbox_file~v2.7723399976201766934", "mode": "brouillon", "vie_privee": null, "legende": "Son pion attaque ta dame : tu fuis, ou échec ? 👇 8...d6?? 9.Cd4+! Rd7 10.De6# (Ouverture du fou ; 8...d5 était le coup) Un piège d'échecs par jour.\n\nRaté ? Abonne-toi, tu auras le prochain.\n\n#echecs #chess #echecsfr #chesstok #puzzle"}
 {"compte": "BlunderCheck", "utilisateur": "blundercheckapp", "abonnes": 21, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
+{"compte": "BlunderCheck", "utilisateur": "blundercheckapp", "abonnes": 21, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
