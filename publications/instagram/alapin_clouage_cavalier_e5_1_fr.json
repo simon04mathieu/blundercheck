@@ -1,0 +1,29 @@
+{
+ "legende": "Ton cavalier est cloué : tu prends quand même, ou tu restes ? 👇 7...Cfd7?? 8.Cxe5! Fxd1 9.Fxd7+ Dxd7 10.Cxd7 (Sicilienne Alapin ; 7...Fd7 était le coup) Un piège d'échecs par jour.\n\n#echecs #chess #echecsfr",
+ "envoyer_apres": "2026-12-26T19:00:00+01:00",
+ "fichier": "sorties/alapin_clouage_cavalier_e5_1_fr.mp4",
+ "concept": "alapin_clouage_cavalier_e5",
+ "format": "TACTIQUE",
+ "langue": "fr",
+ "duree": 13.5,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "clouage ignoré, une pièce de plus",
+  "langue": "fr",
+  "duree_s": 14,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "alapin_clouage_cavalier_e5",
+  "niveau": "1000-1500",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 32,
+  "look": "emeraude",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}

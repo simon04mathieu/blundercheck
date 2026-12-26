@@ -1,0 +1,33 @@
+{
+ "legende": "His pawn hits your queen: run, or check? 👇 8...d6?? 9.Nd4+! Kd7 10.Qe6# (Bishop's Opening; 8...d5 was the move) One new trap every day. #chess #chesstactics #chesstraps",
+ "envoyer_apres": "2026-12-26T00:00:00+01:00",
+ "heure_conseillee": "2026-12-26T10:00:00+01:00",
+ "repere": "10 h · bishops_pion_dame_d6_1 · 9.5 s",
+ "ia": true,
+ "marque": true,
+ "fichier": "sorties/bishops_pion_dame_d6_1.mp4",
+ "concept": "bishops_pion_dame_d6",
+ "format": "TACTIQUE",
+ "langue": "en",
+ "duree": 9.5,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "dame attaquée, échec puis mat",
+  "langue": "en",
+  "duree_s": 10,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "bishops_pion_dame_d6",
+  "niveau": "1000-1500",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "mater",
+  "pieces": 29,
+  "look": "ardoise",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}

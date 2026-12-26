@@ -1,0 +1,33 @@
+{
+ "legende": "Your knight is pinned: take anyway, or stay put? 👇 7...Nfd7?? 8.Nxe5! Bxd1 9.Bxd7+ Qxd7 10.Nxd7 (Sicilian Alapin; 7...Bd7 was the move) One new trap every day. #chess #chesstactics #chesstraps",
+ "envoyer_apres": "2026-12-26T00:00:00+01:00",
+ "heure_conseillee": "2026-12-26T13:00:00+01:00",
+ "repere": "13 h · alapin_clouage_cavalier_e5_1 · 11.3 s",
+ "ia": true,
+ "marque": true,
+ "fichier": "sorties/alapin_clouage_cavalier_e5_1.mp4",
+ "concept": "alapin_clouage_cavalier_e5",
+ "format": "TACTIQUE",
+ "langue": "en",
+ "duree": 11.3,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "clouage ignoré, une pièce de plus",
+  "langue": "en",
+  "duree_s": 11,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "alapin_clouage_cavalier_e5",
+  "niveau": "1000-1500",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 32,
+  "look": "bois",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "legende": "He plays slow: develop, or sacrifice? 👇 3...c6?? 4.Bxf7+! Kxf7 5.Ne5+ Ke8 6.Qh5+ g6 7.Qxg6# (St. George Defense; 3...e6 was the move)\n\n#chess #chesstactics #chesstraps",
+ "envoyer_apres": "2026-12-26T19:00:00+01:00",
+ "fichier": "sorties/stgeorge_mat_g6_1.mp4",
+ "concept": "stgeorge_mat_g6",
+ "format": "TACTIQUE",
+ "langue": "en",
+ "duree": 10.6,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "sacrifice en f7, mat de la dame",
+  "langue": "en",
+  "duree_s": 11,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "stgeorge_mat_g6",
+  "niveau": "1000-1500",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "mater",
+  "pieces": 32,
+  "look": "emeraude",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}
