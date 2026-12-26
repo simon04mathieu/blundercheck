@@ -2787,3 +2787,7 @@
     voix générée : 209 caractères
     silences coupés : voix 19.36 s -> 13.17 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/alapin_clouage_cavalier_e5_1_fr.mp4 {"voix_brute_s": 13.2, "tempo": 1.0, "video_s": 13.2, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "chicago.mp3", "mots_transcrits": 46, "minutage": "8 phrases, 6 coups, 0 pauses"}
+### commandes/perso_bishops_pion_dame_d6_1.json
+    voix générée : 118 caractères
+    silences coupés : voix 11.12 s -> 6.95 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/bishops_pion_dame_d6_1.mp4 {"voix_brute_s": 7.0, "tempo": 1.0, "video_s": 7.0, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "investigations.mp3", "mots_transcrits": 23, "minutage": "6 phrases, 4 coups, 0 pauses"}

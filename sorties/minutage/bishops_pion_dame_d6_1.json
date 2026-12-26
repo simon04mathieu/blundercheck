@@ -1,0 +1,117 @@
+{
+ "nom": "bishops_pion_dame_d6_1",
+ "tempo": 1.0,
+ "duree_s": 7.23,
+ "hook": {
+  "texte": "His pawn hits your queen:|run, or check?",
+  "fin": 2.04
+ },
+ "question": {
+  "texte": "His pawn hits your queen:|run, or check?",
+  "t": 4.03
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "His pawn hits your queen."
+  },
+  {
+   "t": 1.41,
+   "texte": "Run away?"
+  },
+  {
+   "t": 2.04,
+   "texte": "No: check!"
+  },
+  {
+   "t": 2.76,
+   "texte": "His king must step aside."
+  },
+  {
+   "t": 4.25,
+   "texte": "And your queen lands: mate!"
+  },
+  {
+   "t": 5.77,
+   "texte": "So never run when"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "d6",
+   "badge": "gaffe"
+  },
+  {
+   "t": 2.76,
+   "coup": "Nd4+",
+   "badge": "brillant"
+  },
+  {
+   "t": 3.56,
+   "coup": "Kd7",
+   "badge": null
+  },
+  {
+   "t": 4.75,
+   "coup": "Qe6#",
+   "badge": "mat"
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 1.41,
+   "type": "fleches"
+  },
+  {
+   "t": 1.41,
+   "type": "sticker"
+  },
+  {
+   "t": 2.04,
+   "type": "fleches"
+  },
+  {
+   "t": 2.76,
+   "type": "coup"
+  },
+  {
+   "t": 2.76,
+   "type": "zoom"
+  },
+  {
+   "t": 3.56,
+   "type": "coup"
+  },
+  {
+   "t": 4.57,
+   "type": "fleches"
+  },
+  {
+   "t": 4.75,
+   "type": "coup"
+  },
+  {
+   "t": 5.77,
+   "type": "sticker"
+  },
+  {
+   "t": 6.5,
+   "type": "position"
+  }
+ ],
+ "musique": "investigations.mp3"
+}
