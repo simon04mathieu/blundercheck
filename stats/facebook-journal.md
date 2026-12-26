@@ -482,3 +482,5 @@
 {"reseau": "facebook", "id": "1229350893096731", "ok": true}
 ### 2026-12-25 18:01 publications/facebook/london_dame_piegee_e6_1.json
 {"reseau": "facebook", "id": "2418441055597799", "ok": true}
+### 2026-12-26 09:01 publications/facebook/bishops_pion_dame_d6_1.json
+{"reseau": "facebook", "id": "1483759560593613", "ok": true}
