@@ -3167,7 +3167,7 @@ _P26 = {
 "bishops_pion_dame_d6_1_fr": ("blancs", "Son pion attaque ta dame :|tu fuis, ou échec ?",
 """[p """ + BO26 + """] [m d6 gaffe] [z d6 1.24 1.2] Son pion attaque ta dame. [f !d6e5] [s tag e5 1.2 FUIR_?] Tu fuis ? [h] [f b5d4] Non : [m Nd4+ brillant] [x impact] échec ! [z d4c6 1.2 1.2] Son roi [m Kd7] doit s'écarter. [f e5e6] Et ta dame [m Qe6# mat] [x impact] arrive : mat ! [s tag e6 1.5 ÉCHEC_ET_MAT] Alors ne fuis jamais [p """ + BO26 + """] quand"""),
 "alapin_clouage_cavalier_e5_1_fr": ("blancs", "Ton cavalier est cloué :|tu prends quand même, ou tu restes ?",
-"""[p """ + AL26 + """] [m Nfd7 gaffe] [z d5 1.24 1.2] Son cavalier s'écarte. [f !g4d1] [s tag f3 1.2 CLOUÉ] Le tien est cloué. Tu prends ? [h] [f f3e5] Oui ! [m Nxe5 brillant] [x impact] Il [m Bxd1] prend ta dame. [f a4d7] Ton fou [m Bxd7+] [x impact] prend, échec ! [z d7e8 1.2 1.2] Sa dame [m Qxd7] reprend, [f e5d7] et ton cavalier [m Nxd7] [x impact] prend sa dame ! [s tag d7 1.5 +1_PIÈCE] Alors n'aie pas peur du clouage [p """ + AL26 + """] quand"""),
+"""[p """ + AL26 + """] [m Nfd7 gaffe] [z d5 1.24 1.2] Son cavalier s'écarte. [f !g4d1] [s tag f3 1.2 CLOUÉ] Le tien est cloué. [f f3e5] Tu prends ? [h] [m Nxe5 brillant] [x impact] Oui ! Il [m Bxd1] prend ta dame. [f a4d7] Ton fou [m Bxd7+] [x impact] prend, échec ! [z d7e8 1.2 1.2] Sa dame [m Qxd7] reprend, [f e5d7] et ton cavalier [m Nxd7] [x impact] prend sa dame ! [s tag d7 1.5 +1_PIÈCE] Alors n'aie pas peur du clouage [p """ + AL26 + """] quand"""),
 }
 PERSO.update({k: {"cote": c, "sous_titres": "phrase", "hook": h, "script": sc, "voix": _lu(sc)} for k, (c, h, sc) in _P26.items()})
 QUESTIONS.update({k: v[1] for k, v in _P26.items()})
