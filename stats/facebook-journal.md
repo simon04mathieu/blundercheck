@@ -486,3 +486,5 @@
 {"reseau": "facebook", "id": "1483759560593613", "ok": true}
 ### 2026-12-26 12:02 publications/facebook/alapin_clouage_cavalier_e5_1.json
 {"reseau": "facebook", "id": "1833311447786097", "ok": true}
+### 2026-12-26 15:01 publications/facebook/italienne_fourchette_pion_b4_1.json
+{"reseau": "facebook", "id": "1713275996999643", "ok": true}

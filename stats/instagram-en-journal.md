@@ -466,3 +466,5 @@ jeton Instagram EN renouvelé (valable 60 jours)
 ### 2026-12-26 12:03 publications/instagram-en/alapin_clouage_cavalier_e5_1.json
 jeton Instagram EN renouvelé (valable 60 jours)
 {"reseau": "instagram-en", "id": "18107110049549718"}
+### 2026-12-26 15:03 publications/instagram-en/italienne_fourchette_pion_b4_1.json
+{"reseau": "instagram-en", "id": "17887620522629613"}
