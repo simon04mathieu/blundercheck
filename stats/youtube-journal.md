@@ -6583,3 +6583,6 @@
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "235"}
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "235"}
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "235"}
+{"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "235"}
+### 2026-12-26 18:01 publications/youtube/stgeorge_mat_g6_1.json
+{"id": "_F7jAF0_FB8", "url": "https://www.youtube.com/shorts/_F7jAF0_FB8", "statut": "public", "publier_le": null}
