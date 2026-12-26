@@ -2799,3 +2799,7 @@
     voix générée : 175 caractères
     silences coupés : voix 15.76 s -> 9.99 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/italienne_fourchette_pion_b4_1.mp4 {"voix_brute_s": 10.0, "tempo": 1.0, "video_s": 10.0, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "chicago.mp3", "mots_transcrits": 32, "minutage": "7 phrases, 6 coups, 0 pauses"}
+### commandes/perso_stgeorge_mat_g6_1.json
+    voix générée : 173 caractères
+    silences coupés : voix 17.44 s -> 10.79 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/stgeorge_mat_g6_1.mp4 {"voix_brute_s": 10.8, "tempo": 1.0, "video_s": 10.8, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "fluffing_a_duck.mp3", "mots_transcrits": 31, "minutage": "9 phrases, 8 coups, 0 pauses"}

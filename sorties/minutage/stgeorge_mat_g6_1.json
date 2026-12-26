@@ -1,0 +1,169 @@
+{
+ "nom": "stgeorge_mat_g6_1",
+ "tempo": 1.0,
+ "duree_s": 10.85,
+ "hook": {
+  "texte": "He plays slow:|develop, or sacrifice?",
+  "fin": 1.7
+ },
+ "question": {
+  "texte": "He plays slow:|develop, or sacrifice?",
+  "t": 7.65
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "He plays slow."
+  },
+  {
+   "t": 1.07,
+   "texte": "Develop?"
+  },
+  {
+   "t": 1.7,
+   "texte": "No: sacrifice!"
+  },
+  {
+   "t": 2.96,
+   "texte": "His king takes."
+  },
+  {
+   "t": 3.89,
+   "texte": "Your knight jumps in: check!"
+  },
+  {
+   "t": 5.37,
+   "texte": "He runs home."
+  },
+  {
+   "t": 6.36,
+   "texte": "Your queen checks."
+  },
+  {
+   "t": 7.29,
+   "texte": "He blocks and the queen takes: mate!"
+  },
+  {
+   "t": 9.47,
+   "texte": "So punish him when"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "c6",
+   "badge": "gaffe"
+  },
+  {
+   "t": 2.96,
+   "coup": "Bxf7+",
+   "badge": "brillant"
+  },
+  {
+   "t": 3.76,
+   "coup": "Kxf7",
+   "badge": null
+  },
+  {
+   "t": 4.56,
+   "coup": "Ne5+",
+   "badge": null
+  },
+  {
+   "t": 5.63,
+   "coup": "Ke8",
+   "badge": null
+  },
+  {
+   "t": 6.8,
+   "coup": "Qh5+",
+   "badge": null
+  },
+  {
+   "t": 7.6,
+   "coup": "g6",
+   "badge": null
+  },
+  {
+   "t": 8.59,
+   "coup": "Qxg6#",
+   "badge": "mat"
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 1.07,
+   "type": "fleches"
+  },
+  {
+   "t": 1.07,
+   "type": "sticker"
+  },
+  {
+   "t": 1.7,
+   "type": "fleches"
+  },
+  {
+   "t": 2.96,
+   "type": "coup"
+  },
+  {
+   "t": 3.76,
+   "type": "coup"
+  },
+  {
+   "t": 4.25,
+   "type": "fleches"
+  },
+  {
+   "t": 4.56,
+   "type": "coup"
+  },
+  {
+   "t": 5.63,
+   "type": "coup"
+  },
+  {
+   "t": 6.36,
+   "type": "fleches"
+  },
+  {
+   "t": 6.8,
+   "type": "coup"
+  },
+  {
+   "t": 7.6,
+   "type": "coup"
+  },
+  {
+   "t": 7.86,
+   "type": "fleches"
+  },
+  {
+   "t": 8.59,
+   "type": "coup"
+  },
+  {
+   "t": 9.47,
+   "type": "sticker"
+  },
+  {
+   "t": 10.28,
+   "type": "position"
+  }
+ ],
+ "musique": "fluffing_a_duck.mp3"
+}
