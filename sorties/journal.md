@@ -2778,3 +2778,8 @@
 ## 2026-12-25 21:37 UTC · pièges · run 51851679540
 ### commandes/pieges/reserve_7.json
     OK stock/pieges-candidats.md : 6 nouveaux pièges ajoutés, 94 en réserve ; écartés : {'export refusé': 3, 'déjà en réserve': 73, 'variété': 138, 'gain < 3 pions': 2, 'pas une faute': 1}
+## 2026-12-26 00:06 UTC · run 51868327661
+### commandes/perso_alapin_clouage_cavalier_e5_1.json
+    Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+    silences coupés : voix 16.32 s -> 11.21 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/alapin_clouage_cavalier_e5_1.mp4 {"voix_brute_s": 11.2, "tempo": 1.0, "video_s": 11.3, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "got_him_from_behind.mp3", "mots_transcrits": 39, "minutage": "8 phrases, 6 coups, 0 pauses"}

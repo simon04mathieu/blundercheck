@@ -1,0 +1,151 @@
+{
+ "nom": "alapin_clouage_cavalier_e5_1",
+ "tempo": 1.0,
+ "duree_s": 11.31,
+ "hook": {
+  "texte": "Your knight is pinned:|take anyway, or stay put?",
+  "fin": 2.89
+ },
+ "question": {
+  "texte": "Your knight is pinned:|take anyway, or stay put?",
+  "t": 8.11
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "His knight steps aside."
+  },
+  {
+   "t": 1.43,
+   "texte": "Yours is pinned."
+  },
+  {
+   "t": 2.32,
+   "texte": "Take anyway?"
+  },
+  {
+   "t": 2.89,
+   "texte": "Yes!"
+  },
+  {
+   "t": 3.46,
+   "texte": "He just takes your queen."
+  },
+  {
+   "t": 4.63,
+   "texte": "Your bishop takes with check!"
+  },
+  {
+   "t": 6.1,
+   "texte": "His queen takes back, and your knight takes his queen: a piece up!"
+  },
+  {
+   "t": 9.59,
+   "texte": "So never fear a pin when"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "Nfd7",
+   "badge": "gaffe"
+  },
+  {
+   "t": 3.46,
+   "coup": "Nxe5",
+   "badge": "brillant"
+  },
+  {
+   "t": 4.26,
+   "coup": "Bxd1",
+   "badge": null
+  },
+  {
+   "t": 5.06,
+   "coup": "Bxd7+",
+   "badge": null
+  },
+  {
+   "t": 6.52,
+   "coup": "Qxd7",
+   "badge": null
+  },
+  {
+   "t": 7.79,
+   "coup": "Nxd7",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 1.43,
+   "type": "fleches"
+  },
+  {
+   "t": 1.43,
+   "type": "sticker"
+  },
+  {
+   "t": 2.89,
+   "type": "fleches"
+  },
+  {
+   "t": 2.89,
+   "type": "zoom"
+  },
+  {
+   "t": 3.46,
+   "type": "coup"
+  },
+  {
+   "t": 4.26,
+   "type": "coup"
+  },
+  {
+   "t": 5.04,
+   "type": "fleches"
+  },
+  {
+   "t": 5.06,
+   "type": "coup"
+  },
+  {
+   "t": 6.13,
+   "type": "zoom"
+  },
+  {
+   "t": 6.52,
+   "type": "coup"
+  },
+  {
+   "t": 7.33,
+   "type": "fleches"
+  },
+  {
+   "t": 7.79,
+   "type": "coup"
+  },
+  {
+   "t": 8.82,
+   "type": "sticker"
+  },
+  {
+   "t": 10.72,
+   "type": "position"
+  }
+ ],
+ "musique": "got_him_from_behind.mp3"
+}
