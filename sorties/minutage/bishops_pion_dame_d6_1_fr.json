@@ -1,0 +1,121 @@
+{
+ "nom": "bishops_pion_dame_d6_1_fr",
+ "tempo": 1.0,
+ "duree_s": 11.59,
+ "hook": {
+  "texte": "Son pion attaque ta dame :|tu fuis, ou échec ?",
+  "fin": 3.11
+ },
+ "question": {
+  "texte": "Son pion attaque ta dame :|tu fuis, ou échec ?",
+  "t": 8.39
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "Son pion attaque ta dame."
+  },
+  {
+   "t": 1.67,
+   "texte": "Tu fuis ?"
+  },
+  {
+   "t": 3.11,
+   "texte": "Non  échec !"
+  },
+  {
+   "t": 6.15,
+   "texte": "Son roi doit s'écarter."
+  },
+  {
+   "t": 7.58,
+   "texte": "Et ta dame arrive  mat !"
+  },
+  {
+   "t": 9.71,
+   "texte": "Alors ne fuis jamais quand"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "d6",
+   "badge": "gaffe"
+  },
+  {
+   "t": 6.15,
+   "coup": "Nd4+",
+   "badge": "brillant"
+  },
+  {
+   "t": 6.95,
+   "coup": "Kd7",
+   "badge": null
+  },
+  {
+   "t": 8.04,
+   "coup": "Qe6#",
+   "badge": "mat"
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 1.67,
+   "type": "fleches"
+  },
+  {
+   "t": 1.67,
+   "type": "sticker"
+  },
+  {
+   "t": 3.11,
+   "type": "fleches"
+  },
+  {
+   "t": 3.11,
+   "type": "zoom"
+  },
+  {
+   "t": 6.15,
+   "type": "coup"
+  },
+  {
+   "t": 6.15,
+   "type": "zoom"
+  },
+  {
+   "t": 6.95,
+   "type": "coup"
+  },
+  {
+   "t": 7.88,
+   "type": "fleches"
+  },
+  {
+   "t": 8.04,
+   "type": "coup"
+  },
+  {
+   "t": 9.71,
+   "type": "sticker"
+  },
+  {
+   "t": 10.84,
+   "type": "position"
+  }
+ ],
+ "musique": "losing_your_marbles.mp3"
+}
