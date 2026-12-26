@@ -488,3 +488,5 @@
 {"reseau": "facebook", "id": "1833311447786097", "ok": true}
 ### 2026-12-26 15:01 publications/facebook/italienne_fourchette_pion_b4_1.json
 {"reseau": "facebook", "id": "1713275996999643", "ok": true}
+### 2026-12-26 18:02 publications/facebook/stgeorge_mat_g6_1.json
+{"reseau": "facebook", "id": "1159170083414774", "ok": true}
