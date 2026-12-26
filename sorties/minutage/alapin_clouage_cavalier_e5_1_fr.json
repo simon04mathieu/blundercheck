@@ -1,0 +1,151 @@
+{
+ "nom": "alapin_clouage_cavalier_e5_1_fr",
+ "tempo": 1.0,
+ "duree_s": 13.45,
+ "hook": {
+  "texte": "Ton cavalier est cloué :|tu prends quand même, ou tu restes ?",
+  "fin": 3.72
+ },
+ "question": {
+  "texte": "Ton cavalier est cloué :|tu prends quand même, ou tu restes ?",
+  "t": 10.25
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "Son cavalier s'écarte."
+  },
+  {
+   "t": 1.27,
+   "texte": "Le tien est cloué."
+  },
+  {
+   "t": 2.76,
+   "texte": "Tu prends ?"
+  },
+  {
+   "t": 3.72,
+   "texte": "Oui !"
+  },
+  {
+   "t": 4.23,
+   "texte": "Il prend ta dame."
+  },
+  {
+   "t": 5.26,
+   "texte": "Ton fou prend échec !"
+  },
+  {
+   "t": 7.2,
+   "texte": "Sa dame reprend et ton cavalier prend sa dame : une pièce de plus !"
+  },
+  {
+   "t": 11.19,
+   "texte": "Alors n'aie pas peur d'un clouage quand"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "Nfd7",
+   "badge": "gaffe"
+  },
+  {
+   "t": 4.23,
+   "coup": "Nxe5",
+   "badge": "brillant"
+  },
+  {
+   "t": 5.03,
+   "coup": "Bxd1",
+   "badge": null
+  },
+  {
+   "t": 6.14,
+   "coup": "Bxd7+",
+   "badge": null
+  },
+  {
+   "t": 7.92,
+   "coup": "Qxd7",
+   "badge": null
+  },
+  {
+   "t": 9.23,
+   "coup": "Nxd7",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 1.27,
+   "type": "fleches"
+  },
+  {
+   "t": 1.27,
+   "type": "sticker"
+  },
+  {
+   "t": 3.72,
+   "type": "fleches"
+  },
+  {
+   "t": 3.72,
+   "type": "zoom"
+  },
+  {
+   "t": 4.23,
+   "type": "coup"
+  },
+  {
+   "t": 5.03,
+   "type": "coup"
+  },
+  {
+   "t": 5.88,
+   "type": "fleches"
+  },
+  {
+   "t": 6.14,
+   "type": "coup"
+  },
+  {
+   "t": 7.2,
+   "type": "zoom"
+  },
+  {
+   "t": 7.92,
+   "type": "coup"
+  },
+  {
+   "t": 8.55,
+   "type": "fleches"
+  },
+  {
+   "t": 9.23,
+   "type": "coup"
+  },
+  {
+   "t": 10.1,
+   "type": "sticker"
+  },
+  {
+   "t": 12.98,
+   "type": "position"
+  }
+ ],
+ "musique": "chicago.mp3"
+}
