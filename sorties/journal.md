@@ -2795,3 +2795,7 @@
     voix générée : 126 caractères
     silences coupés : voix 13.36 s -> 11.39 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/bishops_pion_dame_d6_1_fr.mp4 {"voix_brute_s": 11.4, "tempo": 1.0, "video_s": 11.4, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "losing_your_marbles.mp3", "mots_transcrits": 33, "minutage": "6 phrases, 4 coups, 0 pauses"}
+### commandes/perso_italienne_fourchette_pion_b4_1.json
+    voix générée : 175 caractères
+    silences coupés : voix 15.76 s -> 9.99 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/italienne_fourchette_pion_b4_1.mp4 {"voix_brute_s": 10.0, "tempo": 1.0, "video_s": 10.0, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "chicago.mp3", "mots_transcrits": 32, "minutage": "7 phrases, 6 coups, 0 pauses"}
