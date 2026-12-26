@@ -1,14 +1,14 @@
 {
  "nom": "alapin_clouage_cavalier_e5_1_fr",
  "tempo": 1.0,
- "duree_s": 13.41,
+ "duree_s": 13.53,
  "hook": {
   "texte": "Ton cavalier est cloué :|tu prends quand même, ou tu restes ?",
-  "fin": 4.54
+  "fin": 4.58
  },
  "question": {
   "texte": "Ton cavalier est cloué :|tu prends quand même, ou tu restes ?",
-  "t": 10.21
+  "t": 10.33
  },
  "phrases": [
   {
@@ -20,27 +20,27 @@
    "texte": "Le tien est cloué."
   },
   {
-   "t": 3.04,
+   "t": 3.08,
    "texte": "Tu prends ?"
   },
   {
-   "t": 4.54,
+   "t": 4.58,
    "texte": "Oui !"
   },
   {
-   "t": 4.97,
+   "t": 5.01,
    "texte": "Il prend ta dame."
   },
   {
-   "t": 6.08,
+   "t": 6.14,
    "texte": "Ton fou prend échec !"
   },
   {
-   "t": 7.86,
+   "t": 7.92,
    "texte": "Sa dame reprend et ton cavalier prend sa dame !"
   },
   {
-   "t": 11.11,
+   "t": 11.17,
    "texte": "Alors n'aie pas peur du clouage quand"
   }
  ],
@@ -51,27 +51,27 @@
    "badge": "gaffe"
   },
   {
-   "t": 4.97,
+   "t": 4.58,
    "coup": "Nxe5",
    "badge": "brillant"
   },
   {
-   "t": 5.77,
+   "t": 5.38,
    "coup": "Bxd1",
    "badge": null
   },
   {
-   "t": 6.72,
+   "t": 6.78,
    "coup": "Bxd7+",
    "badge": null
   },
   {
-   "t": 8.44,
+   "t": 8.5,
    "coup": "Qxd7",
    "badge": null
   },
   {
-   "t": 10.2,
+   "t": 10.26,
    "coup": "Nxd7",
    "badge": null
   }
@@ -99,51 +99,51 @@
    "type": "sticker"
   },
   {
-   "t": 4.54,
+   "t": 3.08,
    "type": "fleches"
   },
   {
-   "t": 4.54,
+   "t": 3.08,
    "type": "zoom"
   },
   {
-   "t": 4.97,
+   "t": 4.58,
    "type": "coup"
   },
   {
-   "t": 5.77,
+   "t": 5.38,
    "type": "coup"
   },
   {
-   "t": 6.66,
+   "t": 6.27,
    "type": "fleches"
   },
   {
-   "t": 6.72,
+   "t": 6.78,
    "type": "coup"
   },
   {
-   "t": 7.86,
+   "t": 7.92,
    "type": "zoom"
   },
   {
-   "t": 8.44,
+   "t": 8.5,
    "type": "coup"
   },
   {
-   "t": 8.94,
+   "t": 9.0,
    "type": "fleches"
   },
   {
-   "t": 10.2,
+   "t": 10.26,
    "type": "coup"
   },
   {
-   "t": 11.11,
+   "t": 11.17,
    "type": "sticker"
   },
   {
-   "t": 12.64,
+   "t": 12.76,
    "type": "position"
   }
  ],
