@@ -1,14 +1,14 @@
 {
  "nom": "bishops_pion_dame_d6_1_fr",
  "tempo": 1.0,
- "duree_s": 11.59,
+ "duree_s": 10.83,
  "hook": {
   "texte": "Son pion attaque ta dame :|tu fuis, ou échec ?",
-  "fin": 3.11
+  "fin": 2.54
  },
  "question": {
   "texte": "Son pion attaque ta dame :|tu fuis, ou échec ?",
-  "t": 8.39
+  "t": 7.63
  },
  "phrases": [
   {
@@ -16,23 +16,23 @@
    "texte": "Son pion attaque ta dame."
   },
   {
-   "t": 1.67,
+   "t": 1.41,
    "texte": "Tu fuis ?"
   },
   {
-   "t": 3.11,
+   "t": 2.54,
    "texte": "Non  échec !"
   },
   {
-   "t": 6.15,
+   "t": 4.93,
    "texte": "Son roi doit s'écarter."
   },
   {
-   "t": 7.58,
+   "t": 6.72,
    "texte": "Et ta dame arrive  mat !"
   },
   {
-   "t": 9.71,
+   "t": 8.85,
    "texte": "Alors ne fuis jamais quand"
   }
  ],
@@ -43,17 +43,17 @@
    "badge": "gaffe"
   },
   {
-   "t": 6.15,
+   "t": 3.88,
    "coup": "Nd4+",
    "badge": "brillant"
   },
   {
-   "t": 6.95,
+   "t": 5.79,
    "coup": "Kd7",
    "badge": null
   },
   {
-   "t": 8.04,
+   "t": 7.3,
    "coup": "Qe6#",
    "badge": "mat"
   }
@@ -73,47 +73,43 @@
    "type": "zoom"
   },
   {
-   "t": 1.67,
+   "t": 1.41,
    "type": "fleches"
   },
   {
-   "t": 1.67,
+   "t": 1.41,
    "type": "sticker"
   },
   {
-   "t": 3.11,
+   "t": 2.54,
    "type": "fleches"
   },
   {
-   "t": 3.11,
-   "type": "zoom"
-  },
-  {
-   "t": 6.15,
+   "t": 3.88,
    "type": "coup"
   },
   {
-   "t": 6.15,
+   "t": 4.93,
    "type": "zoom"
   },
   {
-   "t": 6.95,
+   "t": 5.79,
    "type": "coup"
   },
   {
-   "t": 7.88,
+   "t": 6.72,
    "type": "fleches"
   },
   {
-   "t": 8.04,
+   "t": 7.3,
    "type": "coup"
   },
   {
-   "t": 9.71,
+   "t": 8.85,
    "type": "sticker"
   },
   {
-   "t": 10.84,
+   "t": 10.08,
    "type": "position"
   }
  ],

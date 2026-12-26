@@ -2812,3 +2812,7 @@
     voix générée : 169 caractères
     silences coupés : voix 14.16 s -> 9.48 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/bishops_pion_dame_d6_1.mp4 {"voix_brute_s": 9.5, "tempo": 1.0, "video_s": 9.5, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "investigations.mp3", "mots_transcrits": 33, "minutage": "7 phrases, 4 coups, 0 pauses"}
+### commandes/perso_bishops_pion_dame_d6_1_fr.json
+    voix réutilisée (0 crédit)
+    silences coupés : voix 13.36 s -> 10.63 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/bishops_pion_dame_d6_1_fr.mp4 {"voix_brute_s": 10.6, "tempo": 1.0, "video_s": 10.7, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "losing_your_marbles.mp3", "mots_transcrits": 27, "minutage": "6 phrases, 4 coups, 0 pauses"}
