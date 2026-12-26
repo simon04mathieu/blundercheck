@@ -1,5 +1,5 @@
 {
- "date": "2026-12-26T18:01:30.383846+00:00",
+ "date": "2026-12-26T18:11:25.512381+00:00",
  "chaine": {
   "id": "UCOeNkeulS5bvT5MQ9ZjhqmA",
   "nom": "BlunderCheck",
@@ -7,12 +7,21 @@
   "uploads": "UUOeNkeulS5bvT5MQ9ZjhqmA"
  },
  "videos": {
+  "_F7jAF0_FB8": {
+   "titre": "He plays slow: develop, or sacrifice? ♟️ #chess #shorts",
+   "publiee": "2026-12-26T18:01:49Z",
+   "statut": "public",
+   "duree": "PT11S",
+   "vues": 3,
+   "jaime": 0,
+   "commentaires": 0
+  },
   "ODObReIfE-E": {
    "titre": "His knight hits your bishop: retreat, or check? ♟️ #chess #shorts",
    "publiee": "2026-12-26T15:01:47Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 540,
+   "vues": 579,
    "jaime": 5,
    "commentaires": 0
   },
@@ -30,7 +39,7 @@
    "publiee": "2026-12-26T09:01:48Z",
    "statut": "public",
    "duree": "PT10S",
-   "vues": 3089,
+   "vues": 3123,
    "jaime": 14,
    "commentaires": 0
   },
@@ -39,7 +48,7 @@
    "publiee": "2026-12-25T18:01:56Z",
    "statut": "public",
    "duree": "PT14S",
-   "vues": 2865,
+   "vues": 2894,
    "jaime": 10,
    "commentaires": 1
   },
@@ -57,7 +66,7 @@
    "publiee": "2026-12-25T12:02:02Z",
    "statut": "public",
    "duree": "PT12S",
-   "vues": 2155,
+   "vues": 2136,
    "jaime": 3,
    "commentaires": 0
   },
@@ -66,7 +75,7 @@
    "publiee": "2026-12-25T09:01:49Z",
    "statut": "public",
    "duree": "PT10S",
-   "vues": 2666,
+   "vues": 2789,
    "jaime": 7,
    "commentaires": 0
   },
@@ -75,7 +84,7 @@
    "publiee": "2026-12-24T18:01:43Z",
    "statut": "public",
    "duree": "PT12S",
-   "vues": 9279,
+   "vues": 9278,
    "jaime": 12,
    "commentaires": 0
   },
@@ -84,7 +93,7 @@
    "publiee": "2026-12-24T15:01:46Z",
    "statut": "public",
    "duree": "PT10S",
-   "vues": 4661,
+   "vues": 4659,
    "jaime": 6,
    "commentaires": 2
   },
@@ -93,7 +102,7 @@
    "publiee": "2026-12-24T12:02:01Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 4305,
+   "vues": 4296,
    "jaime": 11,
    "commentaires": 0
   },
@@ -111,7 +120,7 @@
    "publiee": "2026-12-23T15:01:38Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 4068,
+   "vues": 4066,
    "jaime": 4,
    "commentaires": 0
   },
@@ -120,7 +129,7 @@
    "publiee": "2026-12-23T12:01:36Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 14241,
+   "vues": 14238,
    "jaime": 6,
    "commentaires": 1
   },
@@ -129,7 +138,7 @@
    "publiee": "2026-12-23T09:01:38Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 12735,
+   "vues": 12845,
    "jaime": 12,
    "commentaires": 0
   },
@@ -210,7 +219,7 @@
    "publiee": "2026-12-19T15:01:39Z",
    "statut": "public",
    "duree": "PT13S",
-   "vues": 12711,
+   "vues": 12710,
    "jaime": 39,
    "commentaires": 2
   },
@@ -1083,7 +1092,7 @@
    "publiee": "2026-11-25T12:01:28Z",
    "statut": "public",
    "duree": "PT10S",
-   "vues": 28109,
+   "vues": 28111,
    "jaime": 28,
    "commentaires": 11
   },
@@ -1797,15 +1806,6 @@
    "vues": 1358,
    "jaime": 20,
    "commentaires": 3
-  },
-  "nIDoALygKmg": {
-   "titre": "He took your knight. Recapture? Look first! ♟️ #chess #shorts",
-   "publiee": "2026-11-05T16:53:47Z",
-   "statut": "public",
-   "duree": "PT42S",
-   "vues": 1443,
-   "jaime": 14,
-   "commentaires": 4
   }
  }
 }
