@@ -1,14 +1,14 @@
 {
  "nom": "alapin_clouage_cavalier_e5_1_fr",
  "tempo": 1.0,
- "duree_s": 13.45,
+ "duree_s": 13.41,
  "hook": {
   "texte": "Ton cavalier est cloué :|tu prends quand même, ou tu restes ?",
-  "fin": 3.72
+  "fin": 4.54
  },
  "question": {
   "texte": "Ton cavalier est cloué :|tu prends quand même, ou tu restes ?",
-  "t": 10.25
+  "t": 10.21
  },
  "phrases": [
   {
@@ -16,32 +16,32 @@
    "texte": "Son cavalier s'écarte."
   },
   {
-   "t": 1.27,
+   "t": 1.49,
    "texte": "Le tien est cloué."
   },
   {
-   "t": 2.76,
+   "t": 3.04,
    "texte": "Tu prends ?"
   },
   {
-   "t": 3.72,
+   "t": 4.54,
    "texte": "Oui !"
   },
   {
-   "t": 4.23,
+   "t": 4.97,
    "texte": "Il prend ta dame."
   },
   {
-   "t": 5.26,
+   "t": 6.08,
    "texte": "Ton fou prend échec !"
   },
   {
-   "t": 7.2,
-   "texte": "Sa dame reprend et ton cavalier prend sa dame : une pièce de plus !"
+   "t": 7.86,
+   "texte": "Sa dame reprend et ton cavalier prend sa dame !"
   },
   {
-   "t": 11.19,
-   "texte": "Alors n'aie pas peur d'un clouage quand"
+   "t": 11.11,
+   "texte": "Alors n'aie pas peur du clouage quand"
   }
  ],
  "coups": [
@@ -51,27 +51,27 @@
    "badge": "gaffe"
   },
   {
-   "t": 4.23,
+   "t": 4.97,
    "coup": "Nxe5",
    "badge": "brillant"
   },
   {
-   "t": 5.03,
+   "t": 5.77,
    "coup": "Bxd1",
    "badge": null
   },
   {
-   "t": 6.14,
+   "t": 6.72,
    "coup": "Bxd7+",
    "badge": null
   },
   {
-   "t": 7.92,
+   "t": 8.44,
    "coup": "Qxd7",
    "badge": null
   },
   {
-   "t": 9.23,
+   "t": 10.2,
    "coup": "Nxd7",
    "badge": null
   }
@@ -91,59 +91,59 @@
    "type": "zoom"
   },
   {
-   "t": 1.27,
+   "t": 1.49,
    "type": "fleches"
   },
   {
-   "t": 1.27,
+   "t": 1.49,
    "type": "sticker"
   },
   {
-   "t": 3.72,
+   "t": 4.54,
    "type": "fleches"
   },
   {
-   "t": 3.72,
+   "t": 4.54,
    "type": "zoom"
   },
   {
-   "t": 4.23,
+   "t": 4.97,
    "type": "coup"
   },
   {
-   "t": 5.03,
+   "t": 5.77,
    "type": "coup"
   },
   {
-   "t": 5.88,
+   "t": 6.66,
    "type": "fleches"
   },
   {
-   "t": 6.14,
+   "t": 6.72,
    "type": "coup"
   },
   {
-   "t": 7.2,
+   "t": 7.86,
    "type": "zoom"
   },
   {
-   "t": 7.92,
+   "t": 8.44,
    "type": "coup"
   },
   {
-   "t": 8.55,
+   "t": 8.94,
    "type": "fleches"
   },
   {
-   "t": 9.23,
+   "t": 10.2,
    "type": "coup"
   },
   {
-   "t": 10.1,
+   "t": 11.11,
    "type": "sticker"
   },
   {
-   "t": 12.98,
+   "t": 12.64,
    "type": "position"
   }
  ],

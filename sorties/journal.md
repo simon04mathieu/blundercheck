@@ -2803,3 +2803,8 @@
     voix générée : 173 caractères
     silences coupés : voix 17.44 s -> 10.79 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/stgeorge_mat_g6_1.mp4 {"voix_brute_s": 10.8, "tempo": 1.0, "video_s": 10.8, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "fluffing_a_duck.mp3", "mots_transcrits": 31, "minutage": "9 phrases, 8 coups, 0 pauses"}
+## 2026-12-26 00:12 UTC · run 51869009737
+### commandes/perso_alapin_clouage_cavalier_e5_1_fr.json
+    Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+    silences coupés : voix 17.44 s -> 13.13 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/alapin_clouage_cavalier_e5_1_fr.mp4 {"voix_brute_s": 13.1, "tempo": 1.0, "video_s": 13.2, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "chicago.mp3", "mots_transcrits": 39, "minutage": "8 phrases, 6 coups, 0 pauses"}
