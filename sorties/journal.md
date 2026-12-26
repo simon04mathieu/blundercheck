@@ -2828,3 +2828,6 @@
 ## 2026-12-26 21:42 UTC · pièges · run 52012801468
 ### commandes/pieges/reserve_8.json
     OK stock/pieges-candidats.md : 6 nouveaux pièges ajoutés, 100 en réserve ; écartés : {'export refusé': 3, 'déjà en réserve': 79, 'variété': 133, 'gain < 3 pions': 1, 'pas une faute': 1}
+## 2026-12-26 22:07 UTC · pièges · run 52015681034
+### commandes/pieges/reserve_9.json
+    OK stock/pieges-candidats.md : 5 nouveaux pièges ajoutés, 105 en réserve ; écartés : {'export refusé': 3, 'déjà en réserve': 85, 'variété': 128, 'gain < 3 pions': 1, 'pas une faute': 1}
