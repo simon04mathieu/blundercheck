@@ -492,3 +492,5 @@
 {"reseau": "facebook", "id": "1159170083414774", "ok": true}
 ### 2026-12-27 09:01 publications/facebook/zukertort_mustang_f2_1.json
 {"reseau": "facebook", "id": "1735443878181481", "ok": true}
+### 2026-12-27 12:02 publications/facebook/qgd_clouage_dame_b3_1.json
+{"reseau": "facebook", "id": "1157959843514540", "ok": true}

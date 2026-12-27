@@ -273,3 +273,5 @@
 {"reseau": "instagram", "id": "18152190499500256"}
 ### 2026-12-26 18:02 publications/instagram/alapin_clouage_cavalier_e5_1_fr.json
 {"reseau": "instagram", "id": "18151711468594098"}
+### 2026-12-27 12:02 publications/instagram/zukertort_mustang_f2_1_fr.json
+{"reseau": "instagram", "id": "18083782499774677"}
