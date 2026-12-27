@@ -1,14 +1,14 @@
 {
  "nom": "zukertort_fourchette_a5_1",
  "tempo": 1.0,
- "duree_s": 11.47,
+ "duree_s": 11.76,
  "hook": {
   "texte": "Your bishop is attacked:|take his bishop, or check?",
   "fin": 2.32
  },
  "question": {
   "texte": "Your bishop is attacked:|take his bishop, or check?",
-  "t": 8.27
+  "t": 8.56
  },
  "phrases": [
   {
@@ -40,7 +40,7 @@
    "texte": "He blocks and your queen grabs the knight a whole piece up!"
   },
   {
-   "t": 9.45,
+   "t": 9.74,
    "texte": "So always trade first when"
   }
  ],
@@ -71,7 +71,7 @@
    "badge": null
   },
   {
-   "t": 7.33,
+   "t": 8.63,
    "coup": "Qxa3",
    "badge": null
   }
@@ -131,19 +131,23 @@
    "type": "coup"
   },
   {
-   "t": 6.83,
+   "t": 7.58,
    "type": "fleches"
   },
   {
-   "t": 7.33,
+   "t": 8.63,
    "type": "coup"
   },
   {
-   "t": 7.33,
+   "t": 8.63,
+   "type": "zoom"
+  },
+  {
+   "t": 8.63,
    "type": "sticker"
   },
   {
-   "t": 10.72,
+   "t": 11.01,
    "type": "position"
   }
  ],

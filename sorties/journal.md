@@ -2865,3 +2865,7 @@
     voix réutilisée (0 crédit)
     silences coupés : voix 16.24 s -> 13.23 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/qgd_clouage_dame_b3_1_fr.mp4 {"voix_brute_s": 13.2, "tempo": 1.0, "video_s": 13.3, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "kitty_down_the_stairs.mp3", "mots_transcrits": 40, "minutage": "8 phrases, 6 coups, 0 pauses"}
+### commandes/perso_zukertort_fourchette_a5_1.json
+    voix réutilisée (0 crédit)
+    silences coupés : voix 17.36 s -> 11.72 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/zukertort_fourchette_a5_1.mp4 {"voix_brute_s": 11.7, "tempo": 1.0, "video_s": 11.8, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "got_him_from_behind.mp3", "mots_transcrits": 38, "minutage": "8 phrases, 6 coups, 0 pauses"}
