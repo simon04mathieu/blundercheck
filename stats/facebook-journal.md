@@ -494,3 +494,5 @@
 {"reseau": "facebook", "id": "1735443878181481", "ok": true}
 ### 2026-12-27 12:02 publications/facebook/qgd_clouage_dame_b3_1.json
 {"reseau": "facebook", "id": "1157959843514540", "ok": true}
+### 2026-12-27 15:01 publications/facebook/tennison_double_sacrifice_f7_1.json
+{"reseau": "facebook", "id": "1850922179938793", "ok": true}
