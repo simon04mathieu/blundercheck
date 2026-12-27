@@ -2852,3 +2852,7 @@
     voix générée : 249 caractères
     silences coupés : voix 21.60 s -> 15.14 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/zukertort_mustang_f2_1.mp4 {"voix_brute_s": 15.1, "tempo": 1.0, "video_s": 15.2, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "corny_candy.mp3", "mots_transcrits": 46, "minutage": "9 phrases, 8 coups, 0 pauses"}
+### commandes/perso_zukertort_mustang_f2_1_fr.json
+    voix générée : 251 caractères
+    silences coupés : voix 21.12 s -> 17.46 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/zukertort_mustang_f2_1_fr.mp4 {"voix_brute_s": 17.5, "tempo": 1.0, "video_s": 17.5, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "sneaky_spelunking.mp3", "mots_transcrits": 47, "minutage": "9 phrases, 8 coups, 0 pauses"}

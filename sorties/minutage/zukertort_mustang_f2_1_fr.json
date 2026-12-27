@@ -1,0 +1,185 @@
+{
+ "nom": "zukertort_mustang_f2_1_fr",
+ "tempo": 1.0,
+ "duree_s": 17.64,
+ "hook": {
+  "texte": "Sa tour monte :|tu cloues son cavalier, ou tu sacrifies ?",
+  "fin": 3.61
+ },
+ "question": {
+  "texte": "Sa tour monte :|tu cloues son cavalier, ou tu sacrifies ?",
+  "t": 14.44
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "Sa tour monte."
+  },
+  {
+   "t": 1.15,
+   "texte": "Tu cloues ou tu sacrifies ?"
+  },
+  {
+   "t": 3.61,
+   "texte": "Sacrifie !"
+  },
+  {
+   "t": 4.42,
+   "texte": "Ton fou prend avec échec et son roi reprend."
+  },
+  {
+   "t": 7.79,
+   "texte": "Échec du cavalier !"
+  },
+  {
+   "t": 9.08,
+   "texte": "Il s'écarte."
+  },
+  {
+   "t": 9.89,
+   "texte": "Ton cavalier saute : échec et il vise la dame !"
+  },
+  {
+   "t": 12.69,
+   "texte": "Il recule et la dame tombe, d'un coup."
+  },
+  {
+   "t": 15.46,
+   "texte": "Alors regarde toujours quand"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "Re1",
+   "badge": "gaffe"
+  },
+  {
+   "t": 4.42,
+   "coup": "Bxf2+",
+   "badge": "brillant"
+  },
+  {
+   "t": 7.14,
+   "coup": "Kxf2",
+   "badge": null
+  },
+  {
+   "t": 8.27,
+   "coup": "Ng4+",
+   "badge": null
+  },
+  {
+   "t": 9.18,
+   "coup": "Kf1",
+   "badge": null
+  },
+  {
+   "t": 10.88,
+   "coup": "Ne3+",
+   "badge": null
+  },
+  {
+   "t": 12.85,
+   "coup": "Kg1",
+   "badge": null
+  },
+  {
+   "t": 14.09,
+   "coup": "Nxd1",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 1.15,
+   "type": "fleches"
+  },
+  {
+   "t": 1.57,
+   "type": "sticker"
+  },
+  {
+   "t": 3.61,
+   "type": "fleches"
+  },
+  {
+   "t": 3.61,
+   "type": "zoom"
+  },
+  {
+   "t": 4.42,
+   "type": "coup"
+  },
+  {
+   "t": 7.14,
+   "type": "coup"
+  },
+  {
+   "t": 7.79,
+   "type": "fleches"
+  },
+  {
+   "t": 7.79,
+   "type": "zoom"
+  },
+  {
+   "t": 8.27,
+   "type": "coup"
+  },
+  {
+   "t": 9.18,
+   "type": "coup"
+  },
+  {
+   "t": 9.89,
+   "type": "fleches"
+  },
+  {
+   "t": 10.88,
+   "type": "coup"
+  },
+  {
+   "t": 10.88,
+   "type": "sticker"
+  },
+  {
+   "t": 10.88,
+   "type": "zoom"
+  },
+  {
+   "t": 12.85,
+   "type": "coup"
+  },
+  {
+   "t": 13.39,
+   "type": "fleches"
+  },
+  {
+   "t": 14.09,
+   "type": "coup"
+  },
+  {
+   "t": 14.09,
+   "type": "sticker"
+  },
+  {
+   "t": 16.99,
+   "type": "position"
+  }
+ ],
+ "musique": "sneaky_spelunking.mp3"
+}
