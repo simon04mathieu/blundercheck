@@ -1,14 +1,14 @@
 {
  "nom": "zukertort_mustang_f2_1_fr",
  "tempo": 1.0,
- "duree_s": 17.64,
+ "duree_s": 15.22,
  "hook": {
   "texte": "Sa tour monte :|tu cloues son cavalier, ou tu sacrifies ?",
-  "fin": 3.61
+  "fin": 3.11
  },
  "question": {
   "texte": "Sa tour monte :|tu cloues son cavalier, ou tu sacrifies ?",
-  "t": 14.44
+  "t": 12.02
  },
  "phrases": [
   {
@@ -16,35 +16,39 @@
    "texte": "Sa tour monte."
   },
   {
-   "t": 1.15,
-   "texte": "Tu cloues ou tu sacrifies ?"
+   "t": 1.09,
+   "texte": "Clouer, ou sacrifier ?"
   },
   {
-   "t": 3.61,
+   "t": 3.11,
    "texte": "Sacrifie !"
   },
   {
-   "t": 4.42,
-   "texte": "Ton fou prend avec échec et son roi reprend."
+   "t": 4.26,
+   "texte": "Échec !"
   },
   {
-   "t": 7.79,
+   "t": 4.87,
+   "texte": "Son roi reprend."
+  },
+  {
+   "t": 6.12,
    "texte": "Échec du cavalier !"
   },
   {
-   "t": 9.08,
+   "t": 7.51,
    "texte": "Il s'écarte."
   },
   {
-   "t": 9.89,
-   "texte": "Ton cavalier saute : échec et il vise la dame !"
+   "t": 8.3,
+   "texte": "Le cavalier saute : échec et il vise la dame !"
   },
   {
-   "t": 12.69,
-   "texte": "Il recule et la dame tombe, d'un coup."
+   "t": 11.17,
+   "texte": "Il recule et la dame tombe."
   },
   {
-   "t": 15.46,
+   "t": 13.36,
    "texte": "Alors regarde toujours quand"
   }
  ],
@@ -55,37 +59,37 @@
    "badge": "gaffe"
   },
   {
-   "t": 4.42,
+   "t": 4.26,
    "coup": "Bxf2+",
    "badge": "brillant"
   },
   {
-   "t": 7.14,
+   "t": 5.53,
    "coup": "Kxf2",
    "badge": null
   },
   {
-   "t": 8.27,
+   "t": 6.74,
    "coup": "Ng4+",
    "badge": null
   },
   {
-   "t": 9.18,
+   "t": 7.65,
    "coup": "Kf1",
    "badge": null
   },
   {
-   "t": 10.88,
+   "t": 9.23,
    "coup": "Ne3+",
    "badge": null
   },
   {
-   "t": 12.85,
+   "t": 11.33,
    "coup": "Kg1",
    "badge": null
   },
   {
-   "t": 14.09,
+   "t": 12.71,
    "coup": "Nxd1",
    "badge": null
   }
@@ -105,79 +109,75 @@
    "type": "zoom"
   },
   {
-   "t": 1.15,
+   "t": 1.09,
    "type": "fleches"
   },
   {
-   "t": 1.57,
+   "t": 1.59,
    "type": "sticker"
   },
   {
-   "t": 3.61,
+   "t": 3.11,
    "type": "fleches"
   },
   {
-   "t": 3.61,
+   "t": 3.11,
    "type": "zoom"
   },
   {
-   "t": 4.42,
+   "t": 4.26,
    "type": "coup"
   },
   {
-   "t": 7.14,
+   "t": 5.53,
    "type": "coup"
   },
   {
-   "t": 7.79,
+   "t": 6.12,
    "type": "fleches"
   },
   {
-   "t": 7.79,
-   "type": "zoom"
-  },
-  {
-   "t": 8.27,
+   "t": 6.74,
    "type": "coup"
   },
   {
-   "t": 9.18,
+   "t": 7.65,
    "type": "coup"
   },
   {
-   "t": 9.89,
+   "t": 8.3,
    "type": "fleches"
   },
   {
-   "t": 10.88,
+   "t": 9.23,
    "type": "coup"
   },
   {
-   "t": 10.88,
+   "t": 9.23,
    "type": "sticker"
   },
   {
-   "t": 10.88,
+   "t": 9.23,
    "type": "zoom"
   },
   {
-   "t": 12.85,
+   "t": 11.33,
    "type": "coup"
   },
   {
-   "t": 13.39,
+   "t": 11.79,
    "type": "fleches"
   },
   {
-   "t": 14.09,
+   "t": 12.71,
    "type": "coup"
   },
   {
-   "t": 14.09,
+   "t": 12.71,
    "type": "sticker"
   },
   {
-   "t": 16.99,
+   "t": 14.51,
    "type": "position"
   }
  ],

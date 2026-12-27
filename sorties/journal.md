@@ -2869,3 +2869,7 @@
     voix réutilisée (0 crédit)
     silences coupés : voix 17.36 s -> 11.72 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/zukertort_fourchette_a5_1.mp4 {"voix_brute_s": 11.7, "tempo": 1.0, "video_s": 11.8, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "got_him_from_behind.mp3", "mots_transcrits": 38, "minutage": "8 phrases, 6 coups, 0 pauses"}
+### commandes/perso_zukertort_mustang_f2_1_fr.json
+    voix générée : 212 caractères
+    silences coupés : voix 20.64 s -> 15.08 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/zukertort_mustang_f2_1_fr.mp4 {"voix_brute_s": 15.1, "tempo": 1.0, "video_s": 15.1, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "sneaky_spelunking.mp3", "mots_transcrits": 37, "minutage": "10 phrases, 8 coups, 0 pauses"}
