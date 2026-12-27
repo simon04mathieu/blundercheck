@@ -2836,3 +2836,7 @@
     Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
     silences coupés : voix 17.20 s -> 11.97 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/qgd_clouage_dame_b3_1.mp4 {"voix_brute_s": 12.0, "tempo": 1.0, "video_s": 12.0, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "sneaky_spelunking.mp3", "mots_transcrits": 39, "minutage": "8 phrases, 6 coups, 0 pauses"}
+### commandes/perso_qgd_clouage_dame_b3_1_fr.json
+    voix générée : 222 caractères
+    silences coupés : voix 16.24 s -> 13.23 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/qgd_clouage_dame_b3_1_fr.mp4 {"voix_brute_s": 13.2, "tempo": 1.0, "video_s": 13.3, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "kitty_down_the_stairs.mp3", "mots_transcrits": 40, "minutage": "8 phrases, 6 coups, 0 pauses"}

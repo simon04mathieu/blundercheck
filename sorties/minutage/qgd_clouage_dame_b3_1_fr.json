@@ -1,0 +1,143 @@
+{
+ "nom": "qgd_clouage_dame_b3_1_fr",
+ "tempo": 1.0,
+ "duree_s": 13.51,
+ "hook": {
+  "texte": "Ta dame est attaquée :|tu prends la sienne, ou échec ?",
+  "fin": 3.15
+ },
+ "question": {
+  "texte": "Ta dame est attaquée :|tu prends la sienne, ou échec ?",
+  "t": 10.31
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "Sa dame attaque la tienne."
+  },
+  {
+   "t": 1.57,
+   "texte": "Tu prends ou échec ?"
+  },
+  {
+   "t": 3.15,
+   "texte": "Prends !"
+  },
+  {
+   "t": 3.62,
+   "texte": "Son pion reprend."
+  },
+  {
+   "t": 4.75,
+   "texte": "Maintenant ton cavalier prend le sien : il est cloué !"
+  },
+  {
+   "t": 7.49,
+   "texte": "Une pièce de plus."
+  },
+  {
+   "t": 8.4,
+   "texte": "Il attaque et il s'échappe bien tranquille."
+  },
+  {
+   "t": 11.55,
+   "texte": "Alors prends d'abord quand"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "Qb3",
+   "badge": "gaffe"
+  },
+  {
+   "t": 3.62,
+   "coup": "Qxb3",
+   "badge": null
+  },
+  {
+   "t": 4.42,
+   "coup": "axb3",
+   "badge": null
+  },
+  {
+   "t": 5.95,
+   "coup": "Nxc3",
+   "badge": null
+  },
+  {
+   "t": 8.64,
+   "coup": "Bd2",
+   "badge": null
+  },
+  {
+   "t": 9.8,
+   "coup": "Nd5",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 1.57,
+   "type": "fleches"
+  },
+  {
+   "t": 1.81,
+   "type": "sticker"
+  },
+  {
+   "t": 3.15,
+   "type": "fleches"
+  },
+  {
+   "t": 3.15,
+   "type": "zoom"
+  },
+  {
+   "t": 3.62,
+   "type": "coup"
+  },
+  {
+   "t": 4.42,
+   "type": "coup"
+  },
+  {
+   "t": 5.03,
+   "type": "fleches"
+  },
+  {
+   "t": 5.95,
+   "type": "coup"
+  },
+  {
+   "t": 7.49,
+   "type": "sticker"
+  },
+  {
+   "t": 8.64,
+   "type": "coup"
+  },
+  {
+   "t": 9.8,
+   "type": "coup"
+  },
+  {
+   "t": 12.78,
+   "type": "position"
+  }
+ ],
+ "musique": "kitty_down_the_stairs.mp3"
+}
