@@ -71,7 +71,7 @@
    "badge": null
   },
   {
-   "t": 9.8,
+   "t": 10.36,
    "coup": "Nd5",
    "badge": null
   }
@@ -123,6 +123,10 @@
    "type": "coup"
   },
   {
+   "t": 5.95,
+   "type": "zoom"
+  },
+  {
    "t": 7.49,
    "type": "sticker"
   },
@@ -131,7 +135,7 @@
    "type": "coup"
   },
   {
-   "t": 9.8,
+   "t": 10.36,
    "type": "coup"
   },
   {
