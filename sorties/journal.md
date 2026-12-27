@@ -2831,3 +2831,8 @@
 ## 2026-12-26 22:07 UTC · pièges · run 52015681034
 ### commandes/pieges/reserve_9.json
     OK stock/pieges-candidats.md : 5 nouveaux pièges ajoutés, 105 en réserve ; écartés : {'export refusé': 3, 'déjà en réserve': 85, 'variété': 128, 'gain < 3 pions': 1, 'pas une faute': 1}
+## 2026-12-27 00:05 UTC · run 52028822553
+### commandes/perso_qgd_clouage_dame_b3_1.json
+    Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+    silences coupés : voix 17.20 s -> 11.97 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/qgd_clouage_dame_b3_1.mp4 {"voix_brute_s": 12.0, "tempo": 1.0, "video_s": 12.0, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "sneaky_spelunking.mp3", "mots_transcrits": 39, "minutage": "8 phrases, 6 coups, 0 pauses"}

@@ -1,0 +1,143 @@
+{
+ "nom": "qgd_clouage_dame_b3_1",
+ "tempo": 1.0,
+ "duree_s": 12.05,
+ "hook": {
+  "texte": "Your queen is attacked:|take his queen, or check?",
+  "fin": 2.48
+ },
+ "question": {
+  "texte": "Your queen is attacked:|take his queen, or check?",
+  "t": 8.85
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "His queen hits yours."
+  },
+  {
+   "t": 1.31,
+   "texte": "Take it or check?"
+  },
+  {
+   "t": 2.48,
+   "texte": "Take it!"
+  },
+  {
+   "t": 3.09,
+   "texte": "His pawn takes back."
+  },
+  {
+   "t": 4.32,
+   "texte": "Now your knight takes his it's pinned!"
+  },
+  {
+   "t": 6.4,
+   "texte": "A whole piece up."
+  },
+  {
+   "t": 7.41,
+   "texte": "He attacks and it hops away, safe and sound."
+  },
+  {
+   "t": 10.11,
+   "texte": "So always take first when"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "Qb3",
+   "badge": "gaffe"
+  },
+  {
+   "t": 3.09,
+   "coup": "Qxb3",
+   "badge": null
+  },
+  {
+   "t": 3.89,
+   "coup": "axb3",
+   "badge": null
+  },
+  {
+   "t": 4.96,
+   "coup": "Nxc3",
+   "badge": null
+  },
+  {
+   "t": 7.53,
+   "coup": "Bd2",
+   "badge": null
+  },
+  {
+   "t": 8.37,
+   "coup": "Nd5",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 1.31,
+   "type": "fleches"
+  },
+  {
+   "t": 1.71,
+   "type": "sticker"
+  },
+  {
+   "t": 2.48,
+   "type": "fleches"
+  },
+  {
+   "t": 3.09,
+   "type": "coup"
+  },
+  {
+   "t": 3.89,
+   "type": "coup"
+  },
+  {
+   "t": 4.7,
+   "type": "fleches"
+  },
+  {
+   "t": 4.7,
+   "type": "zoom"
+  },
+  {
+   "t": 4.96,
+   "type": "coup"
+  },
+  {
+   "t": 6.4,
+   "type": "sticker"
+  },
+  {
+   "t": 7.53,
+   "type": "coup"
+  },
+  {
+   "t": 8.37,
+   "type": "coup"
+  },
+  {
+   "t": 11.36,
+   "type": "position"
+  }
+ ],
+ "musique": "sneaky_spelunking.mp3"
+}
