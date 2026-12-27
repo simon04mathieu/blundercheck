@@ -1,5 +1,5 @@
 {
- "date": "2026-12-27T09:01:23.333572+00:00",
+ "date": "2026-12-27T09:11:20.017856+00:00",
  "chaine": {
   "id": "UCOeNkeulS5bvT5MQ9ZjhqmA",
   "nom": "BlunderCheck",
@@ -7,6 +7,15 @@
   "uploads": "UUOeNkeulS5bvT5MQ9ZjhqmA"
  },
  "videos": {
+  "fmRtDeZsES8": {
+   "titre": "His rook steps up: pin his knight, or sacrifice? ♟️ #chess #shorts",
+   "publiee": "2026-12-27T09:01:48Z",
+   "statut": "public",
+   "duree": "PT16S",
+   "vues": 11,
+   "jaime": 0,
+   "commentaires": 0
+  },
   "_F7jAF0_FB8": {
    "titre": "He plays slow: develop, or sacrifice? ♟️ #chess #shorts",
    "publiee": "2026-12-26T18:01:49Z",
@@ -39,7 +48,7 @@
    "publiee": "2026-12-26T09:01:48Z",
    "statut": "public",
    "duree": "PT10S",
-   "vues": 5904,
+   "vues": 5933,
    "jaime": 16,
    "commentaires": 0
   },
@@ -1797,15 +1806,6 @@
    "vues": 3420,
    "jaime": 19,
    "commentaires": 5
-  },
-  "40fpfzPwYPc": {
-   "titre": "White hid his king. Black mates in 3! ♟️ #chess #shorts",
-   "publiee": "2026-11-05T18:39:14Z",
-   "statut": "public",
-   "duree": "PT33S",
-   "vues": 1358,
-   "jaime": 20,
-   "commentaires": 3
   }
  }
 }
