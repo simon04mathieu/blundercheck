@@ -2856,3 +2856,8 @@
     voix générée : 251 caractères
     silences coupés : voix 21.12 s -> 17.46 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/zukertort_mustang_f2_1_fr.mp4 {"voix_brute_s": 17.5, "tempo": 1.0, "video_s": 17.5, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "sneaky_spelunking.mp3", "mots_transcrits": 47, "minutage": "9 phrases, 8 coups, 0 pauses"}
+## 2026-12-27 00:10 UTC · run 52029486315
+### commandes/perso_qgd_clouage_dame_b3_1.json
+    Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+    silences coupés : voix 17.20 s -> 11.97 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/qgd_clouage_dame_b3_1.mp4 {"voix_brute_s": 12.0, "tempo": 1.0, "video_s": 12.0, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "sneaky_spelunking.mp3", "mots_transcrits": 39, "minutage": "8 phrases, 6 coups, 0 pauses"}
