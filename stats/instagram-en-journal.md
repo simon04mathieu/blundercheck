@@ -470,3 +470,5 @@ jeton Instagram EN renouvelé (valable 60 jours)
 {"reseau": "instagram-en", "id": "17887620522629613"}
 ### 2026-12-26 18:03 publications/instagram-en/stgeorge_mat_g6_1.json
 {"reseau": "instagram-en", "id": "18019622051985723"}
+### 2026-12-27 09:03 publications/instagram-en/zukertort_mustang_f2_1.json
+{"reseau": "instagram-en", "id": "18121975825824630"}

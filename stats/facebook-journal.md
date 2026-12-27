@@ -490,3 +490,5 @@
 {"reseau": "facebook", "id": "1713275996999643", "ok": true}
 ### 2026-12-26 18:02 publications/facebook/stgeorge_mat_g6_1.json
 {"reseau": "facebook", "id": "1159170083414774", "ok": true}
+### 2026-12-27 09:01 publications/facebook/zukertort_mustang_f2_1.json
+{"reseau": "facebook", "id": "1735443878181481", "ok": true}

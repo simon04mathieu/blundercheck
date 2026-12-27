@@ -509,3 +509,5 @@ jeton Threads renouvelé (valable 60 jours)
 {"reseau": "threads", "id": "18116777147620435"}
 ### 2026-12-26 18:02 publications/threads/stgeorge_mat_g6_1.json
 {"reseau": "threads", "id": "18405061000207253"}
+### 2026-12-27 09:02 publications/threads/zukertort_mustang_f2_1.json
+{"reseau": "threads", "id": "18115090097300356"}
