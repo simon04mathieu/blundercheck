@@ -496,3 +496,5 @@
 {"reseau": "facebook", "id": "1157959843514540", "ok": true}
 ### 2026-12-27 15:01 publications/facebook/tennison_double_sacrifice_f7_1.json
 {"reseau": "facebook", "id": "1850922179938793", "ok": true}
+### 2026-12-27 18:02 publications/facebook/zukertort_fourchette_a5_1.json
+{"reseau": "facebook", "id": "1506220694264925", "ok": true}

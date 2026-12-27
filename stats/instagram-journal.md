@@ -275,3 +275,5 @@
 {"reseau": "instagram", "id": "18151711468594098"}
 ### 2026-12-27 12:02 publications/instagram/zukertort_mustang_f2_1_fr.json
 {"reseau": "instagram", "id": "18083782499774677"}
+### 2026-12-27 18:02 publications/instagram/qgd_clouage_dame_b3_1_fr.json
+{"reseau": "instagram", "id": "18136927735836977"}

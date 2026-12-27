@@ -515,3 +515,5 @@ jeton Threads renouvelé (valable 60 jours)
 {"reseau": "threads", "id": "17959129689351234"}
 ### 2026-12-27 15:02 publications/threads/tennison_double_sacrifice_f7_1.json
 {"reseau": "threads", "id": "18136465738695174"}
+### 2026-12-27 18:03 publications/threads/zukertort_fourchette_a5_1.json
+{"reseau": "threads", "id": "18011848680040099"}
