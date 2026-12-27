@@ -6678,3 +6678,6 @@
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "236"}
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "236"}
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "236"}
+{"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "236"}
+### 2026-12-27 09:01 publications/youtube/zukertort_mustang_f2_1.json
+{"id": "fmRtDeZsES8", "url": "https://www.youtube.com/shorts/fmRtDeZsES8", "statut": "public", "publier_le": null}
