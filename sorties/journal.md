@@ -2840,3 +2840,7 @@
     voix générée : 222 caractères
     silences coupés : voix 16.24 s -> 13.23 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/qgd_clouage_dame_b3_1_fr.mp4 {"voix_brute_s": 13.2, "tempo": 1.0, "video_s": 13.3, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "kitty_down_the_stairs.mp3", "mots_transcrits": 40, "minutage": "8 phrases, 6 coups, 0 pauses"}
+### commandes/perso_tennison_double_sacrifice_f7_1.json
+    voix générée : 166 caractères
+    silences coupés : voix 15.36 s -> 10.78 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/tennison_double_sacrifice_f7_1.mp4 {"voix_brute_s": 10.8, "tempo": 1.0, "video_s": 10.8, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "fluffing_a_duck.mp3", "mots_transcrits": 30, "minutage": "7 phrases, 6 coups, 0 pauses"}

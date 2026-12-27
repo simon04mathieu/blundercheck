@@ -1,0 +1,143 @@
+{
+ "nom": "tennison_double_sacrifice_f7_1",
+ "tempo": 1.0,
+ "duree_s": 10.9,
+ "hook": {
+  "texte": "He plays a quiet pawn move:|push yours, or sacrifice your knight?",
+  "fin": 3.24
+ },
+ "question": {
+  "texte": "He plays a quiet pawn move:|push yours, or sacrifice your knight?",
+  "t": 7.7
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "He plays a quiet move."
+  },
+  {
+   "t": 1.43,
+   "texte": "Push, or sacrifice?"
+  },
+  {
+   "t": 3.24,
+   "texte": "Sacrifice!"
+  },
+  {
+   "t": 3.97,
+   "texte": "His king takes."
+  },
+  {
+   "t": 5.04,
+   "texte": "Bishop check!"
+  },
+  {
+   "t": 5.77,
+   "texte": "The pawn takes back, and your queen takes the queen, for free!"
+  },
+  {
+   "t": 9.46,
+   "texte": "So never relax when"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "c6",
+   "badge": "gaffe"
+  },
+  {
+   "t": 3.97,
+   "coup": "Nxf7",
+   "badge": "brillant"
+  },
+  {
+   "t": 4.77,
+   "coup": "Kxf7",
+   "badge": null
+  },
+  {
+   "t": 5.57,
+   "coup": "Bxg6+",
+   "badge": "brillant"
+  },
+  {
+   "t": 6.37,
+   "coup": "hxg6",
+   "badge": null
+  },
+  {
+   "t": 7.69,
+   "coup": "Qxd8",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 1.43,
+   "type": "fleches"
+  },
+  {
+   "t": 2.17,
+   "type": "sticker"
+  },
+  {
+   "t": 3.24,
+   "type": "fleches"
+  },
+  {
+   "t": 3.24,
+   "type": "zoom"
+  },
+  {
+   "t": 3.97,
+   "type": "coup"
+  },
+  {
+   "t": 4.77,
+   "type": "coup"
+  },
+  {
+   "t": 5.36,
+   "type": "fleches"
+  },
+  {
+   "t": 5.57,
+   "type": "coup"
+  },
+  {
+   "t": 6.37,
+   "type": "coup"
+  },
+  {
+   "t": 7.07,
+   "type": "fleches"
+  },
+  {
+   "t": 7.69,
+   "type": "coup"
+  },
+  {
+   "t": 7.69,
+   "type": "sticker"
+  },
+  {
+   "t": 10.29,
+   "type": "position"
+  }
+ ],
+ "musique": "fluffing_a_duck.mp3"
+}
