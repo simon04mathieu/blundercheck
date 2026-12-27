@@ -1,8 +1,40 @@
 {
- "releve": "2026-12-26T20:28:14Z",
+ "releve": "2026-12-27T21:00:32Z",
  "compte": "blundercheckapp",
- "abonnes": 7,
+ "abonnes": 8,
  "publications": [
+  {
+   "id": "18136927735836977",
+   "caption": "Ta dame est attaquée : tu prends la sienne, ou échec ? 👇 7.Db3?? Dxb3! 8.axb3 Cx",
+   "comments_count": 0,
+   "like_count": 1,
+   "media_product_type": "REELS",
+   "permalink": "https://www.instagram.com/reel/DhdhilQKUlZ/",
+   "timestamp": "2026-12-27T18:02:16+0000",
+   "insights": {
+    "views": 185,
+    "reach": 115,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 1
+   }
+  },
+  {
+   "id": "18083782499774677",
+   "caption": "Sa tour monte : tu cloues son cavalier, ou tu sacrifies ? 👇 7.Te1?? Fxf2+! 8.Rxf",
+   "comments_count": 0,
+   "like_count": 2,
+   "media_product_type": "REELS",
+   "permalink": "https://www.instagram.com/reel/Dhc4TizT3-A/",
+   "timestamp": "2026-12-27T12:01:58+0000",
+   "insights": {
+    "views": 150,
+    "reach": 106,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 2
+   }
+  },
   {
    "id": "18151711468594098",
    "caption": "Ton cavalier est cloué : tu prends quand même, ou tu restes ? 👇 7...Cfd7?? 8.Cxe",
@@ -12,8 +44,8 @@
    "permalink": "https://www.instagram.com/reel/Dha8v7Yhasq/",
    "timestamp": "2026-12-26T18:02:08+0000",
    "insights": {
-    "views": 192,
-    "reach": 121,
+    "views": 193,
+    "reach": 122,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0
@@ -92,8 +124,8 @@
    "permalink": "https://www.instagram.com/reel/DhVJ9NeuPW_/",
    "timestamp": "2026-12-24T12:02:01+0000",
    "insights": {
-    "views": 182,
-    "reach": 118,
+    "views": 184,
+    "reach": 119,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0
@@ -124,8 +156,8 @@
    "permalink": "https://www.instagram.com/reel/DhSlIheNSGc/",
    "timestamp": "2026-12-23T12:02:02+0000",
    "insights": {
-    "views": 201,
-    "reach": 113,
+    "views": 203,
+    "reach": 114,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0
@@ -364,8 +396,8 @@
    "permalink": "https://www.instagram.com/reel/Dg8DRBuTb9U/",
    "timestamp": "2026-12-14T18:02:43+0000",
    "insights": {
-    "views": 205,
-    "reach": 122,
+    "views": 206,
+    "reach": 123,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0
@@ -380,8 +412,8 @@
    "permalink": "https://www.instagram.com/reel/Dg7Z9Q7BhpE/",
    "timestamp": "2026-12-14T12:01:51+0000",
    "insights": {
-    "views": 205,
-    "reach": 111,
+    "views": 208,
+    "reach": 112,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0
@@ -446,38 +478,6 @@
    "insights": {
     "views": 176,
     "reach": 125,
-    "shares": 0,
-    "saved": 0,
-    "total_interactions": 2
-   }
-  },
-  {
-   "id": "18132759547861769",
-   "caption": "Son cavalier s'enfuit : tu le chasses, ou échec ? 👇 9.Cf4?? Dd4+ 10.Rf1 Df2# (ga",
-   "comments_count": 0,
-   "like_count": 0,
-   "media_product_type": "REELS",
-   "permalink": "https://www.instagram.com/reel/Dg0UyRGARWn/",
-   "timestamp": "2026-12-11T18:01:57+0000",
-   "insights": {
-    "views": 196,
-    "reach": 130,
-    "shares": 0,
-    "saved": 0,
-    "total_interactions": 0
-   }
-  },
-  {
-   "id": "18661751989012927",
-   "caption": "Un petit coup de pion : tu attends, ou tu sacrifies ? 👇 8...a6?? 9.Fxf7+ !! Rxf7",
-   "comments_count": 0,
-   "like_count": 2,
-   "media_product_type": "REELS",
-   "permalink": "https://www.instagram.com/reel/DgzrldZB382/",
-   "timestamp": "2026-12-11T12:01:57+0000",
-   "insights": {
-    "views": 163,
-    "reach": 115,
     "shares": 0,
     "saved": 0,
     "total_interactions": 2
