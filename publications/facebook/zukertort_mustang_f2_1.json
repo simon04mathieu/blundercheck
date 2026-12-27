@@ -1,0 +1,29 @@
+{
+ "legende": "His rook steps up: pin his knight, or sacrifice? 👇 7.Re1?? Bxf2+! 8.Kxf2 Ng4+ 9.Kf1 Ne3+ and the queen falls (Zukertort, Mustang Defense; 7.a3 was the move)\n\n#chess #chesstactics #chesstraps",
+ "envoyer_apres": "2026-12-27T10:00:00+01:00",
+ "fichier": "sorties/zukertort_mustang_f2_1.mp4",
+ "concept": "zukertort_mustang_f2",
+ "format": "TACTIQUE",
+ "langue": "en",
+ "duree": 15.2,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "sacrifice du fou, fourchette de cavalier sur la dame",
+  "langue": "en",
+  "duree_s": 15,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "zukertort_mustang_f2",
+  "niveau": "1000-1500",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 32,
+  "look": "emeraude",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}

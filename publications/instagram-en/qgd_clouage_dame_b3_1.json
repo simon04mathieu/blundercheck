@@ -1,0 +1,29 @@
+{
+ "legende": "Your queen is attacked: take his queen, or check? 👇 7.Qb3?? Qxb3! 8.axb3 Nxc3 wins the pinned knight (Queen's Gambit Declined; 7.Qc2 was the move) One new trap every day.\n\n#chess #chesstactics #chesstraps",
+ "envoyer_apres": "2026-12-27T13:00:00+01:00",
+ "fichier": "sorties/qgd_clouage_dame_b3_1.mp4",
+ "concept": "qgd_clouage_dame_b3",
+ "format": "TACTIQUE",
+ "langue": "en",
+ "duree": 12.1,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "dame attaquée, clouage, pièce gagnée",
+  "langue": "en",
+  "duree_s": 12,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "qgd_clouage_dame_b3",
+  "niveau": "1000-1500",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 30,
+  "look": "ardoise",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}

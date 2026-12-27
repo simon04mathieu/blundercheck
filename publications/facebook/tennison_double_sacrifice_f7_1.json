@@ -1,0 +1,29 @@
+{
+ "legende": "He plays a quiet pawn move: push yours, or sacrifice your knight? 👇 6...c6?? 7.Nxf7! Kxf7 8.Bxg6+!! hxg6 9.Qxd8 (Tennison Gambit; 6...Nc6 was the move) Find your own blunders, free: https://blundercheck.app/try?src=facebook-en\n\n#chess #chesstactics #chesstraps",
+ "envoyer_apres": "2026-12-27T16:00:00+01:00",
+ "fichier": "sorties/tennison_double_sacrifice_f7_1.mp4",
+ "concept": "tennison_double_sacrifice_f7",
+ "format": "TACTIQUE",
+ "langue": "en",
+ "duree": 10.9,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "double sacrifice, dame gagnée",
+  "langue": "en",
+  "duree_s": 11,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "tennison_double_sacrifice_f7",
+  "niveau": "1000-1500",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 29,
+  "look": "corail",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}

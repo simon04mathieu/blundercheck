@@ -1,0 +1,33 @@
+{
+ "legende": "Sa tour monte : tu cloues son cavalier, ou tu sacrifies ? 👇 7.Te1?? Fxf2+! 8.Rxf2 Cg4+ 9.Rf1 Ce3+ et la dame tombe (Zukertort, défense Mustang ; 7.a3 était le coup) Un piège d'échecs par jour. #echecs #chess #echecsfr",
+ "envoyer_apres": "2026-12-27T00:00:00+01:00",
+ "heure_conseillee": "2026-12-27T13:00:00+01:00",
+ "repere": "13 h · zukertort_mustang_f2_1_fr · 15.2 s",
+ "ia": true,
+ "marque": true,
+ "fichier": "sorties/zukertort_mustang_f2_1_fr.mp4",
+ "concept": "zukertort_mustang_f2",
+ "format": "TACTIQUE",
+ "langue": "fr",
+ "duree": 15.2,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "sacrifice du fou, fourchette de cavalier sur la dame",
+  "langue": "fr",
+  "duree_s": 15,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "zukertort_mustang_f2",
+  "niveau": "1000-1500",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 32,
+  "look": "bois",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}
