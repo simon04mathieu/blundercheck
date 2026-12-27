@@ -1,5 +1,5 @@
 {
- "date": "2026-12-27T15:01:22.975873+00:00",
+ "date": "2026-12-27T15:11:20.709507+00:00",
  "chaine": {
   "id": "UCOeNkeulS5bvT5MQ9ZjhqmA",
   "nom": "BlunderCheck",
@@ -7,13 +7,22 @@
   "uploads": "UUOeNkeulS5bvT5MQ9ZjhqmA"
  },
  "videos": {
+  "RzdG0jUNUDg": {
+   "titre": "He plays a quiet pawn move: push yours, or sacrifice your knight? ♟️ #chess #shorts",
+   "publiee": "2026-12-27T15:01:41Z",
+   "statut": "public",
+   "duree": "PT11S",
+   "vues": 36,
+   "jaime": 0,
+   "commentaires": 0
+  },
   "IWvSGObM2uU": {
    "titre": "Your queen is attacked: take his queen, or check? ♟️ #chess #shorts",
    "publiee": "2026-12-27T12:01:49Z",
    "statut": "public",
    "duree": "PT13S",
-   "vues": 842,
-   "jaime": 5,
+   "vues": 884,
+   "jaime": 4,
    "commentaires": 0
   },
   "fmRtDeZsES8": {
@@ -21,7 +30,7 @@
    "publiee": "2026-12-27T09:01:48Z",
    "statut": "public",
    "duree": "PT16S",
-   "vues": 1246,
+   "vues": 1262,
    "jaime": 3,
    "commentaires": 0
   },
@@ -30,7 +39,7 @@
    "publiee": "2026-12-26T18:01:49Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 1231,
+   "vues": 1227,
    "jaime": 10,
    "commentaires": 2
   },
@@ -39,7 +48,7 @@
    "publiee": "2026-12-26T15:01:47Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 1513,
+   "vues": 1548,
    "jaime": 8,
    "commentaires": 0
   },
@@ -57,7 +66,7 @@
    "publiee": "2026-12-26T09:01:48Z",
    "statut": "public",
    "duree": "PT10S",
-   "vues": 6640,
+   "vues": 6618,
    "jaime": 16,
    "commentaires": 0
   },
@@ -66,7 +75,7 @@
    "publiee": "2026-12-25T18:01:56Z",
    "statut": "public",
    "duree": "PT14S",
-   "vues": 4021,
+   "vues": 4127,
    "jaime": 10,
    "commentaires": 2
   },
@@ -75,7 +84,7 @@
    "publiee": "2026-12-25T15:01:58Z",
    "statut": "public",
    "duree": "PT10S",
-   "vues": 1225,
+   "vues": 1232,
    "jaime": 3,
    "commentaires": 0
   },
@@ -84,7 +93,7 @@
    "publiee": "2026-12-25T12:02:02Z",
    "statut": "public",
    "duree": "PT12S",
-   "vues": 2730,
+   "vues": 2713,
    "jaime": 3,
    "commentaires": 0
   },
@@ -93,7 +102,7 @@
    "publiee": "2026-12-25T09:01:49Z",
    "statut": "public",
    "duree": "PT10S",
-   "vues": 3429,
+   "vues": 3446,
    "jaime": 7,
    "commentaires": 0
   },
@@ -102,7 +111,7 @@
    "publiee": "2026-12-24T18:01:43Z",
    "statut": "public",
    "duree": "PT12S",
-   "vues": 9689,
+   "vues": 9693,
    "jaime": 13,
    "commentaires": 0
   },
@@ -120,7 +129,7 @@
    "publiee": "2026-12-24T12:02:01Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 4897,
+   "vues": 4891,
    "jaime": 11,
    "commentaires": 0
   },
@@ -804,7 +813,7 @@
    "publiee": "2026-12-03T18:01:33Z",
    "statut": "public",
    "duree": "PT23S",
-   "vues": 6691,
+   "vues": 6693,
    "jaime": 24,
    "commentaires": 3
   },
@@ -1797,15 +1806,6 @@
    "vues": 7958,
    "jaime": 40,
    "commentaires": 1
-  },
-  "ESuaELyE-l4": {
-   "titre": "Kasparov played h6. Would you sacrifice the knight? ♟️ #chess #shorts",
-   "publiee": "2026-11-06T14:15:43Z",
-   "statut": "public",
-   "duree": "PT57S",
-   "vues": 1293,
-   "jaime": 14,
-   "commentaires": 0
   }
  }
 }
