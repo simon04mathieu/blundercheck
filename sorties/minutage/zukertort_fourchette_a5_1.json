@@ -1,0 +1,151 @@
+{
+ "nom": "zukertort_fourchette_a5_1",
+ "tempo": 1.0,
+ "duree_s": 11.47,
+ "hook": {
+  "texte": "Your bishop is attacked:|take his bishop, or check?",
+  "fin": 2.32
+ },
+ "question": {
+  "texte": "Your bishop is attacked:|take his bishop, or check?",
+  "t": 8.27
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "His bishop hits yours."
+  },
+  {
+   "t": 1.27,
+   "texte": "Take it or check?"
+  },
+  {
+   "t": 2.32,
+   "texte": "Take it!"
+  },
+  {
+   "t": 3.13,
+   "texte": "His knight takes back."
+  },
+  {
+   "t": 4.28,
+   "texte": "Now check!"
+  },
+  {
+   "t": 4.89,
+   "texte": "King and knight both hang."
+  },
+  {
+   "t": 6.26,
+   "texte": "He blocks and your queen grabs the knight a whole piece up!"
+  },
+  {
+   "t": 9.45,
+   "texte": "So always trade first when"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "Ba3",
+   "badge": "gaffe"
+  },
+  {
+   "t": 3.13,
+   "coup": "Bxa3",
+   "badge": null
+  },
+  {
+   "t": 3.93,
+   "coup": "Nxa3",
+   "badge": null
+  },
+  {
+   "t": 4.89,
+   "coup": "Qa5+",
+   "badge": null
+  },
+  {
+   "t": 6.42,
+   "coup": "Qd2",
+   "badge": null
+  },
+  {
+   "t": 7.33,
+   "coup": "Qxa3",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 1.27,
+   "type": "fleches"
+  },
+  {
+   "t": 1.71,
+   "type": "sticker"
+  },
+  {
+   "t": 2.32,
+   "type": "fleches"
+  },
+  {
+   "t": 3.13,
+   "type": "coup"
+  },
+  {
+   "t": 3.93,
+   "type": "coup"
+  },
+  {
+   "t": 4.7,
+   "type": "fleches"
+  },
+  {
+   "t": 4.89,
+   "type": "coup"
+  },
+  {
+   "t": 4.89,
+   "type": "sticker"
+  },
+  {
+   "t": 4.89,
+   "type": "zoom"
+  },
+  {
+   "t": 6.42,
+   "type": "coup"
+  },
+  {
+   "t": 6.83,
+   "type": "fleches"
+  },
+  {
+   "t": 7.33,
+   "type": "coup"
+  },
+  {
+   "t": 7.33,
+   "type": "sticker"
+  },
+  {
+   "t": 10.72,
+   "type": "position"
+  }
+ ],
+ "musique": "got_him_from_behind.mp3"
+}

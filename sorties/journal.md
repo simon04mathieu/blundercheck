@@ -2844,3 +2844,7 @@
     voix générée : 166 caractères
     silences coupés : voix 15.36 s -> 10.78 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/tennison_double_sacrifice_f7_1.mp4 {"voix_brute_s": 10.8, "tempo": 1.0, "video_s": 10.8, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "fluffing_a_duck.mp3", "mots_transcrits": 30, "minutage": "7 phrases, 6 coups, 0 pauses"}
+### commandes/perso_zukertort_fourchette_a5_1.json
+    voix générée : 200 caractères
+    silences coupés : voix 17.36 s -> 11.43 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/zukertort_fourchette_a5_1.mp4 {"voix_brute_s": 11.4, "tempo": 1.0, "video_s": 11.5, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "got_him_from_behind.mp3", "mots_transcrits": 38, "minutage": "8 phrases, 6 coups, 0 pauses"}
