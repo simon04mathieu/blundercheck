@@ -6288,3 +6288,4 @@ http.client.IncompleteRead: IncompleteRead(263 bytes read)
 ### 2026-12-27 00:13 publications/tiktok/zukertort_mustang_f2_1_fr.json
 {"publish_id": "v_inbox_file~v2.7723769796759783446", "mode": "brouillon", "vie_privee": null, "legende": "Sa tour monte : tu cloues son cavalier, ou tu sacrifies ? 👇 7.Te1?? Fxf2+! 8.Rxf2 Cg4+ 9.Rf1 Ce3+ et la dame tombe (Zukertort, défense Mustang ; 7.a3 était le coup) Un piège d'échecs par jour.\n\nÉcris ton coup en commentaire, puis abonne-toi pour celui de demain.\n\n#echecs #chess #echecsfr #chesstok #puzzle"}
 {"compte": "BlunderCheck", "utilisateur": "blundercheckapp", "abonnes": 21, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
+{"compte": "BlunderCheck", "utilisateur": "blundercheckapp", "abonnes": 21, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
