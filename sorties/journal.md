@@ -2873,3 +2873,6 @@
     voix générée : 212 caractères
     silences coupés : voix 20.64 s -> 15.08 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/zukertort_mustang_f2_1_fr.mp4 {"voix_brute_s": 15.1, "tempo": 1.0, "video_s": 15.1, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "sneaky_spelunking.mp3", "mots_transcrits": 37, "minutage": "10 phrases, 8 coups, 0 pauses"}
+## 2026-12-27 21:40 UTC · pièges · run 52175542135
+### commandes/pieges/reserve_10.json
+    OK stock/pieges-candidats.md : 6 nouveaux pièges ajoutés, 111 en réserve ; écartés : {'export refusé': 3, 'déjà en réserve': 90, 'variété': 122, 'gain < 3 pions': 1, 'pas une faute': 1}

@@ -1,6 +1,6 @@
 # Pièges candidats (réserve du Scénariste)
 
-*Généré le 26/12/2026 par `outils/chercher_pieges.py` (puzzles Lichess, CC0) : pièges d'ouverture à mat où de vrais joueurs
+*Généré le 27/12/2026 par `outils/chercher_pieges.py` (puzzles Lichess, CC0) : pièges d'ouverture à mat où de vrais joueurs
 tombent souvent (puzzle classé 1400-2100, idéal ≈ 1750 ; mat en 3 à 5+ **ou gain d'une pièce**, 3 à 8 coups par camp ; réserve cumulée, jamais écrasée). Ligne vérifiée python-chess + Stockfish 1 s. « Déjà fait » = d'après `marketing/deja-fait.md`.
 **Variété (Simon, 31/10)** : au plus 1 piège par motif + pièce finale, au plus 1 sacrifice de dame par recherche (Simon, 3/11) ; le Scénariste ne répète pas le motif ni la pièce qui mate de la veille.
 Le Scénariste prend d'abord les « non » ; « fr » seul = jumeau EN possible, et inversement.*
@@ -112,3 +112,9 @@ Le Scénariste prend d'abord les « non » ; « fr » seul = jumeau EN possible,
 | 103 | French Defense Steiner Variation | 2 | 2016 | gain | attraction | gain | non | blancs | Be6?? (Qh4) | `fen:rnbq2k1/ppp2ppp/8/4N3/1b1P4/2NBr2P/PP4P1/R2Q1RK1_b_-_-_1_13 Be6 Bxh7+ Kxh7 Qh5+ Kg8 Nxf7 Bxf7 Qxf7+` | non |
 | 104 | Queens Gambit Declined Marshall Defense | 2 | 1748 | gain | discoveredAttack | gain | non | blancs | Nxd4?? (Nb4) | `fen:r1bqkb1r/ppp2ppp/2n1pn2/8/3PP3/3B1N2/PP3PPP/RNBQ1RK1_b_kq_-_4_7 Nxd4 Nxd4 Qxd4 Bb5+ Bd7 Qxd4` | non |
 | 105 | Bishops Opening Boi Variation | 2 | 1616 | gain | pin | gain | oui | blancs | Qxe4?? (Nc6) | `fen:rnb1k2r/ppppqppp/5n2/8/2BQP3/8/PPP2PPP/RNB2RK1_b_kq_-_2_7 Qxe4 Qxe4+ Nxe4 Re1 O-O Rxe4` | non |
+| 106 | Sicilian Defense McDonnell Attack | 3 | 1591 | gain | fork | gain | non | noirs | f5?? (d3) | `fen:r2qkb1r/pp3ppp/2n1pn2/2p5/2B2P2/2N2Q1P/PPPP2P1/R1B2RK1_w_kq_-_1_10 f5 Qd4+ Kh1 Qxc4` | non |
+| 107 | Scandinavian Defense Modern Variation | 2 | 1934 | gain | trappedPiece | gain | non | blancs | Re8?? (c5) | `fen:r1bq1rk1/pppnppbp/6p1/8/2B5/B1P2N2/P1PP1PPP/R2QR1K1_b_-_-_6_9 Re8 Bxf7+ Kxf7 Ng5+ Kg8 Ne6 Nb6 Nxd8` | non |
+| 108 | Ruy Lopez Berlin Defense | 2 | 2052 | gain | attraction | gain | non | noirs | d3?? (Qe2) | `fen:r1bqk2r/ppp2ppp/2p5/2b1N3/4n3/8/PPPP1PPP/RNBQ1RK1_w_kq_-_1_7 d3 Nxf2 Rxf2 Bxf2+ Kxf2 Qd4+ Kf1 Qxe5` | non |
+| 109 | Italian Game Giuoco Piano | 2 | 1754 | gain | discoveredAttack | gain | non | noirs | Na4?? (Bxd4) | `fen:r1bqk2r/1pp2pp1/p2p1n1p/2b1p3/2BnP3/P1NPBN1P/1PP2PP1/R2QK2R_w_KQkq_-_3_9 Na4 Nxf3+ Qxf3 Bxe3 Qxe3 b5` | non |
+| 110 | Modern Defense Standard Line | 2 | 1926 | mat en 3 | backRankMate | tour | oui | blancs | dxe3?? (e5) | `fen:r1bqk2r/pp2npbp/2n1p1p1/1NP5/3pP3/4BP2/PPPQ2PP/2KR1BNR_b_kq_-_1_9 dxe3 Qxd8+ Nxd8 Nc7+ Kf8 Rxd8#` | non |
+| 111 | Scandinavian Defense Blackburne-Kloosterboer Gambit | 2 | 1780 | gain | pin | gain | non | noirs | b3?? (d4) | `fen:r2q1rk1/pb1n1ppp/8/1Bb5/8/8/PPPP1PPP/RNBQ1RK1_w_-_-_0_10 b3 Qg5 Qf3 Bxf3` | non |
