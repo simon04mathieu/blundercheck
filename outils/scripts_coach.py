@@ -3171,3 +3171,24 @@ _P26 = {
 }
 PERSO.update({k: {"cote": c, "sous_titres": "phrase", "hook": h, "script": sc, "voix": _lu(sc)} for k, (c, h, sc) in _P26.items()})
 QUESTIONS.update({k: v[1] for k, v in _P26.items()})
+# 27/12 (Producteur) : file du Scénariste (E1-E4, F1, F2), puzzles Lichess reserve_8 (n° 96, 99, 98, 95), vérifiés python-chess + Stockfish 19
+MU27 = "fen:r1bqk2r/1pp2ppp/p1np1n2/2b1p3/8/3P1NP1/PPPNPPBP/R1BQ1RK1_w_kq_-_0_7"
+QG27 = "fen:rnb1k2r/ppp2ppp/4p3/3q4/1b1Pn3/2N1PN2/PP3PPP/R1BQKB1R_w_KQkq_-_1_7"
+TN27 = "fen:rnbqkb1r/ppp1pp1p/5np1/6N1/8/2NB4/PPP2PPP/R1BQK2R_b_KQkq_-_1_6"
+ZB27 = "fen:rnbqk2r/pp4pp/2pbpn2/3p1p2/2PP4/1P1BPN2/P4PPP/RNBQK2R_w_KQkq_-_0_7"
+_P27 = {
+"zukertort_mustang_f2_1": ("noirs", "His rook steps up:|pin his knight, or sacrifice?",
+"""[p """ + MU27 + """] [m Re1 gaffe] [z e3 1.24 1.2] His rook steps up. [f !c8g4] Pin, [s tag f2 1.2 SACRIFICE?] or sacrifice? [h] [f c5f2] Sacrifice! [m Bxf2+ brillant] [x impact] Bishop takes with check, and his king [m Kxf2] takes back. [f f6g4] Knight [m Ng4+] [x impact] check! He [m Kf1] steps aside. [f g4e3] Knight jumps in: [m Ne3+] [x impact] [s tag e3 1.5 FORK] [z e3d1 1.2 1.2] check, and it hits the queen! He [m Kg1] steps back, [f e3d1] and the queen [m Nxd1] [x impact] [s tag d1 1.5 QUEEN_WON] is gone, just like that. So always look [p """ + MU27 + """] when"""),
+"qgd_clouage_dame_b3_1": ("noirs", "Your queen is attacked:|take his queen, or check?",
+"""[p """ + QG27 + """] [m Qb3 gaffe] [z c3 1.24 1.2] His queen hits yours. [f !b4c3] Take it, [s tag c3 1.2 PINNED] or check? [h] [f d5b3] Take it! [m Qxb3] [x impact] His pawn [m axb3] takes back. [f e4c3] Now your knight [m Nxc3] [x impact] takes his: it's pinned! [s tag c3 1.5 +1_PIECE] A whole piece up. He [m Bd2] attacks, and it [m Nd5] hops away, safe and sound. So always take first [p """ + QG27 + """] when"""),
+"tennison_double_sacrifice_f7_1": ("blancs", "He plays a quiet pawn move:|push yours, or sacrifice your knight?",
+"""[p """ + TN27 + """] [m c6 gaffe] [z f6 1.24 1.2] He plays a quiet move. [f !h2h4] Push, [s tag f7 1.2 WEAK] or sacrifice? [h] [f g5f7] Sacrifice! [m Nxf7 brillant] [x impact] His king [m Kxf7] takes. [f d3g6] Bishop [m Bxg6+ brillant] [x impact] check! The pawn [m hxg6] takes back, [f d1d8] and your queen [m Qxd8] [x impact] [s tag d8 1.5 QUEEN_WON] takes the queen, for free! So never relax [p """ + TN27 + """] when"""),
+"zukertort_fourchette_a5_1": ("noirs", "Your bishop is attacked:|take his bishop, or check?",
+"""[p """ + ZB27 + """] [m Ba3 gaffe] [z c3 1.24 1.2] His bishop hits yours. [f !d8a5] Take it, [s tag d6 1.2 ATTACKED] or check? [h] [f d6a3] Take it! [m Bxa3] [x impact] His knight [m Nxa3] takes back. [f d8a5] Now check! [m Qa5+] [x impact] [s tag a5 1.5 FORK] [z b4 1.2 1.2] King and knight both hang. He [m Qd2] blocks, [f a5a3] and your queen [m Qxa3] [x impact] [s tag a3 1.5 +1_PIECE] grabs the knight: a whole piece up! So always trade first [p """ + ZB27 + """] when"""),
+"zukertort_mustang_f2_1_fr": ("noirs", "Sa tour monte :|tu cloues son cavalier, ou tu sacrifies ?",
+"""[p """ + MU27 + """] [m Re1 gaffe] [z e3 1.24 1.2] Sa tour monte. [f !c8g4] Tu cloues, [s tag f2 1.2 SACRIFICE_?] ou tu sacrifies ? [h] [f c5f2] Sacrifie ! [m Bxf2+ brillant] [x impact] Ton fou prend avec échec, et son roi [m Kxf2] reprend. [f f6g4] Échec [m Ng4+] [x impact] du cavalier ! Il [m Kf1] s'écarte. [f g4e3] Ton cavalier saute : [m Ne3+] [x impact] [s tag e3 1.5 FOURCHETTE] [z e3d1 1.2 1.2] échec, et il vise la dame ! Il [m Kg1] recule, [f e3d1] et la dame [m Nxd1] [x impact] [s tag d1 1.5 DAME_GAGNÉE] tombe, d'un coup. Alors regarde toujours [p """ + MU27 + """] quand"""),
+"qgd_clouage_dame_b3_1_fr": ("noirs", "Ta dame est attaquée :|tu prends la sienne, ou échec ?",
+"""[p """ + QG27 + """] [m Qb3 gaffe] [z c3 1.24 1.2] Sa dame attaque la tienne. [f !b4c3] Tu prends, [s tag c3 1.2 CLOUÉ] ou échec ? [h] [f d5b3] Prends ! [m Qxb3] [x impact] Son pion [m axb3] reprend. [f e4c3] Maintenant ton cavalier [m Nxc3] [x impact] prend le sien : il est cloué ! [s tag c3 1.5 +1_PIÈCE] Une pièce de plus. Il [m Bd2] attaque, et il [m Nd5] s'échappe, bien tranquille. Alors prends d'abord [p """ + QG27 + """] quand"""),
+}
+PERSO.update({k: {"cote": c, "sous_titres": "phrase", "hook": h, "script": sc, "voix": _lu(sc)} for k, (c, h, sc) in _P27.items()})
+QUESTIONS.update({k: v[1] for k, v in _P27.items()})
