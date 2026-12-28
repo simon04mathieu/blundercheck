@@ -1,5 +1,5 @@
 {
- "date": "2026-12-28T15:01:28.250516+00:00",
+ "date": "2026-12-28T15:11:26.444672+00:00",
  "chaine": {
   "id": "UCOeNkeulS5bvT5MQ9ZjhqmA",
   "nom": "BlunderCheck",
@@ -7,13 +7,22 @@
   "uploads": "UUOeNkeulS5bvT5MQ9ZjhqmA"
  },
  "videos": {
+  "hVZhF8piGQc": {
+   "titre": "His bishop hits yours: take it, or grab a pawn? ♟️ #chess #shorts",
+   "publiee": "2026-12-28T15:01:39Z",
+   "statut": "public",
+   "duree": "PT11S",
+   "vues": 29,
+   "jaime": 1,
+   "commentaires": 0
+  },
   "MRDZmvuHX2Q": {
    "titre": "His knight blocks his bishop: sacrifice yours, or push a pawn? ♟️ #chess #shorts",
    "publiee": "2026-12-28T12:02:06Z",
    "statut": "public",
    "duree": "PT13S",
-   "vues": 804,
-   "jaime": 4,
+   "vues": 827,
+   "jaime": 3,
    "commentaires": 0
   },
   "oPqMQCxv-9E": {
@@ -21,7 +30,7 @@
    "publiee": "2026-12-28T09:01:54Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 2098,
+   "vues": 2196,
    "jaime": 11,
    "commentaires": 0
   },
@@ -30,7 +39,7 @@
    "publiee": "2026-12-27T18:01:46Z",
    "statut": "public",
    "duree": "PT12S",
-   "vues": 3806,
+   "vues": 3848,
    "jaime": 6,
    "commentaires": 0
   },
@@ -1326,7 +1335,7 @@
    "publiee": "2026-11-20T14:44:49Z",
    "statut": "public",
    "duree": "PT17S",
-   "vues": 10155,
+   "vues": 10154,
    "jaime": 27,
    "commentaires": 1
   },
@@ -1797,15 +1806,6 @@
    "vues": 1125,
    "jaime": 11,
    "commentaires": 0
-  },
-  "X8jGygzGpTo": {
-   "titre": "One pawn push wins. Which one? ♟️ #chess #shorts",
-   "publiee": "2026-11-07T14:31:16Z",
-   "statut": "public",
-   "duree": "PT42S",
-   "vues": 29047,
-   "jaime": 287,
-   "commentaires": 9
   }
  }
 }
