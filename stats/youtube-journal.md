@@ -6844,3 +6844,4 @@
 ### 2026-12-28 09:01 publications/youtube/qgd_marshall_decouverte_d4_1.json
 {"id": "oPqMQCxv-9E", "url": "https://www.youtube.com/shorts/oPqMQCxv-9E", "statut": "public", "publier_le": null}
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "237"}
+{"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "237"}
