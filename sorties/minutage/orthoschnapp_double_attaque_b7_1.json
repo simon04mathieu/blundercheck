@@ -1,0 +1,121 @@
+{
+ "nom": "orthoschnapp_double_attaque_b7_1",
+ "tempo": 1.0,
+ "duree_s": 10.82,
+ "hook": {
+  "texte": "His bishop hits yours:|take it, or grab a pawn?",
+  "fin": 3.12
+ },
+ "question": {
+  "texte": "His bishop hits yours:|take it, or grab a pawn?",
+  "t": 7.62
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "His bishop hits yours."
+  },
+  {
+   "t": 1.35,
+   "texte": "Take it or grab a pawn?"
+  },
+  {
+   "t": 3.12,
+   "texte": "Grab it!"
+  },
+  {
+   "t": 3.65,
+   "texte": "Your queen takes and hits rook and knight."
+  },
+  {
+   "t": 5.76,
+   "texte": "His rook hits her, but she takes the knight with check for free!"
+  },
+  {
+   "t": 9.38,
+   "texte": "So never rush when"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "Be6",
+   "badge": "gaffe"
+  },
+  {
+   "t": 3.65,
+   "coup": "Qxb7",
+   "badge": null
+  },
+  {
+   "t": 6.22,
+   "coup": "Rb8",
+   "badge": null
+  },
+  {
+   "t": 7.35,
+   "coup": "Qxc6+",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 1.35,
+   "type": "fleches"
+  },
+  {
+   "t": 1.91,
+   "type": "sticker"
+  },
+  {
+   "t": 3.12,
+   "type": "fleches"
+  },
+  {
+   "t": 3.65,
+   "type": "coup"
+  },
+  {
+   "t": 3.65,
+   "type": "sticker"
+  },
+  {
+   "t": 3.65,
+   "type": "zoom"
+  },
+  {
+   "t": 6.22,
+   "type": "coup"
+  },
+  {
+   "t": 6.85,
+   "type": "fleches"
+  },
+  {
+   "t": 7.35,
+   "type": "coup"
+  },
+  {
+   "t": 7.35,
+   "type": "sticker"
+  },
+  {
+   "t": 10.17,
+   "type": "position"
+  }
+ ],
+ "musique": "sneaky_spelunking.mp3"
+}

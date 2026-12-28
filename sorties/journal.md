@@ -2881,3 +2881,7 @@
     Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
     silences coupés : voix 16.48 s -> 11.04 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/bishops_boi_clouage_e4_1.mp4 {"voix_brute_s": 11.0, "tempo": 1.0, "video_s": 11.1, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "got_him_from_behind.mp3", "mots_transcrits": 37, "minutage": "7 phrases, 6 coups, 0 pauses"}
+### commandes/perso_orthoschnapp_double_attaque_b7_1.json
+    voix générée : 186 caractères
+    silences coupés : voix 14.80 s -> 10.72 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/orthoschnapp_double_attaque_b7_1.mp4 {"voix_brute_s": 10.7, "tempo": 1.0, "video_s": 10.8, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "sneaky_spelunking.mp3", "mots_transcrits": 37, "minutage": "6 phrases, 4 coups, 0 pauses"}
