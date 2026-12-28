@@ -505,3 +505,5 @@
 {"reseau": "facebook", "id": "1758585715898361", "ok": true}
 ### 2026-12-28 12:02 publications/facebook/pirc_fou_f7_dame_piegee_1.json
 {"reseau": "facebook", "id": "1742595504235485", "ok": true}
+### 2026-12-28 15:01 publications/facebook/orthoschnapp_double_attaque_b7_1.json
+{"reseau": "facebook", "id": "1159317220061360", "ok": true}
