@@ -1,5 +1,5 @@
 {
- "date": "2026-12-28T18:01:29.572059+00:00",
+ "date": "2026-12-28T18:03:37.727369+00:00",
  "chaine": {
   "id": "UCOeNkeulS5bvT5MQ9ZjhqmA",
   "nom": "BlunderCheck",
@@ -7,12 +7,21 @@
   "uploads": "UUOeNkeulS5bvT5MQ9ZjhqmA"
  },
  "videos": {
+  "wv0clcsA7Ds": {
+   "titre": "His queen takes your pawn: take her, or sacrifice your bishop? ♟️ #chess #shorts",
+   "publiee": "2026-12-28T18:01:45Z",
+   "statut": "public",
+   "duree": "PT12S",
+   "vues": 0,
+   "jaime": 0,
+   "commentaires": 0
+  },
   "hVZhF8piGQc": {
    "titre": "His bishop hits yours: take it, or grab a pawn? ♟️ #chess #shorts",
    "publiee": "2026-12-28T15:01:39Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 2092,
+   "vues": 2155,
    "jaime": 19,
    "commentaires": 0
   },
@@ -534,7 +543,7 @@
    "publiee": "2026-12-12T15:01:37Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 8367,
+   "vues": 8366,
    "jaime": 34,
    "commentaires": 0
   },
@@ -1796,15 +1805,6 @@
    "duree": "PT32S",
    "vues": 2689,
    "jaime": 18,
-   "commentaires": 0
-  },
-  "2bkmRgnuDYk": {
-   "titre": "Black takes the knight. What does Lasker play? ♟️ #chess #shorts",
-   "publiee": "2026-11-07T16:26:01Z",
-   "statut": "public",
-   "duree": "PT52S",
-   "vues": 1125,
-   "jaime": 11,
    "commentaires": 0
   }
  }
