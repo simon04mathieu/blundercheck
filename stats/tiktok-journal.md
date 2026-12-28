@@ -6437,3 +6437,4 @@ http.client.IncompleteRead: IncompleteRead(263 bytes read)
 ### 2026-12-28 00:16 publications/tiktok/qgd_marshall_decouverte_d4_1_fr.json
 {"publish_id": "v_inbox_file~v2.7724141809181427734", "mode": "brouillon", "vie_privee": null, "legende": "Il prend ton pion : tu prends son cavalier, ou échec ? 👇 7...Cxd4?? 8.Cxd4 Dxd4? 9.Fb5+! Fd7 10.Dxd4 gagne la dame (Gambit dame refusé ; 7...Cb4 était le coup) Un piège d'échecs par jour.\n\nÉcris ton coup en commentaire, puis abonne-toi pour celui de demain.\n\n#echecs #chess #echecsfr #chesstok #puzzle"}
 {"compte": "BlunderCheck", "utilisateur": "blundercheckapp", "abonnes": 21, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
+{"compte": "BlunderCheck", "utilisateur": "blundercheckapp", "abonnes": 21, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}

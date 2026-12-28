@@ -6523,3 +6523,4 @@ Reference&#32;&#35;15&#46;ad51c317&#46;1797994283&#46;71e551aa
 ### 2026-12-28 00:16 publications/tiktok-en/qgd_marshall_decouverte_d4_1.json
 {"publish_id": "v_inbox_file~v2.7724142005533673495", "mode": "brouillon", "vie_privee": null, "legende": "He takes your pawn: take his knight, or check? 👇 7...Nxd4?? 8.Nxd4 Qxd4? 9.Bb5+! Bd7 10.Qxd4 wins the queen (Queen's Gambit Declined; 7...Nb4 was the move; 9.Bb5+ at once loses) One new trap every day.\n\nOnly real players find this. Found it? Follow.\n\n#chess #chesstactics #chesstraps #chesspuzzle #chesstok #chessgame"}
 {"compte": "BlunderCheck • Chess", "utilisateur": "blundercheck.ches", "abonnes": 91, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
+{"compte": "BlunderCheck • Chess", "utilisateur": "blundercheck.ches", "abonnes": 91, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
