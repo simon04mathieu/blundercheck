@@ -2901,3 +2901,8 @@
     voix générée : 189 caractères
     silences coupés : voix 17.92 s -> 12.19 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/qgd_marshall_decouverte_d4_1_fr.mp4 {"voix_brute_s": 12.2, "tempo": 1.0, "video_s": 12.2, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "kitty_down_the_stairs.mp3", "mots_transcrits": 32, "minutage": "9 phrases, 6 coups, 0 pauses"}
+## 2026-12-28 00:11 UTC · run 52192823314
+### commandes/perso_orthoschnapp_double_attaque_b7_1.json
+    Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+    silences coupés : voix 14.80 s -> 10.70 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/orthoschnapp_double_attaque_b7_1.mp4 {"voix_brute_s": 10.7, "tempo": 1.0, "video_s": 10.7, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "sneaky_spelunking.mp3", "mots_transcrits": 37, "minutage": "6 phrases, 4 coups, 0 pauses"}

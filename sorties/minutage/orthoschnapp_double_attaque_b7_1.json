@@ -1,14 +1,14 @@
 {
  "nom": "orthoschnapp_double_attaque_b7_1",
  "tempo": 1.0,
- "duree_s": 10.82,
+ "duree_s": 10.8,
  "hook": {
   "texte": "His bishop hits yours:|take it, or grab a pawn?",
   "fin": 3.12
  },
  "question": {
   "texte": "His bishop hits yours:|take it, or grab a pawn?",
-  "t": 7.62
+  "t": 7.6
  },
  "phrases": [
   {
@@ -16,7 +16,7 @@
    "texte": "His bishop hits yours."
   },
   {
-   "t": 1.35,
+   "t": 1.33,
    "texte": "Take it or grab a pawn?"
   },
   {
@@ -53,7 +53,7 @@
    "badge": null
   },
   {
-   "t": 7.35,
+   "t": 7.81,
    "coup": "Qxc6+",
    "badge": null
   }
@@ -73,7 +73,7 @@
    "type": "zoom"
   },
   {
-   "t": 1.35,
+   "t": 1.33,
    "type": "fleches"
   },
   {
@@ -97,6 +97,14 @@
    "type": "zoom"
   },
   {
+   "t": 4.91,
+   "type": "fleches"
+  },
+  {
+   "t": 5.19,
+   "type": "fleches"
+  },
+  {
    "t": 6.22,
    "type": "coup"
   },
@@ -105,15 +113,15 @@
    "type": "fleches"
   },
   {
-   "t": 7.35,
+   "t": 7.81,
    "type": "coup"
   },
   {
-   "t": 7.35,
+   "t": 7.81,
    "type": "sticker"
   },
   {
-   "t": 10.17,
+   "t": 10.15,
    "type": "position"
   }
  ],
