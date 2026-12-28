@@ -2906,3 +2906,7 @@
     Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
     silences coupés : voix 14.80 s -> 10.70 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/orthoschnapp_double_attaque_b7_1.mp4 {"voix_brute_s": 10.7, "tempo": 1.0, "video_s": 10.7, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "sneaky_spelunking.mp3", "mots_transcrits": 37, "minutage": "6 phrases, 4 coups, 0 pauses"}
+### commandes/perso_pirc_fou_f7_dame_piegee_1.json
+    voix réutilisée (0 crédit)
+    silences coupés : voix 19.52 s -> 12.64 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/pirc_fou_f7_dame_piegee_1.mp4 {"voix_brute_s": 12.6, "tempo": 1.0, "video_s": 12.7, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "kitty_down_the_stairs.mp3", "mots_transcrits": 37, "minutage": "9 phrases, 8 coups, 0 pauses"}

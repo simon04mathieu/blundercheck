@@ -1,14 +1,14 @@
 {
  "nom": "pirc_fou_f7_dame_piegee_1",
  "tempo": 1.0,
- "duree_s": 12.72,
+ "duree_s": 12.74,
  "hook": {
   "texte": "His knight blocks his bishop:|sacrifice yours, or push a pawn?",
-  "fin": 3.58
+  "fin": 3.6
  },
  "question": {
   "texte": "His knight blocks his bishop:|sacrifice yours, or push a pawn?",
-  "t": 9.52
+  "t": 9.54
  },
  "phrases": [
   {
@@ -20,31 +20,31 @@
    "texte": "Sacrifice yours or push?"
   },
   {
-   "t": 3.58,
+   "t": 3.6,
    "texte": "Sacrifice!"
   },
   {
-   "t": 4.33,
+   "t": 4.37,
    "texte": "His king takes."
   },
   {
-   "t": 5.34,
+   "t": 5.38,
    "texte": "Knight check!"
   },
   {
-   "t": 6.05,
+   "t": 6.09,
    "texte": "He steps back."
   },
   {
-   "t": 7.06,
+   "t": 7.1,
    "texte": "Knight jumps in she's trapped!"
   },
   {
-   "t": 8.64,
+   "t": 8.7,
    "texte": "He hopes but the knight takes the queen for free."
   },
   {
-   "t": 11.46,
+   "t": 11.5,
    "texte": "So watch out when"
   }
  ],
@@ -55,37 +55,37 @@
    "badge": "gaffe"
   },
   {
-   "t": 4.33,
+   "t": 3.6,
    "coup": "Bxf7+",
    "badge": "brillant"
   },
   {
-   "t": 5.13,
+   "t": 4.83,
    "coup": "Kxf7",
    "badge": null
   },
   {
-   "t": 5.93,
+   "t": 5.66,
    "coup": "Ng5+",
    "badge": null
   },
   {
-   "t": 6.73,
+   "t": 6.46,
    "coup": "Ke8",
    "badge": null
   },
   {
-   "t": 7.99,
+   "t": 8.03,
    "coup": "Ne6",
    "badge": null
   },
   {
-   "t": 8.79,
+   "t": 8.83,
    "coup": "Ndf6",
    "badge": null
   },
   {
-   "t": 9.67,
+   "t": 9.73,
    "coup": "Nxd8",
    "badge": null
   }
@@ -109,71 +109,71 @@
    "type": "fleches"
   },
   {
-   "t": 2.45,
+   "t": 2.47,
    "type": "sticker"
   },
   {
-   "t": 3.58,
+   "t": 2.47,
    "type": "fleches"
   },
   {
-   "t": 3.58,
+   "t": 3.6,
+   "type": "coup"
+  },
+  {
+   "t": 4.83,
+   "type": "coup"
+  },
+  {
+   "t": 5.38,
+   "type": "fleches"
+  },
+  {
+   "t": 5.38,
    "type": "zoom"
   },
   {
-   "t": 4.33,
+   "t": 5.66,
    "type": "coup"
   },
   {
-   "t": 5.13,
+   "t": 6.46,
    "type": "coup"
   },
   {
-   "t": 5.68,
+   "t": 7.23,
    "type": "fleches"
   },
   {
-   "t": 5.93,
+   "t": 8.03,
    "type": "coup"
   },
   {
-   "t": 6.73,
-   "type": "coup"
-  },
-  {
-   "t": 7.5,
-   "type": "fleches"
-  },
-  {
-   "t": 7.99,
-   "type": "coup"
-  },
-  {
-   "t": 7.99,
+   "t": 8.03,
    "type": "sticker"
   },
   {
-   "t": 7.99,
+   "t": 8.03,
    "type": "zoom"
   },
   {
-   "t": 8.79,
+   "t": 8.83,
    "type": "coup"
   },
   {
-   "t": 9.3,
+   "t": 9.34,
    "type": "fleches"
   },
   {
-   "t": 9.67,
+   "t": 9.73,
    "type": "coup"
   },
   {
-   "t": 9.67,
+   "t": 9.73,
    "type": "sticker"
   },
   {
-   "t": 12.11,
+   "t": 12.15,
    "type": "position"
   }
  ],
