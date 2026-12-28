@@ -6860,3 +6860,6 @@
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "237"}
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "237"}
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "237"}
+{"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "237"}
+### 2026-12-28 12:01 publications/youtube/pirc_fou_f7_dame_piegee_1.json
+{"id": "MRDZmvuHX2Q", "url": "https://www.youtube.com/shorts/MRDZmvuHX2Q", "statut": "public", "publier_le": null}
