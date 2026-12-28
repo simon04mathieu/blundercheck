@@ -1,14 +1,14 @@
 {
  "nom": "pirc_fou_f7_dame_piegee_1_fr",
  "tempo": 1.0,
- "duree_s": 14.66,
+ "duree_s": 14.85,
  "hook": {
   "texte": "Son cavalier bloque son fou :|tu sacrifies le tien, ou tu pousses un pion ?",
-  "fin": 4.42
+  "fin": 4.2
  },
  "question": {
   "texte": "Son cavalier bloque son fou :|tu sacrifies le tien, ou tu pousses un pion ?",
-  "t": 11.46
+  "t": 11.65
  },
  "phrases": [
   {
@@ -16,35 +16,35 @@
    "texte": "Son cavalier bloque son fou."
   },
   {
-   "t": 1.67,
-   "texte": "Tu sacrifies le tien, ou tu pousses ?"
+   "t": 1.71,
+   "texte": "Sacrifier, ou pousser ?"
   },
   {
-   "t": 4.42,
+   "t": 4.2,
    "texte": "Sacrifie !"
   },
   {
-   "t": 5.17,
+   "t": 5.06,
    "texte": "Son roi prend."
   },
   {
-   "t": 6.54,
+   "t": 6.15,
    "texte": "Échec du cavalier !"
   },
   {
-   "t": 7.77,
+   "t": 7.48,
    "texte": "Il recule."
   },
   {
-   "t": 8.5,
+   "t": 8.17,
    "texte": "Ton cavalier saute : sa dame est piégée !"
   },
   {
-   "t": 10.66,
+   "t": 10.31,
    "texte": "Il espère mais il prend la dame gratuit."
   },
   {
-   "t": 13.11,
+   "t": 13.16,
    "texte": "Alors méfie-toi quand"
   }
  ],
@@ -55,37 +55,37 @@
    "badge": "gaffe"
   },
   {
-   "t": 5.17,
+   "t": 4.2,
    "coup": "Bxf7+",
    "badge": "brillant"
   },
   {
-   "t": 6.07,
+   "t": 5.64,
    "coup": "Kxf7",
    "badge": null
   },
   {
-   "t": 6.92,
+   "t": 6.63,
    "coup": "Ng5+",
    "badge": null
   },
   {
-   "t": 7.89,
+   "t": 7.56,
    "coup": "Ke8",
    "badge": null
   },
   {
-   "t": 9.61,
+   "t": 9.22,
    "coup": "Ne6",
    "badge": null
   },
   {
-   "t": 10.82,
+   "t": 10.55,
    "coup": "Ndf6",
    "badge": null
   },
   {
-   "t": 12.07,
+   "t": 11.86,
    "coup": "Nxd8",
    "badge": null
   }
@@ -105,75 +105,75 @@
    "type": "zoom"
   },
   {
-   "t": 1.67,
+   "t": 1.71,
    "type": "fleches"
   },
   {
-   "t": 2.89,
+   "t": 2.43,
    "type": "sticker"
   },
   {
-   "t": 4.42,
+   "t": 2.43,
    "type": "fleches"
   },
   {
-   "t": 4.42,
+   "t": 4.2,
+   "type": "coup"
+  },
+  {
+   "t": 5.64,
+   "type": "coup"
+  },
+  {
+   "t": 6.15,
+   "type": "fleches"
+  },
+  {
+   "t": 6.15,
    "type": "zoom"
   },
   {
-   "t": 5.17,
+   "t": 6.63,
    "type": "coup"
   },
   {
-   "t": 6.07,
+   "t": 7.56,
    "type": "coup"
   },
   {
-   "t": 6.54,
+   "t": 8.17,
    "type": "fleches"
   },
   {
-   "t": 6.92,
+   "t": 9.22,
    "type": "coup"
   },
   {
-   "t": 7.89,
-   "type": "coup"
-  },
-  {
-   "t": 8.5,
-   "type": "fleches"
-  },
-  {
-   "t": 9.61,
-   "type": "coup"
-  },
-  {
-   "t": 9.61,
+   "t": 9.22,
    "type": "sticker"
   },
   {
-   "t": 9.61,
+   "t": 9.22,
    "type": "zoom"
   },
   {
-   "t": 10.82,
+   "t": 10.55,
    "type": "coup"
   },
   {
-   "t": 11.61,
+   "t": 11.3,
    "type": "fleches"
   },
   {
-   "t": 12.07,
+   "t": 11.86,
    "type": "coup"
   },
   {
-   "t": 12.07,
+   "t": 11.86,
    "type": "sticker"
   },
   {
-   "t": 13.86,
+   "t": 13.96,
    "type": "position"
   }
  ],

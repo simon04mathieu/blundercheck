@@ -2910,3 +2910,7 @@
     voix réutilisée (0 crédit)
     silences coupés : voix 19.52 s -> 12.64 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/pirc_fou_f7_dame_piegee_1.mp4 {"voix_brute_s": 12.6, "tempo": 1.0, "video_s": 12.7, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "kitty_down_the_stairs.mp3", "mots_transcrits": 37, "minutage": "9 phrases, 8 coups, 0 pauses"}
+### commandes/perso_pirc_fou_f7_dame_piegee_1_fr.json
+    voix générée : 216 caractères
+    silences coupés : voix 21.84 s -> 14.73 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/pirc_fou_f7_dame_piegee_1_fr.mp4 {"voix_brute_s": 14.7, "tempo": 1.0, "video_s": 14.8, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "losing_your_marbles.mp3", "mots_transcrits": 37, "minutage": "9 phrases, 8 coups, 0 pauses"}
