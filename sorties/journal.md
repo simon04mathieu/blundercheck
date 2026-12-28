@@ -2914,3 +2914,7 @@
     voix générée : 216 caractères
     silences coupés : voix 21.84 s -> 14.73 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/pirc_fou_f7_dame_piegee_1_fr.mp4 {"voix_brute_s": 14.7, "tempo": 1.0, "video_s": 14.8, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "losing_your_marbles.mp3", "mots_transcrits": 37, "minutage": "9 phrases, 8 coups, 0 pauses"}
+### commandes/perso_qgd_marshall_decouverte_d4_1_fr.json
+    voix générée : 176 caractères
+    silences coupés : voix 15.76 s -> 10.41 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/qgd_marshall_decouverte_d4_1_fr.mp4 {"voix_brute_s": 10.4, "tempo": 1.0, "video_s": 10.5, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "kitty_down_the_stairs.mp3", "mots_transcrits": 32, "minutage": "9 phrases, 6 coups, 0 pauses"}
