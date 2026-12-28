@@ -503,3 +503,5 @@
 ÉCHEC : Meta POST https://rupload.facebook.com/video-upload/v27.0/1826029228697143 -> 422 : {"debug_info":{"retriable":false,"type":"FileUrlProcessingError","message":"Unable to fetch media from URL, got status code: 503 Service Unavailable"}}
 ### 2026-12-28 09:11 publications/facebook/qgd_marshall_decouverte_d4_1.json
 {"reseau": "facebook", "id": "1758585715898361", "ok": true}
+### 2026-12-28 12:02 publications/facebook/pirc_fou_f7_dame_piegee_1.json
+{"reseau": "facebook", "id": "1742595504235485", "ok": true}
