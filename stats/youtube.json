@@ -1,5 +1,5 @@
 {
- "date": "2026-12-28T12:01:30.176701+00:00",
+ "date": "2026-12-28T12:11:22.734290+00:00",
  "chaine": {
   "id": "UCOeNkeulS5bvT5MQ9ZjhqmA",
   "nom": "BlunderCheck",
@@ -7,12 +7,21 @@
   "uploads": "UUOeNkeulS5bvT5MQ9ZjhqmA"
  },
  "videos": {
+  "MRDZmvuHX2Q": {
+   "titre": "His knight blocks his bishop: sacrifice yours, or push a pawn? ♟️ #chess #shorts",
+   "publiee": "2026-12-28T12:02:06Z",
+   "statut": "public",
+   "duree": "PT13S",
+   "vues": 6,
+   "jaime": 0,
+   "commentaires": 0
+  },
   "oPqMQCxv-9E": {
    "titre": "He takes your pawn: take his knight, or check? ♟️ #chess #shorts",
    "publiee": "2026-12-28T09:01:54Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 1087,
+   "vues": 1114,
    "jaime": 9,
    "commentaires": 0
   },
@@ -21,7 +30,7 @@
    "publiee": "2026-12-27T18:01:46Z",
    "statut": "public",
    "duree": "PT12S",
-   "vues": 3081,
+   "vues": 3110,
    "jaime": 6,
    "commentaires": 0
   },
@@ -30,7 +39,7 @@
    "publiee": "2026-12-27T15:01:41Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 1306,
+   "vues": 1301,
    "jaime": 5,
    "commentaires": 0
   },
@@ -48,7 +57,7 @@
    "publiee": "2026-12-27T09:01:48Z",
    "statut": "public",
    "duree": "PT16S",
-   "vues": 1902,
+   "vues": 1889,
    "jaime": 5,
    "commentaires": 0
   },
@@ -57,7 +66,7 @@
    "publiee": "2026-12-26T18:01:49Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 1429,
+   "vues": 1436,
    "jaime": 11,
    "commentaires": 2
   },
@@ -66,7 +75,7 @@
    "publiee": "2026-12-26T15:01:47Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 1619,
+   "vues": 1615,
    "jaime": 8,
    "commentaires": 0
   },
@@ -75,7 +84,7 @@
    "publiee": "2026-12-26T12:01:46Z",
    "statut": "public",
    "duree": "PT12S",
-   "vues": 1569,
+   "vues": 1571,
    "jaime": 6,
    "commentaires": 0
   },
@@ -84,7 +93,7 @@
    "publiee": "2026-12-26T09:01:48Z",
    "statut": "public",
    "duree": "PT10S",
-   "vues": 8173,
+   "vues": 8143,
    "jaime": 17,
    "commentaires": 0
   },
@@ -93,7 +102,7 @@
    "publiee": "2026-12-25T18:01:56Z",
    "statut": "public",
    "duree": "PT14S",
-   "vues": 4622,
+   "vues": 4669,
    "jaime": 10,
    "commentaires": 2
   },
@@ -111,7 +120,7 @@
    "publiee": "2026-12-25T12:02:02Z",
    "statut": "public",
    "duree": "PT12S",
-   "vues": 3740,
+   "vues": 3741,
    "jaime": 3,
    "commentaires": 0
   },
@@ -120,7 +129,7 @@
    "publiee": "2026-12-25T09:01:49Z",
    "statut": "public",
    "duree": "PT10S",
-   "vues": 3557,
+   "vues": 3559,
    "jaime": 7,
    "commentaires": 0
   },
@@ -147,7 +156,7 @@
    "publiee": "2026-12-24T12:02:01Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 5262,
+   "vues": 5268,
    "jaime": 11,
    "commentaires": 0
   },
@@ -192,7 +201,7 @@
    "publiee": "2026-12-21T15:01:50Z",
    "statut": "public",
    "duree": "PT13S",
-   "vues": 3325,
+   "vues": 3326,
    "jaime": 10,
    "commentaires": 0
   },
@@ -1797,15 +1806,6 @@
    "vues": 29047,
    "jaime": 287,
    "commentaires": 9
-  },
-  "yRfAQhfQLBw": {
-   "titre": "Black castles. What does White play? ♟️ #chess #shorts",
-   "publiee": "2026-11-06T20:35:02Z",
-   "statut": "public",
-   "duree": "PT48S",
-   "vues": 21,
-   "jaime": 1,
-   "commentaires": 0
   }
  }
 }
