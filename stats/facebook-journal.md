@@ -507,3 +507,5 @@
 {"reseau": "facebook", "id": "1742595504235485", "ok": true}
 ### 2026-12-28 15:01 publications/facebook/orthoschnapp_double_attaque_b7_1.json
 {"reseau": "facebook", "id": "1159317220061360", "ok": true}
+### 2026-12-28 18:02 publications/facebook/bishops_boi_clouage_e4_1.json
+{"reseau": "facebook", "id": "1401394188628036", "ok": true}
