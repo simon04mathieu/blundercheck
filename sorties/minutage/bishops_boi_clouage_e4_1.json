@@ -1,0 +1,151 @@
+{
+ "nom": "bishops_boi_clouage_e4_1",
+ "tempo": 1.0,
+ "duree_s": 11.12,
+ "hook": {
+  "texte": "His queen takes your pawn:|take her, or sacrifice your bishop?",
+  "fin": 2.9
+ },
+ "question": {
+  "texte": "His queen takes your pawn:|take her, or sacrifice your bishop?",
+  "t": 7.92
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "His queen takes your pawn."
+  },
+  {
+   "t": 1.49,
+   "texte": "Take her or sacrifice?"
+  },
+  {
+   "t": 2.9,
+   "texte": "Take her!"
+  },
+  {
+   "t": 3.65,
+   "texte": "His knight takes back."
+  },
+  {
+   "t": 4.76,
+   "texte": "Now your rook steps up the knight is pinned!"
+  },
+  {
+   "t": 7.1,
+   "texte": "He castles but your rook takes it for free."
+  },
+  {
+   "t": 9.72,
+   "texte": "So stay calm when"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "Qxe4",
+   "badge": "gaffe"
+  },
+  {
+   "t": 3.65,
+   "coup": "Qxe4+",
+   "badge": null
+  },
+  {
+   "t": 4.45,
+   "coup": "Nxe4",
+   "badge": null
+  },
+  {
+   "t": 6.19,
+   "coup": "Re1",
+   "badge": null
+  },
+  {
+   "t": 7.22,
+   "coup": "O-O",
+   "badge": null
+  },
+  {
+   "t": 8.35,
+   "coup": "Rxe4",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 1.49,
+   "type": "fleches"
+  },
+  {
+   "t": 1.95,
+   "type": "sticker"
+  },
+  {
+   "t": 2.9,
+   "type": "fleches"
+  },
+  {
+   "t": 2.9,
+   "type": "zoom"
+  },
+  {
+   "t": 3.65,
+   "type": "coup"
+  },
+  {
+   "t": 4.45,
+   "type": "coup"
+  },
+  {
+   "t": 5.2,
+   "type": "fleches"
+  },
+  {
+   "t": 6.19,
+   "type": "coup"
+  },
+  {
+   "t": 6.19,
+   "type": "sticker"
+  },
+  {
+   "t": 6.19,
+   "type": "zoom"
+  },
+  {
+   "t": 7.22,
+   "type": "coup"
+  },
+  {
+   "t": 7.87,
+   "type": "fleches"
+  },
+  {
+   "t": 8.35,
+   "type": "coup"
+  },
+  {
+   "t": 8.35,
+   "type": "sticker"
+  },
+  {
+   "t": 10.53,
+   "type": "position"
+  }
+ ],
+ "musique": "got_him_from_behind.mp3"
+}

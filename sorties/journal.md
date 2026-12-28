@@ -2876,3 +2876,8 @@
 ## 2026-12-27 21:40 UTC · pièges · run 52175542135
 ### commandes/pieges/reserve_10.json
     OK stock/pieges-candidats.md : 6 nouveaux pièges ajoutés, 111 en réserve ; écartés : {'export refusé': 3, 'déjà en réserve': 90, 'variété': 122, 'gain < 3 pions': 1, 'pas une faute': 1}
+## 2026-12-28 00:05 UTC · run 52192177944
+### commandes/perso_bishops_boi_clouage_e4_1.json
+    Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+    silences coupés : voix 16.48 s -> 11.04 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/bishops_boi_clouage_e4_1.mp4 {"voix_brute_s": 11.0, "tempo": 1.0, "video_s": 11.1, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "got_him_from_behind.mp3", "mots_transcrits": 37, "minutage": "7 phrases, 6 coups, 0 pauses"}
