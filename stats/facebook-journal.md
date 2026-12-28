@@ -498,3 +498,6 @@
 {"reseau": "facebook", "id": "1850922179938793", "ok": true}
 ### 2026-12-27 18:02 publications/facebook/zukertort_fourchette_a5_1.json
 {"reseau": "facebook", "id": "1506220694264925", "ok": true}
+### 2026-12-28 09:01 publications/facebook/qgd_marshall_decouverte_d4_1.json
+ÉCHEC :
+ÉCHEC : Meta POST https://rupload.facebook.com/video-upload/v27.0/1826029228697143 -> 422 : {"debug_info":{"retriable":false,"type":"FileUrlProcessingError","message":"Unable to fetch media from URL, got status code: 503 Service Unavailable"}}
