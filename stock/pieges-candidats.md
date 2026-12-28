@@ -1,6 +1,6 @@
 # Pièges candidats (réserve du Scénariste)
 
-*Généré le 27/12/2026 par `outils/chercher_pieges.py` (puzzles Lichess, CC0) : pièges d'ouverture à mat où de vrais joueurs
+*Généré le 28/12/2026 par `outils/chercher_pieges.py` (puzzles Lichess, CC0) : pièges d'ouverture à mat où de vrais joueurs
 tombent souvent (puzzle classé 1400-2100, idéal ≈ 1750 ; mat en 3 à 5+ **ou gain d'une pièce**, 3 à 8 coups par camp ; réserve cumulée, jamais écrasée). Ligne vérifiée python-chess + Stockfish 1 s. « Déjà fait » = d'après `marketing/deja-fait.md`.
 **Variété (Simon, 31/10)** : au plus 1 piège par motif + pièce finale, au plus 1 sacrifice de dame par recherche (Simon, 3/11) ; le Scénariste ne répète pas le motif ni la pièce qui mate de la veille.
 Le Scénariste prend d'abord les « non » ; « fr » seul = jumeau EN possible, et inversement.*
@@ -118,3 +118,8 @@ Le Scénariste prend d'abord les « non » ; « fr » seul = jumeau EN possible,
 | 109 | Italian Game Giuoco Piano | 2 | 1754 | gain | discoveredAttack | gain | non | noirs | Na4?? (Bxd4) | `fen:r1bqk2r/1pp2pp1/p2p1n1p/2b1p3/2BnP3/P1NPBN1P/1PP2PP1/R2QK2R_w_KQkq_-_3_9 Na4 Nxf3+ Qxf3 Bxe3 Qxe3 b5` | non |
 | 110 | Modern Defense Standard Line | 2 | 1926 | mat en 3 | backRankMate | tour | oui | blancs | dxe3?? (e5) | `fen:r1bqk2r/pp2npbp/2n1p1p1/1NP5/3pP3/4BP2/PPPQ2PP/2KR1BNR_b_kq_-_1_9 dxe3 Qxd8+ Nxd8 Nc7+ Kf8 Rxd8#` | non |
 | 111 | Scandinavian Defense Blackburne-Kloosterboer Gambit | 2 | 1780 | gain | pin | gain | non | noirs | b3?? (d4) | `fen:r2q1rk1/pb1n1ppp/8/1Bb5/8/8/PPPP1PPP/RNBQ1RK1_w_-_-_0_10 b3 Qg5 Qf3 Bxf3` | non |
+| 112 | Caro-Kann Defense Other variations | 3 | 1573 | gain | fork | gain | non | blancs | Bd6?? (Nc6) | `fen:rn1qkbnr/pp3ppp/4p3/3p4/6b1/2P2N2/PP1PBPPP/RNBQ1RK1_b_kq_-_0_6 Bd6 Qa4+ Kf8 Qxg4` | non |
+| 113 | Indian Defense Other variations | 2 | 1966 | gain | trappedPiece | gain | non | blancs | Rc8?? (Qc7) | `fen:r2qr1k1/pb1nppbp/1p1p1np1/8/2BP1B2/2P2N1P/PP1N1PP1/R2QR1K1_b_-_-_7_12 Rc8 Bxf7+ Kxf7 Ng5+ Kg8 Ne6 Bd5 Nxd8` | non |
+| 114 | Sicilian Defense French Variation | 2 | 1759 | gain | attraction | gain | non | blancs | Nxe4?? (Qa5+) | `fen:r1bqk2r/1p1p1ppp/p1nQ1n2/4p1B1/2B1P3/8/PPP2PPP/RN2K2R_b_KQkq_-_2_9 Nxe4 Bxf7+ Kxf7 Qd5+ Ke8 Bxd8` | non |
+| 115 | Caro-Kann Defense Other variations | 2 | 1722 | gain | discoveredAttack | gain | non | blancs | h6?? (Nbd7) | `fen:rnbqkb1r/pp2pppp/2p2n2/6N1/8/2NB4/PPP2PPP/R1BQK2R_b_KQkq_-_2_6 h6 Nxf7 Kxf7 Bg6+ Kxg6 Qxd8` | non |
+| 116 | Zukertort Opening Kingside Fianchetto | 2 | 1774 | mat en 2 | autre | fou | oui | blancs | Nxd4?? (f6) | `fen:r1bqk2r/ppp1np1p/2np2p1/3N2B1/2PQP3/8/PP3PPP/R3KB1R_b_KQkq_-_0_9 Nxd4 Nf6+ Kf8 Bh6#` | en/fr |

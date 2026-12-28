@@ -2918,3 +2918,6 @@
     voix générée : 176 caractères
     silences coupés : voix 15.76 s -> 10.41 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/qgd_marshall_decouverte_d4_1_fr.mp4 {"voix_brute_s": 10.4, "tempo": 1.0, "video_s": 10.5, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "kitty_down_the_stairs.mp3", "mots_transcrits": 32, "minutage": "9 phrases, 6 coups, 0 pauses"}
+## 2026-12-28 21:54 UTC · pièges · run 52393587550
+### commandes/pieges/reserve_11.json
+    OK stock/pieges-candidats.md : 5 nouveaux pièges ajoutés, 116 en réserve ; écartés : {'export refusé': 3, 'déjà en réserve': 96, 'variété': 117, 'gain < 3 pions': 1, 'pas une faute': 1}
