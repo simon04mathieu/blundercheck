@@ -14,7 +14,7 @@
 (function(){try{
 var P='appli',u=new URL(location.href),q=u.searchParams,s=(q.get('src')||'').toLowerCase(),ok=/^[a-z0-9][a-z0-9-]{0,29}$/,ls=null;
 try{ls=window.localStorage;}catch(e){}
-if(!ok.test(s))s=P==='tiktok'?'tiktok':'';
+if(!ok.test(s))s=P==='tiktok'?'tiktok':'';if(!s){try{var h=new URL(document.referrer).hostname;if(/(^|\.)(youtube\.com|youtu\.be)$/.test(h))s='youtube-en';}catch(e){}}
 var c=document.cookie.match(/(?:^|;\s*)bc_src=([a-z0-9-]{1,30})/);
 var sec=location.protocol==='https:'?'; Secure':'',moi=q.has('admin'),rf=(q.get('ref')||'').toLowerCase();
 if(/^[a-z2-9]{7}$/.test(rf)){document.cookie='bc_ref='+rf+'; Path=/; Max-Age=2592000; SameSite=Lax'+sec;if(!s)s='parrainage';}
