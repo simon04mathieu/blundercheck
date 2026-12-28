@@ -1,0 +1,29 @@
+{
+ "legende": "Son cavalier bloque son fou : tu sacrifies le tien, ou tu pousses un pion ? 👇 3...Cd7?? 4.Fxf7+! Rxf7 5.Cg5+ Re8 6.Ce6 et la dame est piégée (Défense Pirc ; 3...Cf6 était le coup) Un piège d'échecs par jour.\n\n#echecs #chess #echecsfr",
+ "envoyer_apres": "2026-12-28T19:00:00+01:00",
+ "fichier": "sorties/pirc_fou_f7_dame_piegee_1_fr.mp4",
+ "concept": "pirc_fou_f7_dame_piegee",
+ "format": "TACTIQUE",
+ "langue": "fr",
+ "duree": 14.8,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "sacrifice du fou, dame piégée",
+  "langue": "fr",
+  "duree_s": 15,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "pirc_fou_f7_dame_piegee",
+  "niveau": "900-1500",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 32,
+  "look": "ardoise",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}

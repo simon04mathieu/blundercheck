@@ -1,0 +1,29 @@
+{
+ "legende": "His knight blocks his bishop: sacrifice yours, or push a pawn? 👇 3...Nd7?? 4.Bxf7+! Kxf7 5.Ng5+ Ke8 6.Ne6 and the queen is trapped (Pirc Defense; 3...Nf6 was the move)\n\n#chess #chesstactics #chesstraps",
+ "envoyer_apres": "2026-12-28T13:00:00+01:00",
+ "fichier": "sorties/pirc_fou_f7_dame_piegee_1.mp4",
+ "concept": "pirc_fou_f7_dame_piegee",
+ "format": "TACTIQUE",
+ "langue": "en",
+ "duree": 12.7,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "sacrifice du fou, dame piégée",
+  "langue": "en",
+  "duree_s": 13,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "pirc_fou_f7_dame_piegee",
+  "niveau": "900-1500",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 32,
+  "look": "emeraude",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}

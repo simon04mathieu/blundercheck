@@ -1,0 +1,29 @@
+{
+ "legende": "His queen takes your pawn: take her, or sacrifice your bishop? 👇 7...Qxe4?? 8.Qxe4+ Nxe4 9.Re1! pins the knight and wins it (Bishop's Opening; 7...Nc6 was the move; 8.Bxf7+? loses)\n\n#chess #chesstactics #chesstraps",
+ "envoyer_apres": "2026-12-28T19:00:00+01:00",
+ "fichier": "sorties/bishops_boi_clouage_e4_1.mp4",
+ "concept": "bishops_boi_clouage_e4",
+ "format": "TACTIQUE",
+ "langue": "en",
+ "duree": 11.1,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "échange de dames, clouage, pièce gagnée",
+  "langue": "en",
+  "duree_s": 11,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "bishops_boi_clouage_e4",
+  "niveau": "1100-1700",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 28,
+  "look": "bois",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}
