@@ -1,0 +1,155 @@
+{
+ "nom": "qgd_marshall_decouverte_d4_1",
+ "tempo": 1.0,
+ "duree_s": 10.27,
+ "hook": {
+  "texte": "He takes your pawn:|take his knight, or check?",
+  "fin": 2.38
+ },
+ "question": {
+  "texte": "He takes your pawn:|take his knight, or check?",
+  "t": 7.07
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "He takes your pawn."
+  },
+  {
+   "t": 1.07,
+   "texte": "Take his knight or check?"
+  },
+  {
+   "t": 2.38,
+   "texte": "Take it!"
+  },
+  {
+   "t": 3.19,
+   "texte": "His queen takes back."
+  },
+  {
+   "t": 4.36,
+   "texte": "Now check!"
+  },
+  {
+   "t": 5.03,
+   "texte": "Your queen sees hers."
+  },
+  {
+   "t": 6.24,
+   "texte": "He blocks."
+  },
+  {
+   "t": 6.81,
+   "texte": "Queen takes queen just like that!"
+  },
+  {
+   "t": 8.77,
+   "texte": "So stay sharp when"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "Nxd4",
+   "badge": "gaffe"
+  },
+  {
+   "t": 3.19,
+   "coup": "Nxd4",
+   "badge": null
+  },
+  {
+   "t": 3.99,
+   "coup": "Qxd4",
+   "badge": null
+  },
+  {
+   "t": 5.03,
+   "coup": "Bb5+",
+   "badge": null
+  },
+  {
+   "t": 6.4,
+   "coup": "Bd7",
+   "badge": null
+  },
+  {
+   "t": 7.2,
+   "coup": "Qxd4",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 1.07,
+   "type": "fleches"
+  },
+  {
+   "t": 1.63,
+   "type": "sticker"
+  },
+  {
+   "t": 2.38,
+   "type": "fleches"
+  },
+  {
+   "t": 3.19,
+   "type": "coup"
+  },
+  {
+   "t": 3.99,
+   "type": "coup"
+  },
+  {
+   "t": 4.78,
+   "type": "fleches"
+  },
+  {
+   "t": 5.03,
+   "type": "coup"
+  },
+  {
+   "t": 5.03,
+   "type": "sticker"
+  },
+  {
+   "t": 5.03,
+   "type": "zoom"
+  },
+  {
+   "t": 5.03,
+   "type": "fleches"
+  },
+  {
+   "t": 6.4,
+   "type": "coup"
+  },
+  {
+   "t": 7.2,
+   "type": "coup"
+  },
+  {
+   "t": 7.2,
+   "type": "sticker"
+  },
+  {
+   "t": 9.65,
+   "type": "position"
+  }
+ ],
+ "musique": "chicago.mp3"
+}
