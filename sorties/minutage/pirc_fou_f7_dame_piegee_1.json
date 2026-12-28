@@ -1,0 +1,181 @@
+{
+ "nom": "pirc_fou_f7_dame_piegee_1",
+ "tempo": 1.0,
+ "duree_s": 12.72,
+ "hook": {
+  "texte": "His knight blocks his bishop:|sacrifice yours, or push a pawn?",
+  "fin": 3.58
+ },
+ "question": {
+  "texte": "His knight blocks his bishop:|sacrifice yours, or push a pawn?",
+  "t": 9.52
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "His knight blocks his bishop."
+  },
+  {
+   "t": 1.51,
+   "texte": "Sacrifice yours or push?"
+  },
+  {
+   "t": 3.58,
+   "texte": "Sacrifice!"
+  },
+  {
+   "t": 4.33,
+   "texte": "His king takes."
+  },
+  {
+   "t": 5.34,
+   "texte": "Knight check!"
+  },
+  {
+   "t": 6.05,
+   "texte": "He steps back."
+  },
+  {
+   "t": 7.06,
+   "texte": "Knight jumps in she's trapped!"
+  },
+  {
+   "t": 8.64,
+   "texte": "He hopes but the knight takes the queen for free."
+  },
+  {
+   "t": 11.46,
+   "texte": "So watch out when"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "Nd7",
+   "badge": "gaffe"
+  },
+  {
+   "t": 4.33,
+   "coup": "Bxf7+",
+   "badge": "brillant"
+  },
+  {
+   "t": 5.13,
+   "coup": "Kxf7",
+   "badge": null
+  },
+  {
+   "t": 5.93,
+   "coup": "Ng5+",
+   "badge": null
+  },
+  {
+   "t": 6.73,
+   "coup": "Ke8",
+   "badge": null
+  },
+  {
+   "t": 7.99,
+   "coup": "Ne6",
+   "badge": null
+  },
+  {
+   "t": 8.79,
+   "coup": "Ndf6",
+   "badge": null
+  },
+  {
+   "t": 9.67,
+   "coup": "Nxd8",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 1.51,
+   "type": "fleches"
+  },
+  {
+   "t": 2.45,
+   "type": "sticker"
+  },
+  {
+   "t": 3.58,
+   "type": "fleches"
+  },
+  {
+   "t": 3.58,
+   "type": "zoom"
+  },
+  {
+   "t": 4.33,
+   "type": "coup"
+  },
+  {
+   "t": 5.13,
+   "type": "coup"
+  },
+  {
+   "t": 5.68,
+   "type": "fleches"
+  },
+  {
+   "t": 5.93,
+   "type": "coup"
+  },
+  {
+   "t": 6.73,
+   "type": "coup"
+  },
+  {
+   "t": 7.5,
+   "type": "fleches"
+  },
+  {
+   "t": 7.99,
+   "type": "coup"
+  },
+  {
+   "t": 7.99,
+   "type": "sticker"
+  },
+  {
+   "t": 7.99,
+   "type": "zoom"
+  },
+  {
+   "t": 8.79,
+   "type": "coup"
+  },
+  {
+   "t": 9.3,
+   "type": "fleches"
+  },
+  {
+   "t": 9.67,
+   "type": "coup"
+  },
+  {
+   "t": 9.67,
+   "type": "sticker"
+  },
+  {
+   "t": 12.11,
+   "type": "position"
+  }
+ ],
+ "musique": "kitty_down_the_stairs.mp3"
+}
