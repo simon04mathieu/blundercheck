@@ -1,0 +1,159 @@
+{
+ "nom": "qgd_marshall_decouverte_d4_1_fr",
+ "tempo": 1.0,
+ "duree_s": 12.47,
+ "hook": {
+  "texte": "Il prend ton pion :|tu prends son cavalier, ou échec ?",
+  "fin": 4.04
+ },
+ "question": {
+  "texte": "Il prend ton pion :|tu prends son cavalier, ou échec ?",
+  "t": 9.27
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "Il prend ton pion."
+  },
+  {
+   "t": 1.11,
+   "texte": "Tu prends son cavalier, ou échec ?"
+  },
+  {
+   "t": 4.04,
+   "texte": "Prends !"
+  },
+  {
+   "t": 4.55,
+   "texte": "Sa dame reprend."
+  },
+  {
+   "t": 5.6,
+   "texte": "Maintenant échec !"
+  },
+  {
+   "t": 6.97,
+   "texte": "Ta dame voit la sienne."
+  },
+  {
+   "t": 8.18,
+   "texte": "Il bloque."
+  },
+  {
+   "t": 8.79,
+   "texte": "Dame prend dame d'un coup !"
+  },
+  {
+   "t": 10.47,
+   "texte": "Alors reste vigilant quand"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "Nxd4",
+   "badge": "gaffe"
+  },
+  {
+   "t": 4.55,
+   "coup": "Nxd4",
+   "badge": null
+  },
+  {
+   "t": 5.35,
+   "coup": "Qxd4",
+   "badge": null
+  },
+  {
+   "t": 6.97,
+   "coup": "Bb5+",
+   "badge": null
+  },
+  {
+   "t": 8.28,
+   "coup": "Bd7",
+   "badge": null
+  },
+  {
+   "t": 9.19,
+   "coup": "Qxd4",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 1.11,
+   "type": "fleches"
+  },
+  {
+   "t": 2.65,
+   "type": "sticker"
+  },
+  {
+   "t": 4.04,
+   "type": "fleches"
+  },
+  {
+   "t": 4.04,
+   "type": "zoom"
+  },
+  {
+   "t": 4.55,
+   "type": "coup"
+  },
+  {
+   "t": 5.35,
+   "type": "coup"
+  },
+  {
+   "t": 5.94,
+   "type": "fleches"
+  },
+  {
+   "t": 6.97,
+   "type": "coup"
+  },
+  {
+   "t": 6.97,
+   "type": "sticker"
+  },
+  {
+   "t": 6.97,
+   "type": "zoom"
+  },
+  {
+   "t": 6.97,
+   "type": "fleches"
+  },
+  {
+   "t": 8.28,
+   "type": "coup"
+  },
+  {
+   "t": 9.19,
+   "type": "coup"
+  },
+  {
+   "t": 9.19,
+   "type": "sticker"
+  },
+  {
+   "t": 11.82,
+   "type": "position"
+  }
+ ],
+ "musique": "kitty_down_the_stairs.mp3"
+}
