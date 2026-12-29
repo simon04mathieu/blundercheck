@@ -1,0 +1,129 @@
+{
+ "nom": "mcdonnell_fourchette_roi_fou_d4_1",
+ "tempo": 1.0,
+ "duree_s": 9.52,
+ "hook": {
+  "texte": "His pawn hits yours:|take it, or check?",
+  "fin": 2.4
+ },
+ "question": {
+  "texte": "His pawn hits yours:|take it, or check?",
+  "t": 6.32
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "His pawn hits yours."
+  },
+  {
+   "t": 1.35,
+   "texte": "Take it or check?"
+  },
+  {
+   "t": 2.4,
+   "texte": "Check!"
+  },
+  {
+   "t": 3.01,
+   "texte": "And the queen hits his bishop too."
+  },
+  {
+   "t": 4.98,
+   "texte": "His king runs."
+  },
+  {
+   "t": 5.87,
+   "texte": "Queen takes the bishop, for free!"
+  },
+  {
+   "t": 8.02,
+   "texte": "So look for forks when"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "f5",
+   "badge": "gaffe"
+  },
+  {
+   "t": 2.4,
+   "coup": "Qd4+",
+   "badge": null
+  },
+  {
+   "t": 5.36,
+   "coup": "Kh1",
+   "badge": null
+  },
+  {
+   "t": 6.43,
+   "coup": "Qxc4",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 1.35,
+   "type": "fleches"
+  },
+  {
+   "t": 1.77,
+   "type": "sticker"
+  },
+  {
+   "t": 1.77,
+   "type": "fleches"
+  },
+  {
+   "t": 2.4,
+   "type": "coup"
+  },
+  {
+   "t": 2.4,
+   "type": "sticker"
+  },
+  {
+   "t": 3.01,
+   "type": "fleches"
+  },
+  {
+   "t": 5.36,
+   "type": "coup"
+  },
+  {
+   "t": 5.87,
+   "type": "fleches"
+  },
+  {
+   "t": 6.43,
+   "type": "coup"
+  },
+  {
+   "t": 6.43,
+   "type": "sticker"
+  },
+  {
+   "t": 6.43,
+   "type": "zoom"
+  },
+  {
+   "t": 8.95,
+   "type": "position"
+  }
+ ],
+ "musique": "baby_animals_playing.mp3"
+}

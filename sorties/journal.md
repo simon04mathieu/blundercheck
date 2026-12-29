@@ -2934,3 +2934,7 @@
     voix générée : 210 caractères
     silences coupés : voix 20.32 s -> 13.64 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/italienne_cavalier_a4_pion_fourchette_1_fr.mp4 {"voix_brute_s": 13.6, "tempo": 1.0, "video_s": 13.7, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "losing_your_marbles.mp3", "mots_transcrits": 36, "minutage": "9 phrases, 8 coups, 0 pauses"}
+### commandes/perso_mcdonnell_fourchette_roi_fou_d4_1.json
+    voix générée : 153 caractères
+    silences coupés : voix 12.96 s -> 9.38 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/mcdonnell_fourchette_roi_fou_d4_1.mp4 {"voix_brute_s": 9.4, "tempo": 1.0, "video_s": 9.4, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "baby_animals_playing.mp3", "mots_transcrits": 30, "minutage": "7 phrases, 4 coups, 0 pauses"}
