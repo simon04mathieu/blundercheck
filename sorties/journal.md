@@ -2965,3 +2965,6 @@
     Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
     silences coupés : voix 14.88 s -> 10.37 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/blackburne_dame_menace_mat_g5_1.mp4 {"voix_brute_s": 10.4, "tempo": 1.0, "video_s": 10.4, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "zoobeedoo.mp3", "mots_transcrits": 32, "minutage": "7 phrases, 4 coups, 0 pauses"}
+## 2026-12-29 21:52 UTC · pièges · run 52620762333
+### commandes/pieges/reserve_12.json
+    OK stock/pieges-candidats.md : 4 nouveaux pièges ajoutés, 120 en réserve ; écartés : {'export refusé': 3, 'déjà en réserve': 101, 'variété': 114, 'pas une faute': 1}

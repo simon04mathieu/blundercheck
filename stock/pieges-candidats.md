@@ -1,6 +1,6 @@
 # Pièges candidats (réserve du Scénariste)
 
-*Généré le 28/12/2026 par `outils/chercher_pieges.py` (puzzles Lichess, CC0) : pièges d'ouverture à mat où de vrais joueurs
+*Généré le 29/12/2026 par `outils/chercher_pieges.py` (puzzles Lichess, CC0) : pièges d'ouverture à mat où de vrais joueurs
 tombent souvent (puzzle classé 1400-2100, idéal ≈ 1750 ; mat en 3 à 5+ **ou gain d'une pièce**, 3 à 8 coups par camp ; réserve cumulée, jamais écrasée). Ligne vérifiée python-chess + Stockfish 1 s. « Déjà fait » = d'après `marketing/deja-fait.md`.
 **Variété (Simon, 31/10)** : au plus 1 piège par motif + pièce finale, au plus 1 sacrifice de dame par recherche (Simon, 3/11) ; le Scénariste ne répète pas le motif ni la pièce qui mate de la veille.
 Le Scénariste prend d'abord les « non » ; « fr » seul = jumeau EN possible, et inversement.*
@@ -123,3 +123,7 @@ Le Scénariste prend d'abord les « non » ; « fr » seul = jumeau EN possible,
 | 114 | Sicilian Defense French Variation | 2 | 1759 | gain | attraction | gain | non | blancs | Nxe4?? (Qa5+) | `fen:r1bqk2r/1p1p1ppp/p1nQ1n2/4p1B1/2B1P3/8/PPP2PPP/RN2K2R_b_KQkq_-_2_9 Nxe4 Bxf7+ Kxf7 Qd5+ Ke8 Bxd8` | non |
 | 115 | Caro-Kann Defense Other variations | 2 | 1722 | gain | discoveredAttack | gain | non | blancs | h6?? (Nbd7) | `fen:rnbqkb1r/pp2pppp/2p2n2/6N1/8/2NB4/PPP2PPP/R1BQK2R_b_KQkq_-_2_6 h6 Nxf7 Kxf7 Bg6+ Kxg6 Qxd8` | non |
 | 116 | Zukertort Opening Kingside Fianchetto | 2 | 1774 | mat en 2 | autre | fou | oui | blancs | Nxd4?? (f6) | `fen:r1bqk2r/ppp1np1p/2np2p1/3N2B1/2PQP3/8/PP3PPP/R3KB1R_b_KQkq_-_0_9 Nxd4 Nf6+ Kf8 Bh6#` | en/fr |
+| 117 | Nimzo-Larsen Attack English Variation | 2 | 1708 | gain | fork | gain | non | noirs | O-O?? (Ne5) | `fen:r2qk1nr/pp2ppbp/2b3p1/2p5/3P1P2/1P3N2/PBPP2PP/RN1QK2R_w_KQkq_-_1_9 O-O Bxf3 Qxf3 Bxd4+ Bxd4 Qxd4+ Kh1 Qxa1` | non |
+| 118 | Queens Pawn Game London System | 2 | 1764 | gain | attraction | gain | non | blancs | Nh5?? (Ne4) | `fen:2rq1rk1/pb3ppp/1pnbpn2/2ppN3/3P1B2/2PBPN2/PP3PPP/2RQ1RK1_b_-_-_6_11 Nh5 Bxh7+ Kxh7 Ng5+ Qxg5 Bxg5` | non |
+| 119 | Vant Kruijs Opening Other variations | 2 | 1818 | gain | trappedPiece | gain | non | noirs | d3?? (h3) | `fen:rnbqkb1r/ppp2ppp/3p3n/4p2Q/2B5/4P3/PPPP1PPP/RNB1K1NR_w_KQkq_-_2_4 d3 Bg4 Bxf7+ Kd7` | non |
+| 120 | Ruy Lopez Cozio Defense | 2 | 1826 | gain | discoveredAttack | gain | oui | blancs | Bh5?? (Bxf3) | `fen:r2qkb1r/ppp2ppp/2n5/4p3/6b1/2N2N1P/PPPP1PP1/R1BQR1K1_b_kq_-_0_9 Bh5 Nxe5 Bxd1 Nxc6+ Kd7 Nxd8` | non |
