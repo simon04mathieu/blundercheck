@@ -1,0 +1,129 @@
+{
+ "nom": "blackburne_dame_menace_mat_g5_1",
+ "tempo": 1.0,
+ "duree_s": 10.55,
+ "hook": {
+  "texte": "He pushes a pawn:|check, or swing your queen?",
+  "fin": 2.9
+ },
+ "question": {
+  "texte": "He pushes a pawn:|check, or swing your queen?",
+  "t": 7.35
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "He pushes a pawn."
+  },
+  {
+   "t": 1.03,
+   "texte": "Check, or swing your queen?"
+  },
+  {
+   "t": 2.9,
+   "texte": "Swing!"
+  },
+  {
+   "t": 3.57,
+   "texte": "Bishop and queen aim at his king: mate is coming."
+  },
+  {
+   "t": 6.37,
+   "texte": "His queen blocks."
+  },
+  {
+   "t": 7.3,
+   "texte": "Bishop takes her for free!"
+  },
+  {
+   "t": 9.09,
+   "texte": "So never relax when"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "b3",
+   "badge": "gaffe"
+  },
+  {
+   "t": 2.9,
+   "coup": "Qg5",
+   "badge": null
+  },
+  {
+   "t": 6.79,
+   "coup": "Qf3",
+   "badge": null
+  },
+  {
+   "t": 7.66,
+   "coup": "Bxf3",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 1.03,
+   "type": "fleches"
+  },
+  {
+   "t": 1.53,
+   "type": "sticker"
+  },
+  {
+   "t": 1.53,
+   "type": "fleches"
+  },
+  {
+   "t": 2.9,
+   "type": "coup"
+  },
+  {
+   "t": 2.9,
+   "type": "sticker"
+  },
+  {
+   "t": 2.9,
+   "type": "zoom"
+  },
+  {
+   "t": 3.57,
+   "type": "fleches"
+  },
+  {
+   "t": 6.79,
+   "type": "coup"
+  },
+  {
+   "t": 7.3,
+   "type": "fleches"
+  },
+  {
+   "t": 7.66,
+   "type": "coup"
+  },
+  {
+   "t": 7.66,
+   "type": "sticker"
+  },
+  {
+   "t": 9.96,
+   "type": "position"
+  }
+ ],
+ "musique": "zoobeedoo.mp3"
+}
