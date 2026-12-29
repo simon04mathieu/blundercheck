@@ -1,0 +1,29 @@
+{
+ "legende": "His knight hits your bishop: run, or check? 👇 9.Na4?? Nxf3+! 10.Qxf3 Bxe3! 11.Qxe3 b5 wins a piece (Italian Game; 9.Bxd4 was the move; retreating with 9...Bb6? lets him off) One new trap every day.\n\n#chess #chesstactics #chesstraps",
+ "envoyer_apres": "2026-12-29T13:00:00+01:00",
+ "fichier": "sorties/italienne_cavalier_a4_pion_fourchette_1.mp4",
+ "concept": "italienne_cavalier_a4_pion_fourchette",
+ "format": "TACTIQUE",
+ "langue": "en",
+ "duree": 11.6,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "intermezzo, pion fourchette, cavalier gagné",
+  "langue": "en",
+  "duree_s": 12,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "italienne_cavalier_a4_pion_fourchette",
+  "niveau": "1100-1700",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 32,
+  "look": "ardoise",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}

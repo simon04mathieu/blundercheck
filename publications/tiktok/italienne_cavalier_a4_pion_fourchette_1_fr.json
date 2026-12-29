@@ -1,0 +1,33 @@
+{
+ "legende": "Son cavalier attaque ton fou : tu fuis, ou échec ? 👇 9.Ca4?? Cxf3+! 10.Dxf3 Fxe3! 11.Dxe3 b5 gagne une pièce (Partie italienne ; 9.Fxd4 était le coup) Un piège d'échecs par jour. #echecs #chess #echecsfr",
+ "envoyer_apres": "2026-12-29T00:00:00+01:00",
+ "heure_conseillee": "2026-12-29T19:00:00+01:00",
+ "repere": "19 h · italienne_cavalier_a4_pion_fourchette_1_fr · 13.8 s",
+ "ia": true,
+ "marque": true,
+ "fichier": "sorties/italienne_cavalier_a4_pion_fourchette_1_fr.mp4",
+ "concept": "italienne_cavalier_a4_pion_fourchette",
+ "format": "TACTIQUE",
+ "langue": "fr",
+ "duree": 13.8,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "intermezzo, pion fourchette, cavalier gagné",
+  "langue": "fr",
+  "duree_s": 14,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "italienne_cavalier_a4_pion_fourchette",
+  "niveau": "1100-1700",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 32,
+  "look": "emeraude",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}

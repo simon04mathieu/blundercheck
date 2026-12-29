@@ -1,0 +1,29 @@
+{
+ "legende": "His pawn takes your bishop: take it, or sacrifice your queen? 👇 9...dxe3?? 10.Qxd8+! Nxd8 11.Nc7+ Kf8 12.Rxd8# (Modern Defense; 9...e5 was the move; 10.Qxe3? loses the edge) One new trap every day.\n\n#chess #chesstactics #chesstraps",
+ "envoyer_apres": "2026-12-29T10:00:00+01:00",
+ "fichier": "sorties/modern_dame_sacrifice_mat_d8_1.mp4",
+ "concept": "modern_dame_sacrifice_mat_d8",
+ "format": "TACTIQUE",
+ "langue": "en",
+ "duree": 10.7,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "sacrifice de dame, mat du couloir",
+  "langue": "en",
+  "duree_s": 11,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "modern_dame_sacrifice_mat_d8",
+  "niveau": "1200-1900",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 31,
+  "look": "corail",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}

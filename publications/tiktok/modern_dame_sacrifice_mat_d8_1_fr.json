@@ -1,0 +1,33 @@
+{
+ "legende": "Son pion prend ton fou : tu le prends, ou tu sacrifies ta dame ? 👇 9...dxe3?? 10.Dxd8+! Cxd8 11.Cc7+ Rf8 12.Txd8# (Défense Moderne ; 9...e5 était le coup) Un piège d'échecs par jour. #echecs #chess #echecsfr",
+ "envoyer_apres": "2026-12-29T00:00:00+01:00",
+ "heure_conseillee": "2026-12-29T13:00:00+01:00",
+ "repere": "13 h · modern_dame_sacrifice_mat_d8_1_fr · 12.7 s",
+ "ia": true,
+ "marque": true,
+ "fichier": "sorties/modern_dame_sacrifice_mat_d8_1_fr.mp4",
+ "concept": "modern_dame_sacrifice_mat_d8",
+ "format": "TACTIQUE",
+ "langue": "fr",
+ "duree": 12.7,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "sacrifice de dame, mat du couloir",
+  "langue": "fr",
+  "duree_s": 13,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "modern_dame_sacrifice_mat_d8",
+  "niveau": "1200-1900",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 31,
+  "look": "bois",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}
