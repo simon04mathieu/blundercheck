@@ -1,14 +1,14 @@
 {
  "nom": "modern_dame_sacrifice_mat_d8_1_fr",
  "tempo": 1.0,
- "duree_s": 14.03,
+ "duree_s": 12.76,
  "hook": {
   "texte": "Son pion prend ton fou :|tu le prends, ou tu sacrifies ta dame ?",
-  "fin": 4.83
+  "fin": 4.13
  },
  "question": {
   "texte": "Son pion prend ton fou :|tu le prends, ou tu sacrifies ta dame ?",
-  "t": 10.83
+  "t": 9.56
  },
  "phrases": [
   {
@@ -16,35 +16,35 @@
    "texte": "Son pion prend ton fou."
   },
   {
-   "t": 1.57,
-   "texte": "Tu le prends ou tu sacrifies ?"
+   "t": 1.49,
+   "texte": "Prendre, ou sacrifier ?"
   },
   {
-   "t": 4.83,
+   "t": 4.13,
    "texte": "Sacrifie !"
   },
   {
-   "t": 5.74,
+   "t": 5.1,
    "texte": "La dame part."
   },
   {
-   "t": 6.71,
+   "t": 6.03,
    "texte": "Son cavalier prend."
   },
   {
-   "t": 7.74,
+   "t": 7.2,
    "texte": "Échec du cavalier !"
   },
   {
-   "t": 8.87,
+   "t": 8.31,
    "texte": "Son roi fuit."
   },
   {
-   "t": 9.88,
-   "texte": "Tour prend  mat, d'un coup !"
+   "t": 9.4,
+   "texte": "Tour prend  mat !"
   },
   {
-   "t": 12.02,
+   "t": 10.96,
    "texte": "Alors vois grand quand"
   }
  ],
@@ -55,27 +55,27 @@
    "badge": "gaffe"
   },
   {
-   "t": 4.83,
+   "t": 4.13,
    "coup": "Qxd8+",
    "badge": "brillant"
   },
   {
-   "t": 7.33,
+   "t": 6.77,
    "coup": "Nxd8",
    "badge": null
   },
   {
-   "t": 8.13,
+   "t": 7.57,
    "coup": "Nc7+",
    "badge": null
   },
   {
-   "t": 9.33,
+   "t": 8.93,
    "coup": "Kf8",
    "badge": null
   },
   {
-   "t": 10.13,
+   "t": 9.73,
    "coup": "Rxd8#",
    "badge": null
   }
@@ -95,63 +95,63 @@
    "type": "zoom"
   },
   {
-   "t": 1.57,
+   "t": 1.49,
    "type": "fleches"
   },
   {
-   "t": 2.29,
+   "t": 1.81,
    "type": "sticker"
   },
   {
-   "t": 2.29,
+   "t": 1.81,
    "type": "fleches"
   },
   {
-   "t": 4.83,
+   "t": 4.13,
    "type": "coup"
   },
   {
-   "t": 4.83,
+   "t": 4.13,
    "type": "zoom"
   },
   {
-   "t": 7.33,
+   "t": 6.77,
    "type": "coup"
   },
   {
-   "t": 7.74,
+   "t": 7.2,
    "type": "fleches"
   },
   {
-   "t": 7.74,
+   "t": 7.2,
    "type": "zoom"
   },
   {
-   "t": 8.13,
+   "t": 7.57,
    "type": "coup"
   },
   {
-   "t": 8.13,
+   "t": 7.57,
    "type": "sticker"
   },
   {
-   "t": 9.33,
+   "t": 8.93,
    "type": "coup"
   },
   {
-   "t": 9.88,
+   "t": 9.4,
    "type": "fleches"
   },
   {
-   "t": 10.13,
+   "t": 9.73,
    "type": "coup"
   },
   {
-   "t": 10.13,
+   "t": 9.73,
    "type": "sticker"
   },
   {
-   "t": 13.45,
+   "t": 12.24,
    "type": "position"
   }
  ],
