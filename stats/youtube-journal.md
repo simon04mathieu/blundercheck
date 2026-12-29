@@ -7022,3 +7022,4 @@
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "238"}
 ### 2026-12-29 12:01 publications/youtube/italienne_cavalier_a4_pion_fourchette_1.json
 {"id": "JdVyLOqQT3Y", "url": "https://www.youtube.com/shorts/JdVyLOqQT3Y", "statut": "public", "publier_le": null}
+{"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "238"}
