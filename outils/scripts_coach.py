@@ -3213,3 +3213,24 @@ _P28 = {
 }
 PERSO.update({k: {"cote": c, "sous_titres": "phrase", "hook": h, "script": sc, "voix": _lu(sc)} for k, (c, h, sc) in _P28.items()})
 QUESTIONS.update({k: v[1] for k, v in _P28.items()})
+# 29/12 (Producteur) : file du Scénariste (E1-E4, F1, F2), puzzles Lichess reserve_10 (n° 110, 109, 111, 106), vérifiés python-chess + Stockfish 19
+MO29 = "fen:r1bqk2r/pp2npbp/2n1p1p1/1NP5/3pP3/4BP2/PPPQ2PP/2KR1BNR_b_kq_-_1_9"
+IT29 = "fen:r1bqk2r/1pp2pp1/p2p1n1p/2b1p3/2BnP3/P1NPBN1P/1PP2PP1/R2QK2R_w_KQkq_-_3_9"
+BL29 = "fen:r2q1rk1/pb1n1ppp/8/1Bb5/8/8/PPPP1PPP/RNBQ1RK1_w_-_-_0_10"
+MC29 = "fen:r2qkb1r/pp3ppp/2n1pn2/2p5/2B2P2/2N2Q1P/PPPP2P1/R1B2RK1_w_kq_-_1_10"
+_P29 = {
+"modern_dame_sacrifice_mat_d8_1": ("blancs", "His pawn takes your bishop:|take it, or sacrifice your queen?",
+"""[p """ + MO29 + """] [m dxe3 gaffe] [z e3 1.24 1.2] His pawn takes your bishop. [f !d2e3] Take it, [s tag e3 1.2 TAKE?] [f d2d8] or sacrifice? [h] [m Qxd8+ brillant] [x impact] [z d8 1.15 1.2] Sacrifice! The queen goes. His knight [m Nxd8] takes. [f b5c7] Knight [m Nc7+] [x impact] [s tag c7 1.5 CHECK] check! His king [m Kf8] runs. [f d1d8] Rook [m Rxd8#] [x impact] [s tag d8 1.5 MATE] takes: mate, just like that! So think big [p """ + MO29 + """] when"""),
+"italienne_cavalier_a4_pion_fourchette_1": ("noirs", "His knight hits your bishop:|run, or check?",
+"""[p """ + IT29 + """] [m Na4 gaffe] [z a4c5 1.24 1.2] His knight hits your bishop. [f !c5b6] Run, [s tag a4 1.2 ATTACKED] [f d4f3] or check? [h] [m Nxf3+] [x impact] [s tag f3 1.5 CHECK] Check! His queen [m Qxf3] takes. [f c5e3] Trade [m Bxe3] bishops! He [m Qxe3] takes. [f b7b5] Now a pawn [m b5] [s tag b5 1.5 FORK] [z b5 1.2 1.2] forks two pieces! He [m d4] ignores it, [f b5a4] and the knight [m bxa4] [x impact] [s tag a4 1.5 +1_PIECE] falls, for free. So check twice [p """ + IT29 + """] when"""),
+"blackburne_dame_menace_mat_g5_1": ("noirs", "He pushes a pawn:|check, or swing your queen?",
+"""[p """ + BL29 + """] [m b3 gaffe] [z g5 1.24 1.2] He pushes a pawn. [f !c5f2] Check, [s tag f2 1.2 CHECK?] [f d8g5] or swing your queen? [h] [m Qg5] [x impact] [s tag g2 1.5 MATE_THREAT] [z g5g2 1.2 1.2] Swing! [f !b7g2] Bishop and queen aim at his king: mate is coming. His queen [m Qf3] blocks. [f b7f3] Bishop [m Bxf3] [x impact] [s tag f3 1.5 QUEEN_WON] takes her, for free! So never relax [p """ + BL29 + """] when"""),
+"mcdonnell_fourchette_roi_fou_d4_1": ("noirs", "His pawn hits yours:|take it, or check?",
+"""[p """ + MC29 + """] [m f5 gaffe] [z f5e6 1.24 1.2] His pawn hits yours. [f !e6f5] Take it, [s tag f5 1.2 TAKE?] [f d8d4] or check? [h] [m Qd4+] [x impact] [s tag d4 1.5 FORK] Check! [f !d4c4] And the queen hits his bishop too. His king [m Kh1] runs. [f d4c4] Queen takes [m Qxc4] [x impact] [s tag c4 1.5 +1_PIECE] [z c4 1.2 1.2] the bishop, for free! So look for forks [p """ + MC29 + """] when"""),
+"modern_dame_sacrifice_mat_d8_1_fr": ("blancs", "Son pion prend ton fou :|tu le prends, ou tu sacrifies ta dame ?",
+"""[p """ + MO29 + """] [m dxe3 gaffe] [z e3 1.24 1.2] Son pion prend ton fou. [f !d2e3] Tu le prends, [s tag e3 1.2 PRENDRE_?] [f d2d8] ou tu sacrifies ? [h] [m Qxd8+ brillant] [x impact] [z d8 1.15 1.2] Sacrifie ! La dame part. Son cavalier [m Nxd8] prend. [f b5c7] Échec [m Nc7+] [x impact] [s tag c7 1.5 ÉCHEC] du cavalier ! Son roi [m Kf8] fuit. [f d1d8] Tour [m Rxd8#] [x impact] [s tag d8 1.5 MAT] prend : mat, d'un coup ! Alors vois grand [p """ + MO29 + """] quand"""),
+"italienne_cavalier_a4_pion_fourchette_1_fr": ("noirs", "Son cavalier attaque ton fou :|tu fuis, ou échec ?",
+"""[p """ + IT29 + """] [m Na4 gaffe] [z a4c5 1.24 1.2] Son cavalier attaque ton fou. [f !c5b6] Tu fuis, [s tag a4 1.2 ATTAQUÉ] [f d4f3] ou échec ? [h] [m Nxf3+] [x impact] [s tag f3 1.5 ÉCHEC] Échec ! Sa dame [m Qxf3] prend. [f c5e3] Échange [m Bxe3] les fous ! Il [m Qxe3] reprend. [f b7b5] Un pion [m b5] [s tag b5 1.5 FOURCHETTE] [z b5 1.2 1.2] fourchette deux pièces ! Il [m d4] l'ignore, [f b5a4] et le cavalier [m bxa4] [x impact] [s tag a4 1.5 +1_PIÈCE] tombe, gratuit. Alors vérifie deux fois [p """ + IT29 + """] quand"""),
+}
+PERSO.update({k: {"cote": c, "sous_titres": "phrase", "hook": h, "script": sc, "voix": _lu(sc)} for k, (c, h, sc) in _P29.items()})
+QUESTIONS.update({k: v[1] for k, v in _P29.items()})
