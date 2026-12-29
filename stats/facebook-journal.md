@@ -511,3 +511,5 @@
 {"reseau": "facebook", "id": "1401394188628036", "ok": true}
 ### 2026-12-29 09:01 publications/facebook/modern_dame_sacrifice_mat_d8_1.json
 {"reseau": "facebook", "id": "2482474149227428", "ok": true}
+### 2026-12-29 12:02 publications/facebook/italienne_cavalier_a4_pion_fourchette_1.json
+{"reseau": "facebook", "id": "1512217764347122", "ok": true}

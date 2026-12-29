@@ -527,3 +527,5 @@ jeton Threads renouvelé (valable 60 jours)
 {"reseau": "threads", "id": "18148883503611015"}
 ### 2026-12-29 09:02 publications/threads/modern_dame_sacrifice_mat_d8_1.json
 {"reseau": "threads", "id": "18118802060629009"}
+### 2026-12-29 12:03 publications/threads/italienne_cavalier_a4_pion_fourchette_1.json
+{"reseau": "threads", "id": "18143210638636071"}
