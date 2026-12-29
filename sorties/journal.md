@@ -2926,3 +2926,7 @@
     Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
     silences coupés : voix 14.88 s -> 10.37 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/blackburne_dame_menace_mat_g5_1.mp4 {"voix_brute_s": 10.4, "tempo": 1.0, "video_s": 10.4, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "zoobeedoo.mp3", "mots_transcrits": 32, "minutage": "7 phrases, 4 coups, 0 pauses"}
+### commandes/perso_italienne_cavalier_a4_pion_fourchette_1.json
+    voix générée : 188 caractères
+    silences coupés : voix 17.52 s -> 11.48 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/italienne_cavalier_a4_pion_fourchette_1.mp4 {"voix_brute_s": 11.5, "tempo": 1.0, "video_s": 11.5, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "zoobeedoo.mp3", "mots_transcrits": 35, "minutage": "9 phrases, 8 coups, 0 pauses"}
