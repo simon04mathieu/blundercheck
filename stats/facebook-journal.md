@@ -513,3 +513,5 @@
 {"reseau": "facebook", "id": "2482474149227428", "ok": true}
 ### 2026-12-29 12:02 publications/facebook/italienne_cavalier_a4_pion_fourchette_1.json
 {"reseau": "facebook", "id": "1512217764347122", "ok": true}
+### 2026-12-29 15:01 publications/facebook/blackburne_dame_menace_mat_g5_1.json
+{"reseau": "facebook", "id": "2068303843833082", "ok": true}
