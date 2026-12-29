@@ -1,0 +1,159 @@
+{
+ "nom": "modern_dame_sacrifice_mat_d8_1_fr",
+ "tempo": 1.0,
+ "duree_s": 14.03,
+ "hook": {
+  "texte": "Son pion prend ton fou :|tu le prends, ou tu sacrifies ta dame ?",
+  "fin": 4.83
+ },
+ "question": {
+  "texte": "Son pion prend ton fou :|tu le prends, ou tu sacrifies ta dame ?",
+  "t": 10.83
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "Son pion prend ton fou."
+  },
+  {
+   "t": 1.57,
+   "texte": "Tu le prends ou tu sacrifies ?"
+  },
+  {
+   "t": 4.83,
+   "texte": "Sacrifie !"
+  },
+  {
+   "t": 5.74,
+   "texte": "La dame part."
+  },
+  {
+   "t": 6.71,
+   "texte": "Son cavalier prend."
+  },
+  {
+   "t": 7.74,
+   "texte": "Échec du cavalier !"
+  },
+  {
+   "t": 8.87,
+   "texte": "Son roi fuit."
+  },
+  {
+   "t": 9.88,
+   "texte": "Tour prend  mat, d'un coup !"
+  },
+  {
+   "t": 12.02,
+   "texte": "Alors vois grand quand"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "dxe3",
+   "badge": "gaffe"
+  },
+  {
+   "t": 4.83,
+   "coup": "Qxd8+",
+   "badge": "brillant"
+  },
+  {
+   "t": 7.33,
+   "coup": "Nxd8",
+   "badge": null
+  },
+  {
+   "t": 8.13,
+   "coup": "Nc7+",
+   "badge": null
+  },
+  {
+   "t": 9.33,
+   "coup": "Kf8",
+   "badge": null
+  },
+  {
+   "t": 10.13,
+   "coup": "Rxd8#",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 1.57,
+   "type": "fleches"
+  },
+  {
+   "t": 2.29,
+   "type": "sticker"
+  },
+  {
+   "t": 2.29,
+   "type": "fleches"
+  },
+  {
+   "t": 4.83,
+   "type": "coup"
+  },
+  {
+   "t": 4.83,
+   "type": "zoom"
+  },
+  {
+   "t": 7.33,
+   "type": "coup"
+  },
+  {
+   "t": 7.74,
+   "type": "fleches"
+  },
+  {
+   "t": 7.74,
+   "type": "zoom"
+  },
+  {
+   "t": 8.13,
+   "type": "coup"
+  },
+  {
+   "t": 8.13,
+   "type": "sticker"
+  },
+  {
+   "t": 9.33,
+   "type": "coup"
+  },
+  {
+   "t": 9.88,
+   "type": "fleches"
+  },
+  {
+   "t": 10.13,
+   "type": "coup"
+  },
+  {
+   "t": 10.13,
+   "type": "sticker"
+  },
+  {
+   "t": 13.45,
+   "type": "position"
+  }
+ ],
+ "musique": "kitty_down_the_stairs.mp3"
+}

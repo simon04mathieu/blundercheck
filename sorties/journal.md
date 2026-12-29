@@ -2942,3 +2942,7 @@
     voix générée : 176 caractères
     silences coupés : voix 16.56 s -> 10.53 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/modern_dame_sacrifice_mat_d8_1.mp4 {"voix_brute_s": 10.5, "tempo": 1.0, "video_s": 10.6, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "losing_your_marbles.mp3", "mots_transcrits": 31, "minutage": "9 phrases, 6 coups, 0 pauses"}
+### commandes/perso_modern_dame_sacrifice_mat_d8_1_fr.json
+    voix générée : 187 caractères
+    silences coupés : voix 20.08 s -> 14.11 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/modern_dame_sacrifice_mat_d8_1_fr.mp4 {"voix_brute_s": 14.1, "tempo": 1.0, "video_s": 14.2, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "kitty_down_the_stairs.mp3", "mots_transcrits": 34, "minutage": "9 phrases, 6 coups, 0 pauses"}
