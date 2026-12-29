@@ -1,8 +1,40 @@
 {
- "releve": "2026-12-29T00:49:17Z",
+ "releve": "2026-12-29T22:25:26Z",
  "compte": "blundercheckapp",
  "abonnes": 9,
  "publications": [
+  {
+   "id": "18114350201238698",
+   "caption": "Son cavalier attaque ton fou : tu fuis, ou échec ? 👇 9.Ca4?? Cxf3+! 10.Dxf3 Fxe3",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "REELS",
+   "permalink": "https://www.instagram.com/reel/DhirG4ahhd8/",
+   "timestamp": "2026-12-29T18:02:02+0000",
+   "insights": {
+    "views": 189,
+    "reach": 113,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0
+   }
+  },
+  {
+   "id": "18143882815654639",
+   "caption": "Son pion prend ton fou : tu le prends, ou tu sacrifies ta dame ? 👇 9...dxe3?? 10",
+   "comments_count": 0,
+   "like_count": 2,
+   "media_product_type": "REELS",
+   "permalink": "https://www.instagram.com/reel/DhiB6fHNsuU/",
+   "timestamp": "2026-12-29T12:02:08+0000",
+   "insights": {
+    "views": 166,
+    "reach": 111,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 2
+   }
+  },
   {
    "id": "18134026411842626",
    "caption": "Son cavalier bloque son fou : tu sacrifies le tien, ou tu pousses un pion ? 👇 3.",
@@ -12,8 +44,8 @@
    "permalink": "https://www.instagram.com/reel/DhgGS2auG9L/",
    "timestamp": "2026-12-28T18:01:56+0000",
    "insights": {
-    "views": 160,
-    "reach": 120,
+    "views": 163,
+    "reach": 123,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0
@@ -28,8 +60,8 @@
    "permalink": "https://www.instagram.com/reel/DhfdKWXRphX/",
    "timestamp": "2026-12-28T12:02:31+0000",
    "insights": {
-    "views": 215,
-    "reach": 131,
+    "views": 220,
+    "reach": 132,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0
@@ -44,8 +76,8 @@
    "permalink": "https://www.instagram.com/reel/DhdhilQKUlZ/",
    "timestamp": "2026-12-27T18:02:16+0000",
    "insights": {
-    "views": 185,
-    "reach": 115,
+    "views": 187,
+    "reach": 116,
     "shares": 0,
     "saved": 0,
     "total_interactions": 1
@@ -76,8 +108,8 @@
    "permalink": "https://www.instagram.com/reel/Dha8v7Yhasq/",
    "timestamp": "2026-12-26T18:02:08+0000",
    "insights": {
-    "views": 193,
-    "reach": 122,
+    "views": 195,
+    "reach": 123,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0
@@ -92,8 +124,8 @@
    "permalink": "https://www.instagram.com/reel/DhaTggnpngm/",
    "timestamp": "2026-12-26T12:01:58+0000",
    "insights": {
-    "views": 166,
-    "reach": 109,
+    "views": 167,
+    "reach": 110,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0
@@ -156,8 +188,8 @@
    "permalink": "https://www.instagram.com/reel/DhVJ9NeuPW_/",
    "timestamp": "2026-12-24T12:02:01+0000",
    "insights": {
-    "views": 184,
-    "reach": 119,
+    "views": 187,
+    "reach": 120,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0
@@ -204,8 +236,8 @@
    "permalink": "https://www.instagram.com/reel/DhOEvi3hv5-/",
    "timestamp": "2026-12-21T18:02:18+0000",
    "insights": {
-    "views": 182,
-    "reach": 120,
+    "views": 186,
+    "reach": 121,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0
@@ -449,38 +481,6 @@
     "shares": 0,
     "saved": 0,
     "total_interactions": 0
-   }
-  },
-  {
-   "id": "18104984822410124",
-   "caption": "Cavalier cloué : tu restes, ou tu prends ? 👇 6.Cxd5?? Cxd5 !! 7.Fxd8 Fb4+ 8.Dd2 ",
-   "comments_count": 0,
-   "like_count": 1,
-   "media_product_type": "REELS",
-   "permalink": "https://www.instagram.com/reel/Dg5eZMwBrlH/",
-   "timestamp": "2026-12-13T18:02:09+0000",
-   "insights": {
-    "views": 224,
-    "reach": 138,
-    "shares": 0,
-    "saved": 0,
-    "total_interactions": 1
-   }
-  },
-  {
-   "id": "17925579483459463",
-   "caption": "Il prend ton pion : tu reprends, ou tu sacrifies ? 👇 8...dxe5?? 9.Fxf7+ !! Rxf7 ",
-   "comments_count": 0,
-   "like_count": 1,
-   "media_product_type": "REELS",
-   "permalink": "https://www.instagram.com/reel/Dg41KY_hVeM/",
-   "timestamp": "2026-12-13T12:01:51+0000",
-   "insights": {
-    "views": 301,
-    "reach": 193,
-    "shares": 0,
-    "saved": 0,
-    "total_interactions": 1
    }
   }
  ],
