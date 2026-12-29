@@ -1,5 +1,5 @@
 {
- "date": "2026-12-29T15:01:33.758825+00:00",
+ "date": "2026-12-29T15:11:27.697211+00:00",
  "chaine": {
   "id": "UCOeNkeulS5bvT5MQ9ZjhqmA",
   "nom": "BlunderCheck",
@@ -7,6 +7,15 @@
   "uploads": "UUOeNkeulS5bvT5MQ9ZjhqmA"
  },
  "videos": {
+  "9wk0aFBtx8s": {
+   "titre": "He pushes a pawn: check, or swing your queen? ♟️ #chess #shorts",
+   "publiee": "2026-12-29T15:01:45Z",
+   "statut": "public",
+   "duree": "PT11S",
+   "vues": 75,
+   "jaime": 0,
+   "commentaires": 0
+  },
   "JdVyLOqQT3Y": {
    "titre": "His knight hits your bishop: run, or check? ♟️ #chess #shorts",
    "publiee": "2026-12-29T12:01:50Z",
@@ -30,7 +39,7 @@
    "publiee": "2026-12-28T18:01:45Z",
    "statut": "public",
    "duree": "PT12S",
-   "vues": 2556,
+   "vues": 2562,
    "jaime": 4,
    "commentaires": 0
   },
@@ -39,7 +48,7 @@
    "publiee": "2026-12-28T15:01:39Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 8010,
+   "vues": 8014,
    "jaime": 28,
    "commentaires": 0
   },
@@ -48,7 +57,7 @@
    "publiee": "2026-12-28T12:02:06Z",
    "statut": "public",
    "duree": "PT13S",
-   "vues": 1303,
+   "vues": 1291,
    "jaime": 2,
    "commentaires": 0
   },
@@ -57,7 +66,7 @@
    "publiee": "2026-12-28T09:01:54Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 3546,
+   "vues": 3544,
    "jaime": 11,
    "commentaires": 0
   },
@@ -66,7 +75,7 @@
    "publiee": "2026-12-27T18:01:46Z",
    "statut": "public",
    "duree": "PT12S",
-   "vues": 6076,
+   "vues": 6151,
    "jaime": 7,
    "commentaires": 0
   },
@@ -93,7 +102,7 @@
    "publiee": "2026-12-27T09:01:48Z",
    "statut": "public",
    "duree": "PT16S",
-   "vues": 2909,
+   "vues": 2905,
    "jaime": 5,
    "commentaires": 2
   },
@@ -102,7 +111,7 @@
    "publiee": "2026-12-26T18:01:49Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 1457,
+   "vues": 1455,
    "jaime": 11,
    "commentaires": 2
   },
@@ -138,7 +147,7 @@
    "publiee": "2026-12-25T18:01:56Z",
    "statut": "public",
    "duree": "PT14S",
-   "vues": 4843,
+   "vues": 4844,
    "jaime": 10,
    "commentaires": 2
   },
@@ -147,7 +156,7 @@
    "publiee": "2026-12-25T15:01:58Z",
    "statut": "public",
    "duree": "PT10S",
-   "vues": 1263,
+   "vues": 1264,
    "jaime": 3,
    "commentaires": 0
   },
@@ -156,7 +165,7 @@
    "publiee": "2026-12-25T12:02:02Z",
    "statut": "public",
    "duree": "PT12S",
-   "vues": 4022,
+   "vues": 4014,
    "jaime": 3,
    "commentaires": 0
   },
@@ -246,7 +255,7 @@
    "publiee": "2026-12-21T12:01:47Z",
    "statut": "public",
    "duree": "PT10S",
-   "vues": 2086,
+   "vues": 2085,
    "jaime": 6,
    "commentaires": 0
   },
@@ -1348,15 +1357,6 @@
    "jaime": 17,
    "commentaires": 3
   },
-  "6tY6lhN0BOg": {
-   "titre": "A pawn steps in and hits two. Which takes? ♟️ #chess #shorts",
-   "publiee": "2026-11-20T18:31:20Z",
-   "statut": "public",
-   "duree": "PT20S",
-   "vues": 4230,
-   "jaime": 14,
-   "commentaires": 1
-  },
   "1pcVhKYkXFI": {
    "titre": "He attacks two pawns at once. Which takes? ♟️ #chess #shorts",
    "publiee": "2026-11-20T14:44:49Z",
@@ -1623,7 +1623,7 @@
    "publiee": "2026-11-13T09:59:20Z",
    "statut": "public",
    "duree": "PT15S",
-   "vues": 20963,
+   "vues": 20961,
    "jaime": 56,
    "commentaires": 10
   },
@@ -1797,15 +1797,6 @@
    "vues": 9510,
    "jaime": 51,
    "commentaires": 9
-  },
-  "aOfop_M4h_Y": {
-   "titre": "White's king walks to h6. Can Black stop it? ♟️ #chess #shorts",
-   "publiee": "2026-11-08T14:29:30Z",
-   "statut": "public",
-   "duree": "PT48S",
-   "vues": 1579,
-   "jaime": 17,
-   "commentaires": 2
   }
  }
 }
