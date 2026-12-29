@@ -1,8 +1,40 @@
 {
- "releve": "2026-12-27T21:00:32Z",
+ "releve": "2026-12-29T00:49:17Z",
  "compte": "blundercheckapp",
- "abonnes": 8,
+ "abonnes": 9,
  "publications": [
+  {
+   "id": "18134026411842626",
+   "caption": "Son cavalier bloque son fou : tu sacrifies le tien, ou tu pousses un pion ? 👇 3.",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "REELS",
+   "permalink": "https://www.instagram.com/reel/DhgGS2auG9L/",
+   "timestamp": "2026-12-28T18:01:56+0000",
+   "insights": {
+    "views": 160,
+    "reach": 120,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0
+   }
+  },
+  {
+   "id": "18130801679313145",
+   "caption": "Il prend ton pion : tu prends son cavalier, ou échec ? 👇 7...Cxd4?? 8.Cxd4 Dxd4?",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "REELS",
+   "permalink": "https://www.instagram.com/reel/DhfdKWXRphX/",
+   "timestamp": "2026-12-28T12:02:31+0000",
+   "insights": {
+    "views": 215,
+    "reach": 131,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0
+   }
+  },
   {
    "id": "18136927735836977",
    "caption": "Ta dame est attaquée : tu prends la sienne, ou échec ? 👇 7.Db3?? Dxb3! 8.axb3 Cx",
@@ -92,8 +124,8 @@
    "permalink": "https://www.instagram.com/reel/DhXuvFgzc5X/",
    "timestamp": "2026-12-25T12:02:08+0000",
    "insights": {
-    "views": 167,
-    "reach": 117,
+    "views": 168,
+    "reach": 118,
     "shares": 0,
     "saved": 0,
     "total_interactions": 2
@@ -156,8 +188,8 @@
    "permalink": "https://www.instagram.com/reel/DhSlIheNSGc/",
    "timestamp": "2026-12-23T12:02:02+0000",
    "insights": {
-    "views": 203,
-    "reach": 114,
+    "views": 208,
+    "reach": 115,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0
@@ -220,8 +252,8 @@
    "permalink": "https://www.instagram.com/reel/DhK2zgRB7PK/",
    "timestamp": "2026-12-20T12:02:24+0000",
    "insights": {
-    "views": 218,
-    "reach": 121,
+    "views": 219,
+    "reach": 122,
     "shares": 0,
     "saved": 0,
     "total_interactions": 5
@@ -300,8 +332,8 @@
    "permalink": "https://www.instagram.com/reel/DhDxjAcNqJU/",
    "timestamp": "2026-12-17T18:01:56+0000",
    "insights": {
-    "views": 203,
-    "reach": 123,
+    "views": 205,
+    "reach": 124,
     "shares": 0,
     "saved": 0,
     "total_interactions": 1
@@ -332,8 +364,8 @@
    "permalink": "https://www.instagram.com/reel/DhBMxacxb0t/",
    "timestamp": "2026-12-16T18:02:20+0000",
    "insights": {
-    "views": 165,
-    "reach": 106,
+    "views": 168,
+    "reach": 107,
     "shares": 0,
     "saved": 0,
     "total_interactions": 2
@@ -348,8 +380,8 @@
    "permalink": "https://www.instagram.com/reel/DhAjjndh0Zb/",
    "timestamp": "2026-12-16T12:01:56+0000",
    "insights": {
-    "views": 181,
-    "reach": 111,
+    "views": 182,
+    "reach": 112,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0
@@ -364,8 +396,8 @@
    "permalink": "https://www.instagram.com/reel/Dg-n95IKq66/",
    "timestamp": "2026-12-15T18:01:57+0000",
    "insights": {
-    "views": 216,
-    "reach": 134,
+    "views": 217,
+    "reach": 135,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0
@@ -380,8 +412,8 @@
    "permalink": "https://www.instagram.com/reel/Dg9-x62M4n4/",
    "timestamp": "2026-12-15T12:02:05+0000",
    "insights": {
-    "views": 202,
-    "reach": 120,
+    "views": 203,
+    "reach": 121,
     "shares": 0,
     "saved": 0,
     "total_interactions": 3
@@ -396,8 +428,8 @@
    "permalink": "https://www.instagram.com/reel/Dg8DRBuTb9U/",
    "timestamp": "2026-12-14T18:02:43+0000",
    "insights": {
-    "views": 206,
-    "reach": 123,
+    "views": 210,
+    "reach": 124,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0
@@ -428,8 +460,8 @@
    "permalink": "https://www.instagram.com/reel/Dg5eZMwBrlH/",
    "timestamp": "2026-12-13T18:02:09+0000",
    "insights": {
-    "views": 223,
-    "reach": 137,
+    "views": 224,
+    "reach": 138,
     "shares": 0,
     "saved": 0,
     "total_interactions": 1
@@ -449,38 +481,6 @@
     "shares": 0,
     "saved": 0,
     "total_interactions": 1
-   }
-  },
-  {
-   "id": "18156302296554345",
-   "caption": "Échec du cavalier : tu fourches la dame, ou tu sacrifies ? 👇 10.Rh1?? Cg3+ !! 11",
-   "comments_count": 0,
-   "like_count": 2,
-   "media_product_type": "REELS",
-   "permalink": "https://www.instagram.com/reel/Dg25mnFzoRa/",
-   "timestamp": "2026-12-12T18:02:04+0000",
-   "insights": {
-    "views": 190,
-    "reach": 114,
-    "shares": 0,
-    "saved": 0,
-    "total_interactions": 2
-   }
-  },
-  {
-   "id": "18057568541818251",
-   "caption": "Dame attaquée : tu recules, ou tu sacrifies ? 👇 11...Cf6?? 12.Fxh7+ !! Cxh7 13.D",
-   "comments_count": 0,
-   "like_count": 2,
-   "media_product_type": "REELS",
-   "permalink": "https://www.instagram.com/reel/Dg2QXhrhB0H/",
-   "timestamp": "2026-12-12T12:01:50+0000",
-   "insights": {
-    "views": 176,
-    "reach": 125,
-    "shares": 0,
-    "saved": 0,
-    "total_interactions": 2
    }
   }
  ],

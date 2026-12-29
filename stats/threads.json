@@ -1,8 +1,68 @@
 {
- "releve": "2026-12-27T21:01:50Z",
+ "releve": "2026-12-29T00:51:31Z",
  "compte": "blundercheckapp",
  "abonnes": 2,
  "publications": [
+  {
+   "id": "18148883503611015",
+   "media_type": "VIDEO",
+   "permalink": "https://www.threads.com/@blundercheckapp/post/DhgGZQZqMXP",
+   "text": "His queen takes your pawn: take her, or sacrifice your bishop? 👇 7...Qxe4?? 8.Qx",
+   "timestamp": "2026-12-28T18:02:44+0000",
+   "insights": {
+    "views": 12,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18105298772093345",
+   "media_type": "VIDEO",
+   "permalink": "https://www.threads.com/@blundercheckapp/post/DhfxuButJt_",
+   "text": "His bishop hits yours: take it, or grab a pawn? 👇 9...Be6?? 10.Qxb7! Rb8 11.Qxc6",
+   "timestamp": "2026-12-28T15:02:06+0000",
+   "insights": {
+    "views": 5,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "17977382742188001",
+   "media_type": "VIDEO",
+   "permalink": "https://www.threads.com/@blundercheckapp/post/DhfdQxdAHcs",
+   "text": "His knight blocks his bishop: sacrifice yours, or push a pawn? 👇 3...Nd7?? 4.Bxf",
+   "timestamp": "2026-12-28T12:03:21+0000",
+   "insights": {
+    "views": 0,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "17921439123561631",
+   "media_type": "VIDEO",
+   "permalink": "https://www.threads.com/@blundercheckapp/post/DhfIgrTqu6A",
+   "text": "He takes your pawn: take his knight, or check? 👇 7...Nxd4?? 8.Nxd4 Qxd4? 9.Bb5+!",
+   "timestamp": "2026-12-28T09:01:59+0000",
+   "insights": {
+    "views": 3,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
   {
    "id": "18011848680040099",
    "media_type": "VIDEO",
@@ -10,7 +70,7 @@
    "text": "Your bishop is attacked: take his bishop, or check? 👇 7.Ba3?? Bxa3! 8.Nxa3 Qa5+ ",
    "timestamp": "2026-12-27T18:03:04+0000",
    "insights": {
-    "views": 6,
+    "views": 10,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
@@ -55,7 +115,7 @@
    "text": "His rook steps up: pin his knight, or sacrifice? 👇 7.Re1?? Bxf2+! 8.Kxf2 Ng4+ 9.",
    "timestamp": "2026-12-27T09:02:07+0000",
    "insights": {
-    "views": 4,
+    "views": 6,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
@@ -115,7 +175,7 @@
    "text": "His pawn hits your queen: run, or check? 👇 8...d6?? 9.Nd4+! Kd7 10.Qe6# (Bishop'",
    "timestamp": "2026-12-26T09:02:07+0000",
    "insights": {
-    "views": 14,
+    "views": 15,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
@@ -386,66 +446,6 @@
    "timestamp": "2026-12-20T09:02:05+0000",
    "insights": {
     "views": 2,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
-  },
-  {
-   "id": "18025139411954875",
-   "media_type": "VIDEO",
-   "permalink": "https://www.threads.com/@blundercheckapp/post/DhI7UGXBMDj",
-   "text": "Your knight gets kicked: go home, or sacrifice it? 👇 7...h6?? 8.Nxf7!! Kxf7 9.Qx",
-   "timestamp": "2026-12-19T18:03:23+0000",
-   "insights": {
-    "views": 1,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
-  },
-  {
-   "id": "18144337504654042",
-   "media_type": "VIDEO",
-   "permalink": "https://www.threads.com/@blundercheckapp/post/DhImj48ABMD",
-   "text": "His pawn hits yours: take it, or jump? 👇 6...d6?? 7.Nd5! Qd7 8.Nxc7+!! Qxc7 9.ex",
-   "timestamp": "2026-12-19T15:02:03+0000",
-   "insights": {
-    "views": 1,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
-  },
-  {
-   "id": "18092614355517983",
-   "media_type": "VIDEO",
-   "permalink": "https://www.threads.com/@blundercheckapp/post/DhISDZtBW3Z",
-   "text": "He pushes a pawn: push past it, or take? 👇 5...e5?? 6.dxe5 dxe5 7.Qxd8+ Kxd8 8.N",
-   "timestamp": "2026-12-19T12:02:52+0000",
-   "insights": {
-    "views": 0,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
-  },
-  {
-   "id": "18132822430918966",
-   "media_type": "VIDEO",
-   "permalink": "https://www.threads.com/@blundercheckapp/post/DhH9YLqzmhi",
-   "text": "His knight steps back: take a pawn, or sacrifice? 👇 9.Nc4?? Bxh2+!! 10.Kxh2 Ng4+",
-   "timestamp": "2026-12-19T09:02:12+0000",
-   "insights": {
-    "views": 1,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
