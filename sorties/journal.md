@@ -2938,3 +2938,7 @@
     voix générée : 153 caractères
     silences coupés : voix 12.96 s -> 9.38 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/mcdonnell_fourchette_roi_fou_d4_1.mp4 {"voix_brute_s": 9.4, "tempo": 1.0, "video_s": 9.4, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "baby_animals_playing.mp3", "mots_transcrits": 30, "minutage": "7 phrases, 4 coups, 0 pauses"}
+### commandes/perso_modern_dame_sacrifice_mat_d8_1.json
+    voix générée : 176 caractères
+    silences coupés : voix 16.56 s -> 10.53 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/modern_dame_sacrifice_mat_d8_1.mp4 {"voix_brute_s": 10.5, "tempo": 1.0, "video_s": 10.6, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "losing_your_marbles.mp3", "mots_transcrits": 31, "minutage": "9 phrases, 6 coups, 0 pauses"}

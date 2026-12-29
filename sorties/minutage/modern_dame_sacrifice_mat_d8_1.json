@@ -1,0 +1,155 @@
+{
+ "nom": "modern_dame_sacrifice_mat_d8_1",
+ "tempo": 1.0,
+ "duree_s": 10.69,
+ "hook": {
+  "texte": "His pawn takes your bishop:|take it, or sacrifice your queen?",
+  "fin": 3.24
+ },
+ "question": {
+  "texte": "His pawn takes your bishop:|take it, or sacrifice your queen?",
+  "t": 7.49
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "His pawn takes your bishop."
+  },
+  {
+   "t": 1.51,
+   "texte": "Take it or sacrifice?"
+  },
+  {
+   "t": 3.24,
+   "texte": "Sacrifice!"
+  },
+  {
+   "t": 3.97,
+   "texte": "The queen goes."
+  },
+  {
+   "t": 4.88,
+   "texte": "His knight takes."
+  },
+  {
+   "t": 5.77,
+   "texte": "Knight check!"
+  },
+  {
+   "t": 6.48,
+   "texte": "His king runs."
+  },
+  {
+   "t": 7.35,
+   "texte": "Rook takes mate, just like that!"
+  },
+  {
+   "t": 9.33,
+   "texte": "So think big when"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "dxe3",
+   "badge": "gaffe"
+  },
+  {
+   "t": 3.24,
+   "coup": "Qxd8+",
+   "badge": "brillant"
+  },
+  {
+   "t": 5.24,
+   "coup": "Nxd8",
+   "badge": null
+  },
+  {
+   "t": 6.04,
+   "coup": "Nc7+",
+   "badge": null
+  },
+  {
+   "t": 6.84,
+   "coup": "Kf8",
+   "badge": null
+  },
+  {
+   "t": 7.64,
+   "coup": "Rxd8#",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 1.51,
+   "type": "fleches"
+  },
+  {
+   "t": 2.33,
+   "type": "sticker"
+  },
+  {
+   "t": 2.33,
+   "type": "fleches"
+  },
+  {
+   "t": 3.24,
+   "type": "coup"
+  },
+  {
+   "t": 3.24,
+   "type": "zoom"
+  },
+  {
+   "t": 5.24,
+   "type": "coup"
+  },
+  {
+   "t": 5.77,
+   "type": "fleches"
+  },
+  {
+   "t": 6.04,
+   "type": "coup"
+  },
+  {
+   "t": 6.04,
+   "type": "sticker"
+  },
+  {
+   "t": 6.84,
+   "type": "coup"
+  },
+  {
+   "t": 7.37,
+   "type": "fleches"
+  },
+  {
+   "t": 7.64,
+   "type": "coup"
+  },
+  {
+   "t": 7.64,
+   "type": "sticker"
+  },
+  {
+   "t": 10.17,
+   "type": "position"
+  }
+ ],
+ "musique": "losing_your_marbles.mp3"
+}
