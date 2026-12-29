@@ -2930,3 +2930,7 @@
     voix générée : 188 caractères
     silences coupés : voix 17.52 s -> 11.48 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/italienne_cavalier_a4_pion_fourchette_1.mp4 {"voix_brute_s": 11.5, "tempo": 1.0, "video_s": 11.5, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "zoobeedoo.mp3", "mots_transcrits": 35, "minutage": "9 phrases, 8 coups, 0 pauses"}
+### commandes/perso_italienne_cavalier_a4_pion_fourchette_1_fr.json
+    voix générée : 210 caractères
+    silences coupés : voix 20.32 s -> 13.64 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/italienne_cavalier_a4_pion_fourchette_1_fr.mp4 {"voix_brute_s": 13.6, "tempo": 1.0, "video_s": 13.7, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "losing_your_marbles.mp3", "mots_transcrits": 36, "minutage": "9 phrases, 8 coups, 0 pauses"}

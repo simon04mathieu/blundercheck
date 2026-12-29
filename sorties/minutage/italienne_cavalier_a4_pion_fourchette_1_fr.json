@@ -1,0 +1,185 @@
+{
+ "nom": "italienne_cavalier_a4_pion_fourchette_1_fr",
+ "tempo": 1.0,
+ "duree_s": 13.82,
+ "hook": {
+  "texte": "Son cavalier attaque ton fou :|tu fuis, ou échec ?",
+  "fin": 3.57
+ },
+ "question": {
+  "texte": "Son cavalier attaque ton fou :|tu fuis, ou échec ?",
+  "t": 10.62
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "Son cavalier attaque ton fou."
+  },
+  {
+   "t": 1.79,
+   "texte": "Tu fuis ou échec ?"
+  },
+  {
+   "t": 3.57,
+   "texte": "Échec !"
+  },
+  {
+   "t": 4.78,
+   "texte": "Sa dame prend."
+  },
+  {
+   "t": 5.59,
+   "texte": "Échange les fous !"
+  },
+  {
+   "t": 6.62,
+   "texte": "Il reprend."
+  },
+  {
+   "t": 7.37,
+   "texte": "Un pion fourchette deux pièces !"
+  },
+  {
+   "t": 9.14,
+   "texte": "Il l'ignore et le cavalier tombe, gratuit."
+  },
+  {
+   "t": 11.68,
+   "texte": "Alors vérifie deux fois quand"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "Na4",
+   "badge": "gaffe"
+  },
+  {
+   "t": 3.57,
+   "coup": "Nxf3+",
+   "badge": null
+  },
+  {
+   "t": 5.1,
+   "coup": "Qxf3",
+   "badge": null
+  },
+  {
+   "t": 5.95,
+   "coup": "Bxe3",
+   "badge": null
+  },
+  {
+   "t": 6.75,
+   "coup": "Qxe3",
+   "badge": null
+  },
+  {
+   "t": 7.85,
+   "coup": "b5",
+   "badge": null
+  },
+  {
+   "t": 9.26,
+   "coup": "d4",
+   "badge": null
+  },
+  {
+   "t": 10.49,
+   "coup": "bxa4",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 1.79,
+   "type": "fleches"
+  },
+  {
+   "t": 2.56,
+   "type": "sticker"
+  },
+  {
+   "t": 2.56,
+   "type": "fleches"
+  },
+  {
+   "t": 3.57,
+   "type": "coup"
+  },
+  {
+   "t": 3.57,
+   "type": "sticker"
+  },
+  {
+   "t": 5.1,
+   "type": "coup"
+  },
+  {
+   "t": 5.59,
+   "type": "fleches"
+  },
+  {
+   "t": 5.59,
+   "type": "zoom"
+  },
+  {
+   "t": 5.95,
+   "type": "coup"
+  },
+  {
+   "t": 6.75,
+   "type": "coup"
+  },
+  {
+   "t": 7.4,
+   "type": "fleches"
+  },
+  {
+   "t": 7.85,
+   "type": "coup"
+  },
+  {
+   "t": 7.85,
+   "type": "sticker"
+  },
+  {
+   "t": 7.85,
+   "type": "zoom"
+  },
+  {
+   "t": 9.26,
+   "type": "coup"
+  },
+  {
+   "t": 9.95,
+   "type": "fleches"
+  },
+  {
+   "t": 10.49,
+   "type": "coup"
+  },
+  {
+   "t": 10.49,
+   "type": "sticker"
+  },
+  {
+   "t": 13.17,
+   "type": "position"
+  }
+ ],
+ "musique": "losing_your_marbles.mp3"
+}
