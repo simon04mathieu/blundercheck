@@ -515,3 +515,5 @@
 {"reseau": "facebook", "id": "1512217764347122", "ok": true}
 ### 2026-12-29 15:01 publications/facebook/blackburne_dame_menace_mat_g5_1.json
 {"reseau": "facebook", "id": "2068303843833082", "ok": true}
+### 2026-12-29 18:02 publications/facebook/mcdonnell_fourchette_roi_fou_d4_1.json
+{"reseau": "facebook", "id": "1985154002862761", "ok": true}

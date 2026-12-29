@@ -283,3 +283,5 @@
 {"reseau": "instagram", "id": "18134026411842626"}
 ### 2026-12-29 12:02 publications/instagram/modern_dame_sacrifice_mat_d8_1_fr.json
 {"reseau": "instagram", "id": "18143882815654639"}
+### 2026-12-29 18:02 publications/instagram/italienne_cavalier_a4_pion_fourchette_1_fr.json
+{"reseau": "instagram", "id": "18114350201238698"}
