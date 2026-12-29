@@ -1,5 +1,5 @@
 {
- "date": "2026-12-29T10:41:43.359537+00:00",
+ "date": "2026-12-29T10:51:34.929108+00:00",
  "chaine": {
   "id": "UCOeNkeulS5bvT5MQ9ZjhqmA",
   "nom": "BlunderCheck",
@@ -12,8 +12,8 @@
    "publiee": "2026-12-29T09:01:43Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 790,
-   "jaime": 4,
+   "vues": 792,
+   "jaime": 5,
    "commentaires": 1
   },
   "wv0clcsA7Ds": {
@@ -21,7 +21,7 @@
    "publiee": "2026-12-28T18:01:45Z",
    "statut": "public",
    "duree": "PT12S",
-   "vues": 2000,
+   "vues": 2138,
    "jaime": 4,
    "commentaires": 0
   },
@@ -30,7 +30,7 @@
    "publiee": "2026-12-28T15:01:39Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 7263,
+   "vues": 7305,
    "jaime": 27,
    "commentaires": 0
   },
@@ -48,7 +48,7 @@
    "publiee": "2026-12-28T09:01:54Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 3436,
+   "vues": 3433,
    "jaime": 11,
    "commentaires": 0
   },
@@ -57,7 +57,7 @@
    "publiee": "2026-12-27T18:01:46Z",
    "statut": "public",
    "duree": "PT12S",
-   "vues": 5825,
+   "vues": 5819,
    "jaime": 7,
    "commentaires": 0
   },
@@ -66,7 +66,7 @@
    "publiee": "2026-12-27T15:01:41Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 1459,
+   "vues": 1453,
    "jaime": 6,
    "commentaires": 0
   },
@@ -75,7 +75,7 @@
    "publiee": "2026-12-27T12:01:49Z",
    "statut": "public",
    "duree": "PT13S",
-   "vues": 1535,
+   "vues": 1534,
    "jaime": 5,
    "commentaires": 1
   },
@@ -93,7 +93,7 @@
    "publiee": "2026-12-26T18:01:49Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 1451,
+   "vues": 1450,
    "jaime": 11,
    "commentaires": 2
   },
@@ -120,7 +120,7 @@
    "publiee": "2026-12-26T09:01:48Z",
    "statut": "public",
    "duree": "PT10S",
-   "vues": 8501,
+   "vues": 8472,
    "jaime": 17,
    "commentaires": 0
   },
@@ -147,7 +147,7 @@
    "publiee": "2026-12-25T12:02:02Z",
    "statut": "public",
    "duree": "PT12S",
-   "vues": 4008,
+   "vues": 4006,
    "jaime": 3,
    "commentaires": 0
   },
