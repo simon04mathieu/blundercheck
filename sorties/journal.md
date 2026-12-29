@@ -2946,3 +2946,8 @@
     voix générée : 187 caractères
     silences coupés : voix 20.08 s -> 14.11 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/modern_dame_sacrifice_mat_d8_1_fr.mp4 {"voix_brute_s": 14.1, "tempo": 1.0, "video_s": 14.2, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "kitty_down_the_stairs.mp3", "mots_transcrits": 34, "minutage": "9 phrases, 6 coups, 0 pauses"}
+## 2026-12-29 00:08 UTC · run 52414114585
+### commandes/perso_blackburne_dame_menace_mat_g5_1.json
+    Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+    silences coupés : voix 14.88 s -> 10.37 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/blackburne_dame_menace_mat_g5_1.mp4 {"voix_brute_s": 10.4, "tempo": 1.0, "video_s": 10.4, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "zoobeedoo.mp3", "mots_transcrits": 32, "minutage": "7 phrases, 4 coups, 0 pauses"}
