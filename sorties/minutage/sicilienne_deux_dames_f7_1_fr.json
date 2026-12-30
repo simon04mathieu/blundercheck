@@ -1,0 +1,163 @@
+{
+ "nom": "sicilienne_deux_dames_f7_1_fr",
+ "tempo": 1.0,
+ "duree_s": 14.09,
+ "hook": {
+  "texte": "Son cavalier attaque ta dame :|tu prends la sienne, ou tu sacrifies ?",
+  "fin": 4.76
+ },
+ "question": {
+  "texte": "Son cavalier attaque ta dame :|tu prends la sienne, ou tu sacrifies ?",
+  "t": 10.89
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "Son cavalier attaque ta dame."
+  },
+  {
+   "t": 1.77,
+   "texte": "Tu prends la sienne, ou tu sacrifies ?"
+  },
+  {
+   "t": 4.76,
+   "texte": "Sacrifie !"
+  },
+  {
+   "t": 5.51,
+   "texte": "Le fou prend avec échec."
+  },
+  {
+   "t": 7.44,
+   "texte": "Son roi prend."
+  },
+  {
+   "t": 8.31,
+   "texte": "Échec de la dame !"
+  },
+  {
+   "t": 9.44,
+   "texte": "Son roi recule."
+  },
+  {
+   "t": 10.53,
+   "texte": "Le fou prend la dame."
+  },
+  {
+   "t": 11.92,
+   "texte": "Alors ne panique jamais quand"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "Nxe4",
+   "badge": "gaffe"
+  },
+  {
+   "t": 4.76,
+   "coup": "Bxf7+",
+   "badge": "brillant"
+  },
+  {
+   "t": 7.88,
+   "coup": "Kxf7",
+   "badge": null
+  },
+  {
+   "t": 8.75,
+   "coup": "Qd5+",
+   "badge": null
+  },
+  {
+   "t": 9.88,
+   "coup": "Ke8",
+   "badge": null
+  },
+  {
+   "t": 11.29,
+   "coup": "Bxd8",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 1.77,
+   "type": "fleches"
+  },
+  {
+   "t": 2.51,
+   "type": "sticker"
+  },
+  {
+   "t": 2.51,
+   "type": "fleches"
+  },
+  {
+   "t": 4.76,
+   "type": "coup"
+  },
+  {
+   "t": 4.76,
+   "type": "sticker"
+  },
+  {
+   "t": 7.88,
+   "type": "coup"
+  },
+  {
+   "t": 8.31,
+   "type": "fleches"
+  },
+  {
+   "t": 8.31,
+   "type": "zoom"
+  },
+  {
+   "t": 8.75,
+   "type": "coup"
+  },
+  {
+   "t": 8.75,
+   "type": "sticker"
+  },
+  {
+   "t": 9.88,
+   "type": "coup"
+  },
+  {
+   "t": 10.53,
+   "type": "fleches"
+  },
+  {
+   "t": 11.29,
+   "type": "coup"
+  },
+  {
+   "t": 11.29,
+   "type": "sticker"
+  },
+  {
+   "t": 11.29,
+   "type": "zoom"
+  },
+  {
+   "t": 13.62,
+   "type": "position"
+  }
+ ],
+ "musique": "got_him_from_behind.mp3"
+}
