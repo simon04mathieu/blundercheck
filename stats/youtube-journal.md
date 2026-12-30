@@ -7221,3 +7221,6 @@
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "242"}
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "242"}
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "242"}
+{"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "242"}
+### 2026-12-30 18:01 publications/youtube/carokann_decouverte_f7_1.json
+{"id": "ZfQspGfgQ48", "url": "https://www.youtube.com/shorts/ZfQspGfgQ48", "statut": "public", "publier_le": null}
