@@ -533,3 +533,5 @@ jeton Threads renouvelé (valable 60 jours)
 {"reseau": "threads", "id": "18508130932110798"}
 ### 2026-12-29 18:02 publications/threads/mcdonnell_fourchette_roi_fou_d4_1.json
 {"reseau": "threads", "id": "18112413593329540"}
+### 2026-12-30 09:02 publications/threads/sicilienne_deux_dames_f7_1.json
+{"reseau": "threads", "id": "18667448752020847"}

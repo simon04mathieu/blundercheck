@@ -517,3 +517,5 @@
 {"reseau": "facebook", "id": "2068303843833082", "ok": true}
 ### 2026-12-29 18:02 publications/facebook/mcdonnell_fourchette_roi_fou_d4_1.json
 {"reseau": "facebook", "id": "1985154002862761", "ok": true}
+### 2026-12-30 09:01 publications/facebook/sicilienne_deux_dames_f7_1.json
+{"reseau": "facebook", "id": "1019398717527424", "ok": true}
