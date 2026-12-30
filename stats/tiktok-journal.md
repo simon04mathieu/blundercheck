@@ -6848,3 +6848,10 @@ TikTok POST https://open.tiktokapis.com/v2/oauth/token/ -> 500 :
 {"compte": "BlunderCheck", "utilisateur": "blundercheckapp", "abonnes": 21, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
 {"compte": "BlunderCheck", "utilisateur": "blundercheckapp", "abonnes": 21, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
 {"compte": "BlunderCheck", "utilisateur": "blundercheckapp", "abonnes": 21, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
+TikTok POST https://open.tiktokapis.com/v2/oauth/token/ -> 403 : <HTML><HEAD><TITLE>Error</TITLE></HEAD><BODY>
+An error occurred while processing your request.<p>
+Reference&#32;&#35;54&#46;da643017&#46;1798654898&#46;51de619
+<P>https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;54&#46;da643017&#46;1798654898&#46;51de619</P>
+</BODY></HTML>
+
+ÉCHEC compte fr
