@@ -3002,3 +3002,7 @@
     voix générée : 243 caractères
     silences coupés : voix 22.08 s -> 16.19 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/berlin_double_sacrifice_f2_1_fr.mp4 {"voix_brute_s": 16.2, "tempo": 1.0, "video_s": 16.2, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "corny_candy.mp3", "mots_transcrits": 40, "minutage": "11 phrases, 8 coups, 0 pauses"}
+### commandes/perso_carokann_decouverte_f7_1.json
+    voix réutilisée (0 crédit)
+    silences coupés : voix 14.00 s -> 9.87 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/carokann_decouverte_f7_1.mp4 {"voix_brute_s": 9.9, "tempo": 1.0, "video_s": 9.9, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "fluffing_a_duck.mp3", "mots_transcrits": 30, "minutage": "9 phrases, 6 coups, 0 pauses"}
