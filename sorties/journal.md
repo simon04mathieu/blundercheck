@@ -2998,3 +2998,7 @@
     Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
     silences coupés : voix 19.36 s -> 13.17 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/berlin_double_sacrifice_f2_1.mp4 {"voix_brute_s": 13.2, "tempo": 1.0, "video_s": 13.2, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "chicago.mp3", "mots_transcrits": 38, "minutage": "11 phrases, 8 coups, 0 pauses"}
+### commandes/perso_berlin_double_sacrifice_f2_1_fr.json
+    voix générée : 243 caractères
+    silences coupés : voix 22.08 s -> 16.19 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/berlin_double_sacrifice_f2_1_fr.mp4 {"voix_brute_s": 16.2, "tempo": 1.0, "video_s": 16.2, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "corny_candy.mp3", "mots_transcrits": 40, "minutage": "11 phrases, 8 coups, 0 pauses"}
