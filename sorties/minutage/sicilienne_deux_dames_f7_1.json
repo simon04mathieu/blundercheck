@@ -1,0 +1,159 @@
+{
+ "nom": "sicilienne_deux_dames_f7_1",
+ "tempo": 1.0,
+ "duree_s": 10.74,
+ "hook": {
+  "texte": "His knight hits your queen:|take his queen, or sacrifice?",
+  "fin": 3.04
+ },
+ "question": {
+  "texte": "His knight hits your queen:|take his queen, or sacrifice?",
+  "t": 7.54
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "His knight hits your queen."
+  },
+  {
+   "t": 1.41,
+   "texte": "Take his or sacrifice?"
+  },
+  {
+   "t": 3.04,
+   "texte": "Sacrifice!"
+  },
+  {
+   "t": 3.79,
+   "texte": "Bishop takes with check."
+  },
+  {
+   "t": 5.12,
+   "texte": "His king takes."
+  },
+  {
+   "t": 6.01,
+   "texte": "Queen check!"
+  },
+  {
+   "t": 6.72,
+   "texte": "His king steps back."
+  },
+  {
+   "t": 7.97,
+   "texte": "Bishop takes the queen."
+  },
+  {
+   "t": 9.36,
+   "texte": "So never panic when"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "Nxe4",
+   "badge": "gaffe"
+  },
+  {
+   "t": 3.04,
+   "coup": "Bxf7+",
+   "badge": "brillant"
+  },
+  {
+   "t": 5.5,
+   "coup": "Kxf7",
+   "badge": null
+  },
+  {
+   "t": 6.3,
+   "coup": "Qd5+",
+   "badge": null
+  },
+  {
+   "t": 7.12,
+   "coup": "Ke8",
+   "badge": null
+  },
+  {
+   "t": 8.67,
+   "coup": "Bxd8",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 1.41,
+   "type": "fleches"
+  },
+  {
+   "t": 1.97,
+   "type": "sticker"
+  },
+  {
+   "t": 1.97,
+   "type": "fleches"
+  },
+  {
+   "t": 3.04,
+   "type": "coup"
+  },
+  {
+   "t": 3.04,
+   "type": "sticker"
+  },
+  {
+   "t": 5.5,
+   "type": "coup"
+  },
+  {
+   "t": 6.01,
+   "type": "fleches"
+  },
+  {
+   "t": 6.3,
+   "type": "coup"
+  },
+  {
+   "t": 6.3,
+   "type": "sticker"
+  },
+  {
+   "t": 7.12,
+   "type": "coup"
+  },
+  {
+   "t": 7.97,
+   "type": "fleches"
+  },
+  {
+   "t": 8.67,
+   "type": "coup"
+  },
+  {
+   "t": 8.67,
+   "type": "sticker"
+  },
+  {
+   "t": 8.67,
+   "type": "zoom"
+  },
+  {
+   "t": 10.09,
+   "type": "position"
+  }
+ ],
+ "musique": "zoobeedoo.mp3"
+}
