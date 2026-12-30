@@ -1,5 +1,5 @@
 {
- "date": "2026-12-30T15:11:34.288937+00:00",
+ "date": "2026-12-30T15:21:27.785648+00:00",
  "chaine": {
   "id": "UCOeNkeulS5bvT5MQ9ZjhqmA",
   "nom": "BlunderCheck",
@@ -12,8 +12,8 @@
    "publiee": "2026-12-30T15:02:31Z",
    "statut": "public",
    "duree": "PT10S",
-   "vues": 2,
-   "jaime": 0,
+   "vues": 10,
+   "jaime": 1,
    "commentaires": 0
   },
   "I10bXfMwc9I": {
@@ -21,7 +21,7 @@
    "publiee": "2026-12-30T12:01:45Z",
    "statut": "public",
    "duree": "PT14S",
-   "vues": 1145,
+   "vues": 1207,
    "jaime": 8,
    "commentaires": 0
   },
@@ -30,7 +30,7 @@
    "publiee": "2026-12-30T09:01:57Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 2669,
+   "vues": 2707,
    "jaime": 9,
    "commentaires": 0
   },
@@ -39,7 +39,7 @@
    "publiee": "2026-12-29T18:01:41Z",
    "statut": "public",
    "duree": "PT10S",
-   "vues": 8466,
+   "vues": 8526,
    "jaime": 3,
    "commentaires": 0
   },
@@ -48,7 +48,7 @@
    "publiee": "2026-12-29T15:01:45Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 4791,
+   "vues": 4854,
    "jaime": 12,
    "commentaires": 5
   },
@@ -57,7 +57,7 @@
    "publiee": "2026-12-29T12:01:50Z",
    "statut": "public",
    "duree": "PT12S",
-   "vues": 1244,
+   "vues": 1243,
    "jaime": 2,
    "commentaires": 2
   },
@@ -75,7 +75,7 @@
    "publiee": "2026-12-28T18:01:45Z",
    "statut": "public",
    "duree": "PT12S",
-   "vues": 6735,
+   "vues": 6730,
    "jaime": 6,
    "commentaires": 2
   },
@@ -93,7 +93,7 @@
    "publiee": "2026-12-28T12:02:06Z",
    "statut": "public",
    "duree": "PT13S",
-   "vues": 1484,
+   "vues": 1485,
    "jaime": 2,
    "commentaires": 0
   },
@@ -111,7 +111,7 @@
    "publiee": "2026-12-27T18:01:46Z",
    "statut": "public",
    "duree": "PT12S",
-   "vues": 6842,
+   "vues": 6916,
    "jaime": 7,
    "commentaires": 0
   },
@@ -138,7 +138,7 @@
    "publiee": "2026-12-27T09:01:48Z",
    "statut": "public",
    "duree": "PT16S",
-   "vues": 3174,
+   "vues": 3170,
    "jaime": 5,
    "commentaires": 2
   },
