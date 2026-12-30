@@ -523,3 +523,5 @@
 {"reseau": "facebook", "id": "29584335894569715", "ok": true}
 ### 2026-12-30 15:01 publications/facebook/carokann_fou_pendu_a4_1.json
 {"reseau": "facebook", "id": "2136584730354584", "ok": true}
+### 2026-12-30 18:02 publications/facebook/carokann_decouverte_f7_1.json
+{"reseau": "facebook", "id": "1480103143771865", "ok": true}

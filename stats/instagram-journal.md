@@ -287,3 +287,5 @@
 {"reseau": "instagram", "id": "18114350201238698"}
 ### 2026-12-30 12:02 publications/instagram/sicilienne_deux_dames_f7_1_fr.json
 {"reseau": "instagram", "id": "18125144240042360"}
+### 2026-12-30 18:02 publications/instagram/berlin_double_sacrifice_f2_1_fr.json
+{"reseau": "instagram", "id": "18137545870839354"}
