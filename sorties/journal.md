@@ -2981,3 +2981,7 @@
     voix générée : 164 caractères
     silences coupés : voix 14.00 s -> 10.11 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/carokann_decouverte_f7_1.mp4 {"voix_brute_s": 10.1, "tempo": 1.0, "video_s": 10.2, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "fluffing_a_duck.mp3", "mots_transcrits": 30, "minutage": "9 phrases, 6 coups, 0 pauses"}
+### commandes/perso_carokann_fou_pendu_a4_1.json
+    voix générée : 159 caractères
+    silences coupés : voix 13.76 s -> 9.81 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/carokann_fou_pendu_a4_1.mp4 {"voix_brute_s": 9.8, "tempo": 1.0, "video_s": 9.9, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "zoobeedoo.mp3", "mots_transcrits": 31, "minutage": "7 phrases, 4 coups, 0 pauses"}

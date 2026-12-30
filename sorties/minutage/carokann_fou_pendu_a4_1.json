@@ -1,0 +1,129 @@
+{
+ "nom": "carokann_fou_pendu_a4_1",
+ "tempo": 1.0,
+ "duree_s": 9.87,
+ "hook": {
+  "texte": "He moves his bishop:|hit the other one, or check?",
+  "fin": 2.64
+ },
+ "question": {
+  "texte": "He moves his bishop:|hit the other one, or check?",
+  "t": 6.67
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "He moves his bishop."
+  },
+  {
+   "t": 1.05,
+   "texte": "Hit the other one, or check?"
+  },
+  {
+   "t": 2.64,
+   "texte": "Check!"
+  },
+  {
+   "t": 3.2,
+   "texte": "And the queen sees his bishop too."
+  },
+  {
+   "t": 5.39,
+   "texte": "His king runs."
+  },
+  {
+   "t": 6.32,
+   "texte": "Queen takes the bishop, for free!"
+  },
+  {
+   "t": 8.45,
+   "texte": "So never rush when"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "Bd6",
+   "badge": "gaffe"
+  },
+  {
+   "t": 2.64,
+   "coup": "Qa4+",
+   "badge": null
+  },
+  {
+   "t": 5.81,
+   "coup": "Kf8",
+   "badge": null
+  },
+  {
+   "t": 6.98,
+   "coup": "Qxg4",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 1.05,
+   "type": "fleches"
+  },
+  {
+   "t": 1.77,
+   "type": "sticker"
+  },
+  {
+   "t": 1.77,
+   "type": "fleches"
+  },
+  {
+   "t": 2.64,
+   "type": "coup"
+  },
+  {
+   "t": 2.64,
+   "type": "sticker"
+  },
+  {
+   "t": 3.2,
+   "type": "fleches"
+  },
+  {
+   "t": 5.81,
+   "type": "coup"
+  },
+  {
+   "t": 6.32,
+   "type": "fleches"
+  },
+  {
+   "t": 6.98,
+   "type": "coup"
+  },
+  {
+   "t": 6.98,
+   "type": "sticker"
+  },
+  {
+   "t": 6.98,
+   "type": "zoom"
+  },
+  {
+   "t": 9.22,
+   "type": "position"
+  }
+ ],
+ "musique": "zoobeedoo.mp3"
+}
