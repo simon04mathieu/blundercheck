@@ -1,14 +1,14 @@
 {
  "nom": "sicilienne_deux_dames_f7_1_fr",
  "tempo": 1.0,
- "duree_s": 14.79,
+ "duree_s": 12.88,
  "hook": {
   "texte": "Son cavalier attaque ta dame :|prends la sienne, ou sacrifie ?",
-  "fin": 4.01
+  "fin": 3.72
  },
  "question": {
   "texte": "Son cavalier attaque ta dame :|prends la sienne, ou sacrifie ?",
-  "t": 11.59
+  "t": 9.68
  },
  "phrases": [
   {
@@ -16,35 +16,31 @@
    "texte": "Son cavalier attaque ta dame."
   },
   {
-   "t": 1.57,
+   "t": 1.51,
    "texte": "Prends la sienne ou sacrifie ?"
   },
   {
-   "t": 4.01,
-   "texte": "Sacrifie !"
+   "t": 3.72,
+   "texte": "Sacrifice du fou !"
   },
   {
-   "t": 5.71,
-   "texte": "Le fou prend échec !"
-  },
-  {
-   "t": 7.4,
+   "t": 5.86,
    "texte": "Son roi prend."
   },
   {
-   "t": 8.2,
+   "t": 6.99,
    "texte": "Échec de la dame !"
   },
   {
-   "t": 9.89,
+   "t": 8.08,
    "texte": "Son roi recule."
   },
   {
-   "t": 11.08,
+   "t": 9.23,
    "texte": "Le fou prend la dame."
   },
   {
-   "t": 12.47,
+   "t": 10.54,
    "texte": "Alors ne panique jamais quand"
   }
  ],
@@ -55,27 +51,27 @@
    "badge": "gaffe"
   },
   {
-   "t": 4.01,
+   "t": 3.72,
    "coup": "Bxf7+",
    "badge": "brillant"
   },
   {
-   "t": 8.0,
+   "t": 6.62,
    "coup": "Kxf7",
    "badge": null
   },
   {
-   "t": 9.18,
+   "t": 7.42,
    "coup": "Qd5+",
    "badge": null
   },
   {
-   "t": 10.47,
+   "t": 8.6,
    "coup": "Ke8",
    "badge": null
   },
   {
-   "t": 11.84,
+   "t": 9.91,
    "coup": "Bxd8",
    "badge": null
   }
@@ -95,71 +91,71 @@
    "type": "zoom"
   },
   {
-   "t": 1.57,
+   "t": 1.51,
    "type": "fleches"
   },
   {
-   "t": 2.23,
+   "t": 2.28,
    "type": "sticker"
   },
   {
-   "t": 2.23,
+   "t": 2.28,
    "type": "fleches"
   },
   {
-   "t": 4.01,
+   "t": 3.72,
    "type": "coup"
   },
   {
-   "t": 4.01,
+   "t": 3.72,
    "type": "sticker"
   },
   {
-   "t": 7.4,
+   "t": 5.86,
    "type": "fleches"
   },
   {
-   "t": 8.0,
+   "t": 6.62,
    "type": "coup"
   },
   {
-   "t": 8.2,
+   "t": 6.99,
    "type": "fleches"
   },
   {
-   "t": 8.2,
+   "t": 6.99,
    "type": "zoom"
   },
   {
-   "t": 9.18,
+   "t": 7.42,
    "type": "coup"
   },
   {
-   "t": 9.18,
+   "t": 7.42,
    "type": "sticker"
   },
   {
-   "t": 10.47,
+   "t": 8.6,
    "type": "coup"
   },
   {
-   "t": 11.08,
+   "t": 9.23,
    "type": "fleches"
   },
   {
-   "t": 11.84,
+   "t": 9.91,
    "type": "coup"
   },
   {
-   "t": 11.84,
+   "t": 9.91,
    "type": "sticker"
   },
   {
-   "t": 11.84,
+   "t": 9.91,
    "type": "zoom"
   },
   {
-   "t": 13.96,
+   "t": 11.97,
    "type": "position"
   }
  ],
