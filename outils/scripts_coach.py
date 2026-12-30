@@ -3234,3 +3234,24 @@ _P29 = {
 }
 PERSO.update({k: {"cote": c, "sous_titres": "phrase", "hook": h, "script": sc, "voix": _lu(sc)} for k, (c, h, sc) in _P29.items()})
 QUESTIONS.update({k: v[1] for k, v in _P29.items()})
+# 30/12 (Producteur) : file du Scénariste (E1-E4, F1, F2), puzzles Lichess reserve_11 (n° 114, 108, 112, 115), vérifiés python-chess + Stockfish 19
+SI30 = "fen:r1bqk2r/1p1p1ppp/p1nQ1n2/4p1B1/2B1P3/8/PPP2PPP/RN2K2R_b_KQkq_-_2_9"
+BE30 = "fen:r1bqk2r/ppp2ppp/2p5/2b1N3/4n3/8/PPPP1PPP/RNBQ1RK1_w_kq_-_1_7"
+CA30 = "fen:rn1qkbnr/pp3ppp/4p3/3p4/6b1/2P2N2/PP1PBPPP/RNBQ1RK1_b_kq_-_0_6"
+CB30 = "fen:rnbqkb1r/pp2pppp/2p2n2/6N1/8/2NB4/PPP2PPP/R1BQK2R_b_KQkq_-_2_6"
+_P30 = {
+"sicilienne_deux_dames_f7_1": ("blancs", "His knight hits your queen:|take his queen, or sacrifice?",
+"""[p """ + SI30 + """] [m Nxe4 gaffe] [z e4d6 1.24 1.2] His knight hits your queen. [f !g5d8] Take his, [s tag d8 1.2 TAKE?] [f c4f7] or sacrifice? [h] [m Bxf7+ brillant] [x impact] [s tag f7 1.5 CHECK] Sacrifice! Bishop takes, with check. His king [m Kxf7] takes. [f d6d5] Queen [m Qd5+] [x impact] [s tag d5 1.5 CHECK] check! His king [m Ke8] steps back. [f g5d8] Bishop takes [m Bxd8] [x impact] [s tag d8 1.5 QUEEN_WON] [z d8 1.2 1.2] the queen. So never panic [p """ + SI30 + """] when"""),
+"berlin_double_sacrifice_f2_1": ("noirs", "His pawn hits your knight:|run, or sacrifice?",
+"""[p """ + BE30 + """] [m d3 gaffe] [z d3f2 1.24 1.2] His pawn hits your knight. [f !e4f6] Run, [s tag e4 1.2 ATTACKED] [f e4f2] or sacrifice? [h] [m Nxf2 brillant] [x impact] [s tag f2 1.5 FORK] Sacrifice! Knight takes, forking two! His rook [m Rxf2] takes. [f c5f2] Bishop takes [m Bxf2+] [x impact] [s tag f2 1.5 CHECK] the rook, check! His king [m Kxf2] takes. [f d8d4] Queen [m Qd4+] [x impact] [s tag d4 1.5 FORK] [z d4e5 1.2 1.2] check! His king [m Kf1] steps back. [f d4e5] Queen takes [m Qxe5] [x impact] [s tag e5 1.5 +1_PIECE] the knight. So never relax [p """ + BE30 + """] when"""),
+"carokann_fou_pendu_a4_1": ("blancs", "He moves his bishop:|hit the other one, or check?",
+"""[p """ + CA30 + """] [m Bd6 gaffe] [z d6g4 1.24 1.2] He moves his bishop. [f !h2h3] Hit the other one, [s tag g4 1.2 CHASE?] [f d1a4] or check? [h] [m Qa4+] [x impact] [s tag a4 1.5 CHECK] Check! [f !a4g4] And the queen sees his bishop too. His king [m Kf8] runs. [f a4g4] Queen takes [m Qxg4] [x impact] [s tag g4 1.5 +1_PIECE] [z g4 1.2 1.2] the bishop, for free! So never rush [p """ + CA30 + """] when"""),
+"carokann_decouverte_f7_1": ("blancs", "His pawn hits your knight:|run, or fork?",
+"""[p """ + CB30 + """] [m h6 gaffe] [z g5h6 1.24 1.2] His pawn hits your knight. [f !g5f3] Run, [s tag g5 1.2 ATTACKED] [f g5f7] or fork? [h] [m Nxf7 brillant] [x impact] [s tag f7 1.5 FORK] Fork! The knight takes. His king [m Kxf7] takes. [f d3g6] Bishop [m Bg6+] [x impact] [s tag g6 1.5 CHECK] check! King [m Kxg6] takes again. [f d1d8] Queen takes [m Qxd8] [x impact] [s tag d8 1.5 QUEEN_WON] [z d8 1.2 1.2] the queen, for free! So never fear [p """ + CB30 + """] when"""),
+"sicilienne_deux_dames_f7_1_fr": ("blancs", "Son cavalier attaque ta dame :|tu prends la sienne, ou tu sacrifies ?",
+"""[p """ + SI30 + """] [m Nxe4 gaffe] [z e4d6 1.24 1.2] Son cavalier attaque ta dame. [f !g5d8] Tu prends la sienne, [s tag d8 1.2 PRENDRE_?] [f c4f7] ou tu sacrifies ? [h] [m Bxf7+ brillant] [x impact] [s tag f7 1.5 ÉCHEC] Sacrifie ! Le fou prend, avec échec. Son roi [m Kxf7] prend. [f d6d5] Échec [m Qd5+] [x impact] [s tag d5 1.5 ÉCHEC] de la dame ! Son roi [m Ke8] recule. [f g5d8] Le fou prend [m Bxd8] [x impact] [s tag d8 1.5 DAME_GAGNÉE] [z d8 1.2 1.2] la dame. Alors ne panique jamais [p """ + SI30 + """] quand"""),
+"berlin_double_sacrifice_f2_1_fr": ("noirs", "Son pion attaque ton cavalier :|tu fuis, ou tu sacrifies ?",
+"""[p """ + BE30 + """] [m d3 gaffe] [z d3f2 1.24 1.2] Son pion attaque ton cavalier. [f !e4f6] Tu fuis, [s tag e4 1.2 ATTAQUÉ] [f e4f2] ou tu sacrifies ? [h] [m Nxf2 brillant] [x impact] [s tag f2 1.5 FOURCHETTE] Sacrifie ! Le cavalier prend, fourchette ! Sa tour [m Rxf2] prend. [f c5f2] Le fou prend [m Bxf2+] [x impact] [s tag f2 1.5 ÉCHEC] la tour, échec ! Son roi [m Kxf2] prend. [f d8d4] Échec [m Qd4+] [x impact] [s tag d4 1.5 FOURCHETTE] [z d4e5 1.2 1.2] de la dame ! Son roi [m Kf1] recule. [f d4e5] La dame prend [m Qxe5] [x impact] [s tag e5 1.5 +1_PIÈCE] le cavalier. Alors ne te relâche jamais [p """ + BE30 + """] quand"""),
+}
+PERSO.update({k: {"cote": c, "sous_titres": "phrase", "hook": h, "script": sc, "voix": _lu(sc)} for k, (c, h, sc) in _P30.items()})
+QUESTIONS.update({k: v[1] for k, v in _P30.items()})
