@@ -1,14 +1,14 @@
 {
  "nom": "berlin_double_sacrifice_f2_1_fr",
  "tempo": 1.0,
- "duree_s": 17.0,
+ "duree_s": 13.55,
  "hook": {
   "texte": "Son pion attaque ton cavalier :|fuis, ou sacrifie ?",
-  "fin": 4.51
+  "fin": 3.18
  },
  "question": {
   "texte": "Son pion attaque ton cavalier :|fuis, ou sacrifie ?",
-  "t": 13.8
+  "t": 10.35
  },
  "phrases": [
   {
@@ -16,39 +16,31 @@
    "texte": "Son pion attaque ton cavalier."
   },
   {
-   "t": 1.83,
+   "t": 1.79,
    "texte": "Fuis, ou sacrifie ?"
   },
   {
-   "t": 4.51,
-   "texte": "Sacrifice  fourchette !"
+   "t": 3.18,
+   "texte": "Fourchette !"
   },
   {
-   "t": 6.17,
-   "texte": "Sa tour prend."
+   "t": 4.03,
+   "texte": "La tour prend le fou reprend échec !"
   },
   {
-   "t": 8.26,
-   "texte": "Le fou reprend échec !"
+   "t": 6.44,
+   "texte": "Le roi prend."
   },
   {
-   "t": 10.06,
-   "texte": "Son roi prend."
-  },
-  {
-   "t": 11.13,
+   "t": 7.41,
    "texte": "Échec de la dame !"
   },
   {
-   "t": 12.5,
-   "texte": "Son roi recule."
+   "t": 8.62,
+   "texte": "Le roi recule et la dame prend le cavalier."
   },
   {
-   "t": 13.75,
-   "texte": "La dame prend le cavalier."
-  },
-  {
-   "t": 15.24,
+   "t": 11.49,
    "texte": "Alors ne lâche rien quand"
   }
  ],
@@ -59,37 +51,37 @@
    "badge": "gaffe"
   },
   {
-   "t": 4.51,
+   "t": 3.18,
    "coup": "Nxf2",
    "badge": "brillant"
   },
   {
-   "t": 7.81,
+   "t": 4.43,
    "coup": "Rxf2",
    "badge": null
   },
   {
-   "t": 8.9,
+   "t": 5.23,
    "coup": "Bxf2+",
    "badge": null
   },
   {
-   "t": 10.68,
+   "t": 7.08,
    "coup": "Kxf2",
    "badge": null
   },
   {
-   "t": 11.81,
+   "t": 7.93,
    "coup": "Qd4+",
    "badge": null
   },
   {
-   "t": 13.1,
+   "t": 9.1,
    "coup": "Kf1",
    "badge": null
   },
   {
-   "t": 14.47,
+   "t": 10.56,
    "coup": "Qxe5",
    "badge": null
   }
@@ -109,87 +101,91 @@
    "type": "zoom"
   },
   {
-   "t": 1.83,
+   "t": 1.79,
    "type": "fleches"
   },
   {
-   "t": 2.19,
+   "t": 2.05,
    "type": "sticker"
   },
   {
-   "t": 2.19,
+   "t": 2.05,
    "type": "fleches"
   },
   {
-   "t": 4.51,
+   "t": 3.18,
    "type": "coup"
   },
   {
-   "t": 4.51,
+   "t": 3.18,
    "type": "sticker"
   },
   {
-   "t": 6.17,
+   "t": 4.03,
    "type": "fleches"
   },
   {
-   "t": 7.81,
+   "t": 4.43,
    "type": "coup"
   },
   {
-   "t": 8.26,
+   "t": 4.88,
    "type": "fleches"
   },
   {
-   "t": 8.26,
+   "t": 4.88,
    "type": "zoom"
   },
   {
-   "t": 8.9,
+   "t": 5.23,
    "type": "coup"
   },
   {
-   "t": 8.9,
+   "t": 5.23,
    "type": "sticker"
   },
   {
-   "t": 10.68,
-   "type": "coup"
-  },
-  {
-   "t": 11.13,
+   "t": 6.45,
    "type": "fleches"
   },
   {
-   "t": 11.81,
+   "t": 7.08,
    "type": "coup"
   },
   {
-   "t": 11.81,
+   "t": 7.41,
+   "type": "fleches"
+  },
+  {
+   "t": 7.93,
+   "type": "coup"
+  },
+  {
+   "t": 7.93,
    "type": "sticker"
   },
   {
-   "t": 11.81,
+   "t": 7.93,
    "type": "zoom"
   },
   {
-   "t": 13.1,
+   "t": 9.1,
    "type": "coup"
   },
   {
-   "t": 13.75,
+   "t": 9.6,
    "type": "fleches"
   },
   {
-   "t": 14.47,
+   "t": 10.56,
    "type": "coup"
   },
   {
-   "t": 14.47,
+   "t": 10.56,
    "type": "sticker"
   },
   {
-   "t": 16.43,
+   "t": 12.92,
    "type": "position"
   }
  ],
