@@ -1,8 +1,68 @@
 {
- "releve": "2026-12-29T22:26:17Z",
+ "releve": "2026-12-30T22:31:22Z",
  "compte": "blundercheckapp",
  "abonnes": 2,
  "publications": [
+  {
+   "id": "18121905914092170",
+   "media_type": "VIDEO",
+   "permalink": "https://www.threads.com/@blundercheckapp/post/DhlQAjIqacq",
+   "text": "His pawn hits your knight: run, or fork? 👇 6...h6?? 7.Nxf7! Kxf7 8.Bg6+!! Kxg6 9",
+   "timestamp": "2026-12-30T18:02:57+0000",
+   "insights": {
+    "views": 1,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18125463436975561",
+   "media_type": "VIDEO",
+   "permalink": "https://www.threads.com/@blundercheckapp/post/Dhk7VAAN6zw",
+   "text": "He moves his bishop: hit the other one, or check? 👇 6...Bd6?? 7.Qa4+! Kf8 8.Qxg4",
+   "timestamp": "2026-12-30T15:02:16+0000",
+   "insights": {
+    "views": 0,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18206122282388588",
+   "media_type": "VIDEO",
+   "permalink": "https://www.threads.com/@blundercheckapp/post/DhkmzWxoESH",
+   "text": "His pawn hits your knight: run, or sacrifice? 👇 7.d3?? Nxf2! 8.Rxf2 Bxf2+! 9.Kxf",
+   "timestamp": "2026-12-30T12:02:53+0000",
+   "insights": {
+    "views": 15,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18667448752020847",
+   "media_type": "VIDEO",
+   "permalink": "https://www.threads.com/@blundercheckapp/post/DhkSIH7hEne",
+   "text": "His knight hits your queen: take his queen, or sacrifice? 👇 9...Nxe4?? 10.Bxf7+!",
+   "timestamp": "2026-12-30T09:02:15+0000",
+   "insights": {
+    "views": 2,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
   {
    "id": "18112413593329540",
    "media_type": "VIDEO",
@@ -40,7 +100,7 @@
    "text": "His knight hits your bishop: run, or check? 👇 9.Na4?? Nxf3+! 10.Qxf3 Bxe3! 11.Qx",
    "timestamp": "2026-12-29T12:02:57+0000",
    "insights": {
-    "views": 6,
+    "views": 7,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
@@ -386,66 +446,6 @@
    "timestamp": "2026-12-23T12:02:48+0000",
    "insights": {
     "views": 4,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
-  },
-  {
-   "id": "17972657334234636",
-   "media_type": "VIDEO",
-   "permalink": "https://www.threads.com/@blundercheckapp/post/DhSQigXAvXd",
-   "text": "His knight forks your queen: run, or check? 👇 10.Na4?? Bf2+! 11.Kd2 Qe3# (French",
-   "timestamp": "2026-12-23T09:02:01+0000",
-   "insights": {
-    "views": 7,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
-  },
-  {
-   "id": "18120289226160681",
-   "media_type": "VIDEO",
-   "permalink": "https://www.threads.com/@blundercheckapp/post/DhNwKb0BTe9",
-   "text": "He castles: develop, or strike? 👇 8.O-O?? Nxg5 9.Nxg5 dxc4! 10.Bxc4 Qxg5 (Queen'",
-   "timestamp": "2026-12-21T15:02:09+0000",
-   "insights": {
-    "views": 3,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
-  },
-  {
-   "id": "18108164522638963",
-   "media_type": "VIDEO",
-   "permalink": "https://www.threads.com/@blundercheckapp/post/DhNbpz_TaKc",
-   "text": "He grabs your pawn: hit his knight, or pin his pawn? 👇 7...Nxe4?? 8.Qe2! Nf6? 9.",
-   "timestamp": "2026-12-21T12:02:58+0000",
-   "insights": {
-    "views": 2,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
-  },
-  {
-   "id": "18133349965881158",
-   "media_type": "VIDEO",
-   "permalink": "https://www.threads.com/@blundercheckapp/post/DhNG87rOFmk",
-   "text": "His pawn takes yours: take his knight, or check? 👇 3.fxe5?? Qh4+! 4.g3 Qxe4+ 5.Q",
-   "timestamp": "2026-12-21T09:02:03+0000",
-   "insights": {
-    "views": 9,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
