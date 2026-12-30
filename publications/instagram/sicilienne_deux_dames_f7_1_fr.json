@@ -1,0 +1,29 @@
+{
+ "legende": "Son cavalier attaque ta dame : tu prends la sienne, ou tu sacrifies ? 👇 9...Cxe4?? 10.Fxf7+! Rxf7 11.Dd5+ Re8 12.Fxd8 gagne la dame (Sicilienne, variante française ; 10.Fxd8? Cxd6+ perd la tienne ; 9...Da5+ était le coup) Un piège d'échecs par jour.\n\n#echecs #chess #echecsfr",
+ "envoyer_apres": "2026-12-30T13:00:00+01:00",
+ "fichier": "sorties/sicilienne_deux_dames_f7_1_fr.mp4",
+ "concept": "sicilienne_deux_dames_f7",
+ "format": "TACTIQUE",
+ "langue": "fr",
+ "duree": 12.9,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "deux dames attaquées, sacrifice du fou en intermezzo, dame gagnée",
+  "langue": "fr",
+  "duree_s": 13,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "sicilienne_deux_dames_f7",
+  "niveau": "1200-1800",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 28,
+  "look": "emeraude",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}

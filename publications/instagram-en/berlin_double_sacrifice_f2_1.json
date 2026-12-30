@@ -1,0 +1,29 @@
+{
+ "legende": "His pawn hits your knight: run, or sacrifice? 👇 7.d3?? Nxf2! 8.Rxf2 Bxf2+! 9.Kxf2 Qd4+ 10.Kf1 Qxe5 wins a piece (Berlin Defense; 7.Qe2 was the move; 7...Nf6? lets him off) One new trap every day.\n\n#chess #chesstactics #chesstraps",
+ "envoyer_apres": "2026-12-30T13:00:00+01:00",
+ "fichier": "sorties/berlin_double_sacrifice_f2_1.mp4",
+ "concept": "berlin_double_sacrifice_f2",
+ "format": "TACTIQUE",
+ "langue": "en",
+ "duree": 13.3,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "double sacrifice, fourchette de la dame, pièce gagnée",
+  "langue": "en",
+  "duree_s": 13,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "berlin_double_sacrifice_f2",
+  "niveau": "1100-1800",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 28,
+  "look": "bois",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}

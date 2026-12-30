@@ -1,0 +1,29 @@
+{
+ "legende": "Son pion attaque ton cavalier : tu fuis, ou tu sacrifies ? 👇 7.d3?? Cxf2! 8.Txf2 Fxf2+! 9.Rxf2 Dd4+ 10.Rf1 Dxe5 gagne une pièce (Défense Berlinoise ; 7.De2 était le coup) Un piège d'échecs par jour.\n\n#echecs #chess #echecsfr",
+ "envoyer_apres": "2026-12-30T19:00:00+01:00",
+ "fichier": "sorties/berlin_double_sacrifice_f2_1_fr.mp4",
+ "concept": "berlin_double_sacrifice_f2",
+ "format": "TACTIQUE",
+ "langue": "fr",
+ "duree": 13.6,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "double sacrifice, fourchette de la dame, pièce gagnée",
+  "langue": "fr",
+  "duree_s": 14,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "berlin_double_sacrifice_f2",
+  "niveau": "1100-1800",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 28,
+  "look": "papier",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}

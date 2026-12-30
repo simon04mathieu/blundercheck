@@ -1,0 +1,33 @@
+{
+ "legende": "His knight hits your queen: take his queen, or sacrifice? 👇 9...Nxe4?? 10.Bxf7+! Kxf7 11.Qd5+ Ke8 12.Bxd8 wins the queen (Sicilian, French Variation; 10.Bxd8? Nxd6+ loses yours; 9...Qa5+ was the move) One new trap every day. #chess #chesstactics #chesstraps",
+ "envoyer_apres": "2026-12-30T00:00:00+01:00",
+ "heure_conseillee": "2026-12-30T10:00:00+01:00",
+ "repere": "10 h · sicilienne_deux_dames_f7_1 · 10.9 s",
+ "ia": true,
+ "marque": true,
+ "fichier": "sorties/sicilienne_deux_dames_f7_1.mp4",
+ "concept": "sicilienne_deux_dames_f7",
+ "format": "TACTIQUE",
+ "langue": "en",
+ "duree": 10.9,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "deux dames attaquées, sacrifice du fou en intermezzo, dame gagnée",
+  "langue": "en",
+  "duree_s": 11,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "sicilienne_deux_dames_f7",
+  "niveau": "1200-1800",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 28,
+  "look": "ardoise",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "legende": "His pawn hits your knight: run, or fork? 👇 6...h6?? 7.Nxf7! Kxf7 8.Bg6+!! Kxg6 9.Qxd8 wins the queen (Caro-Kann; 6...Nbd7 was the move; 7.Nf3 is just good, not winning)\n\n#chess #chesstactics #chesstraps",
+ "envoyer_apres": "2026-12-30T19:00:00+01:00",
+ "fichier": "sorties/carokann_decouverte_f7_1.mp4",
+ "concept": "carokann_decouverte_f7",
+ "format": "TACTIQUE",
+ "langue": "en",
+ "duree": 10.0,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "sacrifice du cavalier, leurre du fou, dame gagnée",
+  "langue": "en",
+  "duree_s": 10,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "carokann_decouverte_f7",
+  "niveau": "1200-1800",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 29,
+  "look": "corail",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}
