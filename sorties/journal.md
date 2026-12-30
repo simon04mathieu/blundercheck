@@ -2968,3 +2968,8 @@
 ## 2026-12-29 21:52 UTC · pièges · run 52620762333
 ### commandes/pieges/reserve_12.json
     OK stock/pieges-candidats.md : 4 nouveaux pièges ajoutés, 120 en réserve ; écartés : {'export refusé': 3, 'déjà en réserve': 101, 'variété': 114, 'pas une faute': 1}
+## 2026-12-30 00:05 UTC · run 52642273493
+### commandes/perso_berlin_double_sacrifice_f2_1.json
+    Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+    silences coupés : voix 19.36 s -> 13.13 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/berlin_double_sacrifice_f2_1.mp4 {"voix_brute_s": 13.1, "tempo": 1.0, "video_s": 13.2, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "chicago.mp3", "mots_transcrits": 38, "minutage": "11 phrases, 8 coups, 0 pauses"}
