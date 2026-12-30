@@ -1,0 +1,159 @@
+{
+ "nom": "carokann_decouverte_f7_1",
+ "tempo": 1.0,
+ "duree_s": 10.23,
+ "hook": {
+  "texte": "His pawn hits your knight:|run, or fork?",
+  "fin": 2.56
+ },
+ "question": {
+  "texte": "His pawn hits your knight:|run, or fork?",
+  "t": 7.03
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "His pawn hits your knight."
+  },
+  {
+   "t": 1.49,
+   "texte": "Run, or fork?"
+  },
+  {
+   "t": 2.56,
+   "texte": "Fork!"
+  },
+  {
+   "t": 3.0,
+   "texte": "The knight takes."
+  },
+  {
+   "t": 4.49,
+   "texte": "His king takes."
+  },
+  {
+   "t": 5.44,
+   "texte": "Bishop check!"
+  },
+  {
+   "t": 6.17,
+   "texte": "King takes again."
+  },
+  {
+   "t": 7.16,
+   "texte": "Queen takes the queen, for free!"
+  },
+  {
+   "t": 8.91,
+   "texte": "So never fear when"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "h6",
+   "badge": "gaffe"
+  },
+  {
+   "t": 2.56,
+   "coup": "Nxf7",
+   "badge": "brillant"
+  },
+  {
+   "t": 4.85,
+   "coup": "Kxf7",
+   "badge": null
+  },
+  {
+   "t": 5.65,
+   "coup": "Bg6+",
+   "badge": null
+  },
+  {
+   "t": 6.45,
+   "coup": "Kxg6",
+   "badge": null
+  },
+  {
+   "t": 7.64,
+   "coup": "Qxd8",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 1.49,
+   "type": "fleches"
+  },
+  {
+   "t": 1.85,
+   "type": "sticker"
+  },
+  {
+   "t": 1.85,
+   "type": "fleches"
+  },
+  {
+   "t": 2.56,
+   "type": "coup"
+  },
+  {
+   "t": 2.56,
+   "type": "sticker"
+  },
+  {
+   "t": 4.85,
+   "type": "coup"
+  },
+  {
+   "t": 5.44,
+   "type": "fleches"
+  },
+  {
+   "t": 5.65,
+   "type": "coup"
+  },
+  {
+   "t": 5.65,
+   "type": "sticker"
+  },
+  {
+   "t": 6.45,
+   "type": "coup"
+  },
+  {
+   "t": 7.24,
+   "type": "fleches"
+  },
+  {
+   "t": 7.64,
+   "type": "coup"
+  },
+  {
+   "t": 7.64,
+   "type": "sticker"
+  },
+  {
+   "t": 7.64,
+   "type": "zoom"
+  },
+  {
+   "t": 9.58,
+   "type": "position"
+  }
+ ],
+ "musique": "fluffing_a_duck.mp3"
+}
