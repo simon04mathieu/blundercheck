@@ -6832,3 +6832,4 @@ Reference&#32;&#35;15&#46;ad51c317&#46;1797994283&#46;71e551aa
 ### 2026-12-30 00:23 publications/tiktok-en/sicilienne_deux_dames_f7_1.json
 {"publish_id": "v_inbox_file~v2.7724885601945995286", "mode": "brouillon", "vie_privee": null, "legende": "His knight hits your queen: take his queen, or sacrifice? 👇 9...Nxe4?? 10.Bxf7+! Kxf7 11.Qd5+ Ke8 12.Bxd8 wins the queen (Sicilian, French Variation; 10.Bxd8? Nxd6+ loses yours; 9...Qa5+ was the move) One new trap every day.\n\nMissed it? Follow, you'll get the next one.\n\n#chess #chesstactics #chesstraps #chesspuzzle #chesstok #chessgame"}
 {"compte": "BlunderCheck • Chess", "utilisateur": "blundercheck.ches", "abonnes": 91, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
+{"compte": "BlunderCheck • Chess", "utilisateur": "blundercheck.ches", "abonnes": 91, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
