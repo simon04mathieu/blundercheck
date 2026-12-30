@@ -1,14 +1,14 @@
 {
  "nom": "sicilienne_deux_dames_f7_1",
  "tempo": 1.0,
- "duree_s": 10.74,
+ "duree_s": 10.94,
  "hook": {
   "texte": "His knight hits your queen:|take his queen, or sacrifice?",
-  "fin": 3.04
+  "fin": 3.06
  },
  "question": {
   "texte": "His knight hits your queen:|take his queen, or sacrifice?",
-  "t": 7.54
+  "t": 7.74
  },
  "phrases": [
   {
@@ -20,27 +20,27 @@
    "texte": "Take his or sacrifice?"
   },
   {
-   "t": 3.04,
+   "t": 3.06,
    "texte": "Sacrifice!"
   },
   {
-   "t": 3.79,
+   "t": 3.81,
    "texte": "Bishop takes with check."
   },
   {
-   "t": 5.12,
+   "t": 5.14,
    "texte": "His king takes."
   },
   {
-   "t": 6.01,
+   "t": 6.03,
    "texte": "Queen check!"
   },
   {
-   "t": 6.72,
+   "t": 6.74,
    "texte": "His king steps back."
   },
   {
-   "t": 7.97,
+   "t": 7.99,
    "texte": "Bishop takes the queen."
   },
   {
@@ -55,27 +55,27 @@
    "badge": "gaffe"
   },
   {
-   "t": 3.04,
+   "t": 3.06,
    "coup": "Bxf7+",
    "badge": "brillant"
   },
   {
-   "t": 5.5,
+   "t": 5.52,
    "coup": "Kxf7",
    "badge": null
   },
   {
-   "t": 6.3,
+   "t": 6.32,
    "coup": "Qd5+",
    "badge": null
   },
   {
-   "t": 7.12,
+   "t": 7.14,
    "coup": "Ke8",
    "badge": null
   },
   {
-   "t": 8.67,
+   "t": 8.69,
    "coup": "Bxd8",
    "badge": null
   }
@@ -99,59 +99,63 @@
    "type": "fleches"
   },
   {
-   "t": 1.97,
+   "t": 1.99,
    "type": "sticker"
   },
   {
-   "t": 1.97,
+   "t": 1.99,
    "type": "fleches"
   },
   {
-   "t": 3.04,
+   "t": 3.06,
    "type": "coup"
   },
   {
-   "t": 3.04,
+   "t": 3.06,
    "type": "sticker"
   },
   {
-   "t": 5.5,
-   "type": "coup"
-  },
-  {
-   "t": 6.01,
+   "t": 5.14,
    "type": "fleches"
   },
   {
-   "t": 6.3,
+   "t": 5.52,
    "type": "coup"
   },
   {
-   "t": 6.3,
-   "type": "sticker"
-  },
-  {
-   "t": 7.12,
-   "type": "coup"
-  },
-  {
-   "t": 7.97,
+   "t": 6.03,
    "type": "fleches"
   },
   {
-   "t": 8.67,
+   "t": 6.32,
    "type": "coup"
   },
   {
-   "t": 8.67,
+   "t": 6.32,
    "type": "sticker"
   },
   {
-   "t": 8.67,
+   "t": 7.14,
+   "type": "coup"
+  },
+  {
+   "t": 7.99,
+   "type": "fleches"
+  },
+  {
+   "t": 8.69,
+   "type": "coup"
+  },
+  {
+   "t": 8.69,
+   "type": "sticker"
+  },
+  {
+   "t": 8.69,
    "type": "zoom"
   },
   {
-   "t": 10.09,
+   "t": 10.11,
    "type": "position"
   }
  ],
