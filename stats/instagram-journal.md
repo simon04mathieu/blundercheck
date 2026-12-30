@@ -285,3 +285,5 @@
 {"reseau": "instagram", "id": "18143882815654639"}
 ### 2026-12-29 18:02 publications/instagram/italienne_cavalier_a4_pion_fourchette_1_fr.json
 {"reseau": "instagram", "id": "18114350201238698"}
+### 2026-12-30 12:02 publications/instagram/sicilienne_deux_dames_f7_1_fr.json
+{"reseau": "instagram", "id": "18125144240042360"}

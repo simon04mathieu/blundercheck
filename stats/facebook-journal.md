@@ -519,3 +519,5 @@
 {"reseau": "facebook", "id": "1985154002862761", "ok": true}
 ### 2026-12-30 09:01 publications/facebook/sicilienne_deux_dames_f7_1.json
 {"reseau": "facebook", "id": "1019398717527424", "ok": true}
+### 2026-12-30 12:02 publications/facebook/berlin_double_sacrifice_f2_1.json
+{"reseau": "facebook", "id": "29584335894569715", "ok": true}
