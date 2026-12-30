@@ -1,6 +1,6 @@
 # Pièges candidats (réserve du Scénariste)
 
-*Généré le 29/12/2026 par `outils/chercher_pieges.py` (puzzles Lichess, CC0) : pièges d'ouverture à mat où de vrais joueurs
+*Généré le 30/12/2026 par `outils/chercher_pieges.py` (puzzles Lichess, CC0) : pièges d'ouverture à mat où de vrais joueurs
 tombent souvent (puzzle classé 1400-2100, idéal ≈ 1750 ; mat en 3 à 5+ **ou gain d'une pièce**, 3 à 8 coups par camp ; réserve cumulée, jamais écrasée). Ligne vérifiée python-chess + Stockfish 1 s. « Déjà fait » = d'après `marketing/deja-fait.md`.
 **Variété (Simon, 31/10)** : au plus 1 piège par motif + pièce finale, au plus 1 sacrifice de dame par recherche (Simon, 3/11) ; le Scénariste ne répète pas le motif ni la pièce qui mate de la veille.
 Le Scénariste prend d'abord les « non » ; « fr » seul = jumeau EN possible, et inversement.*
@@ -127,3 +127,7 @@ Le Scénariste prend d'abord les « non » ; « fr » seul = jumeau EN possible,
 | 118 | Queens Pawn Game London System | 2 | 1764 | gain | attraction | gain | non | blancs | Nh5?? (Ne4) | `fen:2rq1rk1/pb3ppp/1pnbpn2/2ppN3/3P1B2/2PBPN2/PP3PPP/2RQ1RK1_b_-_-_6_11 Nh5 Bxh7+ Kxh7 Ng5+ Qxg5 Bxg5` | non |
 | 119 | Vant Kruijs Opening Other variations | 2 | 1818 | gain | trappedPiece | gain | non | noirs | d3?? (h3) | `fen:rnbqkb1r/ppp2ppp/3p3n/4p2Q/2B5/4P3/PPPP1PPP/RNB1K1NR_w_KQkq_-_2_4 d3 Bg4 Bxf7+ Kd7` | non |
 | 120 | Ruy Lopez Cozio Defense | 2 | 1826 | gain | discoveredAttack | gain | oui | blancs | Bh5?? (Bxf3) | `fen:r2qkb1r/ppp2ppp/2n5/4p3/6b1/2N2N1P/PPPP1PP1/R1BQR1K1_b_kq_-_0_9 Bh5 Nxe5 Bxd1 Nxc6+ Kd7 Nxd8` | non |
+| 121 | Scandinavian Defense Modern Variation | 2 | 1621 | gain | fork | gain | non | noirs | Bf4?? (Nf3) | `fen:rn1qkb1r/pp1bpppp/5n2/1B1p4/8/2NP4/PPP2PPP/R1BQK1NR_w_KQkq_-_2_7 Bf4 Bxb5 Nxb5 Qa5+ Nc3 d4 Bd2 dxc3` | non |
+| 122 | Queens Gambit Declined Exchange Variation | 2 | 1723 | gain | attraction | gain | oui | noirs | c4?? (Bd3) | `fen:rnbq1rk1/pp3ppp/2p2n2/3p2B1/3P4/P1P1P3/5PPP/R2QKBNR_w_KQ_-_1_9 c4 Qa5+ Qd2 Qxd2+ Kxd2 Ne4+` | non |
+| 123 | French Defense Advance Variation | 2 | 1834 | gain | discoveredAttack | gain | non | blancs | Nxd4?? (Bd7) | `fen:r1b1kbnr/1p3ppp/pqn1p3/3pP3/3P4/3B1N2/PP3PPP/RNBQ1RK1_b_kq_-_1_8 Nxd4 Nxd4 Qxd4 Bb5+ axb5 Qxd4` | non |
+| 124 | Horwitz Defense Other variations | 2 | 1517 | gain | trappedPiece | gain | non | blancs | f6?? (cxd4) | `fen:rnbqk1nr/pp3ppp/3bp3/2ppN3/3P1B2/4P3/PPP2PPP/RN1QKB1R_b_KQkq_-_3_5 f6 Qh5+ g6 Nxg6 hxg6 Qxh8` | non |
