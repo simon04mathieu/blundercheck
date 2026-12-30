@@ -1,5 +1,5 @@
 {
- "date": "2026-12-30T18:01:36.612155+00:00",
+ "date": "2026-12-30T18:11:30.913092+00:00",
  "chaine": {
   "id": "UCOeNkeulS5bvT5MQ9ZjhqmA",
   "nom": "BlunderCheck",
@@ -7,12 +7,21 @@
   "uploads": "UUOeNkeulS5bvT5MQ9ZjhqmA"
  },
  "videos": {
+  "ZfQspGfgQ48": {
+   "titre": "His pawn hits your knight: run, or fork? ♟️ #chess #shorts",
+   "publiee": "2026-12-30T18:01:51Z",
+   "statut": "public",
+   "duree": "PT10S",
+   "vues": 3,
+   "jaime": 0,
+   "commentaires": 0
+  },
   "ugC2j3pyNyg": {
    "titre": "He moves his bishop: hit the other one, or check? ♟️ #chess #shorts",
    "publiee": "2026-12-30T15:02:31Z",
    "statut": "public",
    "duree": "PT10S",
-   "vues": 635,
+   "vues": 749,
    "jaime": 3,
    "commentaires": 0
   },
@@ -21,7 +30,7 @@
    "publiee": "2026-12-30T12:01:45Z",
    "statut": "public",
    "duree": "PT14S",
-   "vues": 2143,
+   "vues": 2179,
    "jaime": 10,
    "commentaires": 0
   },
@@ -30,7 +39,7 @@
    "publiee": "2026-12-30T09:01:57Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 3208,
+   "vues": 3246,
    "jaime": 13,
    "commentaires": 0
   },
@@ -39,7 +48,7 @@
    "publiee": "2026-12-29T18:01:41Z",
    "statut": "public",
    "duree": "PT10S",
-   "vues": 9428,
+   "vues": 9520,
    "jaime": 3,
    "commentaires": 0
   },
@@ -48,8 +57,8 @@
    "publiee": "2026-12-29T15:01:45Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 5732,
-   "jaime": 13,
+   "vues": 5796,
+   "jaime": 14,
    "commentaires": 5
   },
   "JdVyLOqQT3Y": {
@@ -1797,15 +1806,6 @@
    "vues": 1880,
    "jaime": 19,
    "commentaires": 3
-  },
-  "IaUXL6AT_ps": {
-   "titre": "Réti gives his queen. Can Black stop the mate? ♟️ #chess #shorts",
-   "publiee": "2026-11-09T16:00:46Z",
-   "statut": "public",
-   "duree": "PT36S",
-   "vues": 1047,
-   "jaime": 28,
-   "commentaires": 1
   }
  }
 }
