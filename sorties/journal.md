@@ -3014,3 +3014,8 @@
     voix générée : 196 caractères
     silences coupés : voix 16.72 s -> 14.65 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/sicilienne_deux_dames_f7_1_fr.mp4 {"voix_brute_s": 14.7, "tempo": 1.0, "video_s": 14.7, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "got_him_from_behind.mp3", "mots_transcrits": 37, "minutage": "9 phrases, 6 coups, 0 pauses"}
+## 2026-12-30 00:15 UTC · run 52643918264
+### commandes/perso_berlin_double_sacrifice_f2_1_fr.json
+    Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+    silences coupés : voix 23.12 s -> 16.72 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/berlin_double_sacrifice_f2_1_fr.mp4 {"voix_brute_s": 16.7, "tempo": 1.0, "video_s": 16.8, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "corny_candy.mp3", "mots_transcrits": 39, "minutage": "10 phrases, 8 coups, 0 pauses"}
