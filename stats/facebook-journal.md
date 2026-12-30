@@ -521,3 +521,5 @@
 {"reseau": "facebook", "id": "1019398717527424", "ok": true}
 ### 2026-12-30 12:02 publications/facebook/berlin_double_sacrifice_f2_1.json
 {"reseau": "facebook", "id": "29584335894569715", "ok": true}
+### 2026-12-30 15:01 publications/facebook/carokann_fou_pendu_a4_1.json
+{"reseau": "facebook", "id": "2136584730354584", "ok": true}
