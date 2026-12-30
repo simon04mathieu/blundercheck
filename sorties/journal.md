@@ -3010,3 +3010,7 @@
     voix réutilisée (0 crédit)
     silences coupés : voix 16.80 s -> 10.66 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/sicilienne_deux_dames_f7_1.mp4 {"voix_brute_s": 10.7, "tempo": 1.0, "video_s": 10.7, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "zoobeedoo.mp3", "mots_transcrits": 31, "minutage": "9 phrases, 6 coups, 0 pauses"}
+### commandes/perso_sicilienne_deux_dames_f7_1_fr.json
+    voix générée : 196 caractères
+    silences coupés : voix 16.72 s -> 14.65 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/sicilienne_deux_dames_f7_1_fr.mp4 {"voix_brute_s": 14.7, "tempo": 1.0, "video_s": 14.7, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "got_him_from_behind.mp3", "mots_transcrits": 37, "minutage": "9 phrases, 6 coups, 0 pauses"}
