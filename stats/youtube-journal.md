@@ -7363,3 +7363,4 @@
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "243"}
 ### 2026-12-31 15:01 publications/youtube/francaise_fou_a6_fourchette_1.json
 {"id": "8JgNfnZt-LU", "url": "https://www.youtube.com/shorts/8JgNfnZt-LU", "statut": "public", "publier_le": null}
+{"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "243"}
