@@ -3040,3 +3040,7 @@
     voix générée : 247 caractères
     silences coupés : voix 19.44 s -> 14.50 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/cozio_fou_cloue_nxe5_1_fr.mp4 {"voix_brute_s": 14.5, "tempo": 1.0, "video_s": 14.5, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "kitty_down_the_stairs.mp3", "mots_transcrits": 49, "minutage": "9 phrases, 8 coups, 0 pauses"}
+### commandes/perso_francaise_fou_a6_fourchette_1.json
+    voix générée : 138 caractères
+    silences coupés : voix 12.80 s -> 8.17 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/francaise_fou_a6_fourchette_1.mp4 {"voix_brute_s": 8.2, "tempo": 1.0, "video_s": 8.2, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "kitty_down_the_stairs.mp3", "mots_transcrits": 25, "minutage": "8 phrases, 6 coups, 0 pauses"}

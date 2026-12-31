@@ -1,0 +1,151 @@
+{
+ "nom": "francaise_fou_a6_fourchette_1",
+ "tempo": 1.0,
+ "duree_s": 8.33,
+ "hook": {
+  "texte": "His bishop hits yours:|take it, or check?",
+  "fin": 2.56
+ },
+ "question": {
+  "texte": "His bishop hits yours:|take it, or check?",
+  "t": 5.13
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "His bishop hits yours."
+  },
+  {
+   "t": 1.23,
+   "texte": "Take it or check?"
+  },
+  {
+   "t": 2.56,
+   "texte": "Take!"
+  },
+  {
+   "t": 3.11,
+   "texte": "He takes back."
+  },
+  {
+   "t": 3.92,
+   "texte": "Queen check!"
+  },
+  {
+   "t": 4.59,
+   "texte": "His queen blocks."
+  },
+  {
+   "t": 5.46,
+   "texte": "Queen takes the knight!"
+  },
+  {
+   "t": 6.67,
+   "texte": "So don't flinch when"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "Ba6",
+   "badge": "gaffe"
+  },
+  {
+   "t": 2.56,
+   "coup": "Bxa6",
+   "badge": null
+  },
+  {
+   "t": 3.47,
+   "coup": "Nxa6",
+   "badge": null
+  },
+  {
+   "t": 4.27,
+   "coup": "Qa4+",
+   "badge": null
+  },
+  {
+   "t": 5.07,
+   "coup": "Qd7",
+   "badge": null
+  },
+  {
+   "t": 6.08,
+   "coup": "Qxa6",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 1.23,
+   "type": "fleches"
+  },
+  {
+   "t": 1.79,
+   "type": "sticker"
+  },
+  {
+   "t": 1.79,
+   "type": "fleches"
+  },
+  {
+   "t": 2.56,
+   "type": "coup"
+  },
+  {
+   "t": 3.47,
+   "type": "coup"
+  },
+  {
+   "t": 3.92,
+   "type": "fleches"
+  },
+  {
+   "t": 4.27,
+   "type": "coup"
+  },
+  {
+   "t": 4.27,
+   "type": "sticker"
+  },
+  {
+   "t": 5.07,
+   "type": "coup"
+  },
+  {
+   "t": 5.52,
+   "type": "fleches"
+  },
+  {
+   "t": 6.08,
+   "type": "coup"
+  },
+  {
+   "t": 6.08,
+   "type": "sticker"
+  },
+  {
+   "t": 6.08,
+   "type": "zoom"
+  },
+  {
+   "t": 7.72,
+   "type": "position"
+  }
+ ],
+ "musique": "kitty_down_the_stairs.mp3"
+}
