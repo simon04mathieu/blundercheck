@@ -525,3 +525,5 @@
 {"reseau": "facebook", "id": "2136584730354584", "ok": true}
 ### 2026-12-30 18:02 publications/facebook/carokann_decouverte_f7_1.json
 {"reseau": "facebook", "id": "1480103143771865", "ok": true}
+### 2026-12-31 09:01 publications/facebook/london_grec_h7_dame_1.json
+{"reseau": "facebook", "id": "1209414301807510", "ok": true}
