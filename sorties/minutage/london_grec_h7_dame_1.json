@@ -1,0 +1,163 @@
+{
+ "nom": "london_grec_h7_dame_1",
+ "tempo": 1.0,
+ "duree_s": 13.66,
+ "hook": {
+  "texte": "His knight hits your bishop:|step back, or sacrifice?",
+  "fin": 3.43
+ },
+ "question": {
+  "texte": "His knight hits your bishop:|step back, or sacrifice?",
+  "t": 10.46
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "His knight hits your bishop."
+  },
+  {
+   "t": 1.3,
+   "texte": "Step back or sacrifice?"
+  },
+  {
+   "t": 3.43,
+   "texte": "Sacrifice!"
+  },
+  {
+   "t": 4.19,
+   "texte": "Bishop takes with check."
+  },
+  {
+   "t": 6.22,
+   "texte": "His king takes."
+  },
+  {
+   "t": 7.34,
+   "texte": "Knight check!"
+  },
+  {
+   "t": 8.83,
+   "texte": "His queen takes."
+  },
+  {
+   "t": 9.91,
+   "texte": "Bishop takes the queen."
+  },
+  {
+   "t": 11.9,
+   "texte": "So never back down when"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "Nh5",
+   "badge": "gaffe"
+  },
+  {
+   "t": 3.43,
+   "coup": "Bxh7+",
+   "badge": "brillant"
+  },
+  {
+   "t": 6.86,
+   "coup": "Kxh7",
+   "badge": null
+  },
+  {
+   "t": 8.2,
+   "coup": "Ng5+",
+   "badge": null
+  },
+  {
+   "t": 9.47,
+   "coup": "Qxg5",
+   "badge": null
+  },
+  {
+   "t": 11.25,
+   "coup": "Bxg5",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 1.3,
+   "type": "fleches"
+  },
+  {
+   "t": 2.6,
+   "type": "sticker"
+  },
+  {
+   "t": 2.6,
+   "type": "fleches"
+  },
+  {
+   "t": 3.43,
+   "type": "coup"
+  },
+  {
+   "t": 3.43,
+   "type": "sticker"
+  },
+  {
+   "t": 6.86,
+   "type": "coup"
+  },
+  {
+   "t": 7.34,
+   "type": "fleches"
+  },
+  {
+   "t": 7.34,
+   "type": "zoom"
+  },
+  {
+   "t": 8.2,
+   "type": "coup"
+  },
+  {
+   "t": 8.2,
+   "type": "sticker"
+  },
+  {
+   "t": 9.47,
+   "type": "coup"
+  },
+  {
+   "t": 9.91,
+   "type": "fleches"
+  },
+  {
+   "t": 11.25,
+   "type": "coup"
+  },
+  {
+   "t": 11.25,
+   "type": "sticker"
+  },
+  {
+   "t": 11.25,
+   "type": "zoom"
+  },
+  {
+   "t": 13.05,
+   "type": "position"
+  }
+ ],
+ "musique": "sneaky_spelunking.mp3"
+}

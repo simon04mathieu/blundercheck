@@ -3044,3 +3044,7 @@
     voix générée : 138 caractères
     silences coupés : voix 12.80 s -> 8.17 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/francaise_fou_a6_fourchette_1.mp4 {"voix_brute_s": 8.2, "tempo": 1.0, "video_s": 8.2, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "kitty_down_the_stairs.mp3", "mots_transcrits": 25, "minutage": "8 phrases, 6 coups, 0 pauses"}
+### commandes/perso_london_grec_h7_dame_1.json
+    voix générée : 185 caractères
+    silences coupés : voix 16.32 s -> 13.62 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/london_grec_h7_dame_1.mp4 {"voix_brute_s": 13.6, "tempo": 1.0, "video_s": 13.7, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "sneaky_spelunking.mp3", "mots_transcrits": 31, "minutage": "9 phrases, 6 coups, 0 pauses"}
