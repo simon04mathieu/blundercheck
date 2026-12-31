@@ -1,5 +1,5 @@
 {
- "date": "2026-12-31T18:31:29.597370+00:00",
+ "date": "2026-12-31T18:41:23.641029+00:00",
  "chaine": {
   "id": "UCOeNkeulS5bvT5MQ9ZjhqmA",
   "nom": "BlunderCheck",
@@ -12,7 +12,7 @@
    "publiee": "2026-12-31T18:01:51Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 21,
+   "vues": 35,
    "jaime": 0,
    "commentaires": 0
   },
@@ -30,8 +30,8 @@
    "publiee": "2026-12-31T12:01:58Z",
    "statut": "public",
    "duree": "PT13S",
-   "vues": 1059,
-   "jaime": 7,
+   "vues": 1131,
+   "jaime": 8,
    "commentaires": 2
   },
   "dLA-Zh33W-U": {
@@ -39,7 +39,7 @@
    "publiee": "2026-12-31T09:01:57Z",
    "statut": "public",
    "duree": "PT10S",
-   "vues": 1732,
+   "vues": 1762,
    "jaime": 6,
    "commentaires": 0
   },
@@ -48,7 +48,7 @@
    "publiee": "2026-12-30T18:01:51Z",
    "statut": "public",
    "duree": "PT10S",
-   "vues": 3098,
+   "vues": 3146,
    "jaime": 5,
    "commentaires": 4
   },
@@ -66,7 +66,7 @@
    "publiee": "2026-12-30T12:01:45Z",
    "statut": "public",
    "duree": "PT14S",
-   "vues": 12061,
+   "vues": 12178,
    "jaime": 28,
    "commentaires": 1
   },
@@ -75,9 +75,9 @@
    "publiee": "2026-12-30T09:01:57Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 7281,
-   "jaime": 18,
-   "commentaires": 0
+   "vues": 7299,
+   "jaime": 20,
+   "commentaires": 1
   },
   "ghJop8AOrgs": {
    "titre": "His pawn hits yours: take it, or check? ♟️ #chess #shorts",
@@ -1326,7 +1326,7 @@
    "publiee": "2026-11-23T18:01:29Z",
    "statut": "public",
    "duree": "PT16S",
-   "vues": 11731,
+   "vues": 11730,
    "jaime": 82,
    "commentaires": 3
   },
