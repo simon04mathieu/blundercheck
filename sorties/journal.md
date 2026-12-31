@@ -3031,3 +3031,8 @@
 ## 2026-12-30 21:49 UTC · pièges · run 52846813990
 ### commandes/pieges/reserve_13.json
     OK stock/pieges-candidats.md : 4 nouveaux pièges ajoutés, 124 en réserve ; écartés : {'export refusé': 3, 'déjà en réserve': 105, 'variété': 110, 'pas une faute': 1}
+## 2026-12-31 00:07 UTC · run 52867507383
+### commandes/perso_cozio_fou_cloue_nxe5_1.json
+    Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+    silences coupés : voix 17.76 s -> 12.34 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/cozio_fou_cloue_nxe5_1.mp4 {"voix_brute_s": 12.3, "tempo": 1.0, "video_s": 12.4, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "investigations.mp3", "mots_transcrits": 39, "minutage": "9 phrases, 8 coups, 0 pauses"}
