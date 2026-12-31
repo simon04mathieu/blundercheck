@@ -3052,3 +3052,7 @@
     voix générée : 197 caractères
     silences coupés : voix 19.52 s -> 14.37 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/london_grec_h7_dame_1_fr.mp4 {"voix_brute_s": 14.4, "tempo": 1.0, "video_s": 14.4, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "losing_your_marbles.mp3", "mots_transcrits": 45, "minutage": "9 phrases, 6 coups, 0 pauses"}
+### commandes/perso_nimzo_larsen_roque_intermezzo_1.json
+    voix générée : 173 caractères
+    silences coupés : voix 15.52 s -> 10.06 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/nimzo_larsen_roque_intermezzo_1.mp4 {"voix_brute_s": 10.1, "tempo": 1.0, "video_s": 10.1, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "baby_animals_playing.mp3", "mots_transcrits": 33, "minutage": "9 phrases, 8 coups, 0 pauses"}

@@ -1,0 +1,181 @@
+{
+ "nom": "nimzo_larsen_roque_intermezzo_1",
+ "tempo": 1.0,
+ "duree_s": 10.12,
+ "hook": {
+  "texte": "He castles:|take his knight, or check?",
+  "fin": 2.34
+ },
+ "question": {
+  "texte": "He castles:|take his knight, or check?",
+  "t": 6.92
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "He castles."
+  },
+  {
+   "t": 0.89,
+   "texte": "Take his knight or check?"
+  },
+  {
+   "t": 2.34,
+   "texte": "Take!"
+  },
+  {
+   "t": 3.03,
+   "texte": "He takes back."
+  },
+  {
+   "t": 3.76,
+   "texte": "Now check!"
+  },
+  {
+   "t": 4.43,
+   "texte": "He takes and the queen takes, with check!"
+  },
+  {
+   "t": 6.68,
+   "texte": "His king hides."
+  },
+  {
+   "t": 7.59,
+   "texte": "The queen takes the rook!"
+  },
+  {
+   "t": 8.88,
+   "texte": "So watch out when"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "O-O",
+   "badge": "gaffe"
+  },
+  {
+   "t": 2.34,
+   "coup": "Bxf3",
+   "badge": null
+  },
+  {
+   "t": 3.33,
+   "coup": "Qxf3",
+   "badge": null
+  },
+  {
+   "t": 4.13,
+   "coup": "Bxd4+",
+   "badge": null
+  },
+  {
+   "t": 4.93,
+   "coup": "Bxd4",
+   "badge": null
+  },
+  {
+   "t": 5.73,
+   "coup": "Qxd4+",
+   "badge": null
+  },
+  {
+   "t": 7.08,
+   "coup": "Kh1",
+   "badge": null
+  },
+  {
+   "t": 8.31,
+   "coup": "Qxa1",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 0.89,
+   "type": "fleches"
+  },
+  {
+   "t": 1.53,
+   "type": "sticker"
+  },
+  {
+   "t": 1.53,
+   "type": "fleches"
+  },
+  {
+   "t": 2.34,
+   "type": "coup"
+  },
+  {
+   "t": 3.33,
+   "type": "coup"
+  },
+  {
+   "t": 3.76,
+   "type": "fleches"
+  },
+  {
+   "t": 4.13,
+   "type": "coup"
+  },
+  {
+   "t": 4.13,
+   "type": "sticker"
+  },
+  {
+   "t": 4.93,
+   "type": "coup"
+  },
+  {
+   "t": 5.21,
+   "type": "fleches"
+  },
+  {
+   "t": 5.73,
+   "type": "coup"
+  },
+  {
+   "t": 5.73,
+   "type": "sticker"
+  },
+  {
+   "t": 7.08,
+   "type": "coup"
+  },
+  {
+   "t": 7.59,
+   "type": "fleches"
+  },
+  {
+   "t": 8.31,
+   "type": "coup"
+  },
+  {
+   "t": 8.31,
+   "type": "sticker"
+  },
+  {
+   "t": 8.31,
+   "type": "zoom"
+  },
+  {
+   "t": 9.51,
+   "type": "position"
+  }
+ ],
+ "musique": "baby_animals_playing.mp3"
+}
