@@ -545,3 +545,5 @@ jeton Threads renouvelé (valable 60 jours)
 {"reseau": "threads", "id": "17922998751665757"}
 ### 2026-12-31 12:03 publications/threads/cozio_fou_cloue_nxe5_1.json
 {"reseau": "threads", "id": "17963980923291716"}
+### 2026-12-31 15:02 publications/threads/francaise_fou_a6_fourchette_1.json
+{"reseau": "threads", "id": "18349523845258994"}

@@ -529,3 +529,5 @@
 {"reseau": "facebook", "id": "1209414301807510", "ok": true}
 ### 2026-12-31 12:02 publications/facebook/cozio_fou_cloue_nxe5_1.json
 {"reseau": "facebook", "id": "1381387287369559", "ok": true}
+### 2026-12-31 15:01 publications/facebook/francaise_fou_a6_fourchette_1.json
+{"reseau": "facebook", "id": "1923518345491018", "ok": true}

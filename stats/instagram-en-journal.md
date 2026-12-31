@@ -506,3 +506,5 @@ jeton Instagram EN renouvelé (valable 60 jours)
 {"reseau": "instagram-en", "id": "18189348364428304"}
 ### 2026-12-31 12:04 publications/instagram-en/cozio_fou_cloue_nxe5_1.json
 {"reseau": "instagram-en", "id": "18009623400111891"}
+### 2026-12-31 15:02 publications/instagram-en/francaise_fou_a6_fourchette_1.json
+{"reseau": "instagram-en", "id": "17974134978233047"}
