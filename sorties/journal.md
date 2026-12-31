@@ -3069,3 +3069,6 @@
     voix générée : 170 caractères
     silences coupés : voix 15.92 s -> 11.64 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/london_grec_h7_dame_1_fr.mp4 {"voix_brute_s": 11.6, "tempo": 1.0, "video_s": 11.7, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "losing_your_marbles.mp3", "mots_transcrits": 29, "minutage": "9 phrases, 6 coups, 0 pauses"}
+## 2026-12-31 21:42 UTC · pièges · run 53042820457
+### commandes/pieges/reserve_14.json
+    OK stock/pieges-candidats.md : 5 nouveaux pièges ajoutés, 129 en réserve ; écartés : {'export refusé': 3, 'déjà en réserve': 109, 'variété': 104, 'gain < 3 pions': 1, 'pas une faute': 1}

@@ -1,6 +1,6 @@
 # Pièges candidats (réserve du Scénariste)
 
-*Généré le 30/12/2026 par `outils/chercher_pieges.py` (puzzles Lichess, CC0) : pièges d'ouverture à mat où de vrais joueurs
+*Généré le 31/12/2026 par `outils/chercher_pieges.py` (puzzles Lichess, CC0) : pièges d'ouverture à mat où de vrais joueurs
 tombent souvent (puzzle classé 1400-2100, idéal ≈ 1750 ; mat en 3 à 5+ **ou gain d'une pièce**, 3 à 8 coups par camp ; réserve cumulée, jamais écrasée). Ligne vérifiée python-chess + Stockfish 1 s. « Déjà fait » = d'après `marketing/deja-fait.md`.
 **Variété (Simon, 31/10)** : au plus 1 piège par motif + pièce finale, au plus 1 sacrifice de dame par recherche (Simon, 3/11) ; le Scénariste ne répète pas le motif ni la pièce qui mate de la veille.
 Le Scénariste prend d'abord les « non » ; « fr » seul = jumeau EN possible, et inversement.*
@@ -131,3 +131,8 @@ Le Scénariste prend d'abord les « non » ; « fr » seul = jumeau EN possible,
 | 122 | Queens Gambit Declined Exchange Variation | 2 | 1723 | gain | attraction | gain | oui | noirs | c4?? (Bd3) | `fen:rnbq1rk1/pp3ppp/2p2n2/3p2B1/3P4/P1P1P3/5PPP/R2QKBNR_w_KQ_-_1_9 c4 Qa5+ Qd2 Qxd2+ Kxd2 Ne4+` | non |
 | 123 | French Defense Advance Variation | 2 | 1834 | gain | discoveredAttack | gain | non | blancs | Nxd4?? (Bd7) | `fen:r1b1kbnr/1p3ppp/pqn1p3/3pP3/3P4/3B1N2/PP3PPP/RNBQ1RK1_b_kq_-_1_8 Nxd4 Nxd4 Qxd4 Bb5+ axb5 Qxd4` | non |
 | 124 | Horwitz Defense Other variations | 2 | 1517 | gain | trappedPiece | gain | non | blancs | f6?? (cxd4) | `fen:rnbqk1nr/pp3ppp/3bp3/2ppN3/3P1B2/4P3/PPP2PPP/RN1QKB1R_b_KQkq_-_3_5 f6 Qh5+ g6 Nxg6 hxg6 Qxh8` | non |
+| 125 | Sicilian Defense Smith-Morra Gambit | 2 | 1750 | gain | fork | gain | non | blancs | Nge7?? (Bb4) | `fen:r1bqkbnr/pp1p1ppp/2n1p3/8/4PB2/2N2N2/PP3PPP/R2QKB1R_b_KQkq_-_3_6 Nge7 Nb5 Ng6 Nc7+ Qxc7 Bxc7` | non |
+| 126 | Scandinavian Defense Modern Variation | 2 | 1808 | gain | attraction | gain | non | blancs | Ne7?? (h6) | `fen:r1bq1rk1/ppp2ppp/2nbp3/8/3P4/2PB1Q1N/P1P2PPP/R1B1K2R_b_KQ_-_2_9 Ne7 Bxh7+ Kxh7 Qh5+ Kg8 Ng5` | non |
+| 127 | Kings Gambit Accepted Schallopp Defense | 2 | 1648 | gain | discoveredAttack | gain | non | blancs | d5?? (O-O) | `fen:r1bqk2r/pppp1ppp/2n2n2/8/1b1PPp2/2N2N2/PPP1Q1PP/R1B1KB1R_b_KQkq_-_2_6 d5 exd5+ Ne7 Qb5+ c6 Qxb4` | non |
+| 128 | Horwitz Defense Other variations | 2 | 1474 | gain | trappedPiece | gain | non | blancs | f6?? (Qb6) | `fen:r1bqk1nr/pp3ppp/2nbp3/3pN3/3P1B2/4P3/PP3PPP/RN1QKB1R_b_KQkq_-_3_7 f6 Qh5+ g6 Nxg6 hxg6 Qxh8` | non |
+| 129 | Scotch Game Other variations | 2 | 1774 | mat en 2 | bodenMate | fou | oui | blancs | Nb4?? (d5) | `fen:r1b1qk1r/ppppb3/2n2npp/4P3/2Bp1Q1P/8/PPP2PP1/RNB1K2R_b_KQ_-_1_11 Nb4 Qxh6+ Rxh6 Bxh6#` | non |
