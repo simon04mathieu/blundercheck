@@ -3048,3 +3048,7 @@
     voix générée : 185 caractères
     silences coupés : voix 16.32 s -> 13.62 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/london_grec_h7_dame_1.mp4 {"voix_brute_s": 13.6, "tempo": 1.0, "video_s": 13.7, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "sneaky_spelunking.mp3", "mots_transcrits": 31, "minutage": "9 phrases, 6 coups, 0 pauses"}
+### commandes/perso_london_grec_h7_dame_1_fr.json
+    voix générée : 197 caractères
+    silences coupés : voix 19.52 s -> 14.37 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/london_grec_h7_dame_1_fr.mp4 {"voix_brute_s": 14.4, "tempo": 1.0, "video_s": 14.4, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "losing_your_marbles.mp3", "mots_transcrits": 45, "minutage": "9 phrases, 6 coups, 0 pauses"}
