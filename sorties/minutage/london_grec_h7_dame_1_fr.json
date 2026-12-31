@@ -1,14 +1,14 @@
 {
  "nom": "london_grec_h7_dame_1_fr",
  "tempo": 1.0,
- "duree_s": 14.49,
+ "duree_s": 11.78,
  "hook": {
-  "texte": "Son cavalier attaque ton fou :|tu recules, ou tu sacrifies ?",
-  "fin": 4.55
+  "texte": "Son cavalier attaque ton fou :|fuir, ou sacrifier ?",
+  "fin": 3.58
  },
  "question": {
-  "texte": "Son cavalier attaque ton fou :|tu recules, ou tu sacrifies ?",
-  "t": 11.29
+  "texte": "Son cavalier attaque ton fou :|fuir, ou sacrifier ?",
+  "t": 8.58
  },
  "phrases": [
   {
@@ -16,35 +16,35 @@
    "texte": "Son cavalier attaque ton fou."
   },
   {
-   "t": 1.67,
-   "texte": "Tu recules ou tu sacrifies ?"
+   "t": 1.59,
+   "texte": "Fuir, ou sacrifier ?"
   },
   {
-   "t": 4.55,
+   "t": 3.58,
    "texte": "Sacrifie !"
   },
   {
-   "t": 5.62,
-   "texte": "Le fou prend avec échec."
+   "t": 4.53,
+   "texte": "Échec !"
   },
   {
-   "t": 7.51,
+   "t": 5.1,
    "texte": "Son roi prend."
   },
   {
-   "t": 8.6,
+   "t": 6.01,
    "texte": "Échec du cavalier !"
   },
   {
-   "t": 9.95,
+   "t": 7.22,
    "texte": "Sa dame prend."
   },
   {
-   "t": 11.04,
+   "t": 8.27,
    "texte": "Le fou prend la dame."
   },
   {
-   "t": 12.37,
+   "t": 9.78,
    "texte": "Alors ne recule jamais quand"
   }
  ],
@@ -55,27 +55,27 @@
    "badge": "gaffe"
   },
   {
-   "t": 4.55,
+   "t": 3.58,
    "coup": "Bxh7+",
    "badge": "brillant"
   },
   {
-   "t": 8.21,
+   "t": 5.6,
    "coup": "Kxh7",
    "badge": null
   },
   {
-   "t": 9.2,
+   "t": 6.45,
    "coup": "Ng5+",
    "badge": null
   },
   {
-   "t": 10.47,
+   "t": 7.66,
    "coup": "Qxg5",
    "badge": null
   },
   {
-   "t": 11.78,
+   "t": 9.09,
    "coup": "Bxg5",
    "badge": null
   }
@@ -95,67 +95,67 @@
    "type": "zoom"
   },
   {
-   "t": 1.67,
+   "t": 1.59,
    "type": "fleches"
   },
   {
-   "t": 2.57,
+   "t": 2.23,
    "type": "sticker"
   },
   {
-   "t": 2.57,
+   "t": 2.23,
    "type": "fleches"
   },
   {
-   "t": 4.55,
+   "t": 3.58,
    "type": "coup"
   },
   {
-   "t": 4.55,
+   "t": 3.58,
    "type": "sticker"
   },
   {
-   "t": 8.21,
+   "t": 5.6,
    "type": "coup"
   },
   {
-   "t": 8.6,
+   "t": 6.01,
    "type": "fleches"
   },
   {
-   "t": 8.6,
+   "t": 6.01,
    "type": "zoom"
   },
   {
-   "t": 9.2,
+   "t": 6.45,
    "type": "coup"
   },
   {
-   "t": 9.2,
+   "t": 6.45,
    "type": "sticker"
   },
   {
-   "t": 10.47,
+   "t": 7.66,
    "type": "coup"
   },
   {
-   "t": 11.04,
+   "t": 8.27,
    "type": "fleches"
   },
   {
-   "t": 11.78,
+   "t": 9.09,
    "type": "coup"
   },
   {
-   "t": 11.78,
+   "t": 9.09,
    "type": "sticker"
   },
   {
-   "t": 11.78,
+   "t": 9.09,
    "type": "zoom"
   },
   {
-   "t": 13.78,
+   "t": 11.01,
    "type": "position"
   }
  ],
