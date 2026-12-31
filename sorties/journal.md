@@ -3061,3 +3061,7 @@
     Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
     silences coupés : voix 13.44 s -> 9.57 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/francaise_fou_a6_fourchette_1.mp4 {"voix_brute_s": 9.6, "tempo": 1.0, "video_s": 9.6, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "kitty_down_the_stairs.mp3", "mots_transcrits": 31, "minutage": "8 phrases, 6 coups, 0 pauses"}
+### commandes/perso_london_grec_h7_dame_1.json
+    voix générée : 171 caractères
+    silences coupés : voix 15.36 s -> 9.67 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/london_grec_h7_dame_1.mp4 {"voix_brute_s": 9.7, "tempo": 1.0, "video_s": 9.7, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "sneaky_spelunking.mp3", "mots_transcrits": 29, "minutage": "9 phrases, 6 coups, 0 pauses"}
