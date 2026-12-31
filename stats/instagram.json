@@ -1,8 +1,40 @@
 {
- "releve": "2026-12-30T22:29:34Z",
+ "releve": "2026-12-31T22:12:40Z",
  "compte": "blundercheckapp",
  "abonnes": 8,
  "publications": [
+  {
+   "id": "17924286183259759",
+   "caption": "Il garde le clouage : tu pousses un pion, ou tu sautes ? 👇 9...Fh5?? 10.Cxe5!! F",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "REELS",
+   "permalink": "https://www.instagram.com/reel/Dhn0tgnBBQw/",
+   "timestamp": "2026-12-31T18:02:12+0000",
+   "insights": {
+    "views": 182,
+    "reach": 118,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0
+   }
+  },
+  {
+   "id": "18225054814347131",
+   "caption": "Son cavalier attaque ton fou : fuir, ou sacrifier ? 👇 11...Ch5?? 12.Fxh7+! Rxh7 ",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "REELS",
+   "permalink": "https://www.instagram.com/reel/DhnLkYivs09/",
+   "timestamp": "2026-12-31T12:02:35+0000",
+   "insights": {
+    "views": 152,
+    "reach": 112,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0
+   }
+  },
   {
    "id": "18137545870839354",
    "caption": "Son pion attaque ton cavalier : tu fuis, ou tu sacrifies ? 👇 7.d3?? Cxf2! 8.Txf2",
@@ -12,8 +44,8 @@
    "permalink": "https://www.instagram.com/reel/DhlP6hqzy0T/",
    "timestamp": "2026-12-30T18:02:08+0000",
    "insights": {
-    "views": 166,
-    "reach": 108,
+    "views": 172,
+    "reach": 110,
     "shares": 0,
     "saved": 0,
     "total_interactions": 1
@@ -284,8 +316,8 @@
    "permalink": "https://www.instagram.com/reel/DhNbjJph1fA/",
    "timestamp": "2026-12-21T12:02:05+0000",
    "insights": {
-    "views": 196,
-    "reach": 131,
+    "views": 201,
+    "reach": 132,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0
@@ -300,8 +332,8 @@
    "permalink": "https://www.instagram.com/reel/DhLf9YGA4dS/",
    "timestamp": "2026-12-20T18:02:08+0000",
    "insights": {
-    "views": 163,
-    "reach": 120,
+    "views": 165,
+    "reach": 121,
     "shares": 0,
     "saved": 0,
     "total_interactions": 1
@@ -449,38 +481,6 @@
     "shares": 0,
     "saved": 0,
     "total_interactions": 0
-   }
-  },
-  {
-   "id": "17943391140181566",
-   "caption": "Tour dans le coin : tu prends, ou échec d'abord ? 👇 8.Cd5?? Fb4+ ! 9.Cxb4 Dc3+ 1",
-   "comments_count": 0,
-   "like_count": 0,
-   "media_product_type": "REELS",
-   "permalink": "https://www.instagram.com/reel/Dg-n95IKq66/",
-   "timestamp": "2026-12-15T18:01:57+0000",
-   "insights": {
-    "views": 217,
-    "reach": 135,
-    "shares": 0,
-    "saved": 0,
-    "total_interactions": 0
-   }
-  },
-  {
-   "id": "18057261491810533",
-   "caption": "Dame attaquée : tu fuis, ou tu sacrifies ? 👇 11.Cf3?? Fxh2+ !! 12.Cxh2 Dxf2+ 13.",
-   "comments_count": 0,
-   "like_count": 3,
-   "media_product_type": "REELS",
-   "permalink": "https://www.instagram.com/reel/Dg9-x62M4n4/",
-   "timestamp": "2026-12-15T12:02:05+0000",
-   "insights": {
-    "views": 203,
-    "reach": 121,
-    "shares": 0,
-    "saved": 0,
-    "total_interactions": 3
    }
   }
  ],

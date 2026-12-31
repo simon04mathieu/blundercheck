@@ -1,8 +1,68 @@
 {
- "releve": "2026-12-30T22:31:22Z",
+ "releve": "2026-12-31T22:14:00Z",
  "compte": "blundercheckapp",
  "abonnes": 2,
  "publications": [
+  {
+   "id": "18127540657820105",
+   "media_type": "VIDEO",
+   "permalink": "https://www.threads.com/@blundercheckapp/post/Dhn0zXChiXj",
+   "text": "He castles: take his knight, or check? 👇 9.O-O?? Bxf3! 10.Qxf3 Bxd4+! 11.Bxd4 Qx",
+   "timestamp": "2026-12-31T18:02:57+0000",
+   "insights": {
+    "views": 8,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18349523845258994",
+   "media_type": "VIDEO",
+   "permalink": "https://www.threads.com/@blundercheckapp/post/DhngGZGhTXs",
+   "text": "His bishop hits yours: take it, or check? 👇 7...Ba6?? 8.Bxa6! Nxa6 9.Qa4+ Qd7 10",
+   "timestamp": "2026-12-31T15:02:05+0000",
+   "insights": {
+    "views": 2,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "17963980923291716",
+   "media_type": "VIDEO",
+   "permalink": "https://www.threads.com/@blundercheckapp/post/DhnLpd7BxwQ",
+   "text": "He keeps the pin: push a pawn, or jump? 👇 9...Bh5?? 10.Nxe5!! Bxd1 11.Nxc6+ Kd7 ",
+   "timestamp": "2026-12-31T12:03:22+0000",
+   "insights": {
+    "views": 16,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "17922998751665757",
+   "media_type": "VIDEO",
+   "permalink": "https://www.threads.com/@blundercheckapp/post/Dhm26nuK8lo",
+   "text": "His knight hits your bishop: step back, or sacrifice? 👇 11...Nh5?? 12.Bxh7+! Kxh",
+   "timestamp": "2026-12-31T09:02:10+0000",
+   "insights": {
+    "views": 1,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
   {
    "id": "18121905914092170",
    "media_type": "VIDEO",
@@ -10,7 +70,7 @@
    "text": "His pawn hits your knight: run, or fork? 👇 6...h6?? 7.Nxf7! Kxf7 8.Bg6+!! Kxg6 9",
    "timestamp": "2026-12-30T18:02:57+0000",
    "insights": {
-    "views": 1,
+    "views": 3,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
@@ -55,7 +115,7 @@
    "text": "His knight hits your queen: take his queen, or sacrifice? 👇 9...Nxe4?? 10.Bxf7+!",
    "timestamp": "2026-12-30T09:02:15+0000",
    "insights": {
-    "views": 2,
+    "views": 5,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
@@ -385,67 +445,7 @@
    "text": "His knight hits your bishop: save it, or attack? 👇 8.Nd3?? Bg4! 9.Nxc5 Bxd1 (Ruy",
    "timestamp": "2026-12-24T15:02:07+0000",
    "insights": {
-    "views": 1,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
-  },
-  {
-   "id": "17948513286380103",
-   "media_type": "VIDEO",
-   "permalink": "https://www.threads.com/@blundercheckapp/post/DhVKBa1Jtqb",
-   "text": "He takes your pawn: take back, or sacrifice? 👇 6.dxe6?? Bxf2+! 7.Kxf2 Qxd1 (Quee",
-   "timestamp": "2026-12-24T12:02:49+0000",
-   "insights": {
     "views": 3,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
-  },
-  {
-   "id": "17966726426997247",
-   "media_type": "VIDEO",
-   "permalink": "https://www.threads.com/@blundercheckapp/post/DhU1WPrMw1V",
-   "text": "His knight steps out: develop, or sacrifice your bishop? 👇 8...Nbc6?? 9.Bxh7+! K",
-   "timestamp": "2026-12-24T09:02:10+0000",
-   "insights": {
-    "views": 4,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
-  },
-  {
-   "id": "17963839581270996",
-   "media_type": "VIDEO",
-   "permalink": "https://www.threads.com/@blundercheckapp/post/DhS5vP9o5Kq",
-   "text": "His queen grabs your knight: castle, or check? 👇 8...Qxd4?? 9.Bb5+! Bd7 10.Bxd7+",
-   "timestamp": "2026-12-23T15:02:01+0000",
-   "insights": {
-    "views": 2,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
-  },
-  {
-   "id": "17923103640520686",
-   "media_type": "VIDEO",
-   "permalink": "https://www.threads.com/@blundercheckapp/post/DhSlOZLh5f5",
-   "text": "His queen guards both pieces: take one, or sacrifice? 👇 11...Qd7?? 12.Nxe6 fxe6 ",
-   "timestamp": "2026-12-23T12:02:48+0000",
-   "insights": {
-    "views": 4,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
