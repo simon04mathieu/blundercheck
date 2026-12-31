@@ -7380,3 +7380,6 @@
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "243"}
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "243"}
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "243"}
+{"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "243"}
+### 2026-12-31 18:01 publications/youtube/nimzo_larsen_roque_intermezzo_1.json
+{"id": "ZnBnteJswM4", "url": "https://www.youtube.com/shorts/ZnBnteJswM4", "statut": "public", "publier_le": null}
