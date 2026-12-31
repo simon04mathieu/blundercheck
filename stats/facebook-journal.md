@@ -531,3 +531,5 @@
 {"reseau": "facebook", "id": "1381387287369559", "ok": true}
 ### 2026-12-31 15:01 publications/facebook/francaise_fou_a6_fourchette_1.json
 {"reseau": "facebook", "id": "1923518345491018", "ok": true}
+### 2026-12-31 18:02 publications/facebook/nimzo_larsen_roque_intermezzo_1.json
+{"reseau": "facebook", "id": "1164483079892224", "ok": true}

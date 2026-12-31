@@ -291,3 +291,5 @@
 {"reseau": "instagram", "id": "18137545870839354"}
 ### 2026-12-31 12:02 publications/instagram/london_grec_h7_dame_1_fr.json
 {"reseau": "instagram", "id": "18225054814347131"}
+### 2026-12-31 18:02 publications/instagram/cozio_fou_cloue_nxe5_1_fr.json
+{"reseau": "instagram", "id": "17924286183259759"}

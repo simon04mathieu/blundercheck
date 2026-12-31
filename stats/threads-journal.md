@@ -547,3 +547,5 @@ jeton Threads renouvelé (valable 60 jours)
 {"reseau": "threads", "id": "17963980923291716"}
 ### 2026-12-31 15:02 publications/threads/francaise_fou_a6_fourchette_1.json
 {"reseau": "threads", "id": "18349523845258994"}
+### 2026-12-31 18:03 publications/threads/nimzo_larsen_roque_intermezzo_1.json
+{"reseau": "threads", "id": "18127540657820105"}
