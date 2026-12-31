@@ -1,0 +1,29 @@
+{
+ "legende": "His knight hits your bishop: step back, or sacrifice? 👇 11...Nh5?? 12.Bxh7+! Kxh7 13.Ng5+ Qxg5 14.Bxg5 wins the queen (London System; 11...Ne4 was the move; 12.Bg3? lets him off)\n\n#chess #chesstactics #chesstraps",
+ "envoyer_apres": "2026-12-31T10:00:00+01:00",
+ "fichier": "sorties/london_grec_h7_dame_1.mp4",
+ "concept": "london_grec_h7_dame",
+ "format": "TACTIQUE",
+ "langue": "en",
+ "duree": 9.8,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "sacrifice grec du fou + cavalier, dame gagnée",
+  "langue": "en",
+  "duree_s": 10,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "london_grec_h7_dame",
+  "niveau": "1200-1800",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 32,
+  "look": "corail",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}

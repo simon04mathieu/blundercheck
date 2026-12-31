@@ -1,0 +1,33 @@
+{
+ "legende": "Il garde le clouage : tu pousses un pion, ou tu sautes ? 👇 9...Fh5?? 10.Cxe5!! Fxd1 11.Cxc6+ Rd7 12.Cxd8 Txd8 13.Cxd1 gagne une pièce (Défense Cozio ; 9...Fxf3 était le coup ; 10.g4? ne vaut que +0,7) Un piège d'échecs par jour. #echecs #chess #echecsfr",
+ "envoyer_apres": "2026-12-31T00:00:00+01:00",
+ "heure_conseillee": "2026-12-31T19:00:00+01:00",
+ "repere": "19 h · cozio_fou_cloue_nxe5_1_fr · 14.7 s",
+ "ia": true,
+ "marque": true,
+ "fichier": "sorties/cozio_fou_cloue_nxe5_1_fr.mp4",
+ "concept": "cozio_fou_cloue_nxe5",
+ "format": "TACTIQUE",
+ "langue": "fr",
+ "duree": 14.7,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "sacrifice de dame, échec à la découverte, pièce gagnée",
+  "langue": "fr",
+  "duree_s": 15,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "cozio_fou_cloue_nxe5",
+  "niveau": "1200-1800",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 28,
+  "look": "emeraude",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}

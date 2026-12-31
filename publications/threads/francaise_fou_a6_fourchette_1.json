@@ -1,0 +1,29 @@
+{
+ "legende": "His bishop hits yours: take it, or check? 👇 7...Ba6?? 8.Bxa6! Nxa6 9.Qa4+ Qd7 10.Qxa6 wins a piece (French Defense; 7...Nec6 was the move; 8.Qa4+? first gains nothing) Find your own blunders, free: https://blundercheck.app/try?src=threads-en\n\n#chess #chesstactics #chesstraps",
+ "envoyer_apres": "2026-12-31T16:00:00+01:00",
+ "fichier": "sorties/francaise_fou_a6_fourchette_1.mp4",
+ "concept": "francaise_fou_a6_fourchette",
+ "format": "TACTIQUE",
+ "langue": "en",
+ "duree": 9.8,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "échange de fous puis échec-fourchette, pièce gagnée",
+  "langue": "en",
+  "duree_s": 10,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "francaise_fou_a6_fourchette",
+  "niveau": "1000-1700",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 32,
+  "look": "emeraude",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}

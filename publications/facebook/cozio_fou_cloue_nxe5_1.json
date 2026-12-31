@@ -1,0 +1,29 @@
+{
+ "legende": "He keeps the pin: push a pawn, or jump? 👇 9...Bh5?? 10.Nxe5!! Bxd1 11.Nxc6+ Kd7 12.Nxd8 Rxd8 13.Nxd1 wins a piece (Cozio Defense; 9...Bxf3 was the move; 10.g4? is only +0.7)\n\n#chess #chesstactics #chesstraps",
+ "envoyer_apres": "2026-12-31T13:00:00+01:00",
+ "fichier": "sorties/cozio_fou_cloue_nxe5_1.mp4",
+ "concept": "cozio_fou_cloue_nxe5",
+ "format": "TACTIQUE",
+ "langue": "en",
+ "duree": 12.4,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "sacrifice de dame, échec à la découverte, pièce gagnée",
+  "langue": "en",
+  "duree_s": 12,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "cozio_fou_cloue_nxe5",
+  "niveau": "1200-1800",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 28,
+  "look": "ardoise",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}

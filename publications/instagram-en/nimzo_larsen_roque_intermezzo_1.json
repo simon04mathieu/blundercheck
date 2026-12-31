@@ -1,0 +1,29 @@
+{
+ "legende": "He castles: take his knight, or check? 👇 9.O-O?? Bxf3! 10.Qxf3 Bxd4+! 11.Bxd4 Qxd4+ 12.Kh1 Qxa1 wins a rook (Nimzo-Larsen Attack; 9.Ne5 was the move; 9...Bxd4+? first only equalizes) One new trap every day.\n\n#chess #chesstactics #chesstraps",
+ "envoyer_apres": "2026-12-31T19:00:00+01:00",
+ "fichier": "sorties/nimzo_larsen_roque_intermezzo_1.mp4",
+ "concept": "nimzo_larsen_roque_intermezzo",
+ "format": "TACTIQUE",
+ "langue": "en",
+ "duree": 10.1,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "prise du cavalier, échec intermédiaire, dame fourchette roi + tour",
+  "langue": "en",
+  "duree_s": 10,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "nimzo_larsen_roque_intermezzo",
+  "niveau": "1200-1800",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 29,
+  "look": "bois",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}
