@@ -1,0 +1,189 @@
+{
+ "nom": "cozio_fou_cloue_nxe5_1_fr",
+ "tempo": 1.0,
+ "duree_s": 14.68,
+ "hook": {
+  "texte": "Il garde le clouage :|tu pousses un pion, ou tu sautes ?",
+  "fin": 3.78
+ },
+ "question": {
+  "texte": "Il garde le clouage :|tu pousses un pion, ou tu sautes ?",
+  "t": 11.48
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "Son fou garde le clouage."
+  },
+  {
+   "t": 1.75,
+   "texte": "Tu pousses un pion, ou tu sautes ?"
+  },
+  {
+   "t": 3.78,
+   "texte": "Saute !"
+  },
+  {
+   "t": 4.6,
+   "texte": "Il prend ta dame."
+  },
+  {
+   "t": 5.51,
+   "texte": "Le cavalier prend échec à la découverte !"
+  },
+  {
+   "t": 7.81,
+   "texte": "Son roi monte."
+  },
+  {
+   "t": 8.7,
+   "texte": "Le cavalier prend la dame."
+  },
+  {
+   "t": 10.11,
+   "texte": "La tour reprend et le cavalier prend le fou."
+  },
+  {
+   "t": 12.49,
+   "texte": "Alors ne te fige jamais quand"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "Bh5",
+   "badge": "gaffe"
+  },
+  {
+   "t": 3.78,
+   "coup": "Nxe5",
+   "badge": "brillant"
+  },
+  {
+   "t": 4.96,
+   "coup": "Bxd1",
+   "badge": null
+  },
+  {
+   "t": 6.54,
+   "coup": "Nxc6+",
+   "badge": null
+  },
+  {
+   "t": 8.25,
+   "coup": "Kd7",
+   "badge": null
+  },
+  {
+   "t": 9.52,
+   "coup": "Nxd8",
+   "badge": null
+  },
+  {
+   "t": 10.61,
+   "coup": "Rxd8",
+   "badge": null
+  },
+  {
+   "t": 11.98,
+   "coup": "Nxd1",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 1.75,
+   "type": "fleches"
+  },
+  {
+   "t": 2.68,
+   "type": "sticker"
+  },
+  {
+   "t": 2.68,
+   "type": "fleches"
+  },
+  {
+   "t": 3.78,
+   "type": "coup"
+  },
+  {
+   "t": 3.78,
+   "type": "sticker"
+  },
+  {
+   "t": 4.96,
+   "type": "coup"
+  },
+  {
+   "t": 5.51,
+   "type": "fleches"
+  },
+  {
+   "t": 5.51,
+   "type": "zoom"
+  },
+  {
+   "t": 6.54,
+   "type": "coup"
+  },
+  {
+   "t": 6.54,
+   "type": "sticker"
+  },
+  {
+   "t": 8.25,
+   "type": "coup"
+  },
+  {
+   "t": 8.7,
+   "type": "fleches"
+  },
+  {
+   "t": 9.52,
+   "type": "coup"
+  },
+  {
+   "t": 9.52,
+   "type": "sticker"
+  },
+  {
+   "t": 10.61,
+   "type": "coup"
+  },
+  {
+   "t": 11.2,
+   "type": "fleches"
+  },
+  {
+   "t": 11.98,
+   "type": "coup"
+  },
+  {
+   "t": 11.98,
+   "type": "sticker"
+  },
+  {
+   "t": 11.98,
+   "type": "zoom"
+  },
+  {
+   "t": 14.27,
+   "type": "position"
+  }
+ ],
+ "musique": "kitty_down_the_stairs.mp3"
+}
