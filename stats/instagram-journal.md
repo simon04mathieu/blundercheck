@@ -295,3 +295,5 @@
 {"reseau": "instagram", "id": "17924286183259759"}
 ### 2027-01-01 12:02 publications/instagram/horwitz_pion_f6_dame_h5_1_fr.json
 {"reseau": "instagram", "id": "18029959025933534"}
+### 2027-01-01 18:01 publications/instagram/qgd_echange_c4_diagonale_1_fr.json
+{"reseau": "instagram", "id": "18121771541026899"}

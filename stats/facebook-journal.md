@@ -539,3 +539,5 @@
 {"reseau": "facebook", "id": "2095006954544998", "ok": true}
 ### 2027-01-01 15:01 publications/facebook/scandinave_fou_f4_clouage_1.json
 {"reseau": "facebook", "id": "1894854211708647", "ok": true}
+### 2027-01-01 18:02 publications/facebook/smith_morra_cavalier_e7_fourchette_1.json
+{"reseau": "facebook", "id": "29225372227140843", "ok": true}
