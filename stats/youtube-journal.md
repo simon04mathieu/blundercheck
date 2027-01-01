@@ -7522,3 +7522,4 @@
 ### 2027-01-01 15:01 publications/youtube/scandinave_fou_f4_clouage_1.json
 {"id": "1joJbGAuHHw", "url": "https://www.youtube.com/shorts/1joJbGAuHHw", "statut": "public", "publier_le": null}
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "244"}
+{"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "244"}
