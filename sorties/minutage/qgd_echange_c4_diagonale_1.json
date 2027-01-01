@@ -1,0 +1,185 @@
+{
+ "nom": "qgd_echange_c4_diagonale_1",
+ "tempo": 1.0,
+ "duree_s": 10.42,
+ "hook": {
+  "texte": "He pushes a pawn:|take it, or check?",
+  "fin": 2.18
+ },
+ "question": {
+  "texte": "He pushes a pawn:|take it, or check?",
+  "t": 7.22
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "He pushes a pawn."
+  },
+  {
+   "t": 0.99,
+   "texte": "Take it or check?"
+  },
+  {
+   "t": 2.18,
+   "texte": "Check!"
+  },
+  {
+   "t": 2.72,
+   "texte": "His queen blocks."
+  },
+  {
+   "t": 4.25,
+   "texte": "Queens trade."
+  },
+  {
+   "t": 5.22,
+   "texte": "He takes."
+  },
+  {
+   "t": 5.81,
+   "texte": "Knight check a fork!"
+  },
+  {
+   "t": 7.24,
+   "texte": "His king runs."
+  },
+  {
+   "t": 8.05,
+   "texte": "Knight takes the bishop."
+  },
+  {
+   "t": 9.16,
+   "texte": "So watch out when"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "c4",
+   "badge": "gaffe"
+  },
+  {
+   "t": 2.18,
+   "coup": "Qa5+",
+   "badge": null
+  },
+  {
+   "t": 3.8,
+   "coup": "Qd2",
+   "badge": null
+  },
+  {
+   "t": 4.83,
+   "coup": "Qxd2+",
+   "badge": null
+  },
+  {
+   "t": 5.63,
+   "coup": "Kxd2",
+   "badge": null
+  },
+  {
+   "t": 6.43,
+   "coup": "Ne4+",
+   "badge": null
+  },
+  {
+   "t": 7.6,
+   "coup": "Ke1",
+   "badge": null
+  },
+  {
+   "t": 8.59,
+   "coup": "Nxg5",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 0.99,
+   "type": "fleches"
+  },
+  {
+   "t": 1.35,
+   "type": "sticker"
+  },
+  {
+   "t": 1.35,
+   "type": "fleches"
+  },
+  {
+   "t": 2.18,
+   "type": "coup"
+  },
+  {
+   "t": 2.18,
+   "type": "sticker"
+  },
+  {
+   "t": 3.8,
+   "type": "coup"
+  },
+  {
+   "t": 4.83,
+   "type": "coup"
+  },
+  {
+   "t": 4.83,
+   "type": "sticker"
+  },
+  {
+   "t": 5.63,
+   "type": "coup"
+  },
+  {
+   "t": 6.1,
+   "type": "fleches"
+  },
+  {
+   "t": 6.43,
+   "type": "coup"
+  },
+  {
+   "t": 6.43,
+   "type": "sticker"
+  },
+  {
+   "t": 7.6,
+   "type": "coup"
+  },
+  {
+   "t": 8.05,
+   "type": "fleches"
+  },
+  {
+   "t": 8.59,
+   "type": "coup"
+  },
+  {
+   "t": 8.59,
+   "type": "sticker"
+  },
+  {
+   "t": 8.59,
+   "type": "zoom"
+  },
+  {
+   "t": 9.83,
+   "type": "position"
+  }
+ ],
+ "musique": "kitty_down_the_stairs.mp3"
+}

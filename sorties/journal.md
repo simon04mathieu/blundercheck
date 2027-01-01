@@ -3081,3 +3081,7 @@
     voix générée : 172 caractères
     silences coupés : voix 14.88 s -> 11.28 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/horwitz_pion_f6_dame_h5_1_fr.mp4 {"voix_brute_s": 11.3, "tempo": 1.0, "video_s": 11.3, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "corny_candy.mp3", "mots_transcrits": 32, "minutage": "8 phrases, 6 coups, 0 pauses"}
+### commandes/perso_qgd_echange_c4_diagonale_1.json
+    voix générée : 165 caractères
+    silences coupés : voix 16.16 s -> 10.36 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/qgd_echange_c4_diagonale_1.mp4 {"voix_brute_s": 10.4, "tempo": 1.0, "video_s": 10.4, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "kitty_down_the_stairs.mp3", "mots_transcrits": 31, "minutage": "10 phrases, 8 coups, 0 pauses"}
