@@ -3276,3 +3276,24 @@ _P31 = {
 }
 PERSO.update({k: {"cote": c, "sous_titres": "phrase", "hook": h, "script": sc, "voix": _lu(sc)} for k, (c, h, sc) in _P31.items()})
 QUESTIONS.update({k: v[1] for k, v in _P31.items()})
+# 1/1 (Producteur) : file du Scénariste (E1-E3, F1, F2) + E4 écrite par le Producteur (reserve_14, puzzle fV5lT), vérifiés python-chess + Stockfish 19
+HO01 = "fen:rnbqk1nr/pp3ppp/3bp3/2ppN3/3P1B2/4P3/PPP2PPP/RN1QKB1R_b_KQkq_-_3_5"
+QG01 = "fen:rnbq1rk1/pp3ppp/2p2n2/3p2B1/3P4/P1P1P3/5PPP/R2QKBNR_w_KQ_-_1_9"
+SC01 = "fen:rn1qkb1r/pp1bpppp/5n2/1B1p4/8/2NP4/PPP2PPP/R1BQK1NR_w_KQkq_-_2_7"
+SM01 = "fen:r1bqkbnr/pp1p1ppp/2n1p3/8/4PB2/2N2N2/PP3PPP/R2QKB1R_b_KQkq_-_3_6"
+_P01 = {
+"horwitz_pion_f6_dame_h5_1": ("blancs", "His pawn hits your knight:|run, or check?",
+"""[p """ + HO01 + """] [m f6 gaffe] [z f7f6 1.24 1.2] His pawn hits your knight. [f !e5f3] Run, [s tag e5 1.2 ATTACKED] [f d1h5] or check? [h] [m Qh5+] [x impact] [s tag h5 1.5 CHECK] Check! He [m g6] blocks. [f e5g6] Knight [m Nxg6 brillant] [x impact] [s tag g6 1.5 SACRIFICE] sacrifice! He [m hxg6] takes. [f h5h8] Queen takes [m Qxh8] [x impact] [s tag h8 1.5 ROOK_WON] [z h8 1.2 1.2] the rook! So check before you run [p """ + HO01 + """] when"""),
+"qgd_echange_c4_diagonale_1": ("noirs", "He pushes a pawn:|take it, or check?",
+"""[p """ + QG01 + """] [m c4 gaffe] [z c3c4 1.24 1.2] He pushes a pawn. [f !d5c4] Take it, [s tag f6 1.2 PINNED] [f d8a5] or check? [h] [m Qa5+] [x impact] [s tag e1 1.5 CHECK] Check! His queen [m Qd2] blocks. Queens [m Qxd2+] [s tag d2 1.5 QUEENS_TRADE] trade. He [m Kxd2] takes. [f f6e4] Knight [m Ne4+] [x impact] [s tag e4 1.5 FORK] check, a fork! His king [m Ke1] runs. [f e4g5] Knight takes [m Nxg5] [x impact] [s tag g5 1.5 +1_PIECE] [z g5 1.2 1.2] the bishop. So watch out [p """ + QG01 + """] when"""),
+"scandinave_fou_f4_clouage_1": ("noirs", "He ignores your bishop:|take it, or pin his knight?",
+"""[p """ + SC01 + """] [m Bf4 gaffe] [z c1f4 1.24 1.2] He ignores your bishop. [f !d8a5] Take, [s tag b5 1.2 ATTACKED] [f d7b5] or pin the knight? [h] [m Bxb5] [x impact] Take! He takes [m Nxb5] back. [f d8a5] Queen [m Qa5+] [x impact] [s tag a5 1.5 FORK] check, a fork! He [m Nc3] blocks. [f d5d4] Pawn [m d4] [s tag c3 1.5 PINNED] attacks, pinned! He [m Bd2] guards. [f d4c3] Pawn takes [m dxc3] [x impact] [s tag c3 1.5 +1_PIECE] [z c3 1.2 1.2] the knight! So think twice [p """ + SC01 + """] when"""),
+"smith_morra_cavalier_e7_fourchette_1": ("blancs", "His knight blocks his bishop:|develop, or jump?",
+"""[p """ + SM01 + """] [m Nge7 gaffe] [z g8e7 1.24 1.2] His knight blocks his bishop. [f !f1c4] Develop, [s tag f8 1.2 BLOCKED] [f c3b5] or jump? [h] [m Nb5] [x impact] Jump! [f !b5d6] [s tag d6 1.5 MATE_THREAT] Mate is coming. He [m Ng6] frees the bishop. [f b5c7] Knight [m Nc7+] [x impact] [s tag c7 1.5 FORK] check, a fork! Queen [m Qxc7] takes. [f f4c7] Bishop takes [m Bxc7] [x impact] [s tag c7 1.5 QUEEN_WON] [z c7 1.2 1.2] the queen! So never relax [p """ + SM01 + """] when"""),
+"horwitz_pion_f6_dame_h5_1_fr": ("blancs", "Son pion attaque ton cavalier :|tu fuis, ou échec ?",
+"""[p """ + HO01 + """] [m f6 gaffe] [z f7f6 1.24 1.2] Son pion attaque ton cavalier. [f !e5f3] Tu fuis, [s tag e5 1.2 ATTAQUÉ] [f d1h5] ou échec ? [h] [m Qh5+] [x impact] [s tag h5 1.5 ÉCHEC] Échec ! Il se [m g6] couvre. [f e5g6] Sacrifice [m Nxg6 brillant] [x impact] [s tag g6 1.5 SACRIFICE] du cavalier ! Il [m hxg6] prend. [f h5h8] La dame prend [m Qxh8] [x impact] [s tag h8 1.5 TOUR_GAGNÉE] [z h8 1.2 1.2] la tour ! Alors vérifie l'échec avant de fuir [p """ + HO01 + """] quand"""),
+"qgd_echange_c4_diagonale_1_fr": ("noirs", "Il pousse un pion :|tu le prends, ou échec ?",
+"""[p """ + QG01 + """] [m c4 gaffe] [z c3c4 1.24 1.2] Il pousse un pion. [f !d5c4] Tu le prends, [s tag f6 1.2 CLOUÉ] [f d8a5] ou échec ? [h] [m Qa5+] [x impact] [s tag e1 1.5 ÉCHEC] Échec ! Sa dame [m Qd2] se couvre. Les dames [m Qxd2+] [s tag d2 1.5 ÉCHANGE] s'échangent. Il [m Kxd2] reprend. [f f6e4] Échec du cavalier, [m Ne4+] [x impact] [s tag e4 1.5 FOURCHETTE] fourchette ! Son roi [m Ke1] fuit, [f e4g5] et le cavalier prend [m Nxg5] [x impact] [s tag g5 1.5 +1_PIÈCE] [z g5 1.2 1.2] le fou. Attention [p """ + QG01 + """] quand"""),
+}
+PERSO.update({k: {"cote": c, "sous_titres": "phrase", "hook": h, "script": sc, "voix": _lu(sc)} for k, (c, h, sc) in _P01.items()})
+QUESTIONS.update({k: v[1] for k, v in _P01.items()})
