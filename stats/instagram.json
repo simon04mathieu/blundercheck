@@ -1,8 +1,40 @@
 {
- "releve": "2026-12-31T22:12:40Z",
+ "releve": "2027-01-01T22:28:00Z",
  "compte": "blundercheckapp",
  "abonnes": 8,
  "publications": [
+  {
+   "id": "18121771541026899",
+   "caption": "Il pousse un pion : tu le prends, ou échec ? 👇 9.c4?? Da5+! 10.Dd2 Dxd2+ 11.Rxd2",
+   "comments_count": 0,
+   "like_count": 1,
+   "media_product_type": "REELS",
+   "permalink": "https://www.instagram.com/reel/DhqZd6eulpR/",
+   "timestamp": "2027-01-01T18:01:53+0000",
+   "insights": {
+    "views": 188,
+    "reach": 122,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 1
+   }
+  },
+  {
+   "id": "18029959025933534",
+   "caption": "Son pion attaque ton cavalier : tu fuis, ou échec ? 👇 5...f6?? 6.Dh5+! g6 7.Cxg6",
+   "comments_count": 0,
+   "like_count": 1,
+   "media_product_type": "REELS",
+   "permalink": "https://www.instagram.com/reel/DhpwVdnyqj1/",
+   "timestamp": "2027-01-01T12:02:29+0000",
+   "insights": {
+    "views": 168,
+    "reach": 114,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 1
+   }
+  },
   {
    "id": "17924286183259759",
    "caption": "Il garde le clouage : tu pousses un pion, ou tu sautes ? 👇 9...Fh5?? 10.Cxe5!! F",
@@ -28,8 +60,8 @@
    "permalink": "https://www.instagram.com/reel/DhnLkYivs09/",
    "timestamp": "2026-12-31T12:02:35+0000",
    "insights": {
-    "views": 152,
-    "reach": 112,
+    "views": 154,
+    "reach": 114,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0
@@ -44,8 +76,8 @@
    "permalink": "https://www.instagram.com/reel/DhlP6hqzy0T/",
    "timestamp": "2026-12-30T18:02:08+0000",
    "insights": {
-    "views": 172,
-    "reach": 110,
+    "views": 173,
+    "reach": 111,
     "shares": 0,
     "saved": 0,
     "total_interactions": 1
@@ -446,38 +478,6 @@
    "insights": {
     "views": 198,
     "reach": 115,
-    "shares": 0,
-    "saved": 0,
-    "total_interactions": 0
-   }
-  },
-  {
-   "id": "18122032799065075",
-   "caption": "Il prend ton pion : tu chasses son cavalier, ou tu vises son roi ? 👇 5...Cxe4?? ",
-   "comments_count": 0,
-   "like_count": 2,
-   "media_product_type": "REELS",
-   "permalink": "https://www.instagram.com/reel/DhBMxacxb0t/",
-   "timestamp": "2026-12-16T18:02:20+0000",
-   "insights": {
-    "views": 168,
-    "reach": 107,
-    "shares": 0,
-    "saved": 0,
-    "total_interactions": 2
-   }
-  },
-  {
-   "id": "17959865235290743",
-   "caption": "Il reprend un pion : tu reprends, ou tu vises le coin ? 👇 5...cxb5?? 6.Df3! Cc6 ",
-   "comments_count": 0,
-   "like_count": 0,
-   "media_product_type": "REELS",
-   "permalink": "https://www.instagram.com/reel/DhAjjndh0Zb/",
-   "timestamp": "2026-12-16T12:01:56+0000",
-   "insights": {
-    "views": 182,
-    "reach": 112,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0

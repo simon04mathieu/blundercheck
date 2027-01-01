@@ -1,8 +1,68 @@
 {
- "releve": "2026-12-31T22:14:00Z",
+ "releve": "2027-01-01T22:29:44Z",
  "compte": "blundercheckapp",
  "abonnes": 2,
  "publications": [
+  {
+   "id": "18234260368338465",
+   "media_type": "VIDEO",
+   "permalink": "https://www.threads.com/@blundercheckapp/post/DhqZj9BK4eQ",
+   "text": "His knight blocks his bishop: develop, or jump? 👇 6...Nge7?? 7.Nb5! (threat 8.Nd",
+   "timestamp": "2027-01-01T18:02:39+0000",
+   "insights": {
+    "views": 0,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18004263327028675",
+   "media_type": "VIDEO",
+   "permalink": "https://www.threads.com/@blundercheckapp/post/DhqE44RhEjN",
+   "text": "He ignores your bishop: take it, or pin his knight? 👇 7.Bf4?? Bxb5! 8.Nxb5 Qa5+ ",
+   "timestamp": "2027-01-01T15:02:01+0000",
+   "insights": {
+    "views": 4,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18112845773363386",
+   "media_type": "VIDEO",
+   "permalink": "https://www.threads.com/@blundercheckapp/post/Dhpwbk3h2U5",
+   "text": "He pushes a pawn: take it, or check? 👇 9.c4?? Qa5+! 10.Qd2 Qxd2+ 11.Kxd2 Ne4+ 12",
+   "timestamp": "2027-01-01T12:03:14+0000",
+   "insights": {
+    "views": 6,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18176882071482355",
+   "media_type": "VIDEO",
+   "permalink": "https://www.threads.com/@blundercheckapp/post/Dhpbr_wSMqr",
+   "text": "His pawn hits your knight: run, or check? 👇 5...f6?? 6.Qh5+! g6 7.Nxg6 hxg6 8.Qx",
+   "timestamp": "2027-01-01T09:01:59+0000",
+   "insights": {
+    "views": 0,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
   {
    "id": "18127540657820105",
    "media_type": "VIDEO",
@@ -40,7 +100,7 @@
    "text": "He keeps the pin: push a pawn, or jump? 👇 9...Bh5?? 10.Nxe5!! Bxd1 11.Nxc6+ Kd7 ",
    "timestamp": "2026-12-31T12:03:22+0000",
    "insights": {
-    "views": 16,
+    "views": 17,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
@@ -70,7 +130,7 @@
    "text": "His pawn hits your knight: run, or fork? 👇 6...h6?? 7.Nxf7! Kxf7 8.Bg6+!! Kxg6 9",
    "timestamp": "2026-12-30T18:02:57+0000",
    "insights": {
-    "views": 3,
+    "views": 4,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
@@ -386,66 +446,6 @@
    "timestamp": "2026-12-25T15:02:00+0000",
    "insights": {
     "views": 1,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
-  },
-  {
-   "id": "18166903627498968",
-   "media_type": "VIDEO",
-   "permalink": "https://www.threads.com/@blundercheckapp/post/DhXu1NIhX60",
-   "text": "His knight attacks your pawn: defend it, or check? 👇 9...Nf6?? 10.Qa4+! Nbd7 11.",
-   "timestamp": "2026-12-25T12:02:57+0000",
-   "insights": {
-    "views": 5,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
-  },
-  {
-   "id": "17921980353519132",
-   "media_type": "VIDEO",
-   "permalink": "https://www.threads.com/@blundercheckapp/post/DhXaIs5OjZZ",
-   "text": "He takes your bishop: take back, or sacrifice? 👇 8...Nxg3?? 9.Bh5+! Nxh5 10.Qxh5",
-   "timestamp": "2026-12-25T09:02:07+0000",
-   "insights": {
-    "views": 6,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
-  },
-  {
-   "id": "18665250826028735",
-   "media_type": "VIDEO",
-   "permalink": "https://www.threads.com/@blundercheckapp/post/DhVzNm5BQgz",
-   "text": "Your knight is pinned: stay put, or take anyway? 👇 7...Nfd7?? 8.Nxe5! Bxd1 9.Bxd",
-   "timestamp": "2026-12-24T18:02:45+0000",
-   "insights": {
-    "views": 1,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
-  },
-  {
-   "id": "18144267661628059",
-   "media_type": "VIDEO",
-   "permalink": "https://www.threads.com/@blundercheckapp/post/DhVeisFBoET",
-   "text": "His knight hits your bishop: save it, or attack? 👇 8.Nd3?? Bg4! 9.Nxc5 Bxd1 (Ruy",
-   "timestamp": "2026-12-24T15:02:07+0000",
-   "insights": {
-    "views": 3,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
