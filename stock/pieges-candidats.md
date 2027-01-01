@@ -1,6 +1,6 @@
 # Pièges candidats (réserve du Scénariste)
 
-*Généré le 31/12/2026 par `outils/chercher_pieges.py` (puzzles Lichess, CC0) : pièges d'ouverture à mat où de vrais joueurs
+*Généré le 01/01/2027 par `outils/chercher_pieges.py` (puzzles Lichess, CC0) : pièges d'ouverture à mat où de vrais joueurs
 tombent souvent (puzzle classé 1400-2100, idéal ≈ 1750 ; mat en 3 à 5+ **ou gain d'une pièce**, 3 à 8 coups par camp ; réserve cumulée, jamais écrasée). Ligne vérifiée python-chess + Stockfish 1 s. « Déjà fait » = d'après `marketing/deja-fait.md`.
 **Variété (Simon, 31/10)** : au plus 1 piège par motif + pièce finale, au plus 1 sacrifice de dame par recherche (Simon, 3/11) ; le Scénariste ne répète pas le motif ni la pièce qui mate de la veille.
 Le Scénariste prend d'abord les « non » ; « fr » seul = jumeau EN possible, et inversement.*
@@ -136,3 +136,7 @@ Le Scénariste prend d'abord les « non » ; « fr » seul = jumeau EN possible,
 | 127 | Kings Gambit Accepted Schallopp Defense | 2 | 1648 | gain | discoveredAttack | gain | non | blancs | d5?? (O-O) | `fen:r1bqk2r/pppp1ppp/2n2n2/8/1b1PPp2/2N2N2/PPP1Q1PP/R1B1KB1R_b_KQkq_-_2_6 d5 exd5+ Ne7 Qb5+ c6 Qxb4` | non |
 | 128 | Horwitz Defense Other variations | 2 | 1474 | gain | trappedPiece | gain | non | blancs | f6?? (Qb6) | `fen:r1bqk1nr/pp3ppp/2nbp3/3pN3/3P1B2/4P3/PP3PPP/RN1QKB1R_b_KQkq_-_3_7 f6 Qh5+ g6 Nxg6 hxg6 Qxh8` | non |
 | 129 | Scotch Game Other variations | 2 | 1774 | mat en 2 | bodenMate | fou | oui | blancs | Nb4?? (d5) | `fen:r1b1qk1r/ppppb3/2n2npp/4P3/2Bp1Q1P/8/PPP2PP1/RNB1K2R_b_KQ_-_1_11 Nb4 Qxh6+ Rxh6 Bxh6#` | non |
+| 130 | Wade Defense Other variations | 2 | 1734 | gain | fork | gain | non | noirs | Bd3?? (Nbd2) | `fen:r2qkbnr/pp1npppp/2pp4/6B1/3P2b1/4PN2/PPP2PPP/RN1QKB1R_w_KQkq_-_0_5 Bd3 Bxf3 Qxf3 Qa5+ Nd2 Qxg5` | non |
+| 131 | Indian Defense Other variations | 2 | 1833 | gain | attraction | gain | non | blancs | Re8?? (c6) | `fen:r1bq1rk1/pppnppbp/3p1np1/8/2BP4/2N1PN2/PPPB1PPP/R2Q1RK1_b_-_-_5_7 Re8 Bxf7+ Kxf7 Ng5+ Kg8 Ne6` | non |
+| 132 | Ruy Lopez Morphy Defense | 2 | 1632 | gain | discoveredAttack | gain | oui | blancs | h6?? (Na5) | `fen:r1bq1rk1/2ppnpbp/p1n3p1/1p4B1/3NP3/1BP5/PP3PPP/RN1Q1RK1_b_-_-_3_10 h6 Nxc6 dxc6 Qxd8 Rxd8 Bxe7` | non |
+| 133 | French Defense La Bourdonnais Variation | 2 | 1669 | gain | trappedPiece | gain | non | blancs | Qb6?? (a6) | `fen:r1b1kb1r/ppp2ppp/2n1pn2/q7/3P1P2/2N2N2/PPPB2PP/R2QKB1R_b_KQkq_-_4_7 Qb6 Na4 Qxd4 Nxd4` | non |

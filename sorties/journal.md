@@ -3106,3 +3106,6 @@
     voix générée : 154 caractères
     silences coupés : voix 15.20 s -> 11.19 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/horwitz_pion_f6_dame_h5_1_fr.mp4 {"voix_brute_s": 11.2, "tempo": 1.0, "video_s": 11.2, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "corny_candy.mp3", "mots_transcrits": 29, "minutage": "8 phrases, 6 coups, 0 pauses"}
+## 2027-01-01 21:40 UTC · pièges · run 53203756289
+### commandes/pieges/reserve_15.json
+    OK stock/pieges-candidats.md : 4 nouveaux pièges ajoutés, 133 en réserve ; écartés : {'export refusé': 3, 'déjà en réserve': 114, 'variété': 99, 'gain < 3 pions': 2, 'pas une faute': 1}
