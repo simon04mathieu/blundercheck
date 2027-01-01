@@ -1,0 +1,163 @@
+{
+ "nom": "smith_morra_cavalier_e7_fourchette_1",
+ "tempo": 1.0,
+ "duree_s": 10.21,
+ "hook": {
+  "texte": "His knight blocks his bishop:|develop, or jump?",
+  "fin": 2.82
+ },
+ "question": {
+  "texte": "His knight blocks his bishop:|develop, or jump?",
+  "t": 7.01
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "His knight blocks his bishop."
+  },
+  {
+   "t": 1.57,
+   "texte": "Develop, or jump?"
+  },
+  {
+   "t": 2.82,
+   "texte": "Jump!"
+  },
+  {
+   "t": 3.17,
+   "texte": "Mate is coming."
+  },
+  {
+   "t": 4.14,
+   "texte": "He frees the bishop."
+  },
+  {
+   "t": 5.11,
+   "texte": "Knight check a fork!"
+  },
+  {
+   "t": 6.39,
+   "texte": "Queen takes."
+  },
+  {
+   "t": 7.16,
+   "texte": "Bishop takes the queen!"
+  },
+  {
+   "t": 8.55,
+   "texte": "So never relax when"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "Nge7",
+   "badge": "gaffe"
+  },
+  {
+   "t": 2.82,
+   "coup": "Nb5",
+   "badge": null
+  },
+  {
+   "t": 4.24,
+   "coup": "Ng6",
+   "badge": null
+  },
+  {
+   "t": 5.41,
+   "coup": "Nc7+",
+   "badge": null
+  },
+  {
+   "t": 6.71,
+   "coup": "Qxc7",
+   "badge": null
+  },
+  {
+   "t": 7.88,
+   "coup": "Bxc7",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 1.57,
+   "type": "fleches"
+  },
+  {
+   "t": 1.83,
+   "type": "sticker"
+  },
+  {
+   "t": 1.83,
+   "type": "fleches"
+  },
+  {
+   "t": 2.82,
+   "type": "coup"
+  },
+  {
+   "t": 3.17,
+   "type": "fleches"
+  },
+  {
+   "t": 3.17,
+   "type": "sticker"
+  },
+  {
+   "t": 4.24,
+   "type": "coup"
+  },
+  {
+   "t": 5.11,
+   "type": "fleches"
+  },
+  {
+   "t": 5.41,
+   "type": "coup"
+  },
+  {
+   "t": 5.41,
+   "type": "sticker"
+  },
+  {
+   "t": 6.71,
+   "type": "coup"
+  },
+  {
+   "t": 7.16,
+   "type": "fleches"
+  },
+  {
+   "t": 7.88,
+   "type": "coup"
+  },
+  {
+   "t": 7.88,
+   "type": "sticker"
+  },
+  {
+   "t": 7.88,
+   "type": "zoom"
+  },
+  {
+   "t": 9.4,
+   "type": "position"
+  }
+ ],
+ "musique": "kitty_down_the_stairs.mp3"
+}

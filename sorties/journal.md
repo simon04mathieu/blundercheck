@@ -3093,3 +3093,7 @@
     voix générée : 177 caractères
     silences coupés : voix 17.04 s -> 10.53 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/scandinave_fou_f4_clouage_1.mp4 {"voix_brute_s": 10.5, "tempo": 1.0, "video_s": 10.6, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "chicago.mp3", "mots_transcrits": 32, "minutage": "10 phrases, 8 coups, 0 pauses"}
+### commandes/perso_smith_morra_cavalier_e7_fourchette_1.json
+    voix générée : 169 caractères
+    silences coupés : voix 16.48 s -> 9.93 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/smith_morra_cavalier_e7_fourchette_1.mp4 {"voix_brute_s": 9.9, "tempo": 1.0, "video_s": 10.0, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "kitty_down_the_stairs.mp3", "mots_transcrits": 30, "minutage": "9 phrases, 6 coups, 0 pauses"}
