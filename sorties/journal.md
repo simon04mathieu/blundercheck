@@ -3085,3 +3085,7 @@
     voix générée : 165 caractères
     silences coupés : voix 16.16 s -> 10.36 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/qgd_echange_c4_diagonale_1.mp4 {"voix_brute_s": 10.4, "tempo": 1.0, "video_s": 10.4, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "kitty_down_the_stairs.mp3", "mots_transcrits": 31, "minutage": "10 phrases, 8 coups, 0 pauses"}
+### commandes/perso_qgd_echange_c4_diagonale_1_fr.json
+    voix générée : 196 caractères
+    silences coupés : voix 17.68 s -> 13.65 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/qgd_echange_c4_diagonale_1_fr.mp4 {"voix_brute_s": 13.6, "tempo": 1.0, "video_s": 13.7, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "baby_animals_playing.mp3", "mots_transcrits": 39, "minutage": "9 phrases, 8 coups, 0 pauses"}

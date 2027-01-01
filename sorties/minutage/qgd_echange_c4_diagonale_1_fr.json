@@ -1,0 +1,185 @@
+{
+ "nom": "qgd_echange_c4_diagonale_1_fr",
+ "tempo": 1.0,
+ "duree_s": 13.81,
+ "hook": {
+  "texte": "Il pousse un pion :|tu le prends, ou échec ?",
+  "fin": 2.95
+ },
+ "question": {
+  "texte": "Il pousse un pion :|tu le prends, ou échec ?",
+  "t": 10.61
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "Il pousse un pion."
+  },
+  {
+   "t": 1.09,
+   "texte": "Tu le prends ou échec ?"
+  },
+  {
+   "t": 2.95,
+   "texte": "Échec !"
+  },
+  {
+   "t": 4.21,
+   "texte": "Sa dame se couvre."
+  },
+  {
+   "t": 5.26,
+   "texte": "Les dames s'échangent."
+  },
+  {
+   "t": 6.45,
+   "texte": "Il reprend."
+  },
+  {
+   "t": 7.18,
+   "texte": "Échec du cavalier fourchette !"
+  },
+  {
+   "t": 9.89,
+   "texte": "Son roi fuit et le cavalier prend le fou."
+  },
+  {
+   "t": 12.59,
+   "texte": "Attention quand"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "c4",
+   "badge": "gaffe"
+  },
+  {
+   "t": 2.95,
+   "coup": "Qa5+",
+   "badge": null
+  },
+  {
+   "t": 4.53,
+   "coup": "Qd2",
+   "badge": null
+  },
+  {
+   "t": 5.64,
+   "coup": "Qxd2+",
+   "badge": null
+  },
+  {
+   "t": 6.57,
+   "coup": "Kxd2",
+   "badge": null
+  },
+  {
+   "t": 8.59,
+   "coup": "Ne4+",
+   "badge": null
+  },
+  {
+   "t": 10.73,
+   "coup": "Ke1",
+   "badge": null
+  },
+  {
+   "t": 12.06,
+   "coup": "Nxg5",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 1.09,
+   "type": "fleches"
+  },
+  {
+   "t": 1.57,
+   "type": "sticker"
+  },
+  {
+   "t": 1.57,
+   "type": "fleches"
+  },
+  {
+   "t": 2.95,
+   "type": "coup"
+  },
+  {
+   "t": 2.95,
+   "type": "sticker"
+  },
+  {
+   "t": 4.53,
+   "type": "coup"
+  },
+  {
+   "t": 5.64,
+   "type": "coup"
+  },
+  {
+   "t": 5.64,
+   "type": "sticker"
+  },
+  {
+   "t": 6.57,
+   "type": "coup"
+  },
+  {
+   "t": 7.18,
+   "type": "fleches"
+  },
+  {
+   "t": 7.18,
+   "type": "zoom"
+  },
+  {
+   "t": 8.59,
+   "type": "coup"
+  },
+  {
+   "t": 8.59,
+   "type": "sticker"
+  },
+  {
+   "t": 10.73,
+   "type": "coup"
+  },
+  {
+   "t": 11.22,
+   "type": "fleches"
+  },
+  {
+   "t": 12.06,
+   "type": "coup"
+  },
+  {
+   "t": 12.06,
+   "type": "sticker"
+  },
+  {
+   "t": 12.06,
+   "type": "zoom"
+  },
+  {
+   "t": 13.1,
+   "type": "position"
+  }
+ ],
+ "musique": "baby_animals_playing.mp3"
+}
