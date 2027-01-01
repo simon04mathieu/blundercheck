@@ -3089,3 +3089,7 @@
     voix générée : 196 caractères
     silences coupés : voix 17.68 s -> 13.65 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/qgd_echange_c4_diagonale_1_fr.mp4 {"voix_brute_s": 13.6, "tempo": 1.0, "video_s": 13.7, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "baby_animals_playing.mp3", "mots_transcrits": 39, "minutage": "9 phrases, 8 coups, 0 pauses"}
+### commandes/perso_scandinave_fou_f4_clouage_1.json
+    voix générée : 177 caractères
+    silences coupés : voix 17.04 s -> 10.53 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/scandinave_fou_f4_clouage_1.mp4 {"voix_brute_s": 10.5, "tempo": 1.0, "video_s": 10.6, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "chicago.mp3", "mots_transcrits": 32, "minutage": "10 phrases, 8 coups, 0 pauses"}

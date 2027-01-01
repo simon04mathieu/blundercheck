@@ -1,0 +1,185 @@
+{
+ "nom": "scandinave_fou_f4_clouage_1",
+ "tempo": 1.0,
+ "duree_s": 10.57,
+ "hook": {
+  "texte": "He ignores your bishop:|take it, or pin his knight?",
+  "fin": 2.64
+ },
+ "question": {
+  "texte": "He ignores your bishop:|take it, or pin his knight?",
+  "t": 7.37
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "He ignores your bishop."
+  },
+  {
+   "t": 1.17,
+   "texte": "Take, or pin the knight?"
+  },
+  {
+   "t": 2.64,
+   "texte": "Take!"
+  },
+  {
+   "t": 3.41,
+   "texte": "He takes back."
+  },
+  {
+   "t": 4.24,
+   "texte": "Queen check a fork!"
+  },
+  {
+   "t": 5.44,
+   "texte": "He blocks."
+  },
+  {
+   "t": 6.03,
+   "texte": "Pawn attacks pinned!"
+  },
+  {
+   "t": 7.19,
+   "texte": "He guards."
+  },
+  {
+   "t": 7.8,
+   "texte": "Pawn takes the knight!"
+  },
+  {
+   "t": 9.07,
+   "texte": "So think twice when"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "Bf4",
+   "badge": "gaffe"
+  },
+  {
+   "t": 2.64,
+   "coup": "Bxb5",
+   "badge": null
+  },
+  {
+   "t": 3.79,
+   "coup": "Nxb5",
+   "badge": null
+  },
+  {
+   "t": 4.59,
+   "coup": "Qa5+",
+   "badge": null
+  },
+  {
+   "t": 5.62,
+   "coup": "Nc3",
+   "badge": null
+  },
+  {
+   "t": 6.42,
+   "coup": "d4",
+   "badge": null
+  },
+  {
+   "t": 7.33,
+   "coup": "Bd2",
+   "badge": null
+  },
+  {
+   "t": 8.42,
+   "coup": "dxc3",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 1.17,
+   "type": "fleches"
+  },
+  {
+   "t": 1.53,
+   "type": "sticker"
+  },
+  {
+   "t": 1.53,
+   "type": "fleches"
+  },
+  {
+   "t": 2.64,
+   "type": "coup"
+  },
+  {
+   "t": 3.79,
+   "type": "coup"
+  },
+  {
+   "t": 4.24,
+   "type": "fleches"
+  },
+  {
+   "t": 4.59,
+   "type": "coup"
+  },
+  {
+   "t": 4.59,
+   "type": "sticker"
+  },
+  {
+   "t": 5.62,
+   "type": "coup"
+  },
+  {
+   "t": 6.03,
+   "type": "fleches"
+  },
+  {
+   "t": 6.42,
+   "type": "coup"
+  },
+  {
+   "t": 6.42,
+   "type": "sticker"
+  },
+  {
+   "t": 7.33,
+   "type": "coup"
+  },
+  {
+   "t": 7.8,
+   "type": "fleches"
+  },
+  {
+   "t": 8.42,
+   "type": "coup"
+  },
+  {
+   "t": 8.42,
+   "type": "sticker"
+  },
+  {
+   "t": 8.42,
+   "type": "zoom"
+  },
+  {
+   "t": 9.84,
+   "type": "position"
+  }
+ ],
+ "musique": "chicago.mp3"
+}
