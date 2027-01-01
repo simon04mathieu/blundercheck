@@ -514,3 +514,5 @@ jeton Instagram EN renouvelé (valable 60 jours)
 {"reseau": "instagram-en", "id": "18092922434306032"}
 ### 2027-01-01 12:04 publications/instagram-en/qgd_echange_c4_diagonale_1.json
 {"reseau": "instagram-en", "id": "18112106149990288"}
+### 2027-01-01 15:02 publications/instagram-en/scandinave_fou_f4_clouage_1.json
+{"reseau": "instagram-en", "id": "18119337611626104"}

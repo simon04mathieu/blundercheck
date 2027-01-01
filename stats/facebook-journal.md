@@ -537,3 +537,5 @@
 {"reseau": "facebook", "id": "30731452489875938", "ok": true}
 ### 2027-01-01 12:02 publications/facebook/qgd_echange_c4_diagonale_1.json
 {"reseau": "facebook", "id": "2095006954544998", "ok": true}
+### 2027-01-01 15:01 publications/facebook/scandinave_fou_f4_clouage_1.json
+{"reseau": "facebook", "id": "1894854211708647", "ok": true}
