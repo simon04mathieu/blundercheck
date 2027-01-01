@@ -3097,3 +3097,8 @@
     voix générée : 169 caractères
     silences coupés : voix 16.48 s -> 9.93 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/smith_morra_cavalier_e7_fourchette_1.mp4 {"voix_brute_s": 9.9, "tempo": 1.0, "video_s": 10.0, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "kitty_down_the_stairs.mp3", "mots_transcrits": 30, "minutage": "9 phrases, 6 coups, 0 pauses"}
+## 2027-01-01 00:10 UTC · run 53060023112
+### commandes/perso_horwitz_pion_f6_dame_h5_1.json
+    Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+    silences coupés : voix 13.76 s -> 9.57 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/horwitz_pion_f6_dame_h5_1.mp4 {"voix_brute_s": 9.6, "tempo": 1.0, "video_s": 9.6, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "corny_candy.mp3", "mots_transcrits": 32, "minutage": "8 phrases, 6 coups, 0 pauses"}
