@@ -535,3 +535,5 @@
 {"reseau": "facebook", "id": "1164483079892224", "ok": true}
 ### 2027-01-01 09:01 publications/facebook/horwitz_pion_f6_dame_h5_1.json
 {"reseau": "facebook", "id": "30731452489875938", "ok": true}
+### 2027-01-01 12:02 publications/facebook/qgd_echange_c4_diagonale_1.json
+{"reseau": "facebook", "id": "2095006954544998", "ok": true}
