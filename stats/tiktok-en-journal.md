@@ -7150,3 +7150,4 @@ Reference&#32;&#35;54&#46;da643017&#46;1798654901&#46;51e2f20
 ### 2027-01-01 00:13 publications/tiktok-en/smith_morra_cavalier_e7_fourchette_1.json
 {"publish_id": "v_inbox_file~v2.7725625486369458198", "mode": "brouillon", "vie_privee": null, "legende": "His knight blocks his bishop: develop, or jump? 👇 6...Nge7?? 7.Nb5! (threat 8.Nd6#) Ng6 8.Nc7+ Qxc7 9.Bxc7 wins the queen (Smith-Morra Gambit; 6...Bb4 was the move) One new trap every day.\n\nWrite your move in the comments, then follow for tomorrow's.\n\n#chess #chesstactics #chesstraps #chesspuzzle #chesstok #chessgame"}
 {"compte": "BlunderCheck • Chess", "utilisateur": "blundercheck.ches", "abonnes": 91, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
+{"compte": "BlunderCheck • Chess", "utilisateur": "blundercheck.ches", "abonnes": 91, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
