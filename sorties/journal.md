@@ -3072,3 +3072,8 @@
 ## 2026-12-31 21:42 UTC · pièges · run 53042820457
 ### commandes/pieges/reserve_14.json
     OK stock/pieges-candidats.md : 5 nouveaux pièges ajoutés, 129 en réserve ; écartés : {'export refusé': 3, 'déjà en réserve': 109, 'variété': 104, 'gain < 3 pions': 1, 'pas une faute': 1}
+## 2027-01-01 00:05 UTC · run 53059453197
+### commandes/perso_horwitz_pion_f6_dame_h5_1.json
+    Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+    silences coupés : voix 11.76 s -> 7.71 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/horwitz_pion_f6_dame_h5_1.mp4 {"voix_brute_s": 7.7, "tempo": 1.0, "video_s": 7.8, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "corny_candy.mp3", "mots_transcrits": 25, "minutage": "8 phrases, 6 coups, 0 pauses"}

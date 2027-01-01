@@ -1,0 +1,155 @@
+{
+ "nom": "horwitz_pion_f6_dame_h5_1",
+ "tempo": 1.0,
+ "duree_s": 7.83,
+ "hook": {
+  "texte": "His pawn hits your knight:|run, or check?",
+  "fin": 2.4
+ },
+ "question": {
+  "texte": "His pawn hits your knight:|run, or check?",
+  "t": 4.63
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "His pawn hits your knight."
+  },
+  {
+   "t": 1.53,
+   "texte": "Run, or check?"
+  },
+  {
+   "t": 2.4,
+   "texte": "Check!"
+  },
+  {
+   "t": 2.87,
+   "texte": "He blocks."
+  },
+  {
+   "t": 3.38,
+   "texte": "Knight sacrifice!"
+  },
+  {
+   "t": 4.33,
+   "texte": "He takes."
+  },
+  {
+   "t": 4.9,
+   "texte": "Queen takes the rook!"
+  },
+  {
+   "t": 6.11,
+   "texte": "So check before you run when"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "f6",
+   "badge": "gaffe"
+  },
+  {
+   "t": 2.4,
+   "coup": "Qh5+",
+   "badge": null
+  },
+  {
+   "t": 3.2,
+   "coup": "g6",
+   "badge": null
+  },
+  {
+   "t": 4.0,
+   "coup": "Nxg6",
+   "badge": "brillant"
+  },
+  {
+   "t": 4.8,
+   "coup": "hxg6",
+   "badge": null
+  },
+  {
+   "t": 5.6,
+   "coup": "Qxh8",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 1.53,
+   "type": "fleches"
+  },
+  {
+   "t": 1.73,
+   "type": "sticker"
+  },
+  {
+   "t": 1.73,
+   "type": "fleches"
+  },
+  {
+   "t": 2.4,
+   "type": "coup"
+  },
+  {
+   "t": 2.4,
+   "type": "sticker"
+  },
+  {
+   "t": 3.2,
+   "type": "coup"
+  },
+  {
+   "t": 3.59,
+   "type": "fleches"
+  },
+  {
+   "t": 4.0,
+   "type": "coup"
+  },
+  {
+   "t": 4.0,
+   "type": "sticker"
+  },
+  {
+   "t": 4.8,
+   "type": "coup"
+  },
+  {
+   "t": 5.23,
+   "type": "fleches"
+  },
+  {
+   "t": 5.6,
+   "type": "coup"
+  },
+  {
+   "t": 5.6,
+   "type": "sticker"
+  },
+  {
+   "t": 5.6,
+   "type": "zoom"
+  },
+  {
+   "t": 7.36,
+   "type": "position"
+  }
+ ],
+ "musique": "corny_candy.mp3"
+}
