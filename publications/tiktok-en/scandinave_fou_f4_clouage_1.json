@@ -1,0 +1,33 @@
+{
+ "legende": "He ignores your bishop: take it, or pin his knight? 👇 7.Bf4?? Bxb5! 8.Nxb5 Qa5+ 9.Nc3 d4 10.Bd2 dxc3 wins a piece (Scandinavian Defense; 7.Nf3 was the move; 7...Qa5? only equalizes). Find your own blunders, free: https://blundercheck.app/try?src=tiktok-en One new trap every day. #chess #chesstactics #chesstraps",
+ "envoyer_apres": "2027-01-01T00:00:00+01:00",
+ "heure_conseillee": "2027-01-01T16:00:00+01:00",
+ "repere": "16 h · scandinave_fou_f4_clouage_1 · 10.6 s",
+ "ia": true,
+ "marque": true,
+ "fichier": "sorties/scandinave_fou_f4_clouage_1.mp4",
+ "concept": "scandinave_fou_f4_clouage",
+ "format": "TACTIQUE",
+ "langue": "en",
+ "duree": 10.6,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "prise du fou, échec-fourchette de la dame, clouage, cavalier gagné",
+  "langue": "en",
+  "duree_s": 11,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "oui",
+  "fin": "boucle",
+  "motif": "scandinave_fou_f4_clouage",
+  "niveau": "1000-1700",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 30,
+  "look": "emeraude",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}

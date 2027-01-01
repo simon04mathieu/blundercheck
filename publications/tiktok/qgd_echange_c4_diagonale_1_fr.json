@@ -1,0 +1,33 @@
+{
+ "legende": "Il pousse un pion : tu le prends, ou échec ? 👇 9.c4?? Da5+! 10.Dd2 Dxd2+ 11.Rxd2 Ce4+ 12.Re1 Cxg5 gagne une pièce (Gambit dame refusé, variante d'échange ; 9.Fd3 était le coup ; 9...dxc4 égalise seulement ; 9...Ce4?? 10.Fxd8) Un piège d'échecs par jour. #echecs #chess #echecsfr",
+ "envoyer_apres": "2027-01-01T00:00:00+01:00",
+ "heure_conseillee": "2027-01-01T19:00:00+01:00",
+ "repere": "19 h · qgd_echange_c4_diagonale_1_fr · 13.8 s",
+ "ia": true,
+ "marque": true,
+ "fichier": "sorties/qgd_echange_c4_diagonale_1_fr.mp4",
+ "concept": "qgd_echange_c4_diagonale",
+ "format": "TACTIQUE",
+ "langue": "fr",
+ "duree": 13.8,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "diagonale ouverte, échange de dames, fourchette du cavalier, fou gagné",
+  "langue": "fr",
+  "duree_s": 14,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "qgd_echange_c4_diagonale",
+  "niveau": "1200-1800",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 29,
+  "look": "emeraude",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}

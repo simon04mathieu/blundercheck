@@ -1,0 +1,36 @@
+{
+ "titre": "His pawn hits your knight: run, or check? ♟️ #chess #shorts",
+ "description": "His pawn hits your knight: run, or check? 👇 5...f6?? 6.Qh5+! g6 7.Nxg6 hxg6 8.Qxh8 wins the rook (Horwitz Defense; 5...cxd4 was the move; 6.Nf3? lets him off; 6...Ke7?? 7.Qf7#)\n\n#chess #shorts",
+ "tags": [
+  "chess",
+  "chess traps",
+  "chess openings",
+  "chess tactics"
+ ],
+ "envoyer_apres": "2027-01-01T10:00:00+01:00",
+ "fichier": "sorties/horwitz_pion_f6_dame_h5_1.mp4",
+ "concept": "horwitz_pion_f6_dame_h5",
+ "format": "TACTIQUE",
+ "langue": "en",
+ "duree": 9.7,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "échec de dame, sacrifice du cavalier, tour gagnée",
+  "langue": "en",
+  "duree_s": 10,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "horwitz_pion_f6_dame_h5",
+  "niveau": "1000-1700",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 32,
+  "look": "corail",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}

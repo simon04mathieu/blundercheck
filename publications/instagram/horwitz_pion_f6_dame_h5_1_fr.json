@@ -1,0 +1,29 @@
+{
+ "legende": "Son pion attaque ton cavalier : tu fuis, ou échec ? 👇 5...f6?? 6.Dh5+! g6 7.Cxg6 hxg6 8.Dxh8 gagne la tour (Défense Horwitz ; 5...cxd4 était le coup ; 6.Cf3? le laisse s'en tirer ; 6...Re7?? 7.Df7#) Un piège d'échecs par jour.\n\n#echecs #chess #echecsfr",
+ "envoyer_apres": "2027-01-01T13:00:00+01:00",
+ "fichier": "sorties/horwitz_pion_f6_dame_h5_1_fr.mp4",
+ "concept": "horwitz_pion_f6_dame_h5",
+ "format": "TACTIQUE",
+ "langue": "fr",
+ "duree": 11.2,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "échec de dame, sacrifice du cavalier, tour gagnée",
+  "langue": "fr",
+  "duree_s": 11,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "horwitz_pion_f6_dame_h5",
+  "niveau": "1000-1700",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 32,
+  "look": "papier",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}

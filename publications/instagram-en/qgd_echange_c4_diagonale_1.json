@@ -1,0 +1,29 @@
+{
+ "legende": "He pushes a pawn: take it, or check? 👇 9.c4?? Qa5+! 10.Qd2 Qxd2+ 11.Kxd2 Ne4+ 12.Ke1 Nxg5 wins a piece (Queen's Gambit Declined, Exchange; 9.Bd3 was the move; 9...dxc4 only equalizes; 9...Ne4?? 10.Bxd8) One new trap every day.\n\n#chess #chesstactics #chesstraps",
+ "envoyer_apres": "2027-01-01T13:00:00+01:00",
+ "fichier": "sorties/qgd_echange_c4_diagonale_1.mp4",
+ "concept": "qgd_echange_c4_diagonale",
+ "format": "TACTIQUE",
+ "langue": "en",
+ "duree": 10.4,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "diagonale ouverte, échange de dames, fourchette du cavalier, fou gagné",
+  "langue": "en",
+  "duree_s": 10,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "qgd_echange_c4_diagonale",
+  "niveau": "1200-1800",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 29,
+  "look": "ardoise",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}
