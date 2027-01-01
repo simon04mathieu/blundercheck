@@ -7540,3 +7540,6 @@
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "244"}
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "244"}
 {"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "244"}
+{"nom": "BlunderCheck", "id": "UCOeNkeulS5bvT5MQ9ZjhqmA", "abonnes": "244"}
+### 2027-01-01 18:01 publications/youtube/smith_morra_cavalier_e7_fourchette_1.json
+{"id": "cpjDJwbhn6o", "url": "https://www.youtube.com/shorts/cpjDJwbhn6o", "statut": "public", "publier_le": null}
