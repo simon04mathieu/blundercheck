@@ -533,3 +533,5 @@
 {"reseau": "facebook", "id": "1923518345491018", "ok": true}
 ### 2026-12-31 18:02 publications/facebook/nimzo_larsen_roque_intermezzo_1.json
 {"reseau": "facebook", "id": "1164483079892224", "ok": true}
+### 2027-01-01 09:01 publications/facebook/horwitz_pion_f6_dame_h5_1.json
+{"reseau": "facebook", "id": "30731452489875938", "ok": true}

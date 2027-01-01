@@ -549,3 +549,5 @@ jeton Threads renouvelé (valable 60 jours)
 {"reseau": "threads", "id": "18349523845258994"}
 ### 2026-12-31 18:03 publications/threads/nimzo_larsen_roque_intermezzo_1.json
 {"reseau": "threads", "id": "18127540657820105"}
+### 2027-01-01 09:02 publications/threads/horwitz_pion_f6_dame_h5_1.json
+{"reseau": "threads", "id": "18176882071482355"}
