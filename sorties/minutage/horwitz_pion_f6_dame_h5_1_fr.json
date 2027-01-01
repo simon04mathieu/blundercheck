@@ -1,0 +1,159 @@
+{
+ "nom": "horwitz_pion_f6_dame_h5_1_fr",
+ "tempo": 1.0,
+ "duree_s": 11.52,
+ "hook": {
+  "texte": "Son pion attaque ton cavalier :|tu fuis, ou échec ?",
+  "fin": 3.84
+ },
+ "question": {
+  "texte": "Son pion attaque ton cavalier :|tu fuis, ou échec ?",
+  "t": 8.32
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "Son pion attaque ton cavalier."
+  },
+  {
+   "t": 1.97,
+   "texte": "Tu fuis ou échec ?"
+  },
+  {
+   "t": 3.84,
+   "texte": "Échec !"
+  },
+  {
+   "t": 4.66,
+   "texte": "Il se couvre."
+  },
+  {
+   "t": 5.49,
+   "texte": "Sacrifice du cavalier !"
+  },
+  {
+   "t": 7.0,
+   "texte": "Il prend."
+  },
+  {
+   "t": 7.49,
+   "texte": "La dame prend la tour !"
+  },
+  {
+   "t": 8.84,
+   "texte": "Alors vérifie l'échec avant de fuir quand"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "f6",
+   "badge": "gaffe"
+  },
+  {
+   "t": 3.84,
+   "coup": "Qh5+",
+   "badge": null
+  },
+  {
+   "t": 4.96,
+   "coup": "g6",
+   "badge": null
+  },
+  {
+   "t": 6.13,
+   "coup": "Nxg6",
+   "badge": "brillant"
+  },
+  {
+   "t": 7.06,
+   "coup": "hxg6",
+   "badge": null
+  },
+  {
+   "t": 8.31,
+   "coup": "Qxh8",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 1.97,
+   "type": "fleches"
+  },
+  {
+   "t": 2.31,
+   "type": "sticker"
+  },
+  {
+   "t": 2.31,
+   "type": "fleches"
+  },
+  {
+   "t": 3.84,
+   "type": "coup"
+  },
+  {
+   "t": 3.84,
+   "type": "sticker"
+  },
+  {
+   "t": 4.96,
+   "type": "coup"
+  },
+  {
+   "t": 5.49,
+   "type": "fleches"
+  },
+  {
+   "t": 5.49,
+   "type": "zoom"
+  },
+  {
+   "t": 6.13,
+   "type": "coup"
+  },
+  {
+   "t": 6.13,
+   "type": "sticker"
+  },
+  {
+   "t": 7.06,
+   "type": "coup"
+  },
+  {
+   "t": 7.49,
+   "type": "fleches"
+  },
+  {
+   "t": 8.31,
+   "type": "coup"
+  },
+  {
+   "t": 8.31,
+   "type": "sticker"
+  },
+  {
+   "t": 8.31,
+   "type": "zoom"
+  },
+  {
+   "t": 10.97,
+   "type": "position"
+  }
+ ],
+ "musique": "corny_candy.mp3"
+}

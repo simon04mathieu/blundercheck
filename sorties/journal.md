@@ -3077,3 +3077,7 @@
     Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
     silences coupés : voix 11.76 s -> 7.71 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/horwitz_pion_f6_dame_h5_1.mp4 {"voix_brute_s": 7.7, "tempo": 1.0, "video_s": 7.8, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "corny_candy.mp3", "mots_transcrits": 25, "minutage": "8 phrases, 6 coups, 0 pauses"}
+### commandes/perso_horwitz_pion_f6_dame_h5_1_fr.json
+    voix générée : 172 caractères
+    silences coupés : voix 14.88 s -> 11.28 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/horwitz_pion_f6_dame_h5_1_fr.mp4 {"voix_brute_s": 11.3, "tempo": 1.0, "video_s": 11.3, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "corny_candy.mp3", "mots_transcrits": 32, "minutage": "8 phrases, 6 coups, 0 pauses"}
