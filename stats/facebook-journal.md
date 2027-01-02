@@ -541,3 +541,5 @@
 {"reseau": "facebook", "id": "1894854211708647", "ok": true}
 ### 2027-01-01 18:02 publications/facebook/smith_morra_cavalier_e7_fourchette_1.json
 {"reseau": "facebook", "id": "29225372227140843", "ok": true}
+### 2027-01-02 09:01 publications/facebook/scotch_boden_dame_h6_1.json
+{"reseau": "facebook", "id": "2099659647416649", "ok": true}
