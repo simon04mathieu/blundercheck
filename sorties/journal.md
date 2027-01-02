@@ -3135,3 +3135,7 @@
     Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
     silences coupés : voix 14.08 s -> 9.61 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/francaise_dame_b6_piegee_a4_1.mp4 {"voix_brute_s": 9.6, "tempo": 1.0, "video_s": 9.7, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "chicago.mp3", "mots_transcrits": 32, "minutage": "8 phrases, 4 coups, 0 pauses"}
+### commandes/perso_ruy_morphy_fou_g5_nxc6_1.json
+    voix générée : 168 caractères
+    silences coupés : voix 14.72 s -> 9.86 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/ruy_morphy_fou_g5_nxc6_1.mp4 {"voix_brute_s": 9.9, "tempo": 1.0, "video_s": 9.9, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "baby_animals_playing.mp3", "mots_transcrits": 32, "minutage": "9 phrases, 6 coups, 0 pauses"}

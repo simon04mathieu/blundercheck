@@ -1,14 +1,14 @@
 {
  "nom": "ruy_morphy_fou_g5_nxc6_1",
  "tempo": 1.0,
- "duree_s": 8.71,
+ "duree_s": 9.88,
  "hook": {
   "texte": "He hits your bishop:|retreat, or take?",
-  "fin": 2.46
+  "fin": 2.26
  },
  "question": {
   "texte": "He hits your bishop:|retreat, or take?",
-  "t": 5.51
+  "t": 6.68
  },
  "phrases": [
   {
@@ -16,31 +16,35 @@
    "texte": "He hits your bishop."
   },
   {
-   "t": 0.95,
+   "t": 1.03,
    "texte": "Retreat, or take?"
   },
   {
-   "t": 2.46,
+   "t": 2.26,
    "texte": "Take the knight!"
   },
   {
-   "t": 3.17,
-   "texte": "He takes back."
+   "t": 3.01,
+   "texte": "His queen is hit."
   },
   {
    "t": 3.96,
+   "texte": "He takes back."
+  },
+  {
+   "t": 4.77,
    "texte": "Queens trade."
   },
   {
-   "t": 4.93,
+   "t": 5.7,
    "texte": "He takes."
   },
   {
-   "t": 5.5,
+   "t": 6.31,
    "texte": "And the bishop grabs the knight!"
   },
   {
-   "t": 7.09,
+   "t": 7.9,
    "texte": "So don't just run when"
   }
  ],
@@ -51,27 +55,27 @@
    "badge": "gaffe"
   },
   {
-   "t": 2.46,
+   "t": 2.26,
    "coup": "Nxc6",
    "badge": null
   },
   {
-   "t": 3.26,
+   "t": 4.06,
    "coup": "dxc6",
    "badge": null
   },
   {
-   "t": 4.52,
+   "t": 5.29,
    "coup": "Qxd8",
    "badge": null
   },
   {
-   "t": 5.32,
+   "t": 6.09,
    "coup": "Rxd8",
    "badge": null
   },
   {
-   "t": 6.12,
+   "t": 6.89,
    "coup": "Bxe7",
    "badge": null
   }
@@ -91,59 +95,59 @@
    "type": "zoom"
   },
   {
-   "t": 0.95,
+   "t": 1.03,
    "type": "fleches"
   },
   {
-   "t": 1.45,
+   "t": 1.47,
    "type": "sticker"
   },
   {
-   "t": 1.45,
+   "t": 1.47,
    "type": "fleches"
   },
   {
-   "t": 2.46,
+   "t": 2.26,
    "type": "coup"
   },
   {
-   "t": 3.17,
+   "t": 3.01,
    "type": "sticker"
   },
   {
-   "t": 3.26,
+   "t": 4.06,
    "type": "coup"
   },
   {
-   "t": 3.97,
+   "t": 4.77,
    "type": "fleches"
   },
   {
-   "t": 4.52,
+   "t": 5.29,
    "type": "coup"
   },
   {
-   "t": 5.32,
+   "t": 6.09,
    "type": "coup"
   },
   {
-   "t": 5.77,
+   "t": 6.56,
    "type": "fleches"
   },
   {
-   "t": 6.12,
+   "t": 6.89,
    "type": "coup"
   },
   {
-   "t": 6.12,
+   "t": 6.89,
    "type": "sticker"
   },
   {
-   "t": 6.12,
+   "t": 6.89,
    "type": "zoom"
   },
   {
-   "t": 8.18,
+   "t": 9.03,
    "type": "position"
   }
  ],
