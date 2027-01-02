@@ -3122,3 +3122,7 @@
     voix générée : 140 caractères
     silences coupés : voix 12.32 s -> 8.88 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/scotch_boden_dame_h6_1.mp4 {"voix_brute_s": 8.9, "tempo": 1.0, "video_s": 8.9, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "zoobeedoo.mp3", "mots_transcrits": 27, "minutage": "7 phrases, 4 coups, 0 pauses"}
+### commandes/perso_scotch_boden_dame_h6_1_fr.json
+    voix générée : 169 caractères
+    silences coupés : voix 15.36 s -> 12.89 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/scotch_boden_dame_h6_1_fr.mp4 {"voix_brute_s": 12.9, "tempo": 1.0, "video_s": 12.9, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "zoobeedoo.mp3", "mots_transcrits": 30, "minutage": "7 phrases, 4 coups, 0 pauses"}

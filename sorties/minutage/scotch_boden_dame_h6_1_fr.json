@@ -1,0 +1,129 @@
+{
+ "nom": "scotch_boden_dame_h6_1_fr",
+ "tempo": 1.0,
+ "duree_s": 13.17,
+ "hook": {
+  "texte": "Son cavalier menace une fourchette :|tu protèges, ou tu sacrifies ?",
+  "fin": 5.27
+ },
+ "question": {
+  "texte": "Son cavalier menace une fourchette :|tu protèges, ou tu sacrifies ?",
+  "t": 9.97
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "Son cavalier menace une fourchette."
+  },
+  {
+   "t": 1.85,
+   "texte": "Tu protèges ou tu sacrifies ?"
+  },
+  {
+   "t": 5.27,
+   "texte": "Sacrifice de dame !"
+  },
+  {
+   "t": 6.46,
+   "texte": "Il doit prendre."
+  },
+  {
+   "t": 7.31,
+   "texte": "Le fou arrive en renfort."
+  },
+  {
+   "t": 8.88,
+   "texte": "Mat !"
+  },
+  {
+   "t": 9.68,
+   "texte": "Alors quand un cavalier saute et"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "Nb4",
+   "badge": "gaffe"
+  },
+  {
+   "t": 5.27,
+   "coup": "Qxh6+",
+   "badge": "brillant"
+  },
+  {
+   "t": 6.56,
+   "coup": "Rxh6",
+   "badge": null
+  },
+  {
+   "t": 8.13,
+   "coup": "Bxh6#",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 1.85,
+   "type": "fleches"
+  },
+  {
+   "t": 1.85,
+   "type": "sticker"
+  },
+  {
+   "t": 2.87,
+   "type": "fleches"
+  },
+  {
+   "t": 2.87,
+   "type": "zoom"
+  },
+  {
+   "t": 5.27,
+   "type": "coup"
+  },
+  {
+   "t": 5.27,
+   "type": "sticker"
+  },
+  {
+   "t": 6.56,
+   "type": "coup"
+  },
+  {
+   "t": 7.31,
+   "type": "fleches"
+  },
+  {
+   "t": 8.13,
+   "type": "coup"
+  },
+  {
+   "t": 8.13,
+   "type": "sticker"
+  },
+  {
+   "t": 8.13,
+   "type": "zoom"
+  },
+  {
+   "t": 11.64,
+   "type": "position"
+  }
+ ],
+ "musique": "zoobeedoo.mp3"
+}
