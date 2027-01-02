@@ -3130,3 +3130,8 @@
     voix générée : 203 caractères
     silences coupés : voix 19.68 s -> 14.37 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/smith_morra_cavalier_e7_fourchette_1_fr.mp4 {"voix_brute_s": 14.4, "tempo": 1.0, "video_s": 14.4, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "kitty_down_the_stairs.mp3", "mots_transcrits": 38, "minutage": "9 phrases, 6 coups, 0 pauses"}
+## 2027-01-02 00:12 UTC · run 53221130692
+### commandes/perso_francaise_dame_b6_piegee_a4_1.json
+    Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+    silences coupés : voix 14.08 s -> 9.61 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/francaise_dame_b6_piegee_a4_1.mp4 {"voix_brute_s": 9.6, "tempo": 1.0, "video_s": 9.7, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "chicago.mp3", "mots_transcrits": 32, "minutage": "8 phrases, 4 coups, 0 pauses"}
