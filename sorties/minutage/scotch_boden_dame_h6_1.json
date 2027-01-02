@@ -1,0 +1,125 @@
+{
+ "nom": "scotch_boden_dame_h6_1",
+ "tempo": 1.0,
+ "duree_s": 9.16,
+ "hook": {
+  "texte": "His knight eyes a fork:|guard, or sacrifice?",
+  "fin": 2.94
+ },
+ "question": {
+  "texte": "His knight eyes a fork:|guard, or sacrifice?",
+  "t": 5.96
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "His knight eyes a fork."
+  },
+  {
+   "t": 1.39,
+   "texte": "Guard, or sacrifice?"
+  },
+  {
+   "t": 2.94,
+   "texte": "Queen sacrifice!"
+  },
+  {
+   "t": 3.97,
+   "texte": "He has to take it."
+  },
+  {
+   "t": 4.98,
+   "texte": "Now the bishop swings in."
+  },
+  {
+   "t": 6.43,
+   "texte": "Mate!"
+  },
+  {
+   "t": 6.88,
+   "texte": "So when a knight jumps and"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "Nb4",
+   "badge": "gaffe"
+  },
+  {
+   "t": 2.94,
+   "coup": "Qxh6+",
+   "badge": "brillant"
+  },
+  {
+   "t": 4.09,
+   "coup": "Rxh6",
+   "badge": null
+  },
+  {
+   "t": 5.6,
+   "coup": "Bxh6#",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 1.39,
+   "type": "fleches"
+  },
+  {
+   "t": 1.39,
+   "type": "sticker"
+  },
+  {
+   "t": 1.99,
+   "type": "fleches"
+  },
+  {
+   "t": 2.94,
+   "type": "coup"
+  },
+  {
+   "t": 2.94,
+   "type": "sticker"
+  },
+  {
+   "t": 4.09,
+   "type": "coup"
+  },
+  {
+   "t": 4.98,
+   "type": "fleches"
+  },
+  {
+   "t": 5.6,
+   "type": "coup"
+  },
+  {
+   "t": 5.6,
+   "type": "sticker"
+  },
+  {
+   "t": 5.6,
+   "type": "zoom"
+  },
+  {
+   "t": 7.99,
+   "type": "position"
+  }
+ ],
+ "musique": "zoobeedoo.mp3"
+}

@@ -3118,3 +3118,7 @@
     voix générée : 150 caractères
     silences coupés : voix 13.68 s -> 8.57 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/ruy_morphy_fou_g5_nxc6_1.mp4 {"voix_brute_s": 8.6, "tempo": 1.0, "video_s": 8.6, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "baby_animals_playing.mp3", "mots_transcrits": 28, "minutage": "8 phrases, 6 coups, 0 pauses"}
+### commandes/perso_scotch_boden_dame_h6_1.json
+    voix générée : 140 caractères
+    silences coupés : voix 12.32 s -> 8.88 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/scotch_boden_dame_h6_1.mp4 {"voix_brute_s": 8.9, "tempo": 1.0, "video_s": 8.9, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "zoobeedoo.mp3", "mots_transcrits": 27, "minutage": "7 phrases, 4 coups, 0 pauses"}
