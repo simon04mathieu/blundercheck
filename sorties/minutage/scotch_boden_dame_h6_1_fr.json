@@ -1,14 +1,14 @@
 {
  "nom": "scotch_boden_dame_h6_1_fr",
  "tempo": 1.0,
- "duree_s": 13.17,
+ "duree_s": 9.34,
  "hook": {
-  "texte": "Son cavalier menace une fourchette :|tu protèges, ou tu sacrifies ?",
-  "fin": 5.27
+  "texte": "Son cavalier menace une fourchette :|protéger, ou sacrifier ?",
+  "fin": 4.0
  },
  "question": {
-  "texte": "Son cavalier menace une fourchette :|tu protèges, ou tu sacrifies ?",
-  "t": 9.97
+  "texte": "Son cavalier menace une fourchette :|protéger, ou sacrifier ?",
+  "t": 6.14
  },
  "phrases": [
   {
@@ -16,27 +16,23 @@
    "texte": "Son cavalier menace une fourchette."
   },
   {
-   "t": 1.85,
-   "texte": "Tu protèges ou tu sacrifies ?"
+   "t": 1.87,
+   "texte": "Protéger, ou sacrifier ?"
   },
   {
-   "t": 5.27,
+   "t": 4.0,
    "texte": "Sacrifice de dame !"
   },
   {
-   "t": 6.46,
+   "t": 5.21,
    "texte": "Il doit prendre."
   },
   {
-   "t": 7.31,
-   "texte": "Le fou arrive en renfort."
+   "t": 6.12,
+   "texte": "Et le fou fait mat !"
   },
   {
-   "t": 8.88,
-   "texte": "Mat !"
-  },
-  {
-   "t": 9.68,
+   "t": 7.35,
    "texte": "Alors quand un cavalier saute et"
   }
  ],
@@ -47,17 +43,17 @@
    "badge": "gaffe"
   },
   {
-   "t": 5.27,
+   "t": 4.0,
    "coup": "Qxh6+",
    "badge": "brillant"
   },
   {
-   "t": 6.56,
+   "t": 5.31,
    "coup": "Rxh6",
    "badge": null
   },
   {
-   "t": 8.13,
+   "t": 6.5,
    "coup": "Bxh6#",
    "badge": null
   }
@@ -77,51 +73,47 @@
    "type": "zoom"
   },
   {
-   "t": 1.85,
+   "t": 1.87,
    "type": "fleches"
   },
   {
-   "t": 1.85,
+   "t": 1.87,
    "type": "sticker"
   },
   {
-   "t": 2.87,
+   "t": 2.73,
    "type": "fleches"
   },
   {
-   "t": 2.87,
+   "t": 4.0,
+   "type": "coup"
+  },
+  {
+   "t": 4.0,
+   "type": "sticker"
+  },
+  {
+   "t": 5.31,
+   "type": "coup"
+  },
+  {
+   "t": 6.12,
+   "type": "fleches"
+  },
+  {
+   "t": 6.5,
+   "type": "coup"
+  },
+  {
+   "t": 6.5,
+   "type": "sticker"
+  },
+  {
+   "t": 6.5,
    "type": "zoom"
   },
   {
-   "t": 5.27,
-   "type": "coup"
-  },
-  {
-   "t": 5.27,
-   "type": "sticker"
-  },
-  {
-   "t": 6.56,
-   "type": "coup"
-  },
-  {
-   "t": 7.31,
-   "type": "fleches"
-  },
-  {
-   "t": 8.13,
-   "type": "coup"
-  },
-  {
-   "t": 8.13,
-   "type": "sticker"
-  },
-  {
-   "t": 8.13,
-   "type": "zoom"
-  },
-  {
-   "t": 11.64,
+   "t": 8.69,
    "type": "position"
   }
  ],
