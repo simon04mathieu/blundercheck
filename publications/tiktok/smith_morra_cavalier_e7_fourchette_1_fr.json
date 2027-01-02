@@ -1,0 +1,33 @@
+{
+ "legende": "Son cavalier bloque son fou : tu développes, ou tu sautes ? 👇 6...Cge7?? 7.Cb5! (menace 8.Cd6#) Cg6 8.Cc7+ Dxc7 9.Fxc7 gagne la dame (Gambit Smith-Morra ; 6...Fb4 était le coup) Un piège d'échecs par jour. #echecs #chess #echecsfr",
+ "envoyer_apres": "2027-01-02T00:00:00+01:00",
+ "heure_conseillee": "2027-01-02T19:00:00+01:00",
+ "repere": "19 h · smith_morra_cavalier_e7_fourchette_1_fr · 14.6 s",
+ "ia": true,
+ "marque": true,
+ "fichier": "sorties/smith_morra_cavalier_e7_fourchette_1_fr.mp4",
+ "concept": "smith_morra_cavalier_e7_fourchette",
+ "format": "TACTIQUE",
+ "langue": "fr",
+ "duree": 14.6,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "cavalier qui bloque, menace de mat, fourchette, dame gagnée",
+  "langue": "fr",
+  "duree_s": 15,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "smith_morra_cavalier_e7_fourchette",
+  "niveau": "1000-1700",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 30,
+  "look": "emeraude",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}

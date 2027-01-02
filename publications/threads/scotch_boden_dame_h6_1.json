@@ -1,0 +1,29 @@
+{
+ "legende": "His knight eyes a fork: guard, or sacrifice? 👇 11...Nb4?? 12.Qxh6+! Rxh6 13.Bxh6# (Scotch Game; 11...Bb4+ was the move; 12.Kd1? or 12.O-O? keep Black on top)\n\n#chess #chesstactics #chesstraps",
+ "envoyer_apres": "2027-01-02T10:00:00+01:00",
+ "fichier": "sorties/scotch_boden_dame_h6_1.mp4",
+ "concept": "scotch_boden_dame_h6",
+ "format": "TACTIQUE",
+ "langue": "en",
+ "duree": 9.2,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "sacrifice de dame, mat du fou (mat de Boden)",
+  "langue": "en",
+  "duree_s": 9,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "scotch_boden_dame_h6",
+  "niveau": "1000-1700",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 29,
+  "look": "papier",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}

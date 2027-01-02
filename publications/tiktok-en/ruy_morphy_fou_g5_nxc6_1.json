@@ -1,0 +1,33 @@
+{
+ "legende": "He hits your bishop: retreat, or take? 👇 10...h6?? 11.Nxc6! dxc6 12.Qxd8 Rxd8 13.Bxe7 wins a piece (Ruy Lopez, Morphy Defense; 10...Na5 was the move; 11.Bh4? or 11.Be3? only keep it equal; 11...Nxc6 12.Bxd8) One new trap every day. #chess #chesstactics #chesstraps",
+ "envoyer_apres": "2027-01-02T00:00:00+01:00",
+ "heure_conseillee": "2027-01-02T13:00:00+01:00",
+ "repere": "13 h · ruy_morphy_fou_g5_nxc6_1 · 9.9 s",
+ "ia": true,
+ "marque": true,
+ "fichier": "sorties/ruy_morphy_fou_g5_nxc6_1.mp4",
+ "concept": "ruy_morphy_fou_g5_nxc6",
+ "format": "TACTIQUE",
+ "langue": "en",
+ "duree": 9.9,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "prise du cavalier, échange de dames, pièce gagnée",
+  "langue": "en",
+  "duree_s": 10,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "ruy_morphy_fou_g5_nxc6",
+  "niveau": "1000-1600",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 30,
+  "look": "corail",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}

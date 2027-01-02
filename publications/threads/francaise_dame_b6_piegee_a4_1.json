@@ -1,0 +1,29 @@
+{
+ "legende": "His queen hits two pawns: defend, or trap her? 👇 7...Qb6?? 8.Na4! traps the queen: 8...Qxd4 9.Nxd4 (French Defense; 7...a6 was the move; 8.Rb1? or 8.Qc1? just hand Black the pawn). Find your own blunders, free: https://blundercheck.app/try?src=threads-en\n\n#chess #chesstactics #chesstraps",
+ "envoyer_apres": "2027-01-02T16:00:00+01:00",
+ "fichier": "sorties/francaise_dame_b6_piegee_a4_1.mp4",
+ "concept": "francaise_dame_b6_piegee_a4",
+ "format": "TACTIQUE",
+ "langue": "en",
+ "duree": 9.9,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "dame piégée, dame gagnée",
+  "langue": "en",
+  "duree_s": 10,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "oui",
+  "fin": "boucle",
+  "motif": "francaise_dame_b6_piegee_a4",
+  "niveau": "1000-1600",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 30,
+  "look": "bois",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}

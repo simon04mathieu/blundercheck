@@ -1,0 +1,29 @@
+{
+ "legende": "Son cavalier menace une fourchette : protéger, ou sacrifier ? 👇 11...Cb4?? 12.Dxh6+! Txh6 13.Fxh6# (Partie écossaise ; 11...Fb4+ était le coup ; 12.Rd1? ou 12.O-O? laissent les Noirs mieux) Un piège d'échecs par jour.\n\n#echecs #chess #echecsfr",
+ "envoyer_apres": "2027-01-02T13:00:00+01:00",
+ "fichier": "sorties/scotch_boden_dame_h6_1_fr.mp4",
+ "concept": "scotch_boden_dame_h6",
+ "format": "TACTIQUE",
+ "langue": "fr",
+ "duree": 9.3,
+ "voix": "oui",
+ "etiquettes": {
+  "format": "TACTIQUE",
+  "categorie": "sacrifice de dame, mat du fou (mat de Boden)",
+  "langue": "fr",
+  "duree_s": 9,
+  "musique": "libre",
+  "voix": "oui",
+  "appel_site": "non",
+  "fin": "boucle",
+  "motif": "scotch_boden_dame_h6",
+  "niveau": "1000-1700",
+  "hook": "plan_large+coup_0.5s+zoom1.24+fleches+tag",
+  "interet": "gagner",
+  "pieces": 29,
+  "look": "ardoise",
+  "fx": "fleches+zoom+tag+impact",
+  "follow": "non",
+  "reel": "oui"
+ }
+}
