@@ -1,0 +1,151 @@
+{
+ "nom": "ruy_morphy_fou_g5_nxc6_1",
+ "tempo": 1.0,
+ "duree_s": 8.71,
+ "hook": {
+  "texte": "He hits your bishop:|retreat, or take?",
+  "fin": 2.46
+ },
+ "question": {
+  "texte": "He hits your bishop:|retreat, or take?",
+  "t": 5.51
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "He hits your bishop."
+  },
+  {
+   "t": 0.95,
+   "texte": "Retreat, or take?"
+  },
+  {
+   "t": 2.46,
+   "texte": "Take the knight!"
+  },
+  {
+   "t": 3.17,
+   "texte": "He takes back."
+  },
+  {
+   "t": 3.96,
+   "texte": "Queens trade."
+  },
+  {
+   "t": 4.93,
+   "texte": "He takes."
+  },
+  {
+   "t": 5.5,
+   "texte": "And the bishop grabs the knight!"
+  },
+  {
+   "t": 7.09,
+   "texte": "So don't just run when"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "h6",
+   "badge": "gaffe"
+  },
+  {
+   "t": 2.46,
+   "coup": "Nxc6",
+   "badge": null
+  },
+  {
+   "t": 3.26,
+   "coup": "dxc6",
+   "badge": null
+  },
+  {
+   "t": 4.52,
+   "coup": "Qxd8",
+   "badge": null
+  },
+  {
+   "t": 5.32,
+   "coup": "Rxd8",
+   "badge": null
+  },
+  {
+   "t": 6.12,
+   "coup": "Bxe7",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 0.95,
+   "type": "fleches"
+  },
+  {
+   "t": 1.45,
+   "type": "sticker"
+  },
+  {
+   "t": 1.45,
+   "type": "fleches"
+  },
+  {
+   "t": 2.46,
+   "type": "coup"
+  },
+  {
+   "t": 3.17,
+   "type": "sticker"
+  },
+  {
+   "t": 3.26,
+   "type": "coup"
+  },
+  {
+   "t": 3.97,
+   "type": "fleches"
+  },
+  {
+   "t": 4.52,
+   "type": "coup"
+  },
+  {
+   "t": 5.32,
+   "type": "coup"
+  },
+  {
+   "t": 5.77,
+   "type": "fleches"
+  },
+  {
+   "t": 6.12,
+   "type": "coup"
+  },
+  {
+   "t": 6.12,
+   "type": "sticker"
+  },
+  {
+   "t": 6.12,
+   "type": "zoom"
+  },
+  {
+   "t": 8.18,
+   "type": "position"
+  }
+ ],
+ "musique": "baby_animals_playing.mp3"
+}
