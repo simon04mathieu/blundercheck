@@ -7202,3 +7202,4 @@ Reference&#32;&#35;54&#46;da643017&#46;1798654898&#46;51de619
 {"publish_id": "v_inbox_file~v2.7725997217186154519", "mode": "brouillon", "vie_privee": null, "legende": "Son cavalier bloque son fou : tu développes, ou tu sautes ? 👇 6...Cge7?? 7.Cb5! (menace 8.Cd6#) Cg6 8.Cc7+ Dxc7 9.Fxc7 gagne la dame (Gambit Smith-Morra ; 6...Fb4 était le coup) Un piège d'échecs par jour.\n\nTrouvé en 3 secondes ? Abonne-toi et prouve-le demain.\n\n#echecs #chess #echecsfr #chesstok #puzzle"}
 {"compte": "BlunderCheck", "utilisateur": "blundercheckapp", "abonnes": 21, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
 {"compte": "BlunderCheck", "utilisateur": "blundercheckapp", "abonnes": 21, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
+{"compte": "BlunderCheck", "utilisateur": "blundercheckapp", "abonnes": 21, "options_vie_privee": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"]}
