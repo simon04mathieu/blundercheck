@@ -3109,3 +3109,8 @@
 ## 2027-01-01 21:40 UTC · pièges · run 53203756289
 ### commandes/pieges/reserve_15.json
     OK stock/pieges-candidats.md : 4 nouveaux pièges ajoutés, 133 en réserve ; écartés : {'export refusé': 3, 'déjà en réserve': 114, 'variété': 99, 'gain < 3 pions': 2, 'pas une faute': 1}
+## 2027-01-02 00:08 UTC · run 53220618408
+### commandes/perso_francaise_dame_b6_piegee_a4_1.json
+    Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+    silences coupés : voix 14.00 s -> 9.66 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/francaise_dame_b6_piegee_a4_1.mp4 {"voix_brute_s": 9.7, "tempo": 1.0, "video_s": 9.7, "voice_id": "JBFqnCBsd6RMkjVDRZzb", "musique": "chicago.mp3", "mots_transcrits": 30, "minutage": "7 phrases, 4 coups, 0 pauses"}

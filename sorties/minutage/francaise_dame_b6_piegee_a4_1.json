@@ -1,0 +1,125 @@
+{
+ "nom": "francaise_dame_b6_piegee_a4_1",
+ "tempo": 1.0,
+ "duree_s": 9.76,
+ "hook": {
+  "texte": "His queen eyes two pawns:|defend, or trap her?",
+  "fin": 3.9
+ },
+ "question": {
+  "texte": "His queen eyes two pawns:|defend, or trap her?",
+  "t": 6.56
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "His queen eyes two pawns."
+  },
+  {
+   "t": 2.15,
+   "texte": "Defend them or trap her?"
+  },
+  {
+   "t": 3.9,
+   "texte": "Trap her!"
+  },
+  {
+   "t": 4.57,
+   "texte": "Every square is covered."
+  },
+  {
+   "t": 5.88,
+   "texte": "She grabs a pawn."
+  },
+  {
+   "t": 6.87,
+   "texte": "And the knight takes the queen!"
+  },
+  {
+   "t": 8.24,
+   "texte": "So stay calm when"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "Qb6",
+   "badge": "gaffe"
+  },
+  {
+   "t": 3.9,
+   "coup": "Na4",
+   "badge": null
+  },
+  {
+   "t": 5.98,
+   "coup": "Qxd4",
+   "badge": null
+  },
+  {
+   "t": 7.33,
+   "coup": "Nxd4",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 2.15,
+   "type": "fleches"
+  },
+  {
+   "t": 2.59,
+   "type": "sticker"
+  },
+  {
+   "t": 2.59,
+   "type": "fleches"
+  },
+  {
+   "t": 3.9,
+   "type": "coup"
+  },
+  {
+   "t": 3.9,
+   "type": "sticker"
+  },
+  {
+   "t": 5.98,
+   "type": "coup"
+  },
+  {
+   "t": 6.87,
+   "type": "fleches"
+  },
+  {
+   "t": 7.33,
+   "type": "coup"
+  },
+  {
+   "t": 7.33,
+   "type": "sticker"
+  },
+  {
+   "t": 7.33,
+   "type": "zoom"
+  },
+  {
+   "t": 9.19,
+   "type": "position"
+  }
+ ],
+ "musique": "chicago.mp3"
+}
