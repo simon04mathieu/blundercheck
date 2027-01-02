@@ -1,0 +1,167 @@
+{
+ "nom": "smith_morra_cavalier_e7_fourchette_1_fr",
+ "tempo": 1.0,
+ "duree_s": 14.55,
+ "hook": {
+  "texte": "Son cavalier bloque son fou :|tu développes, ou tu sautes ?",
+  "fin": 3.44
+ },
+ "question": {
+  "texte": "Son cavalier bloque son fou :|tu développes, ou tu sautes ?",
+  "t": 11.35
+ },
+ "phrases": [
+  {
+   "t": 0.0,
+   "texte": "Son cavalier bloque son fou."
+  },
+  {
+   "t": 1.49,
+   "texte": "Tu développes ou tu sautes ?"
+  },
+  {
+   "t": 3.44,
+   "texte": "Saute !"
+  },
+  {
+   "t": 4.74,
+   "texte": "Le mat arrive."
+  },
+  {
+   "t": 5.79,
+   "texte": "Il libère son fou."
+  },
+  {
+   "t": 6.92,
+   "texte": "Échec du cavalier fourchette !"
+  },
+  {
+   "t": 9.15,
+   "texte": "La dame prend."
+  },
+  {
+   "t": 10.22,
+   "texte": "Le fou prend la dame !"
+  },
+  {
+   "t": 11.79,
+   "texte": "Alors ne te relâche jamais quand"
+  }
+ ],
+ "coups": [
+  {
+   "t": 0.5,
+   "coup": "Nge7",
+   "badge": "gaffe"
+  },
+  {
+   "t": 3.44,
+   "coup": "Nb5",
+   "badge": null
+  },
+  {
+   "t": 5.93,
+   "coup": "Ng6",
+   "badge": null
+  },
+  {
+   "t": 8.1,
+   "coup": "Nc7+",
+   "badge": null
+  },
+  {
+   "t": 9.77,
+   "coup": "Qxc7",
+   "badge": null
+  },
+  {
+   "t": 11.16,
+   "coup": "Bxc7",
+   "badge": null
+  }
+ ],
+ "pauses": [],
+ "evenements": [
+  {
+   "t": 0.0,
+   "type": "position"
+  },
+  {
+   "t": 0.5,
+   "type": "coup"
+  },
+  {
+   "t": 0.5,
+   "type": "zoom"
+  },
+  {
+   "t": 1.49,
+   "type": "fleches"
+  },
+  {
+   "t": 2.21,
+   "type": "sticker"
+  },
+  {
+   "t": 2.21,
+   "type": "fleches"
+  },
+  {
+   "t": 3.44,
+   "type": "coup"
+  },
+  {
+   "t": 4.74,
+   "type": "fleches"
+  },
+  {
+   "t": 4.74,
+   "type": "sticker"
+  },
+  {
+   "t": 4.74,
+   "type": "zoom"
+  },
+  {
+   "t": 5.93,
+   "type": "coup"
+  },
+  {
+   "t": 6.92,
+   "type": "fleches"
+  },
+  {
+   "t": 8.1,
+   "type": "coup"
+  },
+  {
+   "t": 8.1,
+   "type": "sticker"
+  },
+  {
+   "t": 9.77,
+   "type": "coup"
+  },
+  {
+   "t": 10.22,
+   "type": "fleches"
+  },
+  {
+   "t": 11.16,
+   "type": "coup"
+  },
+  {
+   "t": 11.16,
+   "type": "sticker"
+  },
+  {
+   "t": 11.16,
+   "type": "zoom"
+  },
+  {
+   "t": 13.82,
+   "type": "position"
+  }
+ ],
+ "musique": "kitty_down_the_stairs.mp3"
+}

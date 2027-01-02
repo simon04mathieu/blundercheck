@@ -3126,3 +3126,7 @@
     voix générée : 169 caractères
     silences coupés : voix 15.36 s -> 12.89 s
     OK /home/runner/work/blundercheck/blundercheck/sorties/scotch_boden_dame_h6_1_fr.mp4 {"voix_brute_s": 12.9, "tempo": 1.0, "video_s": 12.9, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "zoobeedoo.mp3", "mots_transcrits": 30, "minutage": "7 phrases, 4 coups, 0 pauses"}
+### commandes/perso_smith_morra_cavalier_e7_fourchette_1_fr.json
+    voix générée : 203 caractères
+    silences coupés : voix 19.68 s -> 14.37 s
+    OK /home/runner/work/blundercheck/blundercheck/sorties/smith_morra_cavalier_e7_fourchette_1_fr.mp4 {"voix_brute_s": 14.4, "tempo": 1.0, "video_s": 14.4, "voice_id": "ecxPjiGTvAfpGEams6ec", "musique": "kitty_down_the_stairs.mp3", "mots_transcrits": 38, "minutage": "9 phrases, 6 coups, 0 pauses"}
