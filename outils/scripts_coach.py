@@ -3297,3 +3297,21 @@ _P01 = {
 }
 PERSO.update({k: {"cote": c, "sous_titres": "phrase", "hook": h, "script": sc, "voix": _lu(sc)} for k, (c, h, sc) in _P01.items()})
 QUESTIONS.update({k: v[1] for k, v in _P01.items()})
+# 2/1 (Producteur) : file du Scénariste (E1 Boden, F1, F2 jumeau Smith-Morra) + E2/E3 écrites par le Producteur (reserve_15 n° 132 LUjSH, n° 133 OdEFL), vérifiés python-chess + Stockfish 19
+BO02 = "fen:r1b1qk1r/ppppb3/2n2npp/4P3/2Bp1Q1P/8/PPP2PP1/RNB1K2R_b_KQ_-_1_11"
+RL02 = "fen:r1bq1rk1/2ppnpbp/p1n3p1/1p4B1/3NP3/1BP5/PP3PPP/RN1Q1RK1_b_-_-_3_10"
+FB02 = "fen:r1b1kb1r/ppp2ppp/2n1pn2/q7/3P1P2/2N2N2/PPPB2PP/R2QKB1R_b_KQkq_-_4_7"
+_P02 = {
+"scotch_boden_dame_h6_1": ("blancs", "His knight eyes a fork:|guard, or sacrifice?",
+"""[p """ + BO02 + """] [m Nb4 gaffe] [z c6b4 1.24 1.2] His knight eyes a fork. [f !b4c2] [s tag c2 1.2 FORK_THREAT] Guard, [f f4h6] or sacrifice? [h] [m Qxh6+ brillant] [x impact] [s tag h6 1.5 CHECK] Queen sacrifice! He [m Rxh6] has to take it. [f c1h6] Now the bishop [m Bxh6#] [x impact] [s tag h6 1.5 MATE] [z h6 1.2 1.2] swings in. Mate! So when a knight jumps, [p """ + BO02 + """] and"""),
+"ruy_morphy_fou_g5_nxc6_1": ("blancs", "He hits your bishop:|retreat, or take?",
+"""[p """ + RL02 + """] [m h6 gaffe] [z g5h6 1.24 1.2] He hits your bishop. [f !g5h4] Retreat, [s tag g5 1.2 ATTACKED] [f d4c6] or take? [h] [m Nxc6] [x impact] Take the knight! [s tag d8 1.5 QUEEN_HIT] He [m dxc6] takes back. [f d1d8] Queens [m Qxd8] [x impact] trade. He [m Rxd8] takes. [f g5e7] And the bishop [m Bxe7] [x impact] [s tag e7 1.5 +1_PIECE] [z e7 1.2 1.2] grabs the knight! So don't just run [p """ + RL02 + """] when"""),
+"francaise_dame_b6_piegee_a4_1": ("blancs", "His queen eyes two pawns:|defend, or trap her?",
+"""[p """ + FB02 + """] [m Qb6 gaffe] [z a5b6 1.24 1.2] His queen eyes two pawns. [f !b6d4] Defend them, [s tag b2 1.2 ATTACKED] [f c3a4] or trap her? [h] [m Na4] [x impact] [s tag b6 1.5 TRAPPED] Trap her! Every square is covered. She [m Qxd4] grabs a pawn. [f f3d4] And the knight [m Nxd4] [x impact] [s tag d4 1.5 QUEEN_WON] [z d4 1.2 1.2] takes the queen! So stay calm [p """ + FB02 + """] when"""),
+"scotch_boden_dame_h6_1_fr": ("blancs", "Son cavalier menace une fourchette :|tu protèges, ou tu sacrifies ?",
+"""[p """ + BO02 + """] [m Nb4 gaffe] [z c6b4 1.24 1.2] Son cavalier menace une fourchette. [f !b4c2] [s tag c2 1.2 MENACE] Tu protèges, [f f4h6] ou tu sacrifies ? [h] [m Qxh6+ brillant] [x impact] [s tag h6 1.5 ÉCHEC] Sacrifice de dame ! Il [m Rxh6] doit prendre. [f c1h6] Le fou arrive [m Bxh6#] [x impact] [s tag h6 1.5 MAT] [z h6 1.2 1.2] en renfort. Mat ! Alors quand un cavalier saute, [p """ + BO02 + """] et"""),
+"smith_morra_cavalier_e7_fourchette_1_fr": ("blancs", "Son cavalier bloque son fou :|tu développes, ou tu sautes ?",
+"""[p """ + SM01 + """] [m Nge7 gaffe] [z g8e7 1.24 1.2] Son cavalier bloque son fou. [f !f1c4] Tu développes, [s tag f8 1.2 BLOQUÉ] [f c3b5] ou tu sautes ? [h] [m Nb5] [x impact] Saute ! [f !b5d6] [s tag d6 1.5 MAT_EN_VUE] Le mat arrive. Il [m Ng6] libère son fou. [f b5c7] Échec du cavalier, [m Nc7+] [x impact] [s tag c7 1.5 FOURCHETTE] fourchette ! La dame [m Qxc7] prend. [f f4c7] Le fou prend [m Bxc7] [x impact] [s tag c7 1.5 DAME_GAGNÉE] [z c7 1.2 1.2] la dame ! Alors ne te relâche jamais [p """ + SM01 + """] quand"""),
+}
+PERSO.update({k: {"cote": c, "sous_titres": "phrase", "hook": h, "script": sc, "voix": _lu(sc)} for k, (c, h, sc) in _P02.items()})
+QUESTIONS.update({k: v[1] for k, v in _P02.items()})
