@@ -1,9 +1,9 @@
 {
- "date": "2027-01-02T09:21:17.616388+00:00",
+ "date": "2027-01-02T09:31:37.790739+00:00",
  "chaine": {
   "id": "UCOeNkeulS5bvT5MQ9ZjhqmA",
   "nom": "BlunderCheck",
-  "abonnes": "244",
+  "abonnes": "245",
   "uploads": "UUOeNkeulS5bvT5MQ9ZjhqmA"
  },
  "videos": {
@@ -12,7 +12,7 @@
    "publiee": "2027-01-02T09:01:49Z",
    "statut": "public",
    "duree": "PT9S",
-   "vues": 17,
+   "vues": 23,
    "jaime": 1,
    "commentaires": 0
   },
@@ -57,7 +57,7 @@
    "publiee": "2026-12-31T18:01:51Z",
    "statut": "public",
    "duree": "PT11S",
-   "vues": 6740,
+   "vues": 6882,
    "jaime": 10,
    "commentaires": 0
   },
@@ -1785,7 +1785,7 @@
    "publiee": "2026-11-12T13:09:20Z",
    "statut": "public",
    "duree": "PT44S",
-   "vues": 5153,
+   "vues": 5154,
    "jaime": 68,
    "commentaires": 0
   },
